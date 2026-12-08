@@ -50,7 +50,7 @@ console.log(JSON.stringify(rows.sort((a,b)=>comparePeople(a,b,{})).map(p=>p.id))
             source = site / 'data/catalogue-search-index.json'
             rows = [{'id': 'example', 'name': 'Example Glasgow', 'profile_ids': ['Glasgow-1'],
                      'needs_wikitree_update': False}]
-            source.write_text(json.dumps(rows)); build(site)
+            source.write_text(json.dumps(rows)); build(site, familysearch={})
             (site / 'people/search.js').write_text('// Older deployed runtime awaiting refresh')
             page = site / 'catalogue/index.html'
             page.write_text('<script src="/people/search.js?v=old"></script>')
@@ -58,7 +58,7 @@ console.log(JSON.stringify(rows.sort((a,b)=>comparePeople(a,b,{})).map(p=>p.id))
             rows[0]['wikitree_update_summary'] = 'New reviewed family amendment'
             changes = [{'action': 'add', 'relationship': 'father', 'status': 'uncertain', 'relative_id': 'Glasgow-2'}]
             rows[0]['wikitree_update_relationship_changes'] = changes
-            source.write_text(json.dumps(rows)); refresh(site)
+            source.write_text(json.dumps(rows)); refresh(site, familysearch={})
             packed = json.loads((site / 'data/catalogue-search-fast.json').read_text())
             flag = packed['fields'].index('needs_wikitree_update')
             self.assertEqual(sum(bool(row[flag]) for row in packed['rows']), 1)
@@ -73,7 +73,7 @@ console.log(JSON.stringify(rows.sort((a,b)=>comparePeople(a,b,{})).map(p=>p.id))
             self.assertIn('catalogue-search-fast.json?v=' + content_hash(site / 'data/catalogue-search-fast.json'),
                           (site / 'people/search.js').read_text())
             self.assertIn('/people/search.js?v=' + content_hash(site / 'people/search.js'), page.read_text())
-            frozen = page.read_bytes(); refresh(site)
+            frozen = page.read_bytes(); refresh(site, familysearch={})
             self.assertEqual(page.read_bytes(), frozen)
 
     def test_badge_distinguishes_new_relationships_from_other_work(self):
@@ -198,9 +198,9 @@ const cases=[{q:'glasgow'}, {q:'Alice Yorkshire'}, {q:'register'}, {q:'Glasco',e
         with tempfile.TemporaryDirectory() as directory:
             site=Path(directory);(site/'data').mkdir()
             (site/'data/catalogue-search-index.json').write_text(json.dumps(rows))
-            build(site);baseline_path=site/'baseline.js';baseline_path.write_text(baseline)
+            build(site, familysearch={});baseline_path=site/'baseline.js';baseline_path.write_text(baseline)
             before=(site/'data/catalogue-search-fast.json').read_bytes()
-            subprocess.run([sys.executable,'-c','from pathlib import Path;import sys;from tools.catalogue_search_index import build;build(Path(sys.argv[1]))',str(site)],
+            subprocess.run([sys.executable,'-c','from pathlib import Path;import sys;from tools.catalogue_search_index import build;build(Path(sys.argv[1]), familysearch={})',str(site)],
                            cwd=ROOT,env={**os.environ,'PYTHONHASHSEED':'73'},check=True,capture_output=True)
             self.assertEqual(before,(site/'data/catalogue-search-fast.json').read_bytes(),'Rebuilds must keep content hashes stable across Python processes')
             output=subprocess.check_output(['node','-e',script,str(site),str(baseline_path)],text=True)

@@ -88,17 +88,17 @@ class StaticProfileTreeLinkTests(unittest.TestCase):
 
     def test_row_goes_after_the_actions_once_and_only_for_tree_people(self):
         lines = {"Glasgow-1": [5, 0]}
-        once = links.add_to_page(page(), lines)
-        self.assertEqual(once, links.add_to_page(once, lines))
+        once = links.add_to_page(page(), lines, {})
+        self.assertEqual(once, links.add_to_page(once, lines, {}))
         soup = BeautifulSoup(once, "html.parser")
         self.assertEqual("profile-tree-links", soup.select_one(".dossier-actions").find_next_sibling()["id"])
         self.assertEqual(1, len(soup.select("#profile-tree-links")))
         self.assertEqual(1, len(soup.select("head style#profile-tree-links-css")))
-        refreshed = BeautifulSoup(links.add_to_page(once, {"Glasgow-1": [7, 0]}), "html.parser")
+        refreshed = BeautifulSoup(links.add_to_page(once, {"Glasgow-1": [7, 0]}, {}), "html.parser")
         self.assertEqual("7 descendants", refreshed.select_one("a.ptl-sun small").text)
         outside = page('{"id": "record-x", "name": "X", "url": "/people/record-x.html", "tree": false}')
-        self.assertEqual(outside, links.add_to_page(outside, lines))
-        self.assertNotIn("profile-tree-links", links.add_to_page(page().replace("dossier-actions", "other"), lines))
+        self.assertEqual(outside, links.add_to_page(outside, lines, {}))
+        self.assertNotIn("profile-tree-links", links.add_to_page(page().replace("dossier-actions", "other"), lines, {}))
 
     def test_icons_and_stylesheet_match_core_js(self):
         core = CORE.read_text(encoding="utf-8")
@@ -114,9 +114,9 @@ class StaticProfileTreeLinkTests(unittest.TestCase):
             web = Path(directory)
             (web / "people").mkdir()
             (web / "people/glasgow-1.html").write_text(page())
-            self.assertEqual({"pages": 1, "changed": 1}, links.apply(web, write=False))
-            self.assertEqual({"pages": 1, "changed": 1}, links.apply(web))
-            self.assertEqual({"pages": 1, "changed": 0}, links.apply(web))
+            self.assertEqual({"pages": 1, "changed": 1}, links.apply(web, write=False, fs_links={}))
+            self.assertEqual({"pages": 1, "changed": 1}, links.apply(web, fs_links={}))
+            self.assertEqual({"pages": 1, "changed": 0}, links.apply(web, fs_links={}))
             self.assertIn('id="profile-tree-links"', (web / "people/glasgow-1.html").read_text())
 
     @requires_generated_data

@@ -15,12 +15,13 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from tools.sync_familysearch_links import load_matches
+from tools.sync_familysearch_links import load_matches, validated_snapshot
 
 
-def build(site_root=ROOT / 'www'):
+def build(site_root=ROOT / 'www', *, familysearch=None):
     # Validate before any index/shard output (and before running preparation).
-    links = load_matches(ROOT / 'data/familysearch/person-links.json')
+    links = (load_matches(ROOT / 'data/familysearch/person-links.json')
+             if familysearch is None else validated_snapshot(familysearch))
     source = (ROOT / 'tools/catalogue_search.js').read_text()
     normalizers = source[source.index('  const normaliseLiteral='):source.index('  const esc=')]
     prepare = source[source.index('  function prepare('):source.index('  function loadPeople(')]
@@ -106,11 +107,11 @@ process.stdout.write(JSON.stringify(rows));
     return {'catalogue_fast_bytes':target.stat().st_size,'catalogue_full_bytes':full_path.stat().st_size,'catalogue_people':len(rows)}
 
 
-def refresh(site_root=ROOT / 'www'):
+def refresh(site_root=ROOT / 'www', *, familysearch=None):
     """Refresh browser indexes, detail shards and content-versioned URLs."""
     from tools.catalogue_search_markup import PAGES
     from tools.stamp_asset_versions import VERSIONED_ASSET, asset_path, content_hash
-    result = build(site_root)
+    result = build(site_root, familysearch=familysearch)
     paths = [site_root / 'people/search.js', site_root / 'people/catalogue-worker.js',
              *(site_root / relative for relative in PAGES)]
     changed = 0

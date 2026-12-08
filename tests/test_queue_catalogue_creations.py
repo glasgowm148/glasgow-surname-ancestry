@@ -8,8 +8,9 @@ from copy import deepcopy
 from unittest.mock import patch
 
 from bs4 import BeautifulSoup
-from tools import repair_person_hierarchy as hierarchy
+from tools import repair_person_hierarchy as hierarchy, profile_tree_links
 from tools.site_analytics import with_analytics
+from tools.public_privacy import PublicPrivacy
 
 spec = importlib.util.spec_from_file_location("queue_creations", Path(__file__).resolve().parents[1] / "tools/queue_catalogue_creations.py")
 module = importlib.util.module_from_spec(spec)
@@ -523,7 +524,9 @@ The deed does not give her birth date. No compatible profile survived the docume
         template = web / "people/glasgow-1521.html"
         template.write_text(template.read_text().replace('class="g-rail"', 'id="g-navigation" class="g-rail"'))
         with (patch.object(module, "ROOT", self.root.resolve()),
-              patch.multiple(hierarchy, ROOT=self.root, WEB=web, _INDEX_CACHE=None, _PROFILE_UPDATE_CACHE={})):
+              patch.object(profile_tree_links, "familysearch_links", return_value={}),
+              patch.multiple(hierarchy, ROOT=self.root, WEB=web, _INDEX_CACHE=None, _PROFILE_UPDATE_CACHE={},
+                             _PRIVACY_CACHE=PublicPrivacy([]))):
             for _ in range(2):
                 module.apply_creations(self.root)
                 dossier = self.read(f"people/{self.slug}.json")

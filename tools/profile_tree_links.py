@@ -160,8 +160,8 @@ def load_lines(web: Path = WEB) -> dict | None:
     return lines if isinstance(lines, dict) else None
 
 
-def apply(web: Path = WEB, *, write: bool = True) -> dict:
-    fs_links = familysearch_links()
+def apply(web: Path = WEB, *, write: bool = True, fs_links=None) -> dict:
+    fs_links = familysearch_links() if fs_links is None else validated_snapshot(fs_links)
     lines = load_lines(web)
     counts = {"pages": 0, "changed": 0}
     for path in sorted((web / "people").glob("*.html")):

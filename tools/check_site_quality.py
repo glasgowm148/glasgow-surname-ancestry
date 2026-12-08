@@ -44,7 +44,7 @@ def fixture(site):
                        'father':[{'id':'Glasgow-1000','name':'Father Glasgow','certainty':'confident'}],
                        'missing_mother':True, 'field_statuses':{'birth':'certain'}})
     (site/'data/catalogue-search-index.json').write_text(json.dumps(people))
-    build(site)
+    build(site, familysearch={})
     for source,dest in [('catalogue_search.js','people/search.js'),('catalogue-light.css','people/catalogue.css')]:
         shutil.copy(ROOT/'tools'/source, site/dest)
     template='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fixture</title></head><body><main>BODY</main></body></html>'
