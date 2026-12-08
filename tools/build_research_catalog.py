@@ -7,7 +7,7 @@ import csv
 from collections import Counter, defaultdict, deque
 from datetime import date
 from difflib import SequenceMatcher
-from hashlib import sha1
+from hashlib import sha1, sha256
 from html import escape
 import json
 from math import asin, cos, radians, sin, sqrt
@@ -29,6 +29,7 @@ try:
     from project_paths import (
         RESEARCH_DIR, WEB_DIR, WIKITREE_PROFILE_EVIDENCE,
         WIKITREE_CATALOGUE_PROFILE_AUDIT, WIKITREE_CATALOGUE_PROFILE_LINKS,
+        WIKITREE_LIVE_OVERRIDES, normalized_profile_redirects,
     )
     from catalogue_machine_data import (
         SCHEMA_VERSION,
@@ -49,6 +50,7 @@ except ModuleNotFoundError:  # Imported as tools.build_research_catalog by tests
     from tools.project_paths import (
         RESEARCH_DIR, WEB_DIR, WIKITREE_PROFILE_EVIDENCE,
         WIKITREE_CATALOGUE_PROFILE_AUDIT, WIKITREE_CATALOGUE_PROFILE_LINKS,
+        WIKITREE_LIVE_OVERRIDES, normalized_profile_redirects,
     )
     from tools.catalogue_machine_data import (
         SCHEMA_VERSION,
@@ -3567,6 +3569,9 @@ def _load_wikitree_evidence() -> dict:
     payload = json.loads(WIKITREE_PROFILE_EVIDENCE.read_text(encoding="utf-8"))
     if not isinstance(payload.get("profiles"), dict):
         raise ValueError(f"Invalid WikiTree evidence data: {WIKITREE_PROFILE_EVIDENCE}")
+    if WIKITREE_LIVE_OVERRIDES.is_file():
+        overrides = json.loads(WIKITREE_LIVE_OVERRIDES.read_text(encoding="utf-8"))
+        payload["redirects"] = normalized_profile_redirects(overrides.get("redirects") or {})
     metadata_path = PROJECT_ROOT / "research/queue-review-2026-10-17/catalogue-profile-metadata.json"
     if metadata_path.exists():
         for ident, item in json.loads(metadata_path.read_text()).items():
@@ -4180,6 +4185,20 @@ def _extract_profile_draft(audit: dict) -> str:
     if not path or PROJECT_ROOT not in path.parents or not path.exists():
         return ""
     text = path.read_text(encoding="utf-8")
+    # A reviewed source batch stores one draft per marked catalogue identity.
+    # Never treat the entire batch, or its first biography, as one person's draft.
+    sections = list(re.finditer(r"^<!--\s*(record-[a-z0-9-]+):[^\n]*-->\s*$", text, re.M | re.I))
+    if sections:
+        identity = str(audit.get("catalogue_id") or "").casefold()
+        selected = [i for i, section in enumerate(sections)
+                    if section.group(1).casefold() == identity]
+        if not identity and len(sections) == 1:
+            selected = [0]
+        if len(selected) != 1:
+            return ""
+        i = selected[0]
+        end = sections[i + 1].start() if i + 1 < len(sections) else len(text)
+        text = text[sections[i].end():end]
     # A complete native biography can itself contain a quoted text block.
     # Extract only a fence that actually encloses the profile, not that quote.
     fenced = next((match for match in re.finditer(
@@ -4192,7 +4211,14 @@ def _extract_profile_draft(audit: dict) -> str:
         # Existing-profile replacements are often stored as native WikiTree
         # text without a surrounding Markdown handoff heading.
         if "== Biography ==" in text and "== Sources ==" in text:
-            return text.strip()
+            # Existing-profile review files may preserve earlier versions and
+            # quoted source passages. The batch guard applies to a record's
+            # individual creation draft, not to those reviewed handoffs.
+            if not str(audit.get("catalogue_id") or "").casefold().startswith("record-"):
+                return text.strip()
+            visible = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+            if len(re.findall(r"^==\s*Biography\s*==\s*$", visible, re.M | re.I)) == 1:
+                return text.strip()
         return ""
     draft = text[marker.end():]
     end = re.search(r"^## (?:Duplicate audit|After creation)\s*$", draft, re.M | re.I)
@@ -5053,6 +5079,18 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
                            "summary": str(specification.get("work_queue_summary")
                                           or specification.get("summary") or "")[:300]})
 
+    def reconciliation_hold(profile_id: str, specification: dict, capture: dict, revision: str) -> dict:
+        return {
+            "profile_id": profile_id,
+            "profile_url": capture.get("profile_url") or WIKITREE_URL + profile_id,
+            "summary": "WikiTree changed after this draft was reviewed. Reconcile the draft against the current profile before applying it.",
+            "significance": int(specification.get("significance") or 0),
+            "remote_captured_at": capture.get("captured_at") or "",
+            "remote_revision": revision,
+            "requires_draft_reconciliation": True,
+            "pending": True,
+        }
+
     completion_dates = {}
     if payload.get("completed_live_profiles") and PROFILE_UPDATE_REGISTER.exists():
         for line in PROFILE_UPDATE_REGISTER.read_text(encoding="utf-8").splitlines():
@@ -5074,7 +5112,8 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
     except ModuleNotFoundError:
         from tools.queue_profile_amendments import reviewed_amendments, merge_amendments
     reopened_profiles.update(merge_amendments(
-        specifications, reviewed_amendments(PROJECT_ROOT), captures, report
+        specifications, reviewed_amendments(PROJECT_ROOT), captures, report,
+        redirects=wikitree_evidence.get("redirects")
     ))
     updates = {}
     try:
@@ -5122,6 +5161,11 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
                         f"entry {'dated ' + entry_date if entry_date else 'undated'}, not after the completion")
                 continue
         capture = captures.get(profile_id)
+        redirect = (wikitree_evidence.get("redirects") or {}).get(profile_id)
+        if redirect in captures and not specification.get("private_comparison"):
+            dropped(profile_id, specification, "redirected",
+                    f"WikiTree now redirects to {redirect}; do not apply the old profile draft")
+            continue
         if specification.get('private_comparison') is True and (
                 specification.get('private_capture_path') or not capture or capture.get('narrative_withheld') is True):
             updates[profile_id] = _private_additive_profile_update(profile_id, specification, wikitree_evidence)
@@ -5135,6 +5179,32 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
         remote = (capture.get("biography_wikitext") or "").strip()
         if not remote and not specification.get("registered_update") and not manual_update:
             raise ValueError(f"Update queue profile has no captured WikiTree biography: {profile_id}")
+        review = None
+        revision = _format_profile_timestamp(str(capture.get("last_updated") or ""))
+        actual_revision = latest_date(revision)
+        reviewed_on = max(latest_date(str(specification.get(key) or ""))
+                          for key in ("biography_rechecked_at", "queued_at"))
+        if specification.get("preservation_review_path"):
+            review_path = PROJECT_ROOT / specification["preservation_review_path"]
+            review_document = json.loads(review_path.read_text())
+            review = review_document["profiles"][profile_id]
+            reconciliation = review.get("live_biography_reconciliation") or {}
+            reviewed_on = max(latest_date(str(value or "")) for value in (
+                review.get("reviewed_on"), reconciliation.get("reviewed_on"),
+                review_document.get("reviewed_on"), review_document.get("reviewed"),
+                reviewed_on, review_path.name,
+            ))
+            reviewed_hash = str(review.get("current_sha256") or "")
+            # A subsequent remote revision invalidates the old replacement,
+            # not the current profile snapshot. Preserve the review and draft
+            # locally, but never render either as a paste-ready amendment.
+            if (remote and reviewed_on and actual_revision >= reviewed_on
+                    and review.get("all_substantive_passages_accounted_for")
+                    and re.fullmatch(r"[0-9a-f]{64}", reviewed_hash)
+                    and reviewed_hash != sha256(remote.encode()).hexdigest()):
+                updates[profile_id] = reconciliation_hold(profile_id, specification, capture, revision)
+                continue
+        newer_capture = bool(remote and reviewed_on and actual_revision >= reviewed_on)
         proposed = _extract_profile_draft(specification) if specification.get("draft_path") else remote
         if not proposed and specification.get("registered_update"):
             proposed = "[[Category:Glasgow Name Study]]\n\n== Biography =="
@@ -5143,8 +5213,13 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
         for replacement in specification.get("replacements", []):
             old = replacement.get("old") or ""
             if not old or old not in proposed:
+                if old and newer_capture:
+                    updates[profile_id] = reconciliation_hold(profile_id, specification, capture, revision)
+                    break
                 raise ValueError(f"Stale WikiTree update replacement for {profile_id}: {old[:80]!r}")
             proposed = proposed.replace(old, replacement.get("new") or "", 1)
+        if profile_id in updates:
+            continue
         proposed = _normalise_complete_wikitree_profile(proposed, profile_id, capture)
         if specification.get("preserve_captured_detail"):
             proposed = _merge_profile_summary_with_captured(
@@ -5153,10 +5228,15 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
         for replacement in specification.get("post_merge_replacements", []):
             old = replacement.get("old") or ""
             if not old or old not in proposed:
+                if old and newer_capture:
+                    updates[profile_id] = reconciliation_hold(profile_id, specification, capture, revision)
+                    break
                 raise ValueError(
                     f"Stale post-merge WikiTree replacement for {profile_id}: {old[:80]!r}"
                 )
             proposed = proposed.replace(old, replacement.get("new") or "", 1)
+        if profile_id in updates:
+            continue
         addition = specification.get("addition_wikitext") or ""
         if addition:
             marker = specification.get("insert_before") or "== Sources =="
@@ -5169,9 +5249,7 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
                 proposed = proposed.replace(marker, addition.strip() + "\n\n" + marker, 1)
         proposed = _normalise_complete_wikitree_profile(proposed, profile_id, capture)
         proposed = _restore_captured_named_ref_definitions(proposed, remote, profile_id)
-        if specification.get('preservation_review_path'):
-            review_path = PROJECT_ROOT / specification['preservation_review_path']
-            review = json.loads(review_path.read_text())['profiles'][profile_id]
+        if review is not None:
             _validate_profile_preservation_review(profile_id, remote, proposed, review)
         if specification.get("draft_path"):
             # Full replacements may reorganise or qualify citations, but must
@@ -5184,6 +5262,9 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
                 captured_sources[key] for key in captured_sources.keys() - proposed_sources.keys()
             ]
             if missing_sources:
+                if newer_capture:
+                    updates[profile_id] = reconciliation_hold(profile_id, specification, capture, revision)
+                    continue
                 raise ValueError(
                     f"Complete WikiTree draft drops captured source(s) for {profile_id}: "
                     + "; ".join(sorted(missing_sources))
@@ -5295,6 +5376,12 @@ def _profile_update_controls(markup: str) -> str:
 def _profile_update_html(update: dict | None) -> str:
     if not update:
         return ""
+    if update.get("requires_draft_reconciliation"):
+        return ('<section id="wikitree-update" class="profile-update-panel">'
+                '<h2>WikiTree draft needs reconciliation</h2><p>'
+                + escape(update["summary"]) + '</p><p><a href="'
+                + escape(update["profile_url"], quote=True)
+                + '">Open current WikiTree profile</a></p></section>')
     if update.get("comparison_withheld"):
         try:
             from queue_profile_amendments import additive_update_panel
@@ -5539,7 +5626,7 @@ def _profile_workbench_html(person: dict, audit: dict, audited_at: str) -> str:
         record for record in person.get("records", [])
         if not _is_external_public_url(record.get("source_url") or "")
     ]
-    draft = "" if missing_external_sources else (_extract_profile_draft(audit) or _generated_profile_draft(person, audit))
+    draft = "" if missing_external_sources else (_extract_profile_draft({**audit, "catalogue_id": person["catalogue_id"]}) or _generated_profile_draft(person, audit))
     creation_block = ""
     creation_allowed = action not in {"do_not_create", "hold", "duplicate_profiles"}
     if action == "do_not_create" and audit.get("identity_status") in {
@@ -6717,6 +6804,8 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
             "remote_captured_at": update.get("remote_captured_at") or "",
             "remote_revision": update.get("remote_revision") or "",
             "draft_wikitext": update.get("proposed_wikitext") or "",
+            **({"requires_draft_reconciliation": True}
+               if update.get("requires_draft_reconciliation") else {}),
             **({"comparison_withheld": True, "public_addition_wikitext": update["public_addition_wikitext"]}
                if update.get("comparison_withheld") else {}),
             **({"application_review": {key: update["application_review"][key]
@@ -6738,7 +6827,7 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
         profile_audit = dict(profile_audits_by_catalogue.get(person["catalogue_id"], {}))
         profile_audit["_audited_at"] = profile_audited_at
         if profile_audit and not person["profile_ids"]:
-            draft = _extract_profile_draft(profile_audit)
+            draft = _extract_profile_draft({**profile_audit, "catalogue_id": person["catalogue_id"]})
             dossiers[person["catalogue_id"]]["profile_creation"] = {
                 "status": profile_audit.get("recommended_action") or "needs_sourced_draft",
                 "identity_note": profile_audit.get("identity_note") or "",
@@ -7102,7 +7191,7 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
     (DATA_DIR / "index.html").write_text(_unified_data_page(data_body), encoding="utf-8")
 
     sitemap_paths = [
-        "/", "/catalogue.html", "/candidate-matches.html", "/records/", "/places/", "/compare.html", "/feedback.html",
+        "/", "/catalogue.html", "/candidate-matches.html", "/records/", "/records/source-copies/", "/places/", "/compare.html", "/feedback.html",
         "/changes.html", "/status.html", "/timeline.html", "/ydna", "/people/early-bearers.html", "/data/index.html",
     ]
     sitemap_paths += [f"/people/{person['catalogue_id']}.html" for person in public_people]
@@ -7180,6 +7269,21 @@ Dataset version: `{export_version}`. Catalogue generated: `{generated}`.
     except ModuleNotFoundError:
         from repair_person_hierarchy import repair as repair_person_pages
     repair_person_pages()
+    # A retained finding may still cite the originally reviewed WikiTree ID.
+    # Restore public merge redirects before any finding links are validated.
+    if WIKITREE_LIVE_OVERRIDES.is_file():
+        try:
+            from tools.publish_wikitree_redirect_aliases import publish as publish_profile_aliases
+        except ModuleNotFoundError:
+            from publish_wikitree_redirect_aliases import publish as publish_profile_aliases
+        publish_profile_aliases()
+    # Some findings cite a maintained documentary account rather than an
+    # imported WikiTree profile. Finish those routes before link validation.
+    try:
+        from tools.queue_catalogue_creations import apply_creations
+    except ModuleNotFoundError:
+        from queue_catalogue_creations import apply_creations
+    apply_creations(PROJECT_ROOT)
     try:
         from tools.build_latest_research import repair as repair_latest_research
         from tools.repair_primary_navigation import repair as repair_primary_navigation
@@ -7195,6 +7299,8 @@ Dataset version: `{export_version}`. Catalogue generated: `{generated}`.
     except ModuleNotFoundError:
         from repair_unified_site import repair_catalogue
     repair_catalogue()
+    from tools.build_source_copy_queue import build as build_source_copy_queue
+    record_catalog_stats.update(build_source_copy_queue(WEB_DIR))
 
     return {
         "people": len(public_people), "records": len(public_records),

@@ -1,5 +1,9 @@
 # Findings: [William Glasgow (Glasgow-3912)](https://www.wikitree.com/wiki/Glasgow-3912)
 
+## Reattribution — 30 November 2026
+
+The documentary testator is now attributed to [Glasgow-4456](/research/subjects/lanark-testament-households-1624-1628/#william-glasgow-1626). The older WikiTree redirect records a prior merge; the earlier attribution on the 1648 child’s profile has been removed. [Current original reading](/research/transcriptions/william-1673/).
+
 ## Current disposition — 27 September 2026
 
 Glasgow-3912 was merged into [the surviving profile Glasgow-1521](https://www.wikitree.com/wiki/Glasgow-1521). The older separate-profile recommendation below is retained as superseded research history. The survivor carries the qualified identity assessment and the original record citations.

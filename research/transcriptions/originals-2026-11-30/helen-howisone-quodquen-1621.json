@@ -1,0 +1,66 @@
+{
+  "id": "helen-howisone-quodquen-1621",
+  "title": "Helen Howisone, spouse of Thomas Threipland",
+  "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, images 33–35",
+  "date": "Confirmed 26 February 1621",
+  "reviewed_at": "2026-11-30",
+  "source_files": [
+    "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00002-00033-.pdf"
+  ],
+  "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills",
+  "source_label": "Scotland’s People wills and testaments",
+  "source_access_note": "The complete register images are held locally. The preview is a small excerpt. Crown copyright, National Records of Scotland / Scotland’s People.",
+  "reviewed_pages": [
+    33,
+    34,
+    35
+  ],
+  "coverage": "Selected passages from the original inventory, latterwill and court act. Brackets and ellipses mark uncertainty and omitted text.",
+  "provenance": {
+    "method": "Direct visual comparison of original register images",
+    "source_sha256": {
+      "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00002-00033-.pdf": "8ac7c95dfdb18879108d0a010121e5e4d44ebf8741c83f66a51e336d028a5f9c"
+    }
+  },
+  "transcription": [
+    {
+      "page": "33, opening",
+      "lines": [
+        "The testament test[amenta]r and inventar of the guidis, geir, sowmes of money and debtis […]",
+        "pertening to umquhile Helene Howisone, spous to Thomas Threipland in Quodquen […]",
+        "[Opening places her death in July; day and year unresolved.]",
+        "[Thomas gives up the inventory as executor named by Helen.]"
+      ]
+    },
+    {
+      "page": "34–35, debts, testament and confirmation",
+      "lines": [
+        "[Debts due by Helen and Thomas; the accounts name creditors.]",
+        "[In her latterwill Helen appoints her spouse in Quodquen as her sole intromitter.]",
+        "[The confirmation names Thomas Threipland as her sole executor testamentary.]"
+      ]
+    }
+  ],
+  "plain_english": [
+    "Helen Howisone’s original testament names Thomas Threipland in Quodquen as her spouse and records him as sole executor."
+  ],
+  "findings": [
+    "The original places a second Threipland household in Quothquan before Margaret Threipland’s later testament.",
+    "Helen’s opening gives July as the month of death; the day and year are unresolved.",
+    "The creditors are named in an accounting role. No child was securely read."
+  ],
+  "unresolved": [
+    "Any relationship between Thomas and Margaret Threipland, and the complete death date."
+  ],
+  "profiles": [
+    [
+      "Threipland-8",
+      "Margaret Threipland, later Quothquan widow; possible surname connection"
+    ],
+    [
+      "Glasgow-3910",
+      "James Glasgow, contemporary Quothquan resident"
+    ]
+  ],
+  "confidence_statement": "Names and roles in the quoted passages are distinguished from the open household identifications."
+}

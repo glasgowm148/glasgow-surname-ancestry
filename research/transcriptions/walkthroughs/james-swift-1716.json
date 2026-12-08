@@ -1,7 +1,22 @@
 {
   "id": "james-swift-1716",
-  "intro": "Working text from the supplied will; decisive clauses partially verified. No original images are reproduced.",
-  "steps": [],
+  "intro": "The will names James’s mother, Isabell Duff, and his sister, Jean. Read those clauses against the original image.",
+  "steps": [
+    {
+      "id": "swift-kin",
+      "title": "James’s mother and sister",
+      "page_label": "The National Archives, PROB 11/569/479, image 2",
+      "image": "/assets/research/testament-crops/james-swift-1716-kin.jpg",
+      "image_credit": "The National Archives, Prerogative Court of Canterbury.",
+      "alt": "Will passage naming Isabell Duff as mother and Jean as sister",
+      "original": "… to my own Mother Isabell Duff … which on her death is to fall to my Sister Jean and her heirs …",
+      "reading": "James left a legacy to Isabell Duff, which was to pass on her death to his sister Jean and her heirs.",
+      "explanation": "The relationship words appear directly before the names.",
+      "proves": "Isabell Duff is named as James’s mother and Jean as his sister.",
+      "does_not_prove": "The reviewed passage gives no legible name for his father and does not identify Jean’s later life.",
+      "confidence": "The mother and sister clauses have been checked against the original."
+    }
+  ],
   "card_kin_basis": "reviewed passages",
   "card_kin": {
     "spouse": [
@@ -30,5 +45,26 @@
         "status": "explicit"
       }
     ]
-  }
+  },
+  "people": [
+    {
+      "name": "James Glasgow",
+      "role": "Testator and surgeon on HMS Swift",
+      "status": "explicit",
+      "profile_id": "Glasgow-4124",
+      "evidence_step": "swift-kin"
+    },
+    {
+      "name": "Isabell Duff",
+      "role": "Mother",
+      "status": "explicit",
+      "evidence_step": "swift-kin"
+    },
+    {
+      "name": "Jean",
+      "role": "Sister",
+      "status": "explicit",
+      "evidence_step": "swift-kin"
+    }
+  ]
 }

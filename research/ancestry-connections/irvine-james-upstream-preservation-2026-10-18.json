@@ -3,12 +3,16 @@
   "scope": "Irvine: John is James’s possible father, 58%",
   "profiles": {
     "Glasgow-4157": {
-      "current_sha256": "e4c725a5d7dba9a6d757fba9cbbf8a7ba3b303c6084ca7f709a373e683fc52f7",
-      "proposed_sha256": "f282ad034ded516ecc36314367fb985bad15654e51afe619c2f3e8ffb843317d",
+      "current_sha256": "309bef7210cd666f1e48c1a325760be6c27f271a3bae7b6ad1800e6af9641929",
+      "proposed_sha256": "404a454a047662fb7085e04c98551f910d9c1639d99ec1525bd2ca031585fd01",
       "draft_path": "research/Glasgow-4157/irvine-upstream-2026-10-18.wiki",
       "all_substantive_passages_accounted_for": true,
       "all_prior_proposal_and_capture_passages_preserved": true,
-      "preservation_basis": "Complete fresh capture and effective previous proposal preserved around an additive possible-birth-family argument. Existing98% child roles, all names/dates/citations, shipmaster comparison, personal-recollection passage and earlier uncertain pedigree remain inspectable."
+      "preservation_basis": "Complete fresh capture and effective previous proposal preserved around an additive possible-birth-family argument. Existing98% child roles, all names/dates/citations, shipmaster comparison, personal-recollection passage and earlier uncertain pedigree remain inspectable.",
+      "irvine_1744_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "Retained the existing upstream alternatives, added the fourth child, and verified all source links against the new live capture."
+      }
     },
     "Glasgow-2475": {
       "current_sha256": "7c2eec0c67ad806b7af11c3296973f4047998222f976fc5988bdb9e852d46b29",

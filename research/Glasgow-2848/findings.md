@@ -2,9 +2,15 @@
 
 ## Current conclusion
 
+The detailed West Calder index names John Glasgow and Margaret Anderson as parents of James, baptised 18 March 1750. The indexes give no separate birth date. On the same Sunday a second James Glasgow was baptised at Kilbirnie, to Robert Glasgow and Margarat Allan. That entry is compared with [Glasgow-1142](/people/glasgow-1142.html). The shared name and date do not connect the two families. [Kilbirnie baptism index](https://www.ancestry.co.uk/search/collections/60143/records/263182) · [West Calder baptism index](https://www.ancestry.co.uk/search/collections/60143/records/12599946).
+
 Current father assessment (22 October 2026): **94% (proved)** for [Glasgow-2847](https://www.wikitree.com/wiki/Glasgow-2847). Named child to the specific adult family role represented by the selected father; independent earlier ancestry is outside this assessment. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
-James’s 1750 index citation explicitly includes father John and fits the same West Calder Anderson family between the documented 1747 and 1755 children. The complete maternal fields are not held in this citation. Named child to the specific adult family role represented by the selected father; independent earlier ancestry is outside this assessment.
+James’s 1750 index citation explicitly includes father John and fits the same West Calder Anderson family between the documented 1747 and 1755 children. The older FamilySearch citation gives the father only; the detailed West Calder index supplies the maternal name. Named child to the specific adult family role represented by the selected father; independent earlier ancestry is outside this assessment.
+
+## Same-day baptism comparison, 28 November 2026
+
+Both indexes give 18 March 1750, a Sunday in the Julian calendar then used in Scotland (29 March in the Gregorian calendar). The Scotland’s People index identifies the Kilbirnie entry as parish 596, 10/123, FR75, and West Calder as parish 701, 10/192, FR136. Citations retain the recorded parish date. [Scotland’s People Old Parish Registers](https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births). The original register pages remain to be compared. [NRS calendar guide](https://nrscotland.gov.uk/learning-and-events/research-guides/change-in-calendar-dates-in-the-old-parish-registers).
 
 ## Father confidence review, seventh batch — 22 October 2026
 

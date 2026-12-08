@@ -1,0 +1,53 @@
+{
+  "case_id": "Glasgow-4449",
+  "findings": [
+    {
+      "claim": "The 1866 Kilbirnie death index names James Glasgow and Margaret Anderson Glasgow as Allan’s parents.",
+      "confidence": "high",
+      "reasoning": "The full parental pair, district and chronology fit the existing Kilbirnie household. The indexed age gives a birth about 1843.",
+      "source_urls": [
+        "https://www.familysearch.org/ark:/61903/1:1:XSSL-P1PV"
+      ]
+    }
+  ],
+  "objective": "Document Allan Glasgow and establish his birthplace from an original register or census.",
+  "questions": [
+    {
+      "answer": "The indexed death links the deceased to his parents. Birthplace, baptism and earlier households remain open.",
+      "id": "identity",
+      "question": "Which records prove the subject's identity across events?",
+      "status": "open"
+    },
+    {
+      "answer": "The 14 November 1866 civil death index names James Glasgow and Margaret Anderson Glasgow. Both WikiTree links are Confident.",
+      "id": "parents",
+      "question": "Which original or indexed records identify the parents?",
+      "status": "answered"
+    },
+    {
+      "answer": "The death entry describes Allan as single. No spouse or child was identified in the reviewed material.",
+      "id": "family",
+      "question": "Which spouses and children are directly supported by records?",
+      "status": "answered"
+    },
+    {
+      "answer": "The WikiTree creation search and surname variants found no compatible existing profile.",
+      "id": "conflicts",
+      "question": "What conflicts or same-name conflations must be resolved?",
+      "status": "answered"
+    }
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "generation": 0,
+      "id": "Glasgow-4449",
+      "kind": "wikitree",
+      "note": "Public profile, biography, sources and immediate relationships captured through the WikiTree API.",
+      "reason": "Initial subject and immediate family capture.",
+      "status": "complete",
+      "updated_at": "2026-11-29T17:30:44Z"
+    }
+  ],
+  "web_searches": []
+}

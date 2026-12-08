@@ -166,6 +166,7 @@ def browser(rows, category, country='', year='', period='', prefix='', static_in
             '<form class="sc-m-search" role="search"><label class="sc-m-q">Search names, places and references<input type="search" name="q" placeholder="Name, parish, townland, collection, RG 14…" autocomplete="off"></label>'
             '<label>Sort<select name="sort"><option value="date">Date, earliest first</option><option value="-date">Date, latest first</option><option value="name">Person named, A–Z</option><option value="-name">Person named, Z–A</option><option value="collection">Collection, A–Z</option><option value="-collection">Collection, Z–A</option></select></label>'
             '<button type="reset">Clear filters</button></form>'
+            '<p class="sc-cross-search"><a id="source-record-search" href="/records/">Search records and references together</a></p>'
             '<details class="sc-m-filters" open><summary class="sc-m-filters-summary">Filters</summary><div class="sc-m-facets"></div></details>'
             '<div class="sc-m-active" aria-live="polite"></div>'
             f'<p class="sc-result-count sc-m-count" role="status">{len(rows):,} reference items · earliest first</p>'
@@ -393,7 +394,7 @@ def newspaper_card(row, clips, web, group=None):
     if len(group) > 1:
         links = ''.join(f'<li><a href="{e(item["source_url"], quote=True)}">{e(item["date"])} · {e(item["paper"])} · p. {e(str(item.get("page", "?")))}</a></li>' for item in group)
         alternatives = f'<details class="sc-newspaper-duplicates"><summary>Repeated notice — {len(group)} original issues</summary><p>These issues carry the same normalized maintained reading; each original page remains available.</p><ul>{links}</ul></details>'
-    country = newspaper_country(row['paper'])
+    country = newspaper_country(row['paper'], row.get('publication_country'))
     years = ','.join(sorted({item['date'][:4] for item in group}))
     issue_dates = row['date'] if len(group) == 1 else group[0]['date'] + ' – ' + group[-1]['date']
     papers = '|'.join(sorted({item['paper'] for item in group}))
@@ -459,8 +460,10 @@ def newspaper_card(row, clips, web, group=None):
             f'<footer class="sc-card-footer"><a href="{e(row["source_url"], quote=True)}">Original newspaper page ↗</a><a class="sc-permalink" href="/sources/newspapers/#newspaper-{ident}">Link to this notice</a>{alternatives}</footer></article>')
 
 
-def newspaper_country(paper):
+def newspaper_country(paper, publication_country=None):
     # Publication location, never the subject's place of residence.
+    if publication_country in COUNTRIES:
+        return publication_country
     if re.search(r'belfast|irishman|dublin|sligo|derry|impartial reporter|freeman|northern star|drogheda|leinster', paper, re.I): return 'Ireland'
     if re.search(r'caledonian|edinburgh|scotland|scots|fife|aberdeen', paper, re.I): return 'Scotland'
     if re.search(r'ohio|pitts|pennsyl|virginia|new york|american|washington|maryland|(?:north|south)[- ]carolina|newbern|raleigh|^kentucky gazette$|^(?:the )?encyclopedian instructor$|^kline.s carlisle weekly gazette$|^the carlisle gazette, and the western repository of knowledge$|columbian herald|^(?:the )?independent gazetteer$|^aurora general advertiser$', paper, re.I): return 'United States'
@@ -471,7 +474,7 @@ def newspaper_country(paper):
 
 def newspaper_body(data, clips, web, country='', year=None):
     rows = sorted(data['rows'], key=lambda r: (r['date'], str(r['image_id'])))
-    if country: rows = [r for r in rows if newspaper_country(r['paper']) == country]
+    if country: rows = [r for r in rows if newspaper_country(r['paper'], r.get('publication_country')) == country]
     if year: rows = [r for r in rows if r['date'].startswith(str(year))]
     retained = [r for r in rows if r['status'] in ('confirmed surname', 'place study')]
     clip_options = [('', 'All records'), ('1', 'Saved clippings'), ('relationships', 'Records with relationships'),
@@ -785,11 +788,11 @@ def subpage_redirects(rows, newspaper, sections):
             countries |= {'Ireland', 'Scotland'}
         if category == 'newspapers':
             retained = [r for r in newspaper['rows'] if r['status'] in ('confirmed surname', 'place study')]
-            countries |= {newspaper_country(r['paper']) for r in retained} - {'Unresolved'}
+            countries |= {newspaper_country(r['paper'], r.get('publication_country')) for r in retained} - {'Unresolved'}
             for country in countries:
                 route = f'/sources/newspapers/{slug(country)}/'
                 redirects[route] = f'/sources/newspapers/?country={quote(country)}&ref-country={quote(country)}#newspaper-records'
-                for year in sorted({r['date'][:4] for r in retained if newspaper_country(r['paper']) == country}):
+                for year in sorted({r['date'][:4] for r in retained if newspaper_country(r['paper'], r.get('publication_country')) == country}):
                     redirects[f'{route}{year}/'] = f'/sources/newspapers/?country={quote(country)}&year={year}&ref-country={quote(country)}&ref-year={year}#newspaper-records'
             continue
         for country in countries:
@@ -855,7 +858,7 @@ def repair(web=None):
         out = re.sub(r'<title>.*?</title>', lambda _: f'<title>{e(page_title(title, "Source library"))}</title>', out, count=1, flags=re.S)
         out = re.sub(r'<meta\b[^>]*name="description"[^>]*>', '', out)
         out = re.sub(r'<div class="g-crumbs">.*?</div>', lambda _: crumbs, out, count=1, flags=re.S)
-        nav = '<div aria-label="Source collections" class="g-section-subnav sc-nav" role="group">' + ''.join(f'<a href="/sources/{key}/"' + (' aria-current="location"' if route.split('/')[0] == key else '') + f'>{e(TYPES[key][0])}</a>' for key in ['newspapers','census','births','marriages','deaths','wills-probate','land-tax']) + '<a href="/sources/">All source types</a><a href="/records/">Records by person</a></div>'
+        nav = '<div aria-label="Source collections" class="g-section-subnav sc-nav" role="group">' + ''.join(f'<a href="/sources/{key}/"' + (' aria-current="location"' if route.split('/')[0] == key else '') + f'>{e(TYPES[key][0])}</a>' for key in ['newspapers','census','births','marriages','deaths','wills-probate','land-tax']) + '<a href="/sources/">All source types</a><a href="/records/">Records by person</a><a href="/records/source-copies/">Source copies to obtain</a></div>'
         out = re.sub(r'<div\b[^>]*class="[^"]*g-section-subnav[^\"]*"[^>]*>.*?</div>', lambda _: nav, out, count=1, flags=re.S)
         out = re.sub(r'(<body\b[^>]*data-g-path=")[^"]*', lambda m: m[1] + path.rstrip('/'), out, count=1)
         out = re.sub(r'<link\b[^>]*href="/assets/(?:v3/source-library|sources/collections)\.css[^\"]*"[^>]*>', '', out)
@@ -875,17 +878,17 @@ def repair(web=None):
     intro = '<p class="sc-callout">This library brings together original-record references, indexes, transcripts and family accounts. Counts describe our collected references, not unique people or complete archival holdings. Collections, countries and years are filters on one list; uncertain or missing dates remain visible. Select a row for its record text, linked people and the recorded provider link. A profile citation is labelled as a family account, and an item we hold only as a citation is labelled “citation only — no transcription yet”.</p>'
     todo = sum(1 for r in master['rows'] if r.get('a') == 'c')
     todolink = f'<p class="sc-m-todo"><a href="{master_query(ev="c")}">Citation-only to-do list</a> — {todo:,} items with no transcription, image or record entry yet; each needs the underlying record found and transcribed.</p>'
-    page('', 'Sources', hero('Sources', 'Every collected reference in one list: filter by record type, collection, country, provider or date, and follow each record to its people and original source.', len(rows)) + '<p>Several references can describe the same document. To follow an individual through records and events, open <a href="/records/">Records by Person</a>.</p>' + typelinks + browser(rows, '', static_index=False) + todolink + intro + '<p><a href="/sources/browse/">Complete reference index</a> · <a href="/records/">Records by person</a> · <a href="/research/transcriptions/">Wills & transcriptions</a></p>')
+    page('', 'Sources', hero('Sources', 'Every collected reference in one list: filter by record type, collection, country, provider or date, and follow each record to its people and original source.', len(rows)) + '<p><a href="/records/">Search records and references together</a> by name, place or year. Use the library below to browse individual collections.</p>' + typelinks + browser(rows, '', static_index=False) + todolink + intro + '<p><a href="/sources/browse/">Complete reference index</a> · <a href="/records/">Records by person</a> · <a href="/research/transcriptions/">Wills & transcriptions</a></p>')
     redirects = subpage_redirects(rows, newspaper, sections)
     for category, (title, description) in TYPES.items():
         selected = [r for r in rows if category in r['categories']]
         countries = sorted({c for c in COUNTRIES if any(c in r['countries'] for r in selected)})
         if category in ('census','newspapers'): countries = sorted(set(countries + ['Ireland','Scotland']))
-        if category == 'newspapers': countries = sorted(set(countries + [newspaper_country(r['paper']) for r in newspaper['rows'] if r['status'] in ('confirmed surname','place study')]) - {'Unresolved'})
+        if category == 'newspapers': countries = sorted(set(countries + [newspaper_country(r['paper'], r.get('publication_country')) for r in newspaper['rows'] if r['status'] in ('confirmed surname','place study')]) - {'Unresolved'})
         def country_count(country):
             count = sum(country in r['countries'] for r in selected)
             if category == 'newspapers':
-                notices = len(newspaper_groups([r for r in newspaper['rows'] if newspaper_country(r['paper']) == country and r['status'] in ('confirmed surname','place study')]))
+                notices = len(newspaper_groups([r for r in newspaper['rows'] if newspaper_country(r['paper'], r.get('publication_country')) == country and r['status'] in ('confirmed surname','place study')]))
                 return f'{notices} notices' if notices else f'{count} other references'
             return f'{count:,} references'
         def country_href(country):

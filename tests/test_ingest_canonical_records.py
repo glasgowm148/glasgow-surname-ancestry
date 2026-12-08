@@ -430,6 +430,19 @@ class CanonicalRecordIngestTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'multiple existing record IDs'):
             plan(self.root, ['new-canonical-id'])
 
+    def test_scotlandspeople_search_form_preserves_distinct_referenced_entries(self):
+        url = 'https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths'
+        first = {**self.canonical, 'source_url': url, 'reference': '596/107'}
+        second = {**first, 'record_id': 'second-canonical-id', 'reference': '581/22'}
+        self.put('research/canonical_records.json', [first, second])
+        self.put('www/data/records-index.json', [
+            {'record_id': first['record_id'], 'source_url': url, 'profile_ids': ['Glasgow-32']}])
+        self.put('www/assets/research/record-index.json', [{'id': first['record_id']}])
+        result = plan(self.root, [first['record_id'], second['record_id']])
+        rows = result[self.web / 'data/records-index.json']
+        self.assertEqual([row['record_id'] for row in rows], [first['record_id'], second['record_id']])
+        self.assertEqual(len({row['document_id'] for row in rows}), 1)
+
     def test_a_new_source_page_keeps_the_standard_reader_container(self):
         self.put('www/assets/v3/source-index.json', [])
         rows = plan(self.root, ['new-canonical-id'])
@@ -452,6 +465,28 @@ class CanonicalRecordIngestTest(unittest.TestCase):
             {'id': duplicate_id, 'title': 'Duplicate provider source'}])
         self.put('www/assets/v3/sources/' + duplicate_id + '.json', {
             **self.source, 'id': duplicate_id, 'title': 'Duplicate provider source'})
+        with self.assertRaisesRegex(ValueError, 'ambiguous existing exact-URL source IDs'):
+            plan(self.root, ['new-canonical-id'])
+
+    def test_reviewed_findmypast_url_wins_without_removing_wikitree_citation_variant(self):
+        variant_id = 's-2222222222222222'
+        reviewed_path = self.web / 'assets/v3/sources' / (self.source['id'] + '.json')
+        variant_path = self.web / 'assets/v3/sources' / (variant_id + '.json')
+        self.source['url'] = self.canonical['source_url']
+        variant = {**self.source, 'id': variant_id, 'url': self.url,
+                   'citations': [{'person': 'glasgow-32', 'evidence_id': 'E-0123456789ab'}]}
+        self.put('www/assets/v3/source-index.json', [
+            {'id': self.source['id'], 'title': self.source['title']},
+            {'id': variant_id, 'title': variant['title']}])
+        self.put(str(reviewed_path.relative_to(self.root)), self.source)
+        self.put(str(variant_path.relative_to(self.root)), variant)
+        self.put('www/sources/' + variant_id + '/index.html', self.shell)
+        plan_result = plan(self.root, ['new-canonical-id'])
+        self.assertEqual(plan_result[reviewed_path]['records'][0]['id'], 'stable-record')
+        self.assertNotIn(variant_path, plan_result)
+
+        variant['records'] = [{'id': 'another-record'}]
+        self.put(str(variant_path.relative_to(self.root)), variant)
         with self.assertRaisesRegex(ValueError, 'ambiguous existing exact-URL source IDs'):
             plan(self.root, ['new-canonical-id'])
 

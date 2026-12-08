@@ -12116,46 +12116,6 @@
       "public_addition_wikitext": "=== Individual father review, 22 October 2026 ===\n\nThe existing father [[Glasgow-2304]] is assessed at 51% (possible). Archibald’s 1800 Newberry household has an otherwise unallocated male under10, matching Robert’s census-derived c 1790–1794 birth and South Carolina origin. The known gravestone children do not account for that boy. This is the strongest specific existing family comparison after the former Robert-1983 father was excluded by his different son Robert.\n\nPossible51%; the census does not name the boy and the adult female’s age makes an early 1790 maternity tight. No mother is assigned.\n\nNext useful test: Read the named heirs and receipts in the1818estate; the1810household test is now complete.\n\nSource basis already held: [https://familysearch.org/ark:/61903/1:1:XHRC-7BG 1800 Newberry census, Archibald Glasgow household, p75; one male under10, not named]. No new original inspected; no new father attached.\n\n\n=== Original 1810 household — 30 October 2026 ===\nThe original 1810 Newberry schedule, page 119 A, names Archd Glasgow. In the five ordered age columns (under 10, 10–15, 16–25, 26–44, 45 and over), males read 2, blank, blank, 1, blank; females read 1, 1, 1, 1, blank. The other-free column is blank and the enslaved-person tally is 6. Only the head is named. No male aged 10–25 is tallied, so the unnamed 1800 boy cannot be tracked through this household in 1810. An adult son could have left home; this is neither proof nor disproof that Tennessee Robert was Archibald’s son. Robert’s father hypothesis remains possible, 51%; no mother or identity is assigned to an unnamed slot.<ref name=\"Newberry1810Original\">[https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBM-SHB United States census 1810, Newberry, page 119 A], NARA M 252 roll 61; FamilySearch index XH 2 Y-4 QW. Original linked image visually checked 30 October 2026.</ref>\n\nThe next useful test is Archibald’s 1818 estate 647, box 27, package 57: named heirs, distributions and receipts. No estate contents were read in this review.\n",
       "public_addition_path": "research/Glasgow-2769/father-confidence-2026-10-22b-addition.wiki"
     },
-    "Glasgow-1065": {
-      "queued_at": "2026-10-22",
-      "status": "OPEN",
-      "significance": 65,
-      "summary": "Review the uncertain Kilwinning parent pair through possible identity with the 1703 child; use current candidate John Glasgow-1065, preserve the older 1683 mother-name conflict, generation alternatives and complete existing sources. No merge or date change. Review existing father at 48% (possible), retaining source and identity limits; no new father attachment.",
-      "manual_update": true,
-      "draft_path": "research/Glasgow-1065/father-confidence-2026-10-22b.wiki",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation2-2026-10-22.json",
-      "reviewed_narrative_reduction": true,
-      "preserve_captured_detail": false,
-      "relationship_changes": [
-        {
-          "action": "add",
-          "relationship": "child",
-          "status": "uncertain",
-          "relative_id": "Glasgow-2467",
-          "assertion_id": "C-working-20261016-kilwinning-auld-working-family-john-father"
-        },
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-2714",
-          "status": "possible",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 48,
-          "assertion_id": "C-coverage-20261022b-glasgow-1065-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Complete father-profile placement48%; the old George-1058 link is chronologically impossible for a 1683 father because that child was baptised 1687. No maternal choice is made."
-        }
-      ],
-      "profile_id": "Glasgow-1065",
-      "pending": true,
-      "biography_rechecked_at": "2026-10-22",
-      "findings_path": "research/Glasgow-1065/findings.md",
-      "work_queue_summary": "Review the uncertain Kilwinning parent pair through possible identity with the 1703 child; use current candidate John Glasgow-1065, preserve the older 1683 mother-name conflict, generation alternatives and complete existing sources. No merge or date change. Review existing father at 48% (possible), retaining source and identity limits; no new father attachment.",
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": ""
-    },
     "Glasgow-81": {
       "profile_id": "Glasgow-81",
       "status": "OPEN",
@@ -13514,8 +13474,8 @@
       "biography_rechecked_at": "2026-10-22",
       "draft_path": "research/Glasgow-3415/father-confidence-2026-10-22c.wiki",
       "findings_path": "research/Glasgow-3415/findings.md",
-      "summary": "Review existing father at 96% (proved), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 96% (proved), retaining source and identity limits; no new father attachment.",
+      "summary": "The West Kilbride and Port Glasgow records name James Glasgow as the captain’s father. His exact identity is unresolved; preserve the distinction from the St Vincent planter.",
+      "work_queue_summary": "The West Kilbride and Port Glasgow records name James Glasgow as the captain’s father. His exact identity is unresolved; preserve the distinction from the St Vincent planter.",
       "relationship_changes": [],
       "preserve_captured_detail": false,
       "reviewed_narrative_reduction": true,
@@ -13810,48 +13770,6 @@
       "post_merge_replacements": [],
       "addition_wikitext": ""
     },
-    "Glasgow-1573": {
-      "profile_id": "Glasgow-1573",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-23",
-      "draft_path": "research/Glasgow-1573/father-confidence-2026-10-22c.wiki",
-      "findings_path": "research/Glasgow-1573/findings.md",
-      "summary": "Refine birth from about 1 June 1799 to 1 June 1799, distinct from 8 July 1799 baptism; retain father review 63% and source/identity limits.",
-      "work_queue_summary": "Refine birth from about 1 June 1799 to 1 June 1799, distinct from 8 July 1799 baptism; retain father review 63% and source/identity limits.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-1572",
-          "status": "probable",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 63,
-          "assertion_id": "C-coverage-20261022c-glasgow-1573-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Probable63%; inherited full-couple attribution, with the older James/Jean Simpson ancestry separately uncertain."
-        }
-      ],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation3-2026-10-22.json",
-      "vital_changes": [
-        {
-          "field": "birth",
-          "before": "c. 1799-06-01",
-          "before_status": "estimated",
-          "after": "1799-06-01",
-          "after_status": "exact",
-          "basis": "The OPR 596/1, item 1, p 20 transcript gives James Glasgow birth 1 June 1799 and baptism 8 July 1799; parents James Glasgow and Ann Houston, residence Nethermill, Kilbirnie. Parent pair, parish and maintained 1 June date identify the existing child/event. Child-to-adult continuity remains separately qualified. Original register uninspected; death about 1862 remains estimated.",
-          "source_url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3588332&tab=this"
-        }
-      ]
-    },
     "Glasgow-1605": {
       "queued_at": "2026-10-22",
       "status": "OPEN",
@@ -13967,39 +13885,6 @@
       "post_merge_replacements": [],
       "addition_wikitext": "",
       "preservation_review_path": "research/ancestry-connections/currituck-will-preservation-2026-10-23.json"
-    },
-    "Glasgow-2963": {
-      "profile_id": "Glasgow-2963",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-31",
-      "biography_rechecked_at": "2026-10-31",
-      "draft_path": "research/Glasgow-2963/kilbirnie-rathdowney-review-2026-10-31.wiki",
-      "findings_path": "research/Glasgow-2963/findings.md",
-      "summary": "Add probable adult son John Glasgow-3463 at 78%; retain own father 46% and separate Montgreenan beneficiary identity. Review existing father at 46% (possible), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Add probable adult son John Glasgow-3463 at 78%; retain own father 46% and separate Montgreenan beneficiary identity. Review existing father at 46% (possible), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-1142",
-          "status": "possible",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 46,
-          "assertion_id": "C-coverage-20261022c-glasgow-2963-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Possible46%; specific inherited couple only, without conflating the separate trust beneficiary."
-        }
-      ],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/kilbirnie-rathdowney-preservation-2026-10-31.json",
-      "manual_update": true,
-      "significance": 86
     },
     "Glasgow-3181": {
       "profile_id": "Glasgow-3181",
@@ -15590,37 +15475,6 @@
       "summary": "Review existing father at 97% (proved), retaining source and identity limits; no new father attachment.",
       "work_queue_summary": "Review existing father at 97% (proved), retaining source and identity limits; no new father attachment.",
       "relationship_changes": [],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation4-2026-10-22.json"
-    },
-    "Glasgow-1064": {
-      "profile_id": "Glasgow-1064",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-22",
-      "draft_path": "research/Glasgow-1064/father-confidence-2026-10-22d.wiki",
-      "findings_path": "research/Glasgow-1064/findings.md",
-      "summary": "Review existing father at 53% (possible), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 53% (possible), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-2714",
-          "status": "possible",
-          "previous_status": "confident",
-          "previous_probability_percent": null,
-          "probability_percent": 53,
-          "assertion_id": "C-coverage-20261022d-glasgow-1064-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Possible identification of the Kilwinning adult with the Leith-born George; no held bridge establishes that childhood-to-adult move. The 21/24 September date variation and any Isobell Young household remain separate."
-        }
-      ],
       "preserve_captured_detail": false,
       "reviewed_narrative_reduction": true,
       "replacements": [],
@@ -26805,37 +26659,6 @@
       "addition_wikitext": "",
       "preservation_review_path": "research/ancestry-connections/father-coverage-preservation8-2026-10-22.json"
     },
-    "Glasgow-3310": {
-      "profile_id": "Glasgow-3310",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-22",
-      "draft_path": "research/Glasgow-3310/father-confidence-2026-10-22h.wiki",
-      "findings_path": "research/Glasgow-3310/findings.md",
-      "summary": "Review existing father at 81% (probable), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 81% (probable), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-2963",
-          "status": "probable",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 81,
-          "assertion_id": "C-coverage-20261022h-glasgow-3310-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
-        }
-      ],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation8-2026-10-22.json"
-    },
     "Glasgow-1936": {
       "profile_id": "Glasgow-1936",
       "status": "OPEN",
@@ -28255,37 +28078,6 @@
           "previous_probability_percent": null,
           "probability_percent": 78,
           "assertion_id": "C-coverage-20261022h-glasgow-3748-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
-        }
-      ],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation8-2026-10-22.json"
-    },
-    "Glasgow-3311": {
-      "profile_id": "Glasgow-3311",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-22",
-      "draft_path": "research/Glasgow-3311/father-confidence-2026-10-22h.wiki",
-      "findings_path": "research/Glasgow-3311/findings.md",
-      "summary": "Review existing father at 83% (probable), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 83% (probable), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-2963",
-          "status": "probable",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 83,
-          "assertion_id": "C-coverage-20261022h-glasgow-3311-father",
           "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
           "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
         }
@@ -30104,37 +29896,6 @@
       "addition_wikitext": "",
       "preservation_review_path": "research/ancestry-connections/father-coverage-preservation8-2026-10-22.json"
     },
-    "Glasgow-3427": {
-      "profile_id": "Glasgow-3427",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-22",
-      "draft_path": "research/Glasgow-3427/father-confidence-2026-10-22h.wiki",
-      "findings_path": "research/Glasgow-3427/findings.md",
-      "summary": "Review existing father at 98% (proved), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 98% (proved), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-3428",
-          "status": "proved",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 98,
-          "assertion_id": "C-coverage-20261022h-glasgow-3427-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Whole selected father-profile proposition; maternity and upstream ancestry assessed separately."
-        }
-      ],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation8-2026-10-22.json"
-    },
     "Glasgow-3637": {
       "profile_id": "Glasgow-3637",
       "status": "OPEN",
@@ -30365,37 +30126,6 @@
           "assertion_id": "C-coverage-20261022i-glasgow-2798-father",
           "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
           "scope": "Selected Glasgow-1552 fatherhood of Glasgow-2798; maternal identity and upstream ancestry are separate."
-        }
-      ],
-      "preserve_captured_detail": false,
-      "reviewed_narrative_reduction": true,
-      "replacements": [],
-      "post_merge_replacements": [],
-      "addition_wikitext": "",
-      "preservation_review_path": "research/ancestry-connections/father-coverage-preservation9-2026-10-22.json"
-    },
-    "Glasgow-3309": {
-      "profile_id": "Glasgow-3309",
-      "status": "OPEN",
-      "pending": true,
-      "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-22",
-      "draft_path": "research/Glasgow-3309/father-confidence-2026-10-22i.wiki",
-      "findings_path": "research/Glasgow-3309/findings.md",
-      "summary": "Review existing father at 80% (probable), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 80% (probable), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-1573",
-          "status": "probable",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 80,
-          "assertion_id": "C-coverage-20261022i-glasgow-3309-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Held citation and associated narrative supports this specific paternal assessment; no original was newly inspected."
         }
       ],
       "preserve_captured_detail": false,
@@ -30962,25 +30692,11 @@
       "status": "OPEN",
       "pending": true,
       "queued_at": "2026-10-22",
-      "biography_rechecked_at": "2026-10-22",
+      "biography_rechecked_at": "2026-11-28",
       "draft_path": "research/Glasgow-3308/father-confidence-2026-10-22i.wiki",
       "findings_path": "research/Glasgow-3308/findings.md",
-      "summary": "Review existing father at 93% (proved), retaining source and identity limits; no new father attachment.",
-      "work_queue_summary": "Review existing father at 93% (proved), retaining source and identity limits; no new father attachment.",
-      "relationship_changes": [
-        {
-          "action": "regrade",
-          "relationship": "father",
-          "relative_id": "Glasgow-1573",
-          "status": "proved",
-          "previous_status": "unmarked",
-          "previous_probability_percent": null,
-          "probability_percent": 93,
-          "assertion_id": "C-coverage-20261022i-glasgow-3308-father",
-          "previous_status_provenance": "Pre-batch public dossier and selected through1850 graph,22October2026; saved mark retained separately; no live edit.",
-          "scope": "Held citation and associated narrative supports this specific paternal assessment; no original was newly inspected."
-        }
-      ],
+      "summary": "Add the Glasgow Name Study category. The indexed birth and baptism and confirmed parent flags are already live.",
+      "work_queue_summary": "Add the Glasgow Name Study category.",
       "preserve_captured_detail": false,
       "reviewed_narrative_reduction": true,
       "replacements": [],
@@ -43211,6 +42927,13 @@
       "significance": 65,
       "preservation_review_path": "research/ancestry-connections/hutcheson-notables-preservation-2026-11-13.json",
       "relationship_changes": []
+    },
+    "Unknown-471460": {
+      "queued_at": "2026-11-27",
+      "status": "OPEN",
+      "significance": 45,
+      "summary": "Add the two inspected 1820 death notices, which name her as Ellen Glasco and identify her husband. Review the structured birth surname separately.",
+      "draft_path": "research/Unknown-471460/Unknown-471460.md"
     }
   },
   "reviewed_on": "2026-10-22",
@@ -125543,7 +125266,7 @@
       "source_subject_url": "https://www.ancestry.co.uk/search/collections/60144/records/4025330",
       "research_subject_url": "/people/record-ancestry-glasgow-688cc9211c81.html",
       "draft_path": "research/ancestry-glasgow-audit/drafts/scotland-select-marriages-60144.wiki",
-      "draft_wikitext": "[[Category:Glasgow Name Study]]\n== Biography ==\nAgnes Glasgow married Andrew on 14 Jun 1766 at Irvine, Ayr, Scotland.<ref name=\"anc4025330\">[https://www.ancestry.co.uk/search/collections/60144/records/4025330 Ancestry, Scotland, Select Marriages, 1561-1910, Agnes Glasgow, 14 Jun 1766, Irvine, Ayr, Scotland]. Ancestry search-result row read 2026-11-04; original register uninspected.</ref>\n\n== Research Notes ==\nIdentity review, 2026-11-04: catalogue people with the same given name and a Glasgow-surname variant were compared by dates, spouse, parents and place. Possible profile identities: Glasgow-1408 Agnes Glasgow b. before 1706-01-13 (place Irvine recorded); Glasgow-1123 Agnes Glasgow b. c. 1744 (chronology fits); Glasgow-3363 Agnes Glasgow b. 1676-10-29; Glasgow-1064 Agnes Glasgow b. 1679-09-21; Glasgow-1069 Agnes Glasgow b. 1699-11-30; Glasgow-2449 Agnes Glasgow b. 1726-12; Glasgow-1312 Agnes Glasgow b. before 1677-02-28; Glasgow-4123 Agnes Glasgow b. before 1712-02-17. None is clearly preferred on the indexed facts, so this entry is held for identity review. Ruled out: Brydon-460 Agnes (Brydon) Glasgow b. 1839: dates conflict: catalogue birth 1839 too late for a marriage in 1766; different named spouse (William Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Craigie-764 Agnes (Craigie) Glasgow b. 1839: dates conflict: catalogue birth 1839 too late for a marriage in 1766; different named spouse (Thomas Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Cunningham-20926 Agnes (Cunningham) Glasgow b. c. 1755: dates conflict: catalogue birth c. 1755 too late for a marriage in 1766; different named spouse (Alexander Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Duncan-16106 Agnes (Duncan) Glasgow b. 1632: dates conflict: catalogue birth 1632 too early for a marriage in 1766; chronology conflict: catalogue events are dated 1632-1632; different named spouse (James Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Eastone-3 Agnes (Eastone) Glasgow b. c. 1647: dates conflict: catalogue birth c. 1647 too early for a marriage in 1766; chronology conflict: catalogue events are dated 1647-1647; different named spouse (John Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Ferguson-15168 Agnes (Ferguson) Glasgow b. c. 1695 d. c. 1747: died c. 1747, before the 1766 marriage; different named spouse (John Glasgow MA; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Glasgow-3838 Agnes (Glasgow) Greenfield b. 1841: dates conflict: catalogue birth 1841 too late for a marriage in 1766; Glasgow-1455 Agnes (Glasgow) Watt b. before 1829-08-10 d. 1909-08-15: dates conflict: catalogue birth before 1829-08-10 too late for a marriage in 1766.\n\nNext research: Inspect the original register entry for fuller names, residences and relatives.\n\n== Sources ==\n<references />\n",
+      "draft_wikitext": "[[Category:Glasgow Name Study]]\n== Biography ==\nThe marriage index records Agnes Glasgow and Andrew Kelly at Irvine, Ayrshire, on 14 June 1766.<ref name=\"anc4025330\">[https://www.ancestry.co.uk/search/collections/60144/records/4025330 Ancestry, Scotland, Select Marriages, 1561-1910, Agnes Glasgow, 14 Jun 1766, Irvine, Ayr, Scotland]. Ancestry search-result row read 2026-11-04; original register uninspected.</ref>\n\nAn Ayrshire Archives catalogue entry names Agnes Glasgow as the widow of Andrew Kelly, shipmaster, in a dispute with David Dunlop and Galt over the Irvine brigs ''William'' and ''Ann''. It describes sale papers for both ships in a bundle covering 1771–1781. A Kilwinning archery medal, dated 16 May 1765, also names Andrew Kelly as a shipmaster in Irvine. The matching couple and locality strongly support the identification with the 1766 marriage-index entry. The original marriage and case papers have not been inspected, and the description supplies neither Agnes’s parents nor Andrew’s exact death date.<ref>[https://catalogue.ayrshirearchives.org.uk/records/IB/2/1/113 Ayrshire Archives, Burgh of Irvine, IB/2/1/113], catalogue description.</ref><ref>[https://kilwinningarchers.net/wp-content/uploads/2017/11/Silver-Arrow-and-Medals-Nov-2017-1-UPDATE.pdf#page=10 Ancient Society of Kilwinning Archers, Silver Arrow and Medals, medal 39], published inscription.</ref>\n\nThe 1764–66 ''Lloyd’s Register'' lists A. Kellie as both master and owner of the 180-ton ''Sharp'', built in the American plantations in 1763 and listed on the Virginia trade. The 1768–71 volume lists And. Kelly as master of the 180-ton ''Sharpe'', also built in America in 1763, this time on the Stettin–London route. The matching ship and particulars link the two entries. The name, occupation and period make this master a good candidate for Agnes’s husband, but neither entry names Irvine or Agnes. The ''Sharp'' is not one of the two brigs named in the court catalogue.<ref>[https://archive.org/details/HECROS1764/page/n179/mode/1up ''Lloyd’s Register of Shipping'', 1764–66, scan 179], original image.</ref><ref>[https://archive.org/details/HECROS1768/page/n79/mode/1up ''Lloyd’s Register of Shipping'', 1768–71, scan 79], original image.</ref>\n\nThe original Annapolis inward customs return records the ship ''Sharpe'', Andrew Kellie master, entering from London on **3 February 1766**. It gives 100 tons and 11 men, New England construction in 1763, London registration on 10 August 1764, and Andrew Kellie & Co. as owners on the voyage. It records 84 transported convicts and a London bond dated 24 September 1765. The customs record’s 100 tons differs from the 180 in both Lloyd’s editions; the discrepancy is in the records, not a modern index error. The name, master and build information favour the same ship, but its master’s home address is not given. The 1766 entry must not be confused with either the London registration or the bond date.<ref>[https://mdhistory.msa.maryland.gov/msaref06/port_records/pdf/msa_m1002-0188.pdf Maryland State Archives, SM227-1, frame 188], original inward entry across the spread.</ref><ref>[https://mdhistory.msa.maryland.gov/msaref06/port_records/pdf/brown_vaughn.pdf#page=68 Vaughan W. Brown, ''Shipping in the Port of Annapolis, 1748–1775'', PDF p. 68], derivative index.</ref>\n\nThe original Danish Sound Toll register for 24 September 1769, entry 818, records Andrew Kelly of Irwine sailing from Memel to Dublin. This is an independent record of the Irvine shipmaster, but does not name his ship. An indexed Hamburg-to-Memel passage dated 16 August 1769 calls its skipper Andrew Kelly of Glasgau. The sequence through Memel is compatible with the Irvine voyage but the identification is not established. The indexed Stettin-to-London passage dated 15 October calls its Andrew Kelly of London. It fits the ''Sharpe'' route listed by Lloyd’s, but the different designation and lack of a vessel name mean that it should not be assigned to the Irvine man without further evidence.<ref>[https://www.soundtoll.nl/scans/Sonttolregisters-242/Sonttolregisters-242_0473.jpg Rigsarkivet, Danish Sound Toll register, Chr. Fr. Hansen, 1769, entry 818], original scan; [https://www.soundtoll.nl/#detail/250175 Sound Toll Registers Online, passage 250175].</ref><ref>[https://www.soundtoll.nl/#detail/247993 Sound Toll passage 247993, 16 August] and [https://www.soundtoll.nl/#detail/277448 passage 277448, 15 October], indexed entries.</ref>\n\n== Research Notes ==\n'''A possible wreck, not an assigned death.''' Both 27 February 1772 editions of the ''Virginia Gazette'' reproduce a Plymouth letter dated 4 December, reporting that the previous morning the ''Tyrell’s Bay'' (Kellie), from London for St Vincent, was driven ashore at Plymouth and broke up. The captain, chief mate and four seamen drowned. The event date inferred from the letter and issue chronology is 3 December 1771. Purdie and Dixon’s text runs from the foot of column 2 to the head of column 3; Rind prints the whole account in column 2. The editions repeat substantially the same letter and are not independent witnesses. Neither names Kellie’s forename, home, family or the ship’s owners. Brown’s Annapolis compilation separately lists John Kellie as master of the London-registered ''Coults'' in 1765, illustrating the risk of assigning a surname-only record. The Plymouth death is compatible with the 1771–1781 Irvine bundle naming Agnes as Andrew’s widow, but the bundle does not date the widow entry. Do not enter this death for the Irvine man or the ''Sharpe'' master without a further link. The best checks are the original Irvine process, a first-name source for the ''Tyrell’s Bay'' (shipping, burial or probate), and separate evidence for John Kellie.<ref>[https://research.colonialwilliamsburg.org/CWDLImages/VA_GAZET/Images/R/1772/0007hi.jpg ''Virginia Gazette'' (Rind), 27 February 1772, p. 2 col. 2], original scan.</ref><ref>[https://research.colonialwilliamsburg.org/CWDLImages/VA_GAZET/Images/PD/1772/0035hi.jpg ''Virginia Gazette'' (Purdie and Dixon), 27 February 1772, p. 2 cols. 2–3], original scan.</ref><ref>[https://mdhistory.msa.maryland.gov/msaref06/port_records/pdf/brown_vaughn.pdf#page=45 Brown, ''Shipping in the Port of Annapolis'', PDF p. 45], compilation; ''Coults'' entry, underlying document not inspected.</ref>\n\nThe [https://registers.cityoflondon.gov.uk/applications/lloydslist/ Guildhall Lloyd’s List marine-news index] did not identify the Plymouth wreck in the ship-name variants Tyrel, Tyrrel and Tirrel, or the master spelling Kellie. The returned Kelly results in the relevant interval include ''Polly'' at Beaumaris (7 February 1772), not this casualty. A separate 13 February 1781 entry reports a Kelly’s ''William & Ann'' wrecked off Beerhaven; the index gives no forename, home port or owners. The shared words do not connect that vessel to the two separate Irvine brigs. The date-constrained search returned an error, not a true negative; and this index does not cover ordinary sailings.\n\nIdentity review, 2026-11-04: catalogue people with the same given name and a Glasgow-surname variant were compared by dates, spouse, parents and place. Possible profile identities: Glasgow-1408 Agnes Glasgow b. before 1706-01-13 (place Irvine recorded); Glasgow-1123 Agnes Glasgow b. c. 1744 (chronology fits); Glasgow-3363 Agnes Glasgow b. 1676-10-29; Glasgow-1064 Agnes Glasgow b. 1679-09-21; Glasgow-1069 Agnes Glasgow b. 1699-11-30; Glasgow-2449 Agnes Glasgow b. 1726-12; Glasgow-1312 Agnes Glasgow b. before 1677-02-28; Glasgow-4123 Agnes Glasgow b. before 1712-02-17. None is clearly preferred on the indexed facts, so this entry is held for identity review. Ruled out: Brydon-460 Agnes (Brydon) Glasgow b. 1839: dates conflict: catalogue birth 1839 too late for a marriage in 1766; different named spouse (William Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Craigie-764 Agnes (Craigie) Glasgow b. 1839: dates conflict: catalogue birth 1839 too late for a marriage in 1766; different named spouse (Thomas Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Cunningham-20926 Agnes (Cunningham) Glasgow b. c. 1755: dates conflict: catalogue birth c. 1755 too late for a marriage in 1766; different named spouse (Alexander Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Duncan-16106 Agnes (Duncan) Glasgow b. 1632: dates conflict: catalogue birth 1632 too early for a marriage in 1766; chronology conflict: catalogue events are dated 1632-1632; different named spouse (James Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Eastone-3 Agnes (Eastone) Glasgow b. c. 1647: dates conflict: catalogue birth c. 1647 too early for a marriage in 1766; chronology conflict: catalogue events are dated 1647-1647; different named spouse (John Glasgow; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Ferguson-15168 Agnes (Ferguson) Glasgow b. c. 1695 d. c. 1747: died c. 1747, before the 1766 marriage; different named spouse (John Glasgow MA; record names Andrew); unlikely: catalogue woman is Glasgow by marriage, while this index names her as a Glasgow bride; Glasgow-3838 Agnes (Glasgow) Greenfield b. 1841: dates conflict: catalogue birth 1841 too late for a marriage in 1766; Glasgow-1455 Agnes (Glasgow) Watt b. before 1829-08-10 d. 1909-08-15: dates conflict: catalogue birth before 1829-08-10 too late for a marriage in 1766.\n\nNext research: Inspect the original register entry for fuller names, residences and relatives.\n\n== Sources ==\n<references />",
       "assessment": "Agnes Glasgow is known here from the Ancestry Scotland, Select Marriages, 1561-1910 entry (bride). Several compatible catalogue people remain; identity held.",
       "current_conclusion": "Agnes Glasgow is known here from the Ancestry Scotland, Select Marriages, 1561-1910 entry (bride). Several compatible catalogue people remain; identity held.",
       "current_questions": [
@@ -338267,8 +337990,8 @@
       ],
       "last_names_current": [],
       "gender": "Male",
-      "birth": "",
-      "birth_note": "",
+      "birth": "1801-06-25",
+      "birth_note": "Exact birth date stated in the Stevenston baptism transcript.",
       "birth_location": "",
       "death": "",
       "death_location": "",
@@ -338281,15 +338004,16 @@
       },
       "source_subject_url": "https://www.ancestry.co.uk/search/collections/60143/records/3241869",
       "research_subject_url": "/people/record-ancestry-glasgow-b6870d83682b.html",
-      "draft_path": "research/ancestry-glasgow-audit/drafts/scotland-select-births-baptisms-60143.wiki",
-      "draft_wikitext": "[[Category:Glasgow Name Study]]\n== Biography ==\nWilliam Glasgow was christened on 9 Dec 1801 at Stevenston,Ayr,Scotland; parents James Glasgow and Helen.<ref name=\"anc3241869\">[https://www.ancestry.co.uk/search/collections/60143/records/3241869 Ancestry, Scotland, Select Births and Baptisms, 1564-1950, William Glasgow, 9 Dec 1801, Stevenston,Ayr,Scotland]. Ancestry search-result row read 2026-11-05; original register uninspected.</ref>\n\n== Research Notes ==\nIdentity review, 2026-11-05: catalogue people with the same given name and a Glasgow-surname variant were compared by dates, spouse, parents and place. Possible profile identities: record-ancestry-glasgow-e212c623503e William P. Glasgow d. 1896 (Scottish life events); record-ancestry-glasgow-0d79f339ce4a William Glasgow (Scottish life events); record-ancestry-glasgow-504f4cc0effd William Glasgow (Scottish life events); record-ancestry-glasgow-58fb20a82f43 William Glasgow (Scottish life events); record-ancestry-glasgow-317adf2c4be4 William Glasgow (Scottish life events); record-ancestry-glasgow-3501cf2f2001 William Glasgow (Scottish life events); record-ancestry-glasgow-10db4399999c William Glasgow (Scottish life events); record-ancestry-glasgow-cb458123fe58 William Glasgow (Scottish life events). None is clearly preferred on the indexed facts, so this entry is held for identity review. Ruled out: Glasgow-3156 Unknown Glasgow b. before 1860: dates conflict: catalogue birth before 1860 too late for a baptism in 1801; dates conflict: catalogue birth before 1860 vs recorded birth 1801; place cannot fit: catalogue birth place Derrynoose, County Armagh, Ireland, United Kingdom (Ireland) vs a Scotland baptism; Glasgow-3962 Unknown Glasgow b. c. 1725: dates conflict: catalogue birth c. 1725 too early for a baptism in 1801; dates conflict: catalogue birth c. 1725 vs recorded birth 1801; place cannot fit: catalogue birth place County Tyrone, Ireland (Ireland) vs a Scotland baptism; Glasgow-3408 Will Glasgow b. 1706-04-16: dates conflict: catalogue birth 1706-04-16 too early for a baptism in 1801; dates conflict: catalogue birth 1706-04-16 vs recorded birth 1801; dates conflict: birth about 1801 is after the latest birth 1715 implied by attributed records; different named father (John Glasgow; record names James); different named mother (Isabell (Kyle) Glasgow; record names Helen); Glasgow-2060 William (glasgow) Glasgow b. 1893-11-23 d. 1958: dates conflict: catalogue birth 1893-11-23 too late for a baptism in 1801; dates conflict: catalogue birth 1893-11-23 vs recorded birth 1801; place cannot fit: catalogue birth place Bolton, Lancashire, England, United Kingdom (England) vs a Scotland baptism; Glasgow-1220 William (Glasgow) Glass b. 1786-05-11 d. 1853-11-24: dates conflict: catalogue birth 1786-05-11 too early for a baptism in 1801; dates conflict: catalogue birth 1786-05-11 vs recorded birth 1801; dates conflict: birth about 1801 is after the latest birth 1786 implied by attributed records; different named father (David Glasgow; record names James); different named mother (Janet (Hood) Glasgow; record names Helen); Glasgow-3455 William A Glasgow b. 1875 d. 1965: dates conflict: catalogue birth 1875 too late for a baptism in 1801; dates conflict: catalogue birth 1875 vs recorded birth 1801; place cannot fit: catalogue birth place Illinois, United States (outside) vs a Scotland baptism; place cannot fit: catalogue birth place Illinois, United States is outside the British Isles; place cannot fit: catalogue life recorded only outside the British Isles (Illinois, United States); different named father (Alexander Glasgow; record names James); different named mother (Elizabeth; record names Helen); Glasgow-899 William Adams Glasgow b. 1878-11-07 d. 1956-05-15: dates conflict: catalogue birth 1878-11-07 too late for a baptism in 1801; dates conflict: catalogue birth 1878-11-07 vs recorded birth 1801; place cannot fit: catalogue birth place Clinton, Huron, Ontario, Canada (outside) vs a Scotland baptism; place cannot fit: catalogue birth place Clinton, Huron, Ontario, Canada is outside the British Isles; place cannot fit: catalogue life recorded only outside the British Isles (Clinton, Huron, Ontario, Canada); Glasgow-2182 William Allen Glasgow b. 1824-09-20 d. 1909-09-17: dates conflict: catalogue birth 1824-09-20 too late for a baptism in 1801; dates conflict: catalogue birth 1824-09-20 vs recorded birth 1801; place cannot fit: catalogue birth place Tranquility, Scott Township, Adams, Ohio, United S (outside) vs a Scotland baptism; place cannot fit: catalogue birth place Tranquility, Scott Township, Adams, Ohio, United S is outside the British Isles; place cannot fit: catalogue life recorded only outside the British Isles (Tranquility, Scott Township, Adams, Ohio, United States); different named mother (Mary (McNeil) Glasgow; record names Helen).\n\nNext research: Inspect the original register entry for fuller names, residences and relatives.\n\n== Sources ==\n<references />\n",
-      "assessment": "William Glasgow is known here from the Ancestry Scotland, Select Births and Baptisms, 1564-1950 entry (child christened). Several compatible catalogue people remain; identity held.",
-      "current_conclusion": "William Glasgow is known here from the Ancestry Scotland, Select Births and Baptisms, 1564-1950 entry (child christened). Several compatible catalogue people remain; identity held.",
+      "draft_path": "research/record-ancestry-glasgow-b6870d83682b/creation-draft.wiki",
+      "draft_wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nWilliam Glasgow was born on 25 June 1801 and baptised at Stevenston, Ayrshire, on 9 December 1801. The register transcription names his parents as [[Glasgow-1142|James Glasgow]] and Helen Gibson.<ref>[https://www.ancestry.co.uk/search/collections/60143/records/3241869 Stevenston baptism transcript], OPR 615, 10/189, FR202, 9 December 1801.</ref>\n\nThe Stevenston kirk session heard on 29 November that Helen had named James Glasgow at Ardeer as the father. James had gone to the West Indies about a year earlier. Helen produced his signed acknowledgment of their relationship and letters written after he left that contained promises of marriage. She appeared again on 3 December and was absolved.<ref>National Records of Scotland, Stevenston kirk session minutes, CH2/336/2, [https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-336-2/GAZ01016?image_number=49 image 49], 29 November and 3 December 1801.</ref>\n\nIn 1819 William was probably the person listed with Helen Gibson and Mathew Auld at Townhead, Stevenston. In 1822 Helen was listed as a widow with three unnamed children.<ref>[https://www.threetowners.com/1819-census/ David Landsborough’s 1819 household list], transcribed by Mairi Frew.</ref><ref>[https://www.threetowners.com/1822-census/ David Landsborough’s 1822 household list], transcribed by Mairi Frew.</ref> A William Glasgow, weaver in Stevenston, died on 17 November 1821. The name, parish and household sequence make it a probable match. The entry gives no age or parents.<ref>National Records of Scotland, Stevenston kirk session burial register, CH2/336/2, [https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-336-2/GAZ01016?image_number=173 image 173], 1821 entry 33.</ref>\n\n== Research Notes ==\n=== Identification of the father ===\nThe evidence supports [[Glasgow-1142|James Glasgow, baptised in 1750]], as William's father by inference (90% confidence). The session places the father at Ardeer before his departure for the West Indies. Crawfurd identifies the Kilbirnie James as a man from Ayrshire who went to St Vincent.<ref>Andro Crawfurd, Cairn of Lochwinyoch, vol. XXI, [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ9-2Y4M image 151].</ref> The session gives neither his age nor his parents. The letters contain promises of marriage. Robert of Montgreenan's published trust summary names other nephews and omits William.\n\nThe 1819 household was previously cited on [[Glasgow-1533|the profile of a William born in Barony in 1795]]. The full household names Helen Gibson, and the Barony register gives that William’s parents as Robert Glasgow and Elizabeth Jack.<ref>[https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F0396092&tab=this Barony parish transcript], OPR 622/4, item 2, p. 30.</ref>\n\n== Sources ==\n<references />\n",
+      "assessment": "William was baptised in 1801 to James Glasgow and Helen Gibson. The original kirk minute and Crawfurd’s account identify his father as Glasgow-1142 with 90% confidence. The 1819 Townhead household strongly fits this William. The 1821 death is a probable match. The duplicate review remains open.",
+      "current_conclusion": "William was baptised in 1801 to James Glasgow and Helen Gibson. The original kirk minute and Crawfurd’s account identify his father as Glasgow-1142 with 90% confidence. The 1819 Townhead household strongly fits this William. The 1821 death is a probable match. The duplicate review remains open.",
       "current_questions": [
-        "Inspect the original register entry for fuller names, residences and relatives."
+        "Can the original baptism or the acknowledgment and letters produced by Helen Gibson supply further identifiers for James?",
+        "Can the 1821 death be independently confirmed through age or parentage?"
       ],
       "creation_status": "identity_hold",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-11-29",
       "candidates": [
         {
           "profile_id": "record-ancestry-glasgow-e212c623503e",
@@ -419646,6 +419370,218 @@
           "country": "Scotland"
         }
       ]
+    },
+    {
+      "subject_id": "john-glasco-georgetown-1821",
+      "catalogue_id": "record-john-glasco-georgetown-1821",
+      "name": "John Glasco",
+      "source_subject_url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3",
+      "research_subject_url": "/people/record-john-glasco-georgetown-1821.html",
+      "draft_path": "surname-research/new-people/1821_United_States_Georgetown_John_Glasco.md",
+      "draft_wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nIn a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.<ref>[https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3 Daily National Intelligencer, 1821-07-14, image 3, Chronicling America].</ref>\n\nRachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.<ref>[https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3 Daily National Intelligencer, 1821-08-25, image 3, Chronicling America].</ref>\n\nJohn Robertson and S. McArdel advertised castings at the Rock Creek Bridge, at John Glascoe’s place, on 15 October 1822.<ref>[https://www.loc.gov/resource/sn83026172/1822-10-15/ed-1/?sp=3 Daily National Intelligencer, 1822-10-15, image 3, Chronicling America].</ref>\n\n== Research Notes ==\nThe July and August 1821 notices identify one Washington County estate subject whose house was near the Georgetown Upper Bridge. Rachel’s role as administratrix is explicit. The separate 1822 foundry address is a possible property connection.\n\nThe local Glasgow/Glasco catalogue and live John Glasco and Glascoe surname queries were compared. No checked WikiTree profile yet fits the Washington County estate. Glasgow-822, the John Glasco usually compared with the Irish rosters, is documented alive in Ohio after 1821 and cannot be this deceased man. Keep the identity on hold while the probate packet is sought.\n\nFind the original Orphans’ Court administration bond, inventory and estate account to name John’s relatives, heirs and property. Compare land and foundry addresses.\n\n== Sources ==\n<references />\n",
+      "assessment": "The July and August 1821 notices identify one Washington County estate subject whose house was near the Georgetown Upper Bridge. Rachel’s role as administratrix is explicit. The separate 1822 foundry address is a possible property connection. Find the original Orphans’ Court administration bond, inventory and estate account to name John’s relatives, heirs and property. Compare land and foundry addresses.",
+      "creation_status": "identity_hold",
+      "reviewed_at": "2026-11-27",
+      "first_names": [
+        "John"
+      ],
+      "last_names_at_birth": [
+        "Glasco"
+      ],
+      "last_names_current": [
+        "Glasco"
+      ],
+      "gender": "Male",
+      "birth": "before 1822",
+      "birth_note": "Conservative bound from the 1821 estate notices.",
+      "death": "before 12 July 1821",
+      "birth_location": "",
+      "death_location": "",
+      "candidates": [],
+      "records": [
+        {
+          "year": "1821-07-14",
+          "filter_year": 1821,
+          "record_type": "Administration notice",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "In a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.",
+          "note": "This directly establishes Rachel’s legal role and places John’s death before the date of the notice. The notice gives no kinship, marriage, exact death date or death place.",
+          "source_title": "Daily National Intelligencer, 1821-07-14, image 3, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026."
+        },
+        {
+          "year": "1821-08-25",
+          "filter_year": 1821,
+          "record_type": "Estate sale notice",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "Rachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.",
+          "note": "The house and tools offer property and trade leads. The sale notice does not specify John’s occupation or Rachel’s kinship. Its named administrator matches the July notice.",
+          "source_title": "Daily National Intelligencer, 1821-08-25, image 3, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026."
+        },
+        {
+          "year": "1822-10-15",
+          "filter_year": 1822,
+          "record_type": "Foundry advertisement",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "John Robertson and S. McArdel advertised castings at the Rock Creek Bridge, at John Glascoe’s place, on 15 October 1822.",
+          "note": "The site is plausibly associated with the John Glasco whose estate sale named the nearby Georgetown Upper Bridge, but the locations and name alone do not prove the identification. The advertisers say they would do the work themselves. The posthumous place-name cannot establish that John was alive in 1822.",
+          "source_title": "Daily National Intelligencer, 1822-10-15, image 3, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1822-10-15/ed-1/?sp=3",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026.",
+          "attribution_scope": "comparison"
+        }
+      ]
+    },
+    {
+      "subject_id": "rachel-glasco-georgetown-1821",
+      "catalogue_id": "record-rachel-glasco-georgetown-1821",
+      "name": "Rachel Glasco",
+      "source_subject_url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3",
+      "research_subject_url": "/people/record-rachel-glasco-georgetown-1821.html",
+      "draft_path": "surname-research/new-people/1821_United_States_Washington_County_Rachel_Glasco.md",
+      "draft_wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nIn a notice dated 12 July 1821, Rachel Glasco (birth surname unknown) reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.<ref>[https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3 Daily National Intelligencer, 1821-07-14, image 3, Chronicling America].</ref>\n\nRachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.<ref>[https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3 Daily National Intelligencer, 1821-08-25, image 3, Chronicling America].</ref>\n\n== Research Notes ==\nRachel Glasco administered John Glasco’s Washington County estate in 1821. Her birth surname and kinship to him remain unknown. A Washington County marriage index for Rachael Glasco and Daniel Serrin, 16 January 1823, is a follow-up lead.\n\nLocal catalogue and live WikiTree searches covered Rachel and Rachael Glasco, Glascoe and Glasgow. Rachel Glasgow-529 married Robert Kelley in Pennsylvania in 1817 and Glasscoe-12 was married to Henry Nichols since 1793. The widowed Rachel McCrackin (Glasgow-3978) remains a weak comparison after a reported 1817 spouse death, with no Washington County record or Glasco administration link.\n\nCheck the 1821 administration papers for kinship and the original 1823 marriage register for the bride’s identity, then trace her after the marriage.\n\n== Sources ==\n<references />\n",
+      "assessment": "Rachel Glasco administered John Glasco’s Washington County estate in 1821. Her birth surname and kinship to him remain unknown. A Washington County marriage index for Rachael Glasco and Daniel Serrin, 16 January 1823, is a follow-up lead. Check the 1821 administration papers for kinship and the original 1823 marriage register for the bride’s identity, then trace her after the marriage.",
+      "creation_status": "identity_hold",
+      "reviewed_at": "2026-11-27",
+      "first_names": [
+        "Rachel"
+      ],
+      "last_names_at_birth": [
+        "Unknown"
+      ],
+      "last_names_current": [
+        "Glasco"
+      ],
+      "gender": "Female",
+      "birth": "before 1822",
+      "birth_note": "Conservative bound from the 1821 estate notices.",
+      "death": "",
+      "birth_location": "",
+      "death_location": "",
+      "candidates": [
+        {
+          "profile_id": "Glasgow-3978",
+          "name": "Rachel (Glasgow) McCrackin",
+          "url": "https://www.wikitree.com/wiki/Glasgow-3978",
+          "status": "weaker_candidate",
+          "reason": "Adult namesake and reported widow by 1817. No known Washington County or John Glasco connection."
+        }
+      ],
+      "records": [
+        {
+          "year": "1821-07-14",
+          "filter_year": 1821,
+          "record_type": "Administration notice",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "In a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.",
+          "note": "This directly establishes Rachel’s legal role and places John’s death before the date of the notice. The notice gives no kinship, marriage, exact death date or death place.",
+          "source_title": "Daily National Intelligencer, 1821-07-14, image 3, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026."
+        },
+        {
+          "year": "1821-08-25",
+          "filter_year": 1821,
+          "record_type": "Estate sale notice",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "Rachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.",
+          "note": "The house and tools offer property and trade leads. The sale notice does not specify John’s occupation or Rachel’s kinship. Its named administrator matches the July notice.",
+          "source_title": "Daily National Intelligencer, 1821-08-25, image 3, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026."
+        }
+      ]
+    },
+    {
+      "subject_id": "travise-glasco-washington-1830",
+      "catalogue_id": "record-travise-glasco-washington-1830",
+      "name": "Traverse Glasco",
+      "source_subject_url": "https://www.loc.gov/resource/sn83026172/1830-05-10/ed-1/?sp=4",
+      "research_subject_url": "/people/record-travise-glasco-washington-1830.html",
+      "draft_path": "surname-research/new-people/1830_United_States_Washington_County_Traverse_Glasco.md",
+      "draft_wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nA Washington County jail notice records Traverse Glasco, aged about 24, detained on 20 April 1830. It reports that he and Michael Thomas said Charles Tayloe of King George County, Virginia, held them in slavery.<ref>[https://www.loc.gov/resource/sn83026172/1830-05-10/ed-1/?sp=4 Daily National Intelligencer, 10 May 1830, image 4], original newspaper notice.</ref><ref>[https://www.loc.gov/resource/sn83026172/1830-05-17/ed-1/?sp=4 Daily National Intelligencer, 17 May 1830, image 4, Chronicling America], clearer printing of the same notice.</ref>\n\n== Research Notes ==\nThe clearer 17 May reprint spells the given name Traverse across a line break. The reported age suggests birth about 1806. The notice records statements about enslavement attributed to the detainees. It supplies no birthplace, family details or later outcome. Seek the Washington County jail register, marshal records and the Charles Tayloe papers for family, birthplace and what happened after the detention.\n\n== Sources ==\n<references />\n",
+      "assessment": "Traverse Glasco is distinctly identified by the 20 April 1830 detention date, age about 24 and reported Charles Tayloe association. The clearer 17 May printing resolves the given name as Traverse. Seek the Washington County jail register, marshal records and the Charles Tayloe papers for family, birthplace and what happened after the detention.",
+      "creation_status": "creation_ready",
+      "reviewed_at": "2026-11-27",
+      "first_names": [
+        "Traverse"
+      ],
+      "last_names_at_birth": [
+        "Glasco"
+      ],
+      "last_names_current": [
+        "Glasco"
+      ],
+      "gender": "Male",
+      "birth": "about 1806",
+      "birth_note": "Inferred from the reported age of about 24 in 1830.",
+      "death": "",
+      "birth_location": "",
+      "death_location": "",
+      "candidates": [],
+      "records": [
+        {
+          "year": "1830-05-10",
+          "filter_year": 1830,
+          "record_type": "Jail notice concerning slavery",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "A Washington County jail notice records Traverse Glasco, aged about 24, detained on 20 April 1830. It reports that he and Michael Thomas said Charles Tayloe of King George County, Virginia, held them in slavery.",
+          "note": "The clearer 17 May reprint spells the given name Traverse across a line break. The reported age suggests birth about 1806. The notice records statements about enslavement attributed to the detainees. It supplies no birthplace, family details or later outcome.",
+          "source_title": "Daily National Intelligencer, 1830-05-10, image 4, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1830-05-10/ed-1/?sp=4",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026."
+        },
+        {
+          "year": "1830-05-17",
+          "filter_year": 1830,
+          "record_type": "Jail notice concerning slavery",
+          "record_category": "Newspapers",
+          "region": "Washington County, District of Columbia, United States",
+          "record_location": "Washington County, District of Columbia, United States",
+          "association": "Clearer repeat printing of the 10 May detention notice. The split given name reads Traverse.",
+          "note": "The clearer 17 May reprint spells the given name Traverse across a line break. The reported age suggests birth about 1806. The notice records statements about enslavement attributed to the detainees. It supplies no birthplace, family details or later outcome.",
+          "source_title": "Daily National Intelligencer, 17 May 1830, image 4, Chronicling America",
+          "source_url": "https://www.loc.gov/resource/sn83026172/1830-05-17/ed-1/?sp=4",
+          "source_type": "Original newspaper",
+          "source_status": "Original image visually inspected on 27 November 2026.",
+          "attribution_scope": "comparison"
+        }
+      ],
+      "hold_release": {
+        "previous_row_sha256": "80fa47176f17ff1aa0480066be8bf0414b588407af67abab4891588f76040815",
+        "condition": "The Washington County jail notice identifies an adult man who was detained on 20 April 1830 and reportedly held in slavery by Charles Tayloe. Travise is the preferred reading of the split given name, with Travice an alternative. Birth about 1806 is derived from the reported age. Seek Washington County jail and marshal records and the Charles Tayloe papers for independent evidence of the given-name spelling and his life after detention.",
+        "decision": "superseded",
+        "reason": "The 17 May original clearly prints Traverse across the line break. Both printings give age, detention date and the Tayloe association. Bounded WikiTree name-variant searches found no match. Later-life research remains an open question and is unnecessary to distinguish this documentary person.",
+        "reviewed_by": "Codex",
+        "evidence": [
+          {
+            "record_id": "rec-552d37836b5c819e",
+            "revision": 1,
+            "locator": "17 May 1830, image 4, Notice beginning Was committed, lines 3–5"
+          }
+        ]
+      }
     }
   ]
 }

@@ -57,3 +57,7 @@ body[data-g-path="/feedback.html"] #feedback-template{
 /* Breadcrumb section level (site audit S1-09): small on phones so
    "Home / People / Name" fits at 360 px beside the menu button. */
 @media(max-width:760px){.g-crumbs a.g-crumb-section{display:inline-block;font-family:inherit;font-size:10px;line-height:1.2;letter-spacing:.4px;text-transform:uppercase;max-width:28vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+
+#family-question { padding:1rem 1.25rem; margin:1rem 0; border-inline-start:3px solid #738b70; background:#f4f6f0; color:#27382d; }
+#family-question h2 { margin:0 0 .5rem; font-size:1.15rem; }
+#family-question p { margin:.5rem 0; max-width:78ch; }

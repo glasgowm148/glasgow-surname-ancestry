@@ -1,9 +1,9 @@
 {
   "id": "william-1673",
-  "title": "William Glasgow, Lanark testament dative: administrator-name reread",
+  "title": "William Glasgow of Quothquan: testament and Biggar son-in-law",
   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/9, images 24-26",
-  "date": "1673-04-09 (court date; death month/year not securely resolved)",
-  "reviewed_at": "2026-09-10",
+  "date": "1673-04-09 (court date; death in May in an uncertain year)",
+  "reviewed_at": "2026-11-30",
   "index_confirmation": {
     "status": "confirmed_by_index",
     "source": "User-supplied ScotlandsPeople index excerpt",
@@ -32,7 +32,7 @@
       "research/transcriptions/originals-2026-09-10/william-lanark-1673.json"
     ],
     "walkthrough": "research/transcriptions/walkthroughs/william-1673.json",
-    "method": "Fresh full-page inspection plus magnified comparison of repeated administrator names on images 25 and 26; the duplicate alias review was treated as provenance, not as an independent case."
+    "method": "Fresh full-page inspection plus magnified comparison of repeated administrator names on images 25 and 26; the duplicate alias review was treated as provenance, not as an independent case. On 30 November 2026 the opening affinity clause was reread beside the appointment on image 25 and personal appearance on image 26."
   },
   "transcription": [
     {
@@ -41,8 +41,10 @@
         "[preceding testament excluded]",
         "The testament dative and Inventar of the goods geir soumes of money and debtis",
         "perteining to umquhile William Glasgow in [locality obscured at gutter]",
-        "quha deceisit in the moneth of [illegible] [year wording obscured]",
-        "[giver-up and appointment formula; names/capacities partly illegible]",
+        "quha deceisit […] the moneth of Maij [year obscured]",
+        "faithfullie maid and given up be [Alexr Broun?; partly lost at gutter]",
+        "in west toun of Bigger sone in law to the said defunct",
+        "And Johne [Neilsone] in Bigger [executor wording continues]",
         "[inventory begins with livestock and crops]"
       ]
     },
@@ -70,34 +72,42 @@
     }
   ],
   "plain_english": [
-    "This is William Glasgow's Lanark Commissary Court testament dative and inventory. The ScotlandsPeople index confirms the indexed residence as Quodquen and the proceeding date as 9 April 1673; the manuscript locality and death wording remain obscured in the gutter.",
+    "The Scotland’s People index gives Quodquen as William Glasgow’s residence and 9 April 1673 as the court date. The opening puts his death in May; the year is obscured at the gutter.",
     "Alexander Brown and John Neilson are repeatedly named as executors dative and personally appear to produce and swear the inventory.",
     "William Neilson in Biggar is the cautioner or surety. A shared surname does not prove that he was related to John Neilson, and none of these offices proves kinship to William Glasgow.",
-    "No spouse, parent, child, or sibling is securely named in the supplied entry."
+    "The opening calls the first man giving up the inventory William’s son-in-law and places him in West Town of Biggar. The later pages list Alexander Broun first, followed by John Neilson. This makes Broun the likely reading for the son-in-law; his surname is cut off in the opening.",
+    "The wording implies a married daughter whose name is unrecorded. William’s age and parents are also unstated.",
+    "The testament is attributed to William Glasgow-4456, who acted in court in 1626 and belonged to the Quothquan family of Margaret Threipland. The former attribution to the William baptised in Glasgow in 1648 has been withdrawn."
   ],
   "findings": [
     "Genuinely corrected reading: the first executor is Alexr (Alexander) Broun, not George Broun. The name repeats on images 25 and 26.",
     "Confirmed: Jon Neilsone (John Neilson) is Alexander Brown's co-executor dative; both appear personally in the estate proceeding.",
     "Confirmed: William Neilson in Biggar is cautioner, not a stated relative.",
-    "Unresolved: the opening locality, death month/year wording, names in the initial appointment formula, several account parties, and the presiding official's full name/title.",
-    "No direct kinship or new bridge to another Glasgow family is supplied by the testament."
+    "Image 24 explicitly calls a man in West Town of Biggar William’s son-in-law. The order of names on images 25–26 points to Alexander Broun; his identification as the son-in-law remains probable.",
+    "William was acting in court in 1626 and his family was documented at Quothquan. The testator was living in Quothquan and had a married daughter. That fits the older William better than the child baptised in Glasgow in 1648. The testament gives no parents or age. The testament is attributed to Glasgow-4456 as the best fit."
   ],
   "changes_from_previous": [
     "Corrected every 'George Brown' conclusion to Alexander Brown from the repeated literal abbreviation 'Alexr Broun'.",
     "Retained John Neilson as co-executor and William Neilson as cautioner; their administrative roles remain separate from family evidence.",
     "Consolidated william-lanark-1673 as a duplicate alias rather than an independent case.",
-    "Preserved Glasgow-3912 as the maintained index-based identification while stating that Quothquan is not independently legible in the manuscript gutter."
+    "Preserved Glasgow-3912 as the maintained index-based identification while stating that Quothquan is not independently legible in the manuscript gutter.",
+    "Read the West Town of Biggar son-in-law clause on image 24 and compare the first giver-up with the repeated Alexander Broun naming.",
+    "Moved the testator’s profile attribution from Glasgow-1521 to Glasgow-4456 based on the established Quothquan household and the son-in-law clause."
   ],
   "unresolved": [
-    "The index-confirmed residence is Quodquen; William's manuscript locality strokes and exact death month/year remain unresolved",
+    "The index-confirmed residence is Quodquen; the manuscript locality is partly obscured. Death in May is legible; the exact year remains open.",
     "Full giver-up and executor-appointment wording on image 24",
     "The full names and capacities of every official and account party",
     "Crop quantities, debts, rent, totals, and much of the legal formula",
-    "Any spouse, parent, child, or sibling of William"
+    "The name of William’s daughter and a direct document linking the 1626 witness to the later testator"
   ],
   "profiles": [
-    ["Glasgow-3912", "Maintained index-based identity; manuscript locality remains unresolved in this reread"]
+    [
+      "Glasgow-4456",
+      "William Glasgow, son of Margaret Threipland; preferred testator attribution"
+    ]
   ],
-  "confidence_statement": "High for the correction to Alexander Brown, John Neilson as co-executor, William Neilson in Biggar as cautioner, and the absence of a securely read kinship clause. The index confirms Quodquen and the 9 April 1673 proceeding date; confidence remains low for the obscured manuscript locality/death wording and several procedural or account names.",
-  "reviewer": "Codex fresh original-image name, role, and locality audit"
+  "confidence_statement": "High for the original son-in-law clause and West Town of Biggar residence, and for the named executors and cautioner. Alexander Broun is the likely son-in-law. Glasgow-4456 is the preferred testator attribution based on place and family chronology; the exact death year remains open.",
+  "reviewer": "Codex fresh original-image name, role, and locality audit",
+  "testator_profile": "Glasgow-4456"
 }

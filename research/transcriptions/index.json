@@ -5,6 +5,7 @@
  "attempts": [
   {
    "id": "john-1577",
+   "testator_profile": "Glasgow-3181",
    "title": "John Glasgow, Hirmenschelis",
    "date": "4 May 1577 (court/index date; death month March, year unresolved)",
    "updated": "8 September 2026",
@@ -40,6 +41,7 @@
   },
   {
    "id": "margaret-1580",
+   "testator_profile": "Glasgow-3613",
    "title": "Margaret Glasgow, Croftmalloch",
    "date": "Died December 1578; confirmed 8 November 1580",
    "updated": "8 September 2026",
@@ -76,6 +78,7 @@
   },
   {
    "id": "andrew-1598",
+   "testator_profile": "Glasgow-3163",
    "title": "Andrew Glasgow, [Corsoun?], Calder Cleir",
    "date": "Will 6 February; death 7 February 1597/8; confirmed 10 July 1598",
    "updated": "8 September 2026",
@@ -115,6 +118,7 @@
   },
   {
    "id": "ninian-1613",
+   "testator_profile": "Glasgow-3188",
    "title": "Ninian Glasgow, fisher and burgess",
    "date": "1613",
    "updated": "6 September 2026",
@@ -153,6 +157,7 @@
   },
   {
    "id": "geillis-1603",
+   "testator_profile": "Glasgow-3179",
    "source_files": [
     "testaments/Glasgow/1603_GIllis/1603_Gillis.pdf"
    ],
@@ -169,7 +174,7 @@
    "status": "Review notes only; full transcription not saved",
    "record": "NRS Glasgow Commissary Court CC9/7/3, images 113\u2013114",
    "source": "research/free-space-pages/glasgow-testaments-integration-2026-09-06.md",
-   "summary": "Geillis was Thomas Wilson's wife. James, Isobel and Bessie Wilson occur in the executor passage, but the relationship wording remains unresolved.",
+   "summary": "Geillis was Thomas Wilson's wife. James, Isobel and Helen Wilson occur in the executor passage. Bessie is named among the wage creditors. Wording between James and Isobel remains unclear.",
    "profiles": [
     [
      "Glasgow-3179",
@@ -193,6 +198,7 @@
   },
   {
    "id": "katherine-1605",
+   "testator_profile": "Glasgow-1495",
    "title": "Katherine Glasgow, wife of Thomas Weir",
    "date": "Died January 1603; confirmation in May 1605",
    "updated": "8 September 2026",
@@ -225,6 +231,7 @@
   },
   {
    "id": "saltcoats-1637",
+   "testator_profile": "Glasgow-4152",
    "title": "John Glasgow, sailor in Saltcoats",
    "date": "Died December 1636; court proceeding 1637",
    "updated": "8 September 2026",
@@ -257,6 +264,7 @@
   },
   {
    "id": "quothquan-1685",
+   "testator_profile": "Glasgow-1086",
    "source_files": [
     "testaments/Glasgow/Lanark/1685_John_Lanark.pdf"
    ],
@@ -323,6 +331,7 @@
   },
   {
    "id": "john-boog-1685",
+   "testator_profile": "Glasgow-4453",
    "date": "1685-11-06",
    "title": "John Glasgow in Boog of Steivinstoun",
    "index_description": "in Boog of Steivinstoun",
@@ -330,8 +339,9 @@
    "reference": "CC9/7/47",
    "record_type": "Testament Dative and Inventory",
    "record": "Glasgow Commissary Court, CC9/7/47",
-   "summary": "Index entry for John Glasgow in Boog of Steivinstoun; distinct from the Quothquan 1685 record.",
-   "evidence_basis": "index",
+   "summary": "Original testament names George Glasgow as second lawful son and executor dative surrogate. The elder lawful son is unnamed.",
+   "index_source_url": "https://www.familysearch.org/search/film/007960708?i=111",
+   "evidence_basis": "original",
    "source_files": [],
    "profiles": [],
    "index_source": "User-supplied ScotlandsPeople wills-index results, exact surname Glasgow, years to 1800",
@@ -587,6 +597,7 @@
   },
   {
    "id": "william-1646",
+   "testator_profile": "Glasgow-3075",
    "date": "1646-07-22",
    "title": "William Glasgow, mealmaker in Leith",
    "index_description": "mealmaker in Leith",
@@ -614,6 +625,7 @@
   },
   {
    "id": "john-lanark-1650",
+   "testator_profile": "Glasgow-3296",
    "date": "1650-05-27",
    "title": "John Glasgow, Quodquen",
    "index_description": "in Quodquen",
@@ -707,7 +719,10 @@
    "source_files": [
     "testaments/Edinburgh/1673_William.pdf"
    ],
-   "profiles": [],
+   "testator_profile": "Glasgow-4456",
+   "profiles": [
+    ["Glasgow-4456", "William Glasgow, probable testator"]
+   ],
    "index_source": "User-supplied ScotlandsPeople wills-index results, exact surname Glasgow, years to 1800",
    "source_supplied_on": "2026-09-10",
    "index_confirmation": {
@@ -720,6 +735,152 @@
     "status": "confirmed by supplied archival index",
     "supplied_on": "2026-09-10"
    }
-  }
+  },
+  {
+   "id": "james-quothquan-1624",
+   "testator_profile": "Glasgow-3910",
+   "title": "James Glesgow, weaver in Quothquan",
+   "date": "1624-07-26 (register date)",
+   "updated": "2026-11-30",
+   "status": "Original reviewed; selected manuscript excerpts",
+   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, register images 737–738",
+   "summary": "Original testament names an eldest son and wife as executors, gives his wife lifetime use, and provides for division among three sons after her death. Confirmation names Margaret Threipland as his widow.",
+   "profiles": [
+    [
+     "Glasgow-3910",
+     "James Glesgow"
+    ]
+   ],
+   "evidence_basis": "original",
+   "source_files": [
+    "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00737-.pdf"
+   ],
+   "index_source": "Francis J. Grant, ed., The Commissariot Record of Lanark (1903), printed p. 38; Scotland’s People wills index",
+   "index_source_url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf",
+   "index_confirmation": {
+    "indexed_name": "James Glesgow",
+    "date": "1624-07-26",
+    "description": "wobster in Quodquen",
+    "record_type": "Testament",
+    "court": "Lanark Commissary Court",
+    "reference": "CC14/5/2",
+    "status": "Confirmed by printed index and matched archive copy",
+    "supplied_on": "2026-11-30"
+   }
+  },
+  {
+   "id": "margaret-threipland-1626",
+   "testator_profile": "Threipland-8",
+   "title": "Margaret Threipland, widow of James Glesgow in Quothquan",
+   "date": "1626-10-27 (confirmation date)",
+   "updated": "2026-11-30",
+   "status": "Original reviewed; selected manuscript excerpts",
+   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, register images 930–931",
+   "summary": "Margaret’s testament names her two sons John and William Glasgow. William renounced and John served as sole executor.",
+   "profiles": [
+    [
+     "Threipland-8",
+     "Margaret Threipland"
+    ],
+    [
+     "Glasgow-3910",
+     "James Glasgow, deceased spouse"
+    ]
+   ],
+   "evidence_basis": "original",
+   "source_files": [
+    "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00930-.pdf"
+   ],
+   "index_source": "Francis J. Grant, ed., The Commissariot Record of Lanark (1903), printed pp. 38 and 99; Scotland’s People wills index",
+   "index_source_url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf",
+   "index_confirmation": {
+    "indexed_name": "Margaret Threipland",
+    "date": "1626-10-27",
+    "description": "relict of James Glesgow, in Quodquen",
+    "record_type": "Testament",
+    "court": "Lanark Commissary Court",
+    "reference": "CC14/5/2",
+    "status": "Confirmed by printed index and matched archive copy",
+    "supplied_on": "2026-11-30"
+   }
+  },
+  {
+   "id": "helen-thankertoun-1627",
+   "testator_profile": "Glasgow-3909",
+   "title": "Helen Glesgow, spouse of Peter Broun in Thankerton",
+   "date": "1627-01-08 (register date)",
+   "updated": "2026-11-30",
+   "status": "Original reviewed; selected manuscript excerpts",
+   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, register images 965–967",
+   "summary": "Original testament appoints Helen’s husband Peter Broun as sole executor, names her son Thomas and includes bequests to children of the late William whose surname remains uncertain.",
+   "profiles": [
+    [
+     "Glasgow-3909",
+     "Helen Glesgow"
+    ]
+   ],
+   "evidence_basis": "original",
+   "source_files": [
+    "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00965-.pdf"
+   ],
+   "index_source": "Francis J. Grant, ed., The Commissariot Record of Lanark (1903), printed p. 38; Scotland’s People wills index",
+   "index_source_url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf",
+   "index_confirmation": {
+    "indexed_name": "Helen Glesgow",
+    "date": "1627-01-08",
+    "description": "spouse to Peter Broun, in Thankertoun",
+    "record_type": "Testament",
+    "court": "Lanark Commissary Court",
+    "reference": "CC14/5/2",
+    "status": "Confirmed by printed index and matched archive copy",
+    "supplied_on": "2026-11-30"
+   }
+  },
+    {
+      "id": "peter-broun-thankertoun-1628",
+      "title": "Peter Broun of Thankertoun",
+      "date": "Confirmed 11 September 1628; conflicting January and February dates in the entry",
+      "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/3, images 3–4",
+      "profiles": [
+        [
+          "Glasgow-3909",
+          "Helen Glasgow, Peter’s earlier wife"
+        ],
+        [
+          "Glasgow-4456",
+          "William Glasgow, 1673 testator attribution; later Biggar Broun comparison"
+        ]
+      ],
+      "source_files": [
+        "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00003-00003-.pdf"
+      ],
+      "updated": "2026-11-30",
+      "status": "Original reviewed; selected manuscript excerpts",
+      "summary": "Peter Broun named his wife as sole executrix and referred to his children collectively. His inventory named John Broun in Biggar as a witness.",
+      "evidence_basis": "original"
+    },
+    {
+      "id": "helen-howisone-quodquen-1621",
+      "title": "Helen Howisone, spouse of Thomas Threipland",
+      "date": "Confirmed 26 February 1621",
+      "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, images 33–35",
+      "profiles": [
+        [
+          "Threipland-8",
+          "Margaret Threipland, later Quothquan widow; possible surname connection"
+        ],
+        [
+          "Glasgow-3910",
+          "James Glasgow, contemporary Quothquan resident"
+        ]
+      ],
+      "source_files": [
+        "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00002-00033-.pdf"
+      ],
+      "updated": "2026-11-30",
+      "status": "Original reviewed; selected manuscript excerpts",
+      "summary": "Helen Howisone’s original testament names Thomas Threipland in Quodquen as her spouse and records him as sole executor.",
+      "evidence_basis": "original"
+    }
  ]
 }

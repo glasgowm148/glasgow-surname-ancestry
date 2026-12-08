@@ -144,13 +144,13 @@
     },
     "Glasgow-1533": {
       "current_sha256": "7111d28a64065669fbfc7b0e2c04bde19e70d9225a48fbdc2fff4e32ec2b596b",
-      "proposed_sha256": "b19c1777aaa97ad6cdd9786ef6ef79821c933c7d611fce63ab0a090089d9db63",
+      "proposed_sha256": "9f32ae9d5f3b1df491f97d27047ced225b393d09d3f3bdc8bd005d5432c5c0da",
       "previous_proposed_sha256": "50a4d68df3ebcb65aaf2633544b8e174bddf8226d4e663cdd99d472c1c246cac",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage8-20261022/previous-proposals/Glasgow-1533.wiki",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1533/father-confidence-2026-10-22h.wiki",
       "private_comparison": false,
-      "retained": "Complete captured and prior proposed biographies compared; existing sources and relationship assessments retained. Dated birth/baptism source clarification and explicitly qualified identity conflicts replace the superseded date wording.",
+      "retained": "Complete captured and prior proposed biographies compared; existing sources and relationship assessments retained. Dated birth/baptism source clarification and explicitly qualified identity conflicts replace the superseded date wording. The 1819 Stevenston source and names are retained in Research Notes as the earlier attribution, with the household and the separate 1801 baptism identified.",
       "restored_source_passage_count": 0,
       "reference_repairs": [],
       "birth_transcript_review": {
@@ -232,6 +232,11 @@
           "normalized_diff": [],
           "all_captured_source_identities_retained": true
         }
+      },
+      "stevenston_household_review": {
+        "reviewed_on": "2026-11-29",
+        "prior_proposed_sha256": "b19c1777aaa97ad6cdd9786ef6ef79821c933c7d611fce63ab0a090089d9db63",
+        "changes": "Moved the 1819 household citation into Research Notes, where the full entry and better-fitting William are identified. The birth citations, 1851 household, and reviewed father assessment are preserved."
       }
     },
     "Glasgow-3392": {

@@ -14,13 +14,13 @@ try:
     from relationship_probability import probability_for_relationship
     from catalogue_machine_data import compact_resolver_row, imported_changes, imported_row
     from documentary_ancestry import valid_account_url
-    from project_paths import atomic_write_text
+    from project_paths import WIKITREE_LIVE_OVERRIDES, atomic_write_text, normalized_profile_redirects
 except ModuleNotFoundError:  # imported as tools.publish_resolved_dossiers
     from tools import evidence_labels
     from tools.relationship_probability import probability_for_relationship
     from tools.catalogue_machine_data import compact_resolver_row, imported_changes, imported_row
     from tools.documentary_ancestry import valid_account_url
-    from tools.project_paths import atomic_write_text
+    from tools.project_paths import WIKITREE_LIVE_OVERRIDES, atomic_write_text, normalized_profile_redirects
 
 ROOT = Path(__file__).resolve().parents[1]
 HISTORY_SEED = ROOT / 'research/relationship_history_seed.json'
@@ -390,6 +390,51 @@ def resolve(dossier, assessments, shared_assessments=()):
     return _sync_presentation(result)
 
 
+def observed_attachment_history(assertions, observations):
+    """Keep old parent assessments in history when a newer public tree changes.
+
+    An external attachment change is not evidence for changing the assessment
+    itself or for claiming a newly attached person as the documented parent.
+    """
+    current = observations.get('profiles') or {}
+    redirects = normalized_profile_redirects(observations.get('redirects') or {})
+    projected = []
+    for assertion in assertions:
+        people = assertion.get('people') or []
+        roles = assertion.get('perspectives') or {}
+        children = [(p, (roles.get(p) or {}).get('relationship')) for p in people]
+        children = [(p, role) for p, role in children if role in ('father', 'mother')]
+        if (assertion.get('publication_status') != 'approved' or len(people) != 2
+                or len(children) != 1 or assertion.get('allow_new_relationship')
+                or assertion.get('lifecycle') == 'superseded'):
+            projected.append(assertion)
+            continue
+        child, role = children[0]
+        parent = next(p for p in people if p != child)
+        observed_child = current.get(redirects.get(child, child)) or {}
+        observed_parent = current.get(redirects.get(parent, parent)) or {}
+        revision = str(observed_child.get('Touched') or '')[:8]
+        assessed = str(assertion.get('assessment_date') or '').replace('-', '')[:8]
+        field = role.title()
+        if (not assessed.isdigit() or not revision.isdigit() or revision <= assessed
+                or min(int(observed_child.get('Privacy') or 0), int(observed_parent.get('Privacy') or 0)) < 50
+                or field not in observed_child or not observed_parent.get('Id')
+                or (child not in redirects and parent not in redirects
+                    and str(observed_child[field]) == str(observed_parent['Id']))):
+            projected.append(assertion)
+            continue
+        projected.append(dict(assertion, lifecycle='superseded', display='historical',
+                              working_selection=False, provenance={
+                                  **(assertion.get('provenance') or {}),
+                                  'wikitree_attachment_supersession': {
+                                      'revision': revision,
+                                      'reason': 'A later public WikiTree snapshot no longer uses this exact attachment.',
+                                      'previous_assessment_retained': True,
+                                  },
+                              }))
+    return projected
+
+
 def resolve_index_row(row, reviewed):
     row = deepcopy(imported_row(row))
     dossier = reviewed.get(row.get('id', '').casefold())
@@ -705,7 +750,12 @@ def publish(root=ROOT / 'www', profile_ids=None):
         project_catalogue_vitals(vital_rows, assessments)
     shared_path = root / 'assets/research/relationship-assessments.json'
     if root.resolve() == (ROOT / 'www').resolve():
-        shared_path.write_text((ROOT / 'research/relationship_assessments.json').read_text())
+        shared_source = (ROOT / 'research/relationship_assessments.json').read_text()
+        if WIKITREE_LIVE_OVERRIDES.is_file():
+            observations = json.loads(WIKITREE_LIVE_OVERRIDES.read_text())
+            shared = observed_attachment_history(json.loads(shared_source), observations)
+            shared_source = json.dumps(shared, ensure_ascii=False, indent=2) + '\n'
+        atomic_write_text(shared_path, shared_source)
         (root / 'assets/research/canonical-records.json').write_text((ROOT / 'research/canonical_records.json').read_text())
         (root / 'assets/research/relationship-probabilities.json').write_text((ROOT / 'research/relationship_probability_estimates.json').read_text())
     shared = json.loads(shared_path.read_text()) if shared_path.exists() else []

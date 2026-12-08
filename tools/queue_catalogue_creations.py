@@ -723,11 +723,21 @@ def apply_creations(root=ROOT, catalogue_ids=None):
     retired = {**native_retired, **{old: entry["catalogue_id"] for entry in entries
                                   for old in entry.get("retired_catalogue_ids", [])}}
     restored_aliases = {}
+    links = _read(root / 'data/wikitree/catalogue-profile-links.json', {}).get('entries', {})
+    accounts = {entry['catalogue_id']: entry for entry in entries}
     for person in people:
         slug = person['catalogue_id']
         previous = _read(web / 'people' / (slug + '.json'), {})
         if previous.get('native_merge_redirect'):
             restored_aliases[slug] = previous['native_merge_redirect']
+        # A record-level split moves individual sources, not the entire
+        # documentary account. Do not let that partial link hijack its URL.
+        reviewed = links.get(slug, {})
+        moved = reviewed.get('record_profiles') or {}
+        titles = {row.get('source_title') for row in accounts[slug].get('records', [])}
+        if (not reviewed.get('profile_id') and reviewed.get('evidence_note')
+                and moved and set(moved) < titles and len(set(moved.values())) == 1):
+            restored_aliases.setdefault(slug, next(iter(moved.values())).casefold())
     routes_content = creation_routes(web, [p['catalogue_id'] for p in people], restored_aliases)
     if routes_content is not None and retired:
         prefix = 'window.GlasgowRoutes='

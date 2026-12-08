@@ -236,8 +236,12 @@ def _profile_update_data(profile_id: str, dossier: dict) -> dict | None:
             # still exposes any already-materialised draft safely.
             _PROFILE_UPDATE_CACHE = {}
     stored = dossier.get("wikitree_update") or dossier.get("wikitree_comparison") or {}
-    if stored.get("comparison_withheld"):
-        return stored
+    if stored.get("comparison_withheld") or stored.get("requires_draft_reconciliation"):
+        return {
+            **stored,
+            "profile_url": stored.get("profile_url") or dossier.get("wikitree_url")
+            or f"https://www.wikitree.com/wiki/{profile_id}",
+        }
     # A completed comparison is deliberately preferred to a stale queue entry
     # for the same profile; the queue can retain historical completion metadata.
     if dossier.get("wikitree_comparison") and not dossier.get("wikitree_comparison", {}).get("pending", True):
@@ -2032,10 +2036,30 @@ def _findings_revised_text(dossier: dict) -> str:
     return raw
 
 
+def _identity_evidence_html(editorial: dict) -> str:
+    rows = []
+    for item in editorial.get("identity_evidence", []) or []:
+        sources = [_a(s["url"], s.get("label") or "Source") for s in item.get("sources", []) or [] if isinstance(s, dict) and s.get("url")]
+        rows.append(
+            '<tr><th scope="row">' + escape(item.get("label") or "Identity proposition") + '</th>'
+            '<td>' + escape(item.get("status_label") or item.get("status") or "Unassessed") + '</td>'
+            '<td>' + escape(item.get("reason") or "") + '</td>'
+            '<td><div class="source-links">' + (" · ".join(sources) or "No linked source") + '</div></td></tr>'
+        )
+    if not rows:
+        return ""
+    return ('<section id="identity-evidence" class="identity-evidence" aria-labelledby="identity-evidence-heading">'
+            '<h3 id="identity-evidence-heading">Family and identity evidence</h3>'
+            '<div class="table-wrap"><table class="evidence-table identity-evidence-table">'
+            '<thead><tr><th scope="col">Question</th><th scope="col">Assessment</th><th scope="col">Why</th><th scope="col">Sources</th></tr></thead>'
+            '<tbody>' + "".join(rows) + '</tbody></table></div></section>')
+
+
 def _research_findings_html(profile_id: str, dossier: dict, editorial: dict, entries: list[dict]) -> str:
     """The open 'What the research found' section built from published findings."""
     shown = [entry for entry in entries if not entry["archival"]]
-    if not shown:
+    identity_html = _identity_evidence_html(editorial)
+    if not shown and not identity_html:
         return ""
     conclusions = [entry for entry in shown if entry["category"] == "conclusion"]
     summary = [entry for entry in conclusions if _is_canonical_conclusion(entry["title"])]
@@ -2097,7 +2121,7 @@ def _research_findings_html(profile_id: str, dossier: dict, editorial: dict, ent
     contents_html = (f'<nav class="finding-contents" aria-label="Research topics"><strong>Topics</strong><ol>{"".join(contents)}</ol></nav>'
                      if len(contents) > 4 else "")
     return (f'<section id="research-findings" class="dossier-section research-findings"><h2>What the research found</h2>'
-            f'{revised_html}{contents_html}{"".join(blocks)}</section>')
+            f'{identity_html}{revised_html}{contents_html}{"".join(blocks)}</section>')
 
 
 def _person_links(profile_id: str) -> dict:

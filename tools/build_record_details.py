@@ -28,6 +28,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 RETIRED_URLS = Path("data/site/retired-record-urls.json")
 RECORD_ID = re.compile(r"[0-9a-f]{16}")
+LEGACY_PROVIDER_ID = re.compile(r"ancestry-\d+-\d+")
 CURRENT_RECORD_ID = re.compile(r"[a-zA-Z0-9_-]+")
 SOURCE_ID = re.compile(r"s-[0-9a-f]{16}")
 NON_PUBLIC = ("private", "living", "likely_living", "withheld", "withdrawn")
@@ -77,32 +78,54 @@ def repair_legacy_lookups(web: Path) -> Counter:
 
     counts: Counter = Counter()
     path = web.parent / RETIRED_URLS
-    if not path.is_file():
+    lookups = []
+    if path.is_file():
+        original = json.loads(path.read_text(encoding="utf-8")).get("record_lookups")
+        if original:
+            lookups.append(original)
+    for additional in sorted(path.parent.glob('legacy-record-lookups-*.json')):
+        lookups.append(json.loads(additional.read_text(encoding='utf-8')))
+    bindings = {}
+    for lookup in lookups:
+        if not re.fullmatch(r"[0-9a-f]{64}", lookup["bundle_sha256"]):
+            raise ValueError("Legacy record lookups require a verified release bundle")
+        for old_id, (target_id, source_id, url) in lookup['records'].items():
+            earlier = bindings.get(old_id)
+            if (not (RECORD_ID.fullmatch(old_id) or LEGACY_PROVIDER_ID.fullmatch(old_id))
+                    or not CURRENT_RECORD_ID.fullmatch(target_id)
+                    or (earlier and earlier[1:3] != (source_id, url))
+                    or not SOURCE_ID.fullmatch(source_id) or not url or _safe_url(url) != url):
+                raise ValueError(f"Invalid legacy record lookup: {old_id}")
+            if not earlier or lookup['published_on'] >= earlier[3]:
+                bindings[old_id] = (target_id, source_id, url, lookup['published_on'])
+    if not bindings:
         return counts
-    lookup = json.loads(path.read_text(encoding="utf-8")).get("record_lookups")
-    if not lookup:
-        return counts
-
-    release = lookup["published_on"]
-    if not re.fullmatch(r"[0-9a-f]{64}", lookup["bundle_sha256"]):
-        raise ValueError("Legacy record lookups require a verified release bundle")
-    bindings = lookup["records"]
-    for old_id, (target_id, source_id, url) in bindings.items():
-        if (not RECORD_ID.fullmatch(old_id) or not CURRENT_RECORD_ID.fullmatch(target_id)
-                or target_id in bindings or not SOURCE_ID.fullmatch(source_id)
-                or not url or _safe_url(url) != url):
-            raise ValueError(f"Invalid legacy record lookup: {old_id}")
 
     def read(path):
         return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
 
+    full = {row["record_id"]: row for row in read(web / "data/records-index.json")}
+    resolved = {}
+    for old_id, (target_id, source_id, url, release) in bindings.items():
+        if old_id in full:
+            continue  # A formerly aliased ID can become the canonical indexed record again.
+        visited = {old_id}
+        while target_id in bindings and target_id not in full:
+            if target_id in visited:
+                raise ValueError('Cycle in verified legacy record lookups')
+            visited.add(target_id)
+            target_id, linked_source, linked_url, linked_release = bindings[target_id]
+            if (linked_source, linked_url) != (source_id, url):
+                raise ValueError('Legacy record lookup links distinct provider entries')
+            release = max(release, linked_release)
+        resolved[old_id] = (target_id, source_id, url, release)
+
     def unavailable(row):
         return any(row.get(key) for key in NON_PUBLIC) or row.get("publish_to_record_index") is False
 
-    full = {row["record_id"]: row for row in read(web / "data/records-index.json")}
     compact = {row["id"]: row for row in read(web / "assets/research/record-index.json")}
     folder = web / "assets/research/records"
-    for old_id, (target_id, source_id, url) in bindings.items():
+    for old_id, (target_id, source_id, url, release) in resolved.items():
         if old_id in full or old_id in compact:
             continue
         alias = folder / f"{old_id}.json"

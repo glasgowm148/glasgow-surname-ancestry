@@ -122,14 +122,26 @@
       "reviewed_on": "2026-10-30"
     },
     "Glasgow-1076": {
-      "current_sha256": "e544ec52584f05209e4c8555321a34e0563696f2f1dbbf22b3474e99bc1961a5",
-      "proposed_sha256": "f07f478c93c82e2daa48793ab5dd4d8cdc9d5e8024640f1c949b9db93cfd4911",
+      "current_sha256": "40f6b493face421e2339ea424f78d4b8c42a2f5861f9a7a6c1de1b7a70ec99e2",
+      "proposed_sha256": "e595632ad963b5808430e1cd5fb382280c8c55b675ea6b1504a6feabbe746266",
       "previous_proposed_sha256": "11bc59af86f91c6454235b09f4edc19d76ea17f115cc0e2c3cf4570c77c96f23",
       "draft_path": "research/Glasgow-1076/father-confidence-2026-10-22b.wiki",
       "all_substantive_passages_accounted_for": true,
       "retained": "All captured sources and distinct narrative retained, together with all existing family assessments and competing identities. Additive derivative evidence explicitly distinguishes record roles, event labels, candidate identities and parent-name discrepancies.",
       "superseded_passages": "Only Montgomry Glasgow-1234 adopts a corrected explicit birth day; verified redirected parent titles are normalized for Glasgow-1234, Glasgow-1452 and Glasgow-1225. No other structured vital or relationship change.",
-      "reviewed_on": "2026-10-30"
+      "reviewed_on": "2026-10-30",
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Started from the verified live biography, kept the source list, and retained the distinct pending evidence."
+      },
+      "st_vincent_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the new St Vincent records and brought forward existing live citations."
+      },
+      "dunlop_contract_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the marriage-contract source and verified existing live citations."
+      }
     },
     "Glasgow-1530": {
       "current_sha256": "9cb451c1dfdd27c0c927010579838465998c5b2fe67a5919dd489935f3fd8168",

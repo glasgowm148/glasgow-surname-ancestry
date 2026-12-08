@@ -249,7 +249,61 @@ def row_html(item):
             f'<td data-label="Evidence"><ul class="lf-sources">{sources}</ul><a class="lf-case" href="{esc(item["detail_url"])}"{case_attributes}>{case_label}</a></td></tr>')
 
 
-def render_main(rows, total=None, page_number=None, studies=(), browse=False, places=()):
+def link_current_accounts(rows, web):
+    """Point dated findings back to a section in the current published account."""
+    available = {}
+    for row in rows:
+        detail = row['detail_url']
+        for subject in row['people']:
+            url = subject.get('url', '')
+            if not re.fullmatch(r'/people/[\w-]+\.html', url):
+                continue
+            if detail.startswith(url + '#'):
+                subject['url'] = detail
+                continue
+            if url not in available:
+                page = (web / url.lstrip('/')).read_text()
+                available[url] = {anchor for anchor in ('research-findings', 'parents-account', 'overview', 'sources')
+                                  if f'id="{anchor}"' in page}
+            targets = ['research-findings', 'overview', 'sources']
+            if row.get('relationship_changes'):
+                targets.insert(0, 'parents-account')
+            anchor = next((target for target in targets if target in available[url]), None)
+            if anchor:
+                subject['url'] = url + '#' + anchor
+
+
+def father_progress_glance(data):
+    """Compare the last measurement on each day under the current method."""
+    population = data.get('history_baseline', {}).get('population')
+    if not population:
+        return ''
+    by_day = {}
+    for row in data.get('progress_history', []):
+        working = row.get('fixed_cohort', {}).get('working', {})
+        bands = working.get('parent_bands', {}).get('father', {})
+        if (row.get('method_version') == data.get('history_method_version')
+                and working.get('population') == population and 'confident' in bands):
+            by_day[row['date']] = bands['confident']
+    dates = sorted(by_day)
+    if not dates:
+        return ''
+    indexes = sorted({round(i * (len(dates) - 1) / 3) for i in range(4)})
+    bars = []
+    for index in indexes:
+        day = escape(dates[index])
+        count = by_day[dates[index]]
+        bars.append(f'<li><time datetime="{day}">{day}</time>'
+                    f'<meter aria-label="Confident father links on {day}" min="0" max="{population}" value="{count}"></meter>'
+                    f'<span>{count:,} of {population:,}</span></li>')
+    return ('<section class="lf-progress-glance" aria-labelledby="lf-progress-glance-title">'
+            '<h2 id="lf-progress-glance-title">How many father links are rated confident?</h2>'
+            '<p>Each date follows the same group of people. '
+            '<a href="/latest-findings/#research-progress">Explore all father assessments</a>.</p>'
+            '<ul>' + ''.join(bars) + '</ul></section>')
+
+
+def render_main(rows, total=None, page_number=None, studies=(), browse=False, places=(), progress_data=None):
     """``page_number`` None renders the newest findings at /latest-findings/;
     a number renders that stable archive page."""
     total = len(rows) if total is None else total
@@ -284,28 +338,33 @@ def render_main(rows, total=None, page_number=None, studies=(), browse=False, pl
     dashboard, feed_start, findings_table, recent_summary = '', '', '', ''
     if page_number is None:
         start, end = PROGRESS_MARKERS['dashboard']
-        dashboard = f'</header>{start}{end}'
+        dashboard = f'{start}{end}'
         feed_start = '<div class="lf-intro lf-feed-intro"><h2 id="lf-feed-title" class="lf-feed-title">New findings, newest first</h2>'
         start, end = PROGRESS_MARKERS['findings']
         findings_table = start + end
-        lede = 'Research progress across the Glasgow paternal family, then new records and supported corrections, newest first.'
+        lede = 'New evidence, what it changes for each family, and where to read the current account.'
         recent_items = ''.join(
             f'<li><time datetime="{escape(item["found_on"])}">{escape(item["found_on"])}</time>'
             f'<p>{escape(item["finding"])}</p>'
             f'<a href="{escape(item.get("_page_url", "/latest-findings/"), quote=True)}#finding-{escape(item["id"], quote=True)}">'
-            f'View evidence</a></li>' for item in rows[:3]
+            f'View evidence</a>'
+            + (f' · <a href="{escape(item["people"][0]["url"], quote=True)}">Read about {escape(item["people"][0]["name"])}</a>' if item.get("people") and item["people"][0].get("url") else '')
+            + (f' · <a href="{escape(item["_studies"][0].get("url", ""), quote=True)}">{escape(item["_studies"][0]["label"])}</a>' if item.get("_studies") and item["_studies"][0].get("url") else '')
+            + '</li>' for item in rows[:3]
         )
         if recent_items:
             recent_summary = ('<section class="lf-recent-summary" aria-labelledby="lf-recent-summary-title">'
                               '<h2 id="lf-recent-summary-title">Recent discoveries</h2>'
                               f'<ol>{recent_items}</ol></section>')
+        compact = father_progress_glance(progress_data or {})
         progress = ''
     else:
         lede = 'New records and supported corrections from the Glasgow research, newest first.'
         progress = '<p class="lf-progress"><a href="/latest-findings/#research-progress">Research progress charts →</a><span>See how father-link confidence and branch connectivity change over time.</span></p>'
+    header_close = '</header>' if page_number is None else ''
     return f'''<main id="main" class="latest-findings-page" data-lf-total="{total}" data-lf-page="{page_number or 'latest'}">
 <header class="lf-intro"><p class="r-kicker">What we have learned</p><h1>Latest findings</h1>
-<p class="lf-lede">{lede}</p>{recent_summary}{progress}{dashboard}{feed_start}
+<p class="lf-lede">{lede}</p>{recent_summary}{compact if page_number is None else ''}{progress}{header_close}{feed_start}
 <p>Dates show when evidence was found or reviewed. Each finding gives its sources and what remains uncertain.</p>
 <p>The finding assessment applies to the statement in that row. A supported record fact does not confirm its identification with a linked WikiTree profile. Profile identification limits appear beside the person and in the research.</p>
 <p>Use Assessment to find relationships that became certain. <a href="/research/relationship-audit/">Read the historical audit and counts →</a></p>{follow}{'</div>' if feed_start else '</header>'}
@@ -326,7 +385,7 @@ def render_main(rows, total=None, page_number=None, studies=(), browse=False, pl
 <p class="lf-empty" id="lf-empty" hidden>No findings match those filters. Try another name or place, or reset the filters.</p>
 <nav class="lf-pagination" id="lf-pagination" aria-label="Finding pages">{nav_link(newer, 'lf-prev', '← Newer')}<span id="lf-page">{place_label}</span>{nav_link(older, 'lf-next', 'Older →')}</nav>
 <p class="lf-context">Archive pages are numbered from the earliest finding, so a finding keeps its page and its link. Undated findings remain on the person and family pages. <a href="/changes/">Website change log →</a></p>
-</section>{findings_table}</main>'''
+</section>{dashboard}{findings_table}</main>'''
 
 
 def _links_module():
@@ -501,6 +560,7 @@ def repair(web=WEB, ledger=LEDGER, *, refresh_subject_drafts=True, refresh_tree_
     for index, row in enumerate(rows):
         row['_page_url'] = page_url(stable_page(index, len(rows)))
     attach_subjects(rows, web)
+    link_current_accounts(rows, web)
     subjects = subject_index(rows)
     study_info = {s['id']: s for row in rows for s in row['_studies']}
     study_options = sorted(({'id': sid, 'label': study_info[sid]['label'], 'type': study_info[sid]['type'], 'url': study_info[sid]['url'], 'count': len(ids)}
@@ -509,8 +569,10 @@ def repair(web=WEB, ledger=LEDGER, *, refresh_subject_drafts=True, refresh_tree_
     place_options = sorted(({'slug': slug, 'name': place_info[slug], 'count': len(ids)} for slug, ids in subjects['places'].items()),
                            key=lambda p: (p['name'].casefold(), p['slug']))
     browse = bool(study_options or subjects['places'])
+    dashboard_file = web / 'data/ancestry-progress-dashboard.json'
+    progress_data = json.loads(dashboard_file.read_text()) if dashboard_file.exists() else {}
     page = (web / 'about/index.html').read_text(encoding='utf-8')
-    page, count = re.subn(r'<main\b[^>]*>.*?</main>', lambda _: render_main(rows[:LATEST_SHOWN], len(rows), None, study_options, browse, place_options), page, count=1, flags=re.S)
+    page, count = re.subn(r'<main\b[^>]*>.*?</main>', lambda _: render_main(rows[:LATEST_SHOWN], len(rows), None, study_options, browse, place_options, progress_data), page, count=1, flags=re.S)
     if count != 1:
         raise ValueError('The site template has no main element')
     page = re.sub(r'<title>.*?</title>', '<title>Latest findings · Glasgow Surname Project</title>', page, count=1, flags=re.S)
@@ -558,7 +620,7 @@ def repair(web=WEB, ledger=LEDGER, *, refresh_subject_drafts=True, refresh_tree_
         archive.setdefault(int(row['_page_url'].rstrip('/').rsplit('/', 1)[1]), []).append(row)
     for number in [None, *sorted(archive)]:
         selected = rows[:LATEST_SHOWN] if number is None else archive[number]
-        rendered = re.sub(r'<main\b[^>]*>.*?</main>', lambda _: render_main(selected, len(rows), number, study_options, browse, place_options), page, count=1, flags=re.S)
+        rendered = re.sub(r'<main\b[^>]*>.*?</main>', lambda _: render_main(selected, len(rows), number, study_options, browse, place_options, progress_data), page, count=1, flags=re.S)
         if number is None:
             rendered = with_progress(rendered, web)
         else:

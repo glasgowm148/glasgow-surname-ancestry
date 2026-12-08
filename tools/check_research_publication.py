@@ -667,7 +667,7 @@ class Checker:
             if entry.get("accepted"):
                 continue
             kind = entry.get("kind") or "dropped"
-            if kind in {"completed", "applied"}:
+            if kind in {"completed", "applied", "redirected"}:
                 self.add("QUEUE_ENTRY_CLOSED", entry["profile_id"], kind,
                          f"{entry['reason']}: {entry.get('summary', '')[:90]}")
             elif entry.get("source") == "register":

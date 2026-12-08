@@ -1,19 +1,20 @@
 # Findings: William Glasgow (Glasgow-1521), indexed in 1648
 
-Last updated: 2026-09-27
+Last updated: 2026-11-30
 
 ## Current conclusion
 
-**Held-source review, 2026-11-15:** all three supplied CC14/5/9 images were inspected again. The opening giver-up/appointment clause on image 24 remains incompletely read. A possible “[sone?] in law” phrase was independently considered but cannot securely be assigned to a named person; it is a transcription question, not an accepted relationship. The 1648-child/testator identity remains working, and no Tyrone connection is supplied.
+**30 November 2026.** The testament formerly attributed here through the retired Glasgow-3912 profile now belongs to [William Glasgow-4456](/research/subjects/lanark-testament-households-1624-1628/#william-glasgow-1626) as the better-supported identification. William was acting in court in 1626 and his family was documented at Quothquan. The testator was living in Quothquan and had a married daughter. That fits the older William better than the child baptised in Glasgow in 1648. The testament gives no parents or age. The 1673 death date and Quothquan death place were removed from Glasgow-1521. This William’s death remains unknown. [Original testament](/research/transcriptions/william-1673/).
 
-Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-992](https://www.wikitree.com/wiki/Glasgow-992). Confident for the baptismal child’s parentage; identification with the 1673 Quothquan testator remains working and does not inherit this confidence. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
-
-Glasgow-3912 was merged into this profile as the leading existing-profile match for William Glasgow “in Quodquen,” whose Lanark Commissary Court testament was entered on 9 April 1673. The 1648 Glasgow child could have been this Quothquan man; the index does not give his age, parents, spouse or occupation. This is a working cross-record identification. The original testament, NRS CC14/5/9 images 24–26 (Lanark Commissary Court, in the [ScotlandsPeople wills collection](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills)), was reviewed on 10 September 2026. Its selective reading and partly obscured opening yield no secure kin bridge to the 1648 child; the [printed Lanark index](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50) supplies the Quothquan spelling. It gives no evidence for the separate Tyrone migration story.
+Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-992](https://www.wikitree.com/wiki/Glasgow-992), scoped to the 1648 baptismal child.
 
 Scotland's People separately indexes a **Williame Glasgow** on 28 September 1648, Glasgow parish OPR 644/1, reference 40/156, with parents Williame Glasgow and Bessie Howie. The index is evidence for this child's event and recorded parent names, but its combined birth/baptism date does not establish an exact birthday. The original page has not been inspected. A different William was indexed to parents of the same names on 24 October 1641, reference 30/298, and belongs to [Glasgow-1497](https://www.wikitree.com/wiki/Glasgow-1497). These are separate indexed events, not duplicate profiles for one event; the older child's death estimate still requires evidence.
 
 The live [Glasgow-1521](https://www.wikitree.com/wiki/Glasgow-1521) biography was corrected on 26 September 2026: it no longer uses the 1641 FamilySearch citation to support the 1648 child and now gives the separate 1648 OPR locator. The structured birth date and attached parent identities remain uncertain. No record connects this child to [Glasgow-591](https://www.wikitree.com/wiki/Glasgow-591) or the Tyrone family.
 
+## An earlier Broun witness from Biggar — 30 November 2026
+
+The 1628 Thankertoun testament of Peter Broun independently names **John Broun in Biggar** as a witness. This documents a Broun contact between Thankerton and Biggar 45 years before the testament attributed to Glasgow-4456. It gives no relationship to Alexander Broun or to William Glasgow. [Peter Broun’s original testament](/research/transcriptions/peter-broun-thankertoun-1628/).
 
 ## Source findings
 
@@ -21,7 +22,7 @@ The live [Glasgow-1521](https://www.wikitree.com/wiki/Glasgow-1521) biography wa
 | --- | --- | --- |
 | [Scotland's People](https://www.scotlandspeople.gov.uk/), Glasgow OPR 644/1, ref. 40/156 | WILLIAME GLASGOW, 28/09/1648, parents WILLIAME GLASGOW/BESSIE HOWIE. | Index-only support for a distinct 1648 child and named parents; original image not inspected. |
 | [Scotland's People](https://www.scotlandspeople.gov.uk/), Glasgow OPR 644/1, ref. 30/298 | WILLIAM GLASGOW, 24/10/1641, parents WILLIAM GLASGOW/BESSY HOWIE. | Belongs to Glasgow-1497; was wrongly included as a baptism citation on Glasgow-1521. |
-| NRS Lanark Commissary Court, testament dative of William Glasgow, CC14/5/9, images 24–26; original images reviewed 10 September 2026 | Selective reading of inventory and administration; opening place/death wording partly obscured; no securely read spouse, parent or child clause. | Supports a death before 9 April 1673, not the identification with the 1648 child. |
+| NRS Lanark Commissary Court, testament dative of William Glasgow, CC14/5/9, images 24–26; original images last reviewed 30 November 2026 | Son-in-law in West Town of Biggar; likely Alexander Broun. The daughter’s name, testator’s parents, and exact death year remain open. | Supports a death before 9 April 1673 for the older William, now attributed to Glasgow-4456. |
 | William Melanchthon Glasgow, *History of the Glasgow Family*, local copy `../Glasgow-591/sources/william_melanchthon_glasgow_family_history.pdf` | Describes an ancestor William coming from Scotland in the 1689 campaign. | Late family tradition; names no baptism, parents, Scottish parish or military unit to identify Glasgow-1521. |
 
 ## Identity and relationship assessment
@@ -61,9 +62,9 @@ Original image not inspected for this batch. The combined collection’s date do
 
 Williame’s Glasgow child entry dated 28 September 1648 names Williame Glasgow and Bessie Howie. The full William/Bessie couple and exact 1648 Glasgow child event match the selected record father.
 
-Scope: Confident for the baptismal child’s parentage; identification with the 1673 Quothquan testator remains working and does not inherit this confidence.
+Scope: Confident for the baptismal child’s parentage. The 1673 testament has been reassigned to Glasgow-4456.
 
-Next useful test: Test the Quothquan identity with the testament’s occupation, kin and place evidence.
+Next useful test: Seek a later record for the Glasgow child independently of the Quothquan estate.
 
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
@@ -72,4 +73,4 @@ Held source basis: [National Records of Scotland, Church of Scotland Old Parish 
 
 ## Opening testament clause —15 November 2026
 
-The held original is National Records of Scotland, Lanark Commissary Court, testament dative of William Glasgow, CC14/5/9, images 24–26 (PDF pages 1–3), indexed 9 April 1673, in the [ScotlandsPeople wills collection](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills). This review inspected every supplied page and enlarged the image-24 opening. A second independent reading of that crop also could not securely transcribe the giver-up names and capacities. The possible affinity phrase is retained with brackets for further palaeographical review. It does not identify a daughter, spouse or son-in-law, and administrative office alone is not kinship proof. The earlier selective reading and executor-name correction remain provenance; the unresolved opening must not be silently completed from those summaries. No original image is republished and no family assessment or live profile is changed.
+The held original is National Records of Scotland, Lanark Commissary Court, testament dative of William Glasgow, CC14/5/9, images 24–26 (PDF pages 1–3), indexed 9 April 1673, in the [ScotlandsPeople wills collection](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills). This review inspected every supplied page and enlarged the image-24 opening. A second independent reading of that crop also could not securely transcribe the giver-up names and capacities. The possible affinity phrase is retained with brackets for further palaeographical review. The 30 November reread in the current conclusion supersedes this reading of the affinity clause. The earlier selective reading and executor-name correction remain provenance; the unresolved opening must not be silently completed from those summaries. No original image is republished and no family assessment or live profile is changed.

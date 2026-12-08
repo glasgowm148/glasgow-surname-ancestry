@@ -51,6 +51,15 @@ def entry_subjects(row):
     return frozenset(str(item).strip().casefold() for item in value if str(item).strip())
 
 
+def scotlandspeople_search_form(provider):
+    """A generic search form identifies neither a register page nor its entries."""
+    if provider[0] != 'url':
+        return False
+    parsed = urlsplit(provider[1])
+    return (parsed.hostname in {'scotlandspeople.gov.uk', 'www.scotlandspeople.gov.uk'}
+            and parsed.path.startswith('/search-records/') and not parsed.query and not parsed.fragment)
+
+
 def entry_key(row):
     """A provider record id names one record; a page URL can hold many entries.
 
@@ -59,13 +68,19 @@ def entry_key(row):
     records rather than a conflict.
     """
     provider = provider_key(row)
-    return provider if provider[0] == 'findmypast' else (*provider, entry_subjects(row))
+    if provider[0] == 'findmypast':
+        return provider
+    if scotlandspeople_search_form(provider):
+        return (*provider, row['record_id'])
+    return (*provider, entry_subjects(row))
 
 
 def same_entry_rows(row, rows):
     """Existing rows that are the same entry as ``row`` (see :func:`entry_key`)."""
     provider = provider_key(row)
     previous = [r for r in rows if provider_key(r) == provider]
+    if scotlandspeople_search_form(provider):
+        return [r for r in previous if r['record_id'] == row['record_id']]
     if provider[0] == 'findmypast' or not entry_subjects(row):
         return previous
     matched = [r for r in previous if entry_subjects(r) == entry_subjects(row)]
@@ -429,7 +444,17 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
             date_label = row.get('date') or str(year)
         ids = url_ids.get(provider, [])
         if len(ids) > 1:
-            raise ValueError(f'{rid}: ambiguous existing exact-URL source IDs')
+            # WikiTree citations can keep their own source pages for tab and
+            # HTML-escaped URL variants. Update the one document whose URL is
+            # exactly the reviewed URL, without moving those citations or
+            # overwriting any other document that owns an indexed record.
+            variants = [read(web / f'assets/v3/sources/{sid}.json') for sid in ids]
+            exact = [doc for doc in variants if doc.get('url') == url]
+            if (provider[0] != 'findmypast' or len(exact) != 1
+                    or any(doc.get('records') or doc.get('events') or doc.get('is_collection')
+                           for doc in variants if doc is not exact[0])):
+                raise ValueError(f'{rid}: ambiguous existing exact-URL source IDs')
+            ids = [exact[0]['id']]
         sid = ids[0] if ids else 's-' + sha256(url.encode()).hexdigest()[:16]
         if sid in docs or sid in source_id_set:
             # Exact provider matches are loaded for enrichment. A generated

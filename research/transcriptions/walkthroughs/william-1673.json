@@ -1,17 +1,17 @@
 {
   "id": "william-1673",
-  "intro": "The named participants here are administering an estate. The enlarged words help separate personal names from procedural language in a dense court hand. Read the action and office alongside each name: neither an appearance in court nor a caution obligation establishes family membership.",
+  "intro": "The testament is attributed to William Glasgow-4456 of Quothquan. Image 24 identifies a son-in-law at West Town of Biggar. The later court pages name Alexander Broun first and John Neilson second, making Broun the likely son-in-law. The name is partly obscured in the earlier clause. The highlighted court roles and surety on these later pages can be read independently of that inference.",
   "people": [
     {
       "name": "William Glasgow",
-      "role": "Deceased estate subject; maintained profile association",
-      "status": "comparison",
+      "role": "Deceased estate subject; preferred testator attribution",
+      "status": "probable",
       "evidence_step": "administrators",
-      "profile_id": "Glasgow-3912"
+      "profile_id": "Glasgow-4456"
     },
     {
       "name": "Alexander Brown",
-      "role": "Administrator appearing with the inventory",
+      "role": "Executor appearing with the inventory; likely the son-in-law of the opening clause",
       "status": "explicit",
       "evidence_step": "administrators",
       "evidence_study": "william-1673-diagnostic-letters"
@@ -34,7 +34,14 @@
   "card_kin": {
     "spouse": [],
     "children": [],
-    "other_kin": []
+    "other_kin": [
+      {
+        "name": "Son-in-law in West Town of Biggar",
+        "relationship": "Husband of an unnamed daughter",
+        "note": "Likely Alexander Broun",
+        "status": "explicit"
+      }
+    ]
   },
   "steps": [
     {

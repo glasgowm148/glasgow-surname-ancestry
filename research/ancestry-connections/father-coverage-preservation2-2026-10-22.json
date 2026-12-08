@@ -538,13 +538,54 @@
       "restored_source_passage_count": 0
     },
     "Glasgow-1142": {
-      "current_sha256": "e0c92b6903ee49b8c3693910c13696cabc1440002809711cc82c27457676e112",
-      "proposed_sha256": "d68e088cdac6579bc849cafef6778cfc3e8d04aad4910340b0c5703461504d31",
+      "current_sha256": "3b951a873e57ad5635e7b6c60265a247423ef48af6eb819ddc84687d6cba7f26",
+      "proposed_sha256": "261861e6329362b07472ba72a578c6c9507cee458d1c3ab6ab31c8b034a9a6af",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1142/father-confidence-2026-10-22b.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
-      "restored_source_passage_count": 0
+      "retained": "Retains the entire captured biography and all references. Adds Crawfurd and Brodie, their qualified account of Captain Robert, the 1799 session testimony, and the prior assessment of James’s own father. Adds the inspected residence field and its limits without removing any previously reviewed source. The William baptism citation is retained in the new William and Helen section, with the original minute, evidence comparison and separate marriage limit.",
+      "restored_source_passage_count": 0,
+      "stevenston_review": {
+        "reviewed_on": "2026-11-29",
+        "prior_proposed_sha256": "1867b5f972409792b3063277609d5253498ca7dda9e857cf832ac041691dcc5e",
+        "changes": "Preserved sources, moved the Stevenston baptism into the biography and added the sourced paternity account."
+      },
+      "original_register_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Used the verified live biography as the base, preserved all its sources and carried forward the distinct evidence in the queued draft."
+      },
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Started from the verified live biography, kept the source list, and retained the distinct pending evidence."
+      },
+      "live_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the complete current profile and citations. Carried forward the additional Crawfurd passage, dated 1799 testimony and sourced assessment of his father from the pending draft."
+      },
+      "lochwinnoch_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Carried the verified live addition and both original minute citations into the reconciled full draft."
+      },
+      "court_index_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Carried verified live court-index paragraph and both process citations into the reconciled draft."
+      },
+      "calder_minutes_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the verified West Calder and Linlithgow minute references in the complete draft."
+      },
+      "wilkie_burial_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the new burial citation and the case qualification in the full draft."
+      },
+      "west_calder_accounts_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the West Calder source with its identity qualification and verified all live citations."
+      },
+      "calder_tax_rolls_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Preserved the new Calder tax evidence, including its limits, and verified all live citations."
+      }
     },
     "Glasgow-2871": {
       "current_sha256": "cf22c36ab5772210523211538ffda8b3c3f73c8234e3c05e53253b9c454822ca",
@@ -726,13 +767,29 @@
       "restored_source_passage_count": 0
     },
     "Glasgow-1076": {
-      "current_sha256": "e544ec52584f05209e4c8555321a34e0563696f2f1dbbf22b3474e99bc1961a5",
-      "proposed_sha256": "11bc59af86f91c6454235b09f4edc19d76ea17f115cc0e2c3cf4570c77c96f23",
+      "current_sha256": "40f6b493face421e2339ea424f78d4b8c42a2f5861f9a7a6c1de1b7a70ec99e2",
+      "proposed_sha256": "e595632ad963b5808430e1cd5fb382280c8c55b675ea6b1504a6feabbe746266",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1076/father-confidence-2026-10-22b.wiki",
       "private_comparison": false,
       "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
-      "restored_source_passage_count": 0
+      "restored_source_passage_count": 0,
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Started from the verified live biography, kept the source list, and retained the distinct pending evidence."
+      },
+      "st_vincent_1817_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Kept the verified 1817 additions and restored live passages carrying any missing citations."
+      },
+      "st_vincent_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the new St Vincent records and brought forward existing live citations."
+      },
+      "dunlop_contract_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the marriage-contract source and verified existing live citations."
+      }
     },
     "Glasgow-2054": {
       "current_sha256": "9fa7ef031fac5e2b0adadea1e08935280116e06394ae0faf2cc899a445a36d39",

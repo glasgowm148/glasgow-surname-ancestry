@@ -71,3 +71,13 @@ The original 1841 Holly Walk census image has now been inspected through Findmyp
 The original does not prove Mary was Robert’s daughter or identify her with Mary Wilhelmina Campbell. Its 17/19 age reading still conflicts with the comparison bride’s 1816 birth and copied 1851 age 34. Keep that daughter-in-law comparison unselected and the existing father at 45%; Jane’s father remains 78%. No parent, identity, mother or vital-field change is made. The existing 1804 France birth fields remain unverified and conflict with the census, rather than being confirmed by it. A full original 1851 household and the 1839 marriage remain the discriminating identity tests.
 
 [Original census](https://search.findmypast.co.uk/record?id=GBC%2F1841%2F1135%2F0425&parentid=GBC%2F1841%2F0005104748) · [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=GBC%2F1841%2F0005104748&tab=this). The previous FreeCEN-only account below is superseded on original-inspection status; its age 19 remains a competing derivative reading.
+
+## Montgreenan rent in the 1849 inventory
+
+Anthony Cooke’s published summary of the **14 June 1849 inventory, SC70/1/69, p. 533**, lists £193 in Montgreenan rent arrears and a £4,081 debt item involving rent arrears and the deceased’s father-in-law [Robert Glasgow](/people/glasgow-1076.html). The original inventory was identified in the ScotlandsPeople index, but the scan requires credits. The summary gives no beneficiary’s name for Robert Glasgow’s 1803 £50 legacy. [Cooke, p. 159](https://doi.org/10.3366/JSHS.2012.0048) · [ScotlandsPeople wills index](https://www.scotlandspeople.gov.uk/record-results/13805598866b0f361abbcd1).
+
+## Original civil death act at Billère, 1845
+
+The original civil register confirms that Robert Glasgow died on **27 January 1845**, aged **69**, following cerebral apoplexy. It places the death in **Billère**, a separate commune near Pau, in the then département of Basses-Pyrénées. The declarants identify him as Robert Glasgow of Montgreenan, parish of Kilwinning, Ayrshire, Scotland. This refers to the man born Robertson, not his father-in-law Dr Robert Glasgow, who died in 1827. The act confirms the previously reported date and narrows the locality; it neither names the £50 legatee nor changes any parentage finding.
+
+[Archives départementales des Pyrénées-Atlantiques, Billère, civil deaths 1843–1852, departmental copy, image 8](https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19068zxzvmlkk/f8) · [Continuation, image 9](https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19068zxzvmlkk/f9). Both register pages inspected 7 December 2026. No archive images republished.

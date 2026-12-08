@@ -3692,6 +3692,718 @@
       "catalogue_projection": {
         "death": "1711"
       }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-3308-kilbirnie-indexed-vitals-20261128",
+      "subject": "Glasgow-3308",
+      "status": "approved",
+      "reviewed": "2026-11-28",
+      "basis": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "source": {
+        "url": "https://www.ancestry.co.uk/search/collections/60143/records/8124065"
+      },
+      "summary": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "vitals": {
+        "birth": {
+          "date": "1829-03-21",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "status": "exact",
+          "country": "scotland",
+          "label": "Indexed birth date",
+          "note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+          "source_url": "https://www.ancestry.co.uk/search/collections/60143/records/8124065"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "21 March 1829",
+        "birth_year": 1829,
+        "birth_location": "Kilbirnie, Ayrshire, Scotland",
+        "birth_note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+        "field_statuses": {
+          "birth": "exact",
+          "birth_location": "unmarked"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-3849-kilbirnie-indexed-vitals-20261128",
+      "subject": "Glasgow-3849",
+      "status": "approved",
+      "reviewed": "2026-11-28",
+      "basis": "The full Kilbirnie register transcript labels this date as birth. It gives no separate baptism date. The prior estimate of 1842 is superseded.",
+      "source": {
+        "url": "https://www.ancestry.co.uk/search/collections/60143/records/10377667"
+      },
+      "summary": "The full Kilbirnie register transcript labels this date as birth. It gives no separate baptism date. The prior estimate of 1842 is superseded.",
+      "vitals": {
+        "birth": {
+          "date": "1836-08-04",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "status": "exact",
+          "country": "scotland",
+          "label": "Indexed birth date",
+          "note": "The full Kilbirnie register transcript labels this date as birth. It gives no separate baptism date. The prior estimate of 1842 is superseded.",
+          "source_url": "https://www.ancestry.co.uk/search/collections/60143/records/10377667"
+        },
+        "death": {
+          "date": "1889",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "status": "documented",
+          "country": "scotland",
+          "label": "Indexed death year",
+          "note": "Kilbirnie statutory death index, 596/95, John Glasgow aged 54, mother's maiden surname Anderson. The exact date requires the full entry.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat_deaths"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "4 August 1836",
+        "birth_year": 1836,
+        "birth_location": "Kilbirnie, Ayrshire, Scotland",
+        "birth_note": "The full Kilbirnie register transcript labels this date as birth. It gives no separate baptism date. The prior estimate of 1842 is superseded.",
+        "field_statuses": {
+          "birth": "exact",
+          "birth_location": "uncertain",
+          "death": "documented",
+          "death_location": "unmarked"
+        },
+        "death": "1889",
+        "death_year": 1889,
+        "death_location": "Kilbirnie, Ayrshire, Scotland",
+        "date_years": [
+          1836,
+          1889
+        ]
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-4393-kilbirnie-indexed-vitals-20261128",
+      "subject": "Glasgow-4393",
+      "status": "approved",
+      "reviewed": "2026-11-28",
+      "basis": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "source": {
+        "url": "https://www.ancestry.co.uk/search/collections/60143/records/13964869"
+      },
+      "summary": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "vitals": {
+        "birth": {
+          "date": "1823-08-31",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "status": "exact",
+          "country": "scotland",
+          "label": "Indexed birth date",
+          "note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+          "source_url": "https://www.ancestry.co.uk/search/collections/60143/records/13964869"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "31 August 1823",
+        "birth_year": 1823,
+        "birth_location": "Kilbirnie, Ayrshire, Scotland",
+        "birth_note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+        "field_statuses": {
+          "birth": "exact",
+          "birth_location": "unmarked"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-4394-kilbirnie-indexed-vitals-20261128",
+      "subject": "Glasgow-4394",
+      "status": "approved",
+      "reviewed": "2026-11-28",
+      "basis": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "source": {
+        "url": "https://www.ancestry.co.uk/search/collections/60143/records/2397785"
+      },
+      "summary": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "vitals": {
+        "birth": {
+          "date": "1825-04-03",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "status": "exact",
+          "country": "scotland",
+          "label": "Indexed birth date",
+          "note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+          "source_url": "https://www.ancestry.co.uk/search/collections/60143/records/2397785"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "3 April 1825",
+        "birth_year": 1825,
+        "birth_location": "Kilbirnie, Ayrshire, Scotland",
+        "birth_note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+        "field_statuses": {
+          "birth": "exact",
+          "birth_location": "unmarked"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-4395-kilbirnie-indexed-vitals-20261128",
+      "subject": "Glasgow-4395",
+      "status": "approved",
+      "reviewed": "2026-11-28",
+      "basis": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "source": {
+        "url": "https://www.ancestry.co.uk/search/collections/60143/records/23587535"
+      },
+      "summary": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+      "vitals": {
+        "birth": {
+          "date": "1832-02-01",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "status": "exact",
+          "country": "scotland",
+          "label": "Indexed birth date",
+          "note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+          "source_url": "https://www.ancestry.co.uk/search/collections/60143/records/23587535"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "1 February 1832",
+        "birth_year": 1832,
+        "birth_location": "Kilbirnie, Ayrshire, Scotland",
+        "birth_note": "The full Kilbirnie register transcript labels this date as birth. The transcript gives a separately dated baptism.",
+        "field_statuses": {
+          "birth": "exact",
+          "birth_location": "unmarked"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "rachel-dunlop-glasgow-1883-beith-death-index",
+      "subject": "Glasgow-3311",
+      "status": "approved",
+      "reviewed": "2026-11-29",
+      "basis": "Scotland’s People exact death index reference 581/46 under Rachel Glasgow and Rachel Gemmel, age 66, maternal maiden surname McConachie. The age and surname agree with the 1817 baptism. The 1857 Beith index 581/11 names Rachel Glasgow and George Gemmel. The 1817 Kilwinning index separately records birth on 7 July and baptism on 18 September.",
+      "source": {
+        "url": "/people/glasgow-3311.json",
+        "section": "research_findings / Current conclusion"
+      },
+      "summary": "Indexed birth on 7 July 1817. Probable death in 1883 in Beith registration district. Original images uninspected.",
+      "vitals": {
+        "death": {
+          "date": "1883",
+          "place": "Beith, Ayrshire, Scotland",
+          "status": "strongly_supported",
+          "country": "scotland",
+          "label": "Probable death index identification",
+          "note": "Year and registration district from index; exact date and place of death require the original.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat_deaths"
+        },
+        "birth": {
+          "date": "1817-07-07",
+          "place": "Kilwinning, Ayrshire, Scotland",
+          "status": "exact",
+          "country": "scotland",
+          "label": "Indexed birth date",
+          "note": "Birth 7 July 1817 and baptism 18 September 1817 are separate dates in the Kilwinning index. The earlier 18 September birth display used the baptism date.",
+          "source_url": "https://www.ancestry.co.uk/search/collections/60143/records/23331038"
+        }
+      },
+      "relationships": [],
+      "catalogue_projection": {
+        "birth": "1817-07-07",
+        "birth_year": 1817,
+        "birth_location": "Kilwinning, Ayrshire, Scotland",
+        "death": "1883",
+        "death_year": 1883,
+        "death_location": "Beith, Ayrshire, Scotland",
+        "date_years": [
+          1817,
+          1883
+        ]
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-1573-kilbirnie-death-year-20261129",
+      "subject": "Glasgow-1573",
+      "status": "approved",
+      "reviewed": "2026-11-29",
+      "basis": "James Glasgow, iron miner, 60, died on 25 October 1862 at Dennyholm Street, Kilbirnie. He was the widower of Margaret Anderson. The entry names Ann Houston as his mother, leaves the father’s field blank and gives William Glasgow, son, as informant. The address, occupation and widowhood support continuity with the 1861 Dennyholm Street census. The named mother and parish link the adult strongly to the 1799 baptism despite ages suggesting a later birth. The blank father field supplies no evidence distinguishing Glasgow-1142 from other men named James Glasgow.",
+      "source": {
+        "url": "/people/glasgow-1573.json",
+        "section": "research_findings / Current conclusion"
+      },
+      "summary": "25 October 1862 at Dennyholm Street, Kilbirnie. Corrected against the original register.",
+      "vitals": {
+        "death": {
+          "date": "1862-10-25",
+          "place": "Kilbirnie, Ayrshire, Scotland",
+          "country": "scotland",
+          "status": "exact",
+          "label": "Exact death date",
+          "note": "The original names Margaret Anderson as his wife and Ann Houston as his mother. The FamilySearch index gives 5 October in error.",
+          "source_url": "https://www.familysearch.org/memories/memory/55330322",
+          "date_precision": "day",
+          "source_ids": [
+            "familysearch-6tl2-zy2s-kilbirnie-death-1862"
+          ],
+          "record_source": "/assets/research/canonical-records.json",
+          "date_reading_status": "corrected_against_original",
+          "date_readings": [
+            {
+              "date": "1862-10-25",
+              "basis": "Original statutory entry.",
+              "source_url": "https://www.familysearch.org/memories/memory/55330322"
+            },
+            {
+              "date": "1862-10-05",
+              "basis": "Superseded index transcription.",
+              "source_url": "https://www.familysearch.org/ark:/61903/1:1:6TL2-ZY2S"
+            }
+          ]
+        }
+      },
+      "relationships": [],
+      "catalogue_projection": {
+        "death": "25 October 1862",
+        "death_year": 1862,
+        "death_location": "Kilbirnie, Ayrshire, Scotland",
+        "date_years": [
+          1799,
+          1862
+        ]
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-2874-birth-by-st-vincent-baptism-20261129",
+      "subject": "Glasgow-2874",
+      "status": "approved",
+      "reviewed": "2026-11-29",
+      "basis": "Original St George’s register records Anne’s baptism on 18 January 1788. Robert Glasgow’s 1802 settlement names the same daughter and Mrs Anne Swan. The birth date in the memorial index is later than the baptism.",
+      "source": {
+        "url": "https://images.eap.bl.uk/EAP1013/EAP1013_1_4/24.jp2/full/full/0/default.jpg"
+      },
+      "summary": "Original St George’s register records Anne’s baptism on 18 January 1788. Robert Glasgow’s 1802 settlement names the same daughter and Mrs Anne Swan. The birth date in the memorial index is later than the baptism.",
+      "vitals": {
+        "birth": {
+          "date": "1788-01-18",
+          "status": "before",
+          "label": "Born by baptism date",
+          "note": "Original St George’s register records Anne’s baptism on 18 January 1788. Robert Glasgow’s 1802 settlement names the same daughter and Mrs Anne Swan. The birth date in the memorial index is later than the baptism.",
+          "source_url": "https://images.eap.bl.uk/EAP1013/EAP1013_1_4/24.jp2/full/full/0/default.jpg",
+          "display_date": "By 18 January 1788"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "by 18 January 1788",
+        "birth_year": 1788,
+        "birth_note": "Original St George’s register records Anne’s baptism on 18 January 1788. Robert Glasgow’s 1802 settlement names the same daughter and Mrs Anne Swan. The birth date in the memorial index is later than the baptism.",
+        "field_statuses": {
+          "birth": "before"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-3415-death-port-glasgow-1855-20261129",
+      "subject": "Glasgow-3415",
+      "status": "approved",
+      "reviewed": "2026-11-29",
+      "basis": "Scotland’s People indexes the death as Port Glasgow Burgh, 574/1/152, in 1855, age 55 and mother’s maiden surname Simpson. The FamilySearch civil transcript and the indexed contemporary death notice also give Port Glasgow as the place of death.",
+      "summary": "Scotland’s People indexes the death as Port Glasgow Burgh, 574/1/152, in 1855, age 55 and mother’s maiden surname Simpson. The FamilySearch civil transcript and the indexed contemporary death notice also give Port Glasgow as the place of death.",
+      "source": {
+        "url": "https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths"
+      },
+      "vitals": {
+        "death": {
+          "date": "1855-11-21",
+          "place": "Port Glasgow, Renfrewshire, Scotland",
+          "country": "scotland",
+          "status": "exact",
+          "label": "Indexed date and corroborated locality",
+          "note": "Scotland’s People indexes the death as Port Glasgow Burgh, 574/1/152, in 1855, age 55 and mother’s maiden surname Simpson. The FamilySearch civil transcript and the indexed contemporary death notice also give Port Glasgow as the place of death.",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:X9GN-9CZJ",
+          "source_ids": [
+            "sp-statutory-glasgow-robert-death-574-1-152-1855",
+            "held-e-1694745a00c5"
+          ]
+        }
+      },
+      "catalogue_projection": {
+        "death_location": "Port Glasgow, Renfrewshire, Scotland"
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "james-quothquan-1624-original-vitals",
+      "subject": "Glasgow-3910",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "The original testament places James’s death in July 1623. His latterwill appoints his eldest son and wife, with the goods to pass to his three sons after his wife’s lifetime use. The confirmation names Margaret Threipland as his widow and names a Glasgow son; the son’s forename is still tentative. The two manuscript accounts supply no proof that James was Helen’s father.",
+      "source": {
+        "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+      },
+      "summary": "The original testament places James’s death in July 1623. His latterwill appoints his eldest son and wife, with the goods to pass to his three sons after his wife’s lifetime use. The confirmation names Margaret Threipland as his widow and names a Glasgow son; the son’s forename is still tentative. The two manuscript accounts supply no proof that James was Helen’s father.",
+      "vitals": {
+        "death": {
+          "date": "1623-07",
+          "status": "documented",
+          "country": "scotland",
+          "label": "Death month from testament",
+          "note": "NRS, Lanark Commissary Court, CC14/5/2, images 737–738. 26 July 1624 is the confirmation date. The death day and precise place remain unresolved.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        }
+      },
+      "catalogue_projection": {
+        "death": "July 1623",
+        "death_year": 1623,
+        "field_statuses": {
+          "death": "documented"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "helen-thankertoun-1627-original-vitals",
+      "subject": "Glasgow-3909",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "The original testament places Helen’s death in November 1626. Her latterwill names her husband Peter Broun as sole executor and mentions her son Thomas, whose surname is difficult to read. Her bequests include children of a deceased William; his relationship to Helen and Thomas remains undetermined. The confirmation again calls Helen Peter’s spouse. The testament gives no identification of her parents.",
+      "source": {
+        "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+      },
+      "summary": "The original testament places Helen’s death in November 1626. Her latterwill names her husband Peter Broun as sole executor and mentions her son Thomas, whose surname is difficult to read. Her bequests include children of a deceased William; his relationship to Helen and Thomas remains undetermined. The confirmation again calls Helen Peter’s spouse. The testament gives no identification of her parents.",
+      "vitals": {
+        "death": {
+          "date": "1626-11",
+          "status": "documented",
+          "country": "scotland",
+          "label": "Death month from testament",
+          "note": "NRS, Lanark Commissary Court, CC14/5/2, images 965–967. 8 January 1627 is the confirmation date. The death day and precise place remain unresolved.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        }
+      },
+      "catalogue_projection": {
+        "death": "November 1626",
+        "death_year": 1626,
+        "field_statuses": {
+          "death": "documented"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "john-1065-baptism-bounds",
+      "subject": "Glasgow-1065",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Original Kilwinning OPR 599/10/45 FR57, image 45",
+      "source": {
+        "url": "/people/glasgow-1065.html",
+        "section": "Original record and estimated vital fields"
+      },
+      "summary": "Source-based estimates and live WikiTree qualifiers verified.",
+      "vitals": {
+        "birth": {
+          "date": "before 1683-09-16",
+          "display_date": "Before 16 September 1683",
+          "place": "Ayrshire, Scotland",
+          "country": "scotland",
+          "status": "estimated",
+          "place_status": "uncertain",
+          "note": "Baptised at Kilwinning and parents living in Stevenston. Ayrshire is a broad birthplace estimate.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr-births"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "john-boog-1685-vital-estimates",
+      "subject": "Glasgow-4453",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Original Glasgow Commissary Court CC9/7/47, images 21–23",
+      "source": {
+        "url": "/people/glasgow-4453.html",
+        "section": "Original record and estimated vital fields"
+      },
+      "summary": "Source-based estimates and live WikiTree qualifiers verified.",
+      "vitals": {
+        "birth": {
+          "date": "before 1655",
+          "display_date": "Before 1655",
+          "status": "estimated",
+          "note": "Generation estimate based on the second son George acting as executor in 1685; neither age stated.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        },
+        "death": {
+          "date": "about February 1685",
+          "display_date": "About February 1685",
+          "place": "Boog, Stevenston, Ayrshire, Scotland",
+          "country": "scotland",
+          "status": "estimated",
+          "place_status": "uncertain",
+          "note": "Residence at the time of death in the register supports estimated death place.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "margaret-threipland-1626-vital-estimates",
+      "subject": "Threipland-8",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Original Lanark Commissary Court CC14/5/2, images 930–931",
+      "source": {
+        "url": "/research/subjects/lanark-testament-households-1624-1628/#margaret-threipland",
+        "section": "Original record and estimated vital fields"
+      },
+      "summary": "Source-based estimates and live WikiTree qualifiers verified.",
+      "vitals": {
+        "birth": {
+          "date": "before 1600",
+          "display_date": "Before 1600",
+          "status": "estimated",
+          "note": "A generation estimate from William acting personally in the 1626 estate proceedings.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        },
+        "death": {
+          "date": "about 1626-02-15",
+          "display_date": "About 15 February 1626",
+          "place": "Quothquan, Libberton, Lanarkshire, Scotland",
+          "country": "scotland",
+          "status": "estimated",
+          "place_status": "uncertain",
+          "note": "The original register associates her with Quothquan around death. The day is a probable manuscript reading.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "quothquan-4456-testator-vitals",
+      "subject": "Glasgow-4456",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Lanark Commissary Court, CC14/5/9, images 24–26, confirmed 9 April 1673",
+      "source": {
+        "url": "/research/subjects/lanark-testament-households-1624-1628/#william-glasgow-1626",
+        "section": "1673 testament attribution"
+      },
+      "summary": "The older Quothquan William is the preferred testator.",
+      "vitals": {
+        "death": {
+          "date": "before 1673-04-09",
+          "display_date": "Before 9 April 1673",
+          "place": "Quothquan, Libberton, Lanarkshire, Scotland",
+          "status": "estimated",
+          "place_status": "uncertain",
+          "country": "scotland",
+          "note": "Confirmation date gives the latest boundary. Manuscript month May and year uncertain. Quothquan is the recorded residence and estimated death place; identity based on best-supported attribution.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-1521-withdrawn-1673-death",
+      "subject": "Glasgow-1521",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Lanark Commissary Court, CC14/5/9, images 24–26, confirmed 9 April 1673",
+      "source": {
+        "url": "/people/glasgow-1521.html",
+        "section": "1673 testament attribution"
+      },
+      "summary": "The 1673 testament attribution is withdrawn; death date and place are unknown.",
+      "vitals": {
+        "death": {
+          "date": null,
+          "display_date": "Unknown",
+          "place": null,
+          "status": "uncertain",
+          "note": "The former date and Quothquan place came from a testament now attributed to Glasgow-4456. No independently sourced death remains.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+        },
+        "birth": {
+          "date": "before 1648-09-28",
+          "display_date": "Before 28 September 1648",
+          "place": "Glasgow, Lanarkshire, Scotland",
+          "status": "estimated",
+          "place_status": "uncertain",
+          "country": "scotland",
+          "note": "Birth estimated before the indexed Glasgow baptism. The baptism supports the estimated place, without a separately reported birth location.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr-births"
+        }
+      },
+      "catalogue_projection": {
+        "birth": "before 1648-09-28",
+        "death": "",
+        "death_location": ""
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "munro-7307-birth-from-1857-marriage",
+      "subject": "Munro-7307",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Age recorded in Tradeston marriage registration, 644/9/458, 9 December 1857.",
+      "source": {
+        "url": "https://www.familysearch.org/ark:/61903/1:1:X955-BBL9",
+        "section": "Tradeston statutory marriage transcription"
+      },
+      "summary": "The marriage gives age 24, implying birth about 1833.",
+      "vitals": {
+        "birth": {
+          "date": "1833",
+          "place": "Tradeston, Lanarkshire, Scotland",
+          "status": "supported",
+          "country": "scotland",
+          "label": "Estimated year",
+          "note": "Estimated from age 24 at the 1857 marriage.",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:X955-BBL9"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-3854-birth-from-1857-marriage",
+      "subject": "Glasgow-3854",
+      "status": "approved",
+      "reviewed": "2026-11-30",
+      "basis": "Age recorded in Tradeston marriage registration, 644/9/458, 9 December 1857.",
+      "source": {
+        "url": "https://www.familysearch.org/ark:/61903/1:1:X955-BBL9",
+        "section": "Tradeston statutory marriage transcription"
+      },
+      "summary": "The marriage gives age 27, implying birth about 1830.",
+      "vitals": {
+        "birth": {
+          "date": "1830",
+          "place": null,
+          "status": "supported",
+          "country": "",
+          "label": "Estimated year",
+          "note": "Estimated from age 27 at the 1857 marriage.",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:X955-BBL9"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "williamson-22514-1807-glasgow-birth-index",
+      "subject": "Williamson-22514",
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "basis": "Glasgow OPR 644/1 200/384, FR2050. Scotland’s People explicitly gives 19 October 1807 under Birth Date. The matching Findmypast transcript gives birth year 1807 and a blank baptism year: https://www.findmypast.co.uk/transcript?id=R_693512857&tab=this",
+      "source": {
+        "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr-births",
+        "section": "Glasgow 644/1, 200/384, FR2050"
+      },
+      "summary": "The Glasgow parish entry is indexed as a birth on 19 October 1807, with the child’s baptism date unstated.",
+      "vitals": {
+        "birth": {
+          "date": "1807-10-19",
+          "place": "Glasgow, Lanarkshire, Scotland",
+          "status": "supported",
+          "country": "Scotland",
+          "label": "Birth date in parish index",
+          "note": "19 October 1807 is in the Birth Date column. The corresponding transcript leaves baptism blank; the original image has not been inspected.",
+          "source_url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr-births"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "williamson-22515-life-dates-fasti-annals-20261201",
+      "subject": "Williamson-22515",
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "basis": "Glasgow Ramshorn & Blackfriars burial register transcript, 19 February 1810, names the minister and gives age 46; Fasti, vol. 3, p. 427 gives 44. Cleland and the Fasti agree on February 1810 and disagree on the day.",
+      "source": {
+        "url": "https://www.findmypast.co.uk/transcript?id=GBPRS%2FGLASGOW%2FBUR%2F273658",
+        "section": "Ramshorn & Blackfriars burial register, 19 February 1810"
+      },
+      "summary": "Birth about 1764 based on the parish burial age, with about 1766 from the Fasti. Died in February 1810 and was buried in Glasgow on 19 February.",
+      "vitals": {
+        "birth": {
+          "date": "1764",
+          "place": null,
+          "status": "qualified",
+          "country": "",
+          "label": "Estimated birth year",
+          "note": "Estimated from age 46 in the contemporaneous burial register transcript. Age 44 in the Fasti would imply about 1766.",
+          "source_url": "https://www.findmypast.co.uk/transcript?id=GBPRS%2FGLASGOW%2FBUR%2F273658"
+        },
+        "death": {
+          "date": "1810-02",
+          "place": "Glasgow, Lanarkshire, Scotland",
+          "status": "qualified",
+          "country": "Scotland",
+          "label": "Death month documented; Glasgow inferred from burial and ministry",
+          "note": "Buried in Glasgow on 19 February 1810. Cleland gives death on 10 February and the Fasti gives 14 February.",
+          "source_url": "https://www.findmypast.co.uk/transcript?id=GBPRS%2FGLASGOW%2FBUR%2F273658"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "james-2469-byres-birth-date",
+      "subject": "Glasgow-2469",
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "scope": "vitals",
+      "basis": "Inspected Findmypast transcript of Kilwinning OPR 599/2, item 2, p. 96; separate birth and baptism dates. Same parents and locality as the maintained profile.",
+      "source": {
+        "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3628676&tab=this",
+        "section": "Birth and baptism fields"
+      },
+      "summary": "The Kilwinning register transcript records James Glasgow, son of John Glasgow and Mary Auld of Byres, born 12 August 1750 and baptised on 19 August.",
+      "vitals": {
+        "birth": {
+          "date": "1750-08-12",
+          "display_date": "12 August 1750",
+          "place": "Kilwinning, Ayrshire, Scotland",
+          "country": "scotland",
+          "status": "exact",
+          "label": "Date stated in the parish transcript",
+          "note": "Byres is the family residence. The register transcript separates the birth from the 19 August baptism. The original image was not inspected for this correction.",
+          "source_url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3628676&tab=this"
+        }
+      }
+    },
+    {
+      "schema_version": 3,
+      "id": "glasgow-4460-saltcoats-assessment-bound",
+      "subject": "Glasgow-4460",
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "basis": "Inspected Ayr consolidated tax assessment E326/15/4 image 137. The 9 October 1798 entries name Andrew Glasgow, shipmaster, at Saltcoats.",
+      "summary": "Retain a birth bound from the documented adult appearance. Ayrshire is an uncertain birth location inferred from his residence.",
+      "vitals": {
+        "birth": {
+          "date": "before 1798-10-09",
+          "place": "Ayrshire, Scotland",
+          "status": "uncertain",
+          "note": "The roll gives a place of residence and no age or birthplace.",
+          "country": "scotland",
+          "source_url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-E326-15-4/REX01666?image_number=137",
+          "source_level": "Inspected original register image",
+          "qualifier": "Latest possible date derived from documented adult appearance; place is estimated."
+        }
+      },
+      "vital_qualifications": {
+        "birth": "Date is an upper bound and place is an estimate."
+      },
+      "project_tree_vitals": true,
+      "scope": "Documentary birth bound and uncertain estimated region only",
+      "source": {
+        "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-E326-15-4/REX01666?image_number=137",
+        "section": "Stevenston assessment; Saltcoats shipmasters"
+      }
     }
   ]
 }

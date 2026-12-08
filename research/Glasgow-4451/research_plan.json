@@ -1,0 +1,53 @@
+{
+  "case_id": "Glasgow-4451",
+  "findings": [
+    {
+      "claim": "The 1948 notice names the two sons of Hugh and Rebecca, and the civil death index confirms the subject’s full name and birth date.",
+      "confidence": "high",
+      "reasoning": "The obituary and official death index give matching distinct identities.",
+      "source_urls": [
+        "https://www.bdmhistoricalrecords.dia.govt.nz/search/"
+      ]
+    }
+  ],
+  "objective": "Document the identity of the man named in his mother’s 1948 death notice and verify the New Zealand indexed vital dates.",
+  "questions": [
+    {
+      "answer": "The indexed obituary, civil death registration and 2017 family notice agree on the identity.",
+      "id": "identity",
+      "question": "Which records prove the subject's identity across events?",
+      "status": "answered"
+    },
+    {
+      "answer": "Hugh Glasgow and Rebecca Jane Glasgow are named in the 1948 obituary index. Both parents are marked Confident on WikiTree.",
+      "id": "parents",
+      "question": "Which original or indexed records identify the parents?",
+      "status": "answered"
+    },
+    {
+      "answer": "The 1948 notice and later death notice identify the brother. Later family members remain outside this public research.",
+      "id": "family",
+      "question": "Which spouses and children are directly supported by records?",
+      "status": "open"
+    },
+    {
+      "answer": "The live WikiTree duplicate check returned zero candidates.",
+      "id": "conflicts",
+      "question": "What conflicts or same-name conflations must be resolved?",
+      "status": "answered"
+    }
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "generation": 0,
+      "id": "Glasgow-4451",
+      "kind": "wikitree",
+      "note": "Public profile, biography, sources and immediate relationships captured through the WikiTree API.",
+      "reason": "Initial subject and immediate family capture.",
+      "status": "complete",
+      "updated_at": "2026-11-29T21:17:38Z"
+    }
+  ],
+  "web_searches": []
+}

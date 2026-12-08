@@ -180359,6 +180359,1475 @@
           }
         }
       }
+    },
+    {
+      "date": "2026-12-08",
+      "method_version": 4,
+      "input_fingerprint": "7f528418024d4b184551713ba999260c6763bd5302cfc96fe2ed9f80477586b5",
+      "metrics": {
+        "working": {
+          "population": 2797,
+          "edge_count": 1973,
+          "component_count": 828,
+          "largest_component_size": 1590,
+          "largest_component_percent": 56.84662138005005,
+          "connected_pairs_percent": 32.3357899813974,
+          "joined_people_count": 2138,
+          "joined_people_percent": 76.43904183053272,
+          "edge_status_counts": {
+            "confident": 12,
+            "possible": 167,
+            "probable": 524,
+            "proved": 836,
+            "strongly_supported": 75,
+            "uncertain": 354,
+            "unmarked": 5
+          },
+          "individual_confidence": {
+            "rated_edge_count": 1940,
+            "unrated_edge_count": 33,
+            "rated_edges_percent": 98.32742017232641,
+            "mean_percent": 73.33505154639175
+          },
+          "quality": {
+            "cycles": [],
+            "cycle_edges_excluded": 0,
+            "later_born_ancestors_excluded": [],
+            "undated_ancestors": [
+              "record-william-glasgow-killycurragh-t1959"
+            ]
+          },
+          "connector_ids": [
+            "record-george-mureistoun-1586",
+            "record-john-glasgw-stirling-1475",
+            "record-rev-samuel-stamford",
+            "record-thomas-glasgo-campbell-1877"
+          ],
+          "father_listing": {
+            "unknown_count": 814,
+            "named_count": 1983,
+            "unavailable_count": 0,
+            "population": 2797
+          },
+          "parent_bands": {
+            "population": 2797,
+            "unavailable_count": 0,
+            "father": {
+              "confident": 928,
+              "probable": 528,
+              "possible": 166,
+              "uncertain": 357,
+              "unmarked": 4,
+              "unknown": 814
+            },
+            "mother": {
+              "confident": 577,
+              "probable": 159,
+              "possible": 459,
+              "uncertain": 203,
+              "unmarked": 4,
+              "unknown": 1395
+            }
+          },
+          "unattached_multi_child_roots": 49,
+          "family_root_count": 61
+        },
+        "supported": {
+          "population": 2797,
+          "edge_count": 1447,
+          "component_count": 1353,
+          "largest_component_size": 108,
+          "largest_component_percent": 3.8612799427958526,
+          "connected_pairs_percent": 0.5036819032040767,
+          "joined_people_count": 1757,
+          "joined_people_percent": 62.81730425455846,
+          "edge_status_counts": {
+            "confident": 12,
+            "probable": 524,
+            "proved": 836,
+            "strongly_supported": 75
+          },
+          "individual_confidence": {
+            "rated_edge_count": 1434,
+            "unrated_edge_count": 13,
+            "rated_edges_percent": 99.10158949550795,
+            "mean_percent": 90.2092050209205
+          },
+          "quality": {
+            "cycles": [],
+            "cycle_edges_excluded": 0,
+            "later_born_ancestors_excluded": [],
+            "undated_ancestors": [
+              "record-william-glasgow-killycurragh-t1959"
+            ]
+          },
+          "connector_ids": [
+            "record-george-mureistoun-1586",
+            "record-rev-samuel-stamford",
+            "record-thomas-glasgo-campbell-1877"
+          ],
+          "father_listing": {
+            "unknown_count": 814,
+            "named_count": 1983,
+            "unavailable_count": 0,
+            "population": 2797
+          },
+          "unattached_multi_child_roots": 133,
+          "family_root_count": 154
+        },
+        "confident": {
+          "population": 2797,
+          "edge_count": 923,
+          "component_count": 1875,
+          "largest_component_size": 80,
+          "largest_component_percent": 2.8602073650339648,
+          "connected_pairs_percent": 0.19203591831223216,
+          "joined_people_count": 1147,
+          "joined_people_percent": 41.008223096174476,
+          "edge_status_counts": {
+            "confident": 12,
+            "proved": 836,
+            "strongly_supported": 75
+          },
+          "individual_confidence": {
+            "rated_edge_count": 912,
+            "unrated_edge_count": 11,
+            "rated_edges_percent": 98.80823401950163,
+            "mean_percent": 96.02960526315789
+          },
+          "quality": {
+            "cycles": [],
+            "cycle_edges_excluded": 0,
+            "later_born_ancestors_excluded": [],
+            "undated_ancestors": [
+              "record-william-glasgow-killycurragh-t1959"
+            ]
+          },
+          "connector_ids": [
+            "record-rev-samuel-stamford"
+          ],
+          "father_listing": {
+            "unknown_count": 814,
+            "named_count": 1983,
+            "unavailable_count": 0,
+            "population": 2797
+          },
+          "unattached_multi_child_roots": 118,
+          "family_root_count": 130
+        }
+      },
+      "fixed_cohort": {
+        "working": {
+          "population": 1773,
+          "edge_count": 1586,
+          "component_count": 222,
+          "largest_component_size": 1398,
+          "largest_component_percent": 78.84940778341793,
+          "connected_pairs_percent": 62.19986529825995,
+          "joined_people_count": 1596,
+          "joined_people_percent": 90.01692047377327,
+          "edge_status_counts": {
+            "confident": 6,
+            "possible": 138,
+            "probable": 360,
+            "proved": 740,
+            "strongly_supported": 66,
+            "uncertain": 273,
+            "unmarked": 3
+          },
+          "individual_confidence": {
+            "rated_edge_count": 1577,
+            "unrated_edge_count": 9,
+            "rated_edges_percent": 99.43253467843631,
+            "mean_percent": 74.38934686112873
+          },
+          "quality": {
+            "cycles": [],
+            "cycle_edges_excluded": 0,
+            "later_born_ancestors_excluded": [],
+            "undated_ancestors": []
+          },
+          "connector_ids": [
+            "Glasgow-3905",
+            "Glasgow-4131",
+            "Glasgow-4152",
+            "Glasgow-4157",
+            "Glasgow-4176",
+            "Glasgow-4447",
+            "Glasgow-4453",
+            "Glasgow-4457",
+            "record-ancestry-glasgow-04d267d61354",
+            "record-ancestry-glasgow-0c9011a8adf0",
+            "record-ancestry-glasgow-19b6b8a48249",
+            "record-ancestry-glasgow-262e36f70575",
+            "record-ancestry-glasgow-315398f6e274",
+            "record-ancestry-glasgow-3d16f41d6cc7",
+            "record-ancestry-glasgow-3ddef1dab3c4",
+            "record-ancestry-glasgow-4e4e93033757",
+            "record-ancestry-glasgow-5af9a41ee137",
+            "record-ancestry-glasgow-653f0fa6f237",
+            "record-ancestry-glasgow-71969f15c9f6",
+            "record-ancestry-glasgow-841d3863dc62",
+            "record-ancestry-glasgow-c615b38b160b",
+            "record-ancestry-glasgow-f0004f5ceab0",
+            "record-ancestry-glasgow-fd84e4728b02",
+            "record-charles-glasgow-elphinstone-1840",
+            "record-father-john-glasgow-randolph-il-1850",
+            "record-father-john-glasgow-sorn-christina-jackson",
+            "record-father-thomas-glasgow-edinburgh-isabella-wilson",
+            "record-father-thomas-glasgow-leith-lexey-cron",
+            "record-father-william-glasgow-bengal-amelia",
+            "record-george-mureistoun-1586",
+            "record-john-glasgw-stirling-1475",
+            "record-queue-newspapers-irish-1800-1850-george-senior-artillery",
+            "record-rev-samuel-stamford",
+            "record-thomas-glasgo-campbell-1877",
+            "record-william-glasgow-killycurragh-t1959"
+          ],
+          "unattached_multi_child_roots": 21,
+          "family_root_count": 29,
+          "father_listing": {
+            "unknown_count": 195,
+            "named_count": 1578,
+            "unavailable_count": 0,
+            "population": 1773
+          },
+          "parent_bands": {
+            "population": 1773,
+            "unavailable_count": 0,
+            "father": {
+              "confident": 815,
+              "probable": 361,
+              "possible": 133,
+              "uncertain": 267,
+              "unmarked": 2,
+              "unknown": 195
+            },
+            "mother": {
+              "confident": 471,
+              "probable": 131,
+              "possible": 449,
+              "uncertain": 200,
+              "unmarked": 2,
+              "unknown": 520
+            }
+          }
+        },
+        "supported": {
+          "population": 1773,
+          "edge_count": 1172,
+          "component_count": 625,
+          "largest_component_size": 108,
+          "largest_component_percent": 6.091370558375634,
+          "connected_pairs_percent": 1.0836614937633604,
+          "joined_people_count": 1318,
+          "joined_people_percent": 74.33728144388043,
+          "edge_status_counts": {
+            "confident": 6,
+            "probable": 360,
+            "proved": 740,
+            "strongly_supported": 66
+          },
+          "individual_confidence": {
+            "rated_edge_count": 1168,
+            "unrated_edge_count": 4,
+            "rated_edges_percent": 99.65870307167235,
+            "mean_percent": 90.9443493150685
+          },
+          "quality": {
+            "cycles": [],
+            "cycle_edges_excluded": 0,
+            "later_born_ancestors_excluded": [],
+            "undated_ancestors": []
+          },
+          "connector_ids": [
+            "Glasgow-4152",
+            "Glasgow-4157",
+            "Glasgow-4176",
+            "Glasgow-4447",
+            "Glasgow-4453",
+            "Glasgow-4457",
+            "record-ancestry-glasgow-04d267d61354",
+            "record-ancestry-glasgow-0c9011a8adf0",
+            "record-ancestry-glasgow-19b6b8a48249",
+            "record-ancestry-glasgow-3d16f41d6cc7",
+            "record-ancestry-glasgow-3ddef1dab3c4",
+            "record-ancestry-glasgow-5af9a41ee137",
+            "record-ancestry-glasgow-71969f15c9f6",
+            "record-ancestry-glasgow-fd84e4728b02",
+            "record-charles-glasgow-elphinstone-1840",
+            "record-father-john-glasgow-sorn-christina-jackson",
+            "record-father-thomas-glasgow-edinburgh-isabella-wilson",
+            "record-father-thomas-glasgow-leith-lexey-cron",
+            "record-father-william-glasgow-bengal-amelia",
+            "record-george-mureistoun-1586",
+            "record-queue-newspapers-irish-1800-1850-george-senior-artillery",
+            "record-rev-samuel-stamford",
+            "record-thomas-glasgo-campbell-1877",
+            "record-william-glasgow-killycurragh-t1959"
+          ],
+          "unattached_multi_child_roots": 107,
+          "family_root_count": 129,
+          "father_listing": {
+            "unknown_count": 195,
+            "named_count": 1578,
+            "unavailable_count": 0,
+            "population": 1773
+          }
+        },
+        "confident": {
+          "population": 1773,
+          "edge_count": 811,
+          "component_count": 970,
+          "largest_component_size": 80,
+          "largest_component_percent": 4.512126339537507,
+          "connected_pairs_percent": 0.44198212719256363,
+          "joined_people_count": 970,
+          "joined_people_percent": 54.70953186689227,
+          "edge_status_counts": {
+            "confident": 6,
+            "proved": 740,
+            "strongly_supported": 65
+          },
+          "individual_confidence": {
+            "rated_edge_count": 807,
+            "unrated_edge_count": 4,
+            "rated_edges_percent": 99.50678175092479,
+            "mean_percent": 96.43990086741016
+          },
+          "quality": {
+            "cycles": [],
+            "cycle_edges_excluded": 0,
+            "later_born_ancestors_excluded": [],
+            "undated_ancestors": []
+          },
+          "connector_ids": [
+            "Glasgow-4152",
+            "Glasgow-4157",
+            "Glasgow-4176",
+            "Glasgow-4447",
+            "Glasgow-4457",
+            "record-ancestry-glasgow-3d16f41d6cc7",
+            "record-charles-glasgow-elphinstone-1840",
+            "record-rev-samuel-stamford"
+          ],
+          "unattached_multi_child_roots": 107,
+          "family_root_count": 119,
+          "father_listing": {
+            "unknown_count": 195,
+            "named_count": 1578,
+            "unavailable_count": 0,
+            "population": 1773
+          }
+        }
+      },
+      "cohorts": {
+        "1500": {
+          "working": {
+            "population": 2,
+            "edge_count": 2,
+            "component_count": 1,
+            "largest_component_size": 2,
+            "largest_component_percent": 100.0,
+            "connected_pairs_percent": 100.0,
+            "joined_people_count": 2,
+            "joined_people_percent": 100.0,
+            "edge_status_counts": {
+              "uncertain": 2
+            },
+            "individual_confidence": {
+              "rated_edge_count": 2,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 18.5
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-john-glasgw-stirling-1475"
+            ],
+            "father_listing": {
+              "unknown_count": 0,
+              "named_count": 2,
+              "unavailable_count": 0,
+              "population": 2
+            },
+            "parent_bands": {
+              "population": 2,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 0,
+                "probable": 0,
+                "possible": 0,
+                "uncertain": 2,
+                "unmarked": 0,
+                "unknown": 0
+              },
+              "mother": {
+                "confident": 0,
+                "probable": 0,
+                "possible": 0,
+                "uncertain": 0,
+                "unmarked": 0,
+                "unknown": 2
+              }
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 1
+          },
+          "supported": {
+            "population": 2,
+            "edge_count": 0,
+            "component_count": 2,
+            "largest_component_size": 1,
+            "largest_component_percent": 50.0,
+            "connected_pairs_percent": 0.0,
+            "joined_people_count": 0,
+            "joined_people_percent": 0.0,
+            "edge_status_counts": {},
+            "individual_confidence": {
+              "rated_edge_count": 0,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 0,
+              "mean_percent": null
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 0,
+              "named_count": 2,
+              "unavailable_count": 0,
+              "population": 2
+            },
+            "unattached_multi_child_roots": 0,
+            "family_root_count": 0
+          },
+          "confident": {
+            "population": 2,
+            "edge_count": 0,
+            "component_count": 2,
+            "largest_component_size": 1,
+            "largest_component_percent": 50.0,
+            "connected_pairs_percent": 0.0,
+            "joined_people_count": 0,
+            "joined_people_percent": 0.0,
+            "edge_status_counts": {},
+            "individual_confidence": {
+              "rated_edge_count": 0,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 0,
+              "mean_percent": null
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 0,
+              "named_count": 2,
+              "unavailable_count": 0,
+              "population": 2
+            },
+            "unattached_multi_child_roots": 0,
+            "family_root_count": 0
+          }
+        },
+        "1550": {
+          "working": {
+            "population": 19,
+            "edge_count": 18,
+            "component_count": 2,
+            "largest_component_size": 18,
+            "largest_component_percent": 94.73684210526316,
+            "connected_pairs_percent": 89.47368421052632,
+            "joined_people_count": 18,
+            "joined_people_percent": 94.73684210526316,
+            "edge_status_counts": {
+              "confident": 2,
+              "possible": 4,
+              "probable": 4,
+              "proved": 4,
+              "uncertain": 4
+            },
+            "individual_confidence": {
+              "rated_edge_count": 18,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 65.5
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-john-glasgw-stirling-1475"
+            ],
+            "father_listing": {
+              "unknown_count": 1,
+              "named_count": 18,
+              "unavailable_count": 0,
+              "population": 19
+            },
+            "parent_bands": {
+              "population": 19,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 6,
+                "probable": 4,
+                "possible": 4,
+                "uncertain": 4,
+                "unmarked": 0,
+                "unknown": 1
+              },
+              "mother": {
+                "confident": 3,
+                "probable": 1,
+                "possible": 4,
+                "uncertain": 5,
+                "unmarked": 0,
+                "unknown": 6
+              }
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 1
+          },
+          "supported": {
+            "population": 19,
+            "edge_count": 10,
+            "component_count": 9,
+            "largest_component_size": 9,
+            "largest_component_percent": 47.36842105263158,
+            "connected_pairs_percent": 22.80701754385965,
+            "joined_people_count": 12,
+            "joined_people_percent": 63.1578947368421,
+            "edge_status_counts": {
+              "confident": 2,
+              "probable": 4,
+              "proved": 4
+            },
+            "individual_confidence": {
+              "rated_edge_count": 10,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 90.3
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 1,
+              "named_count": 18,
+              "unavailable_count": 0,
+              "population": 19
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 2
+          },
+          "confident": {
+            "population": 19,
+            "edge_count": 6,
+            "component_count": 13,
+            "largest_component_size": 4,
+            "largest_component_percent": 21.05263157894737,
+            "connected_pairs_percent": 5.847953216374269,
+            "joined_people_count": 9,
+            "joined_people_percent": 47.36842105263158,
+            "edge_status_counts": {
+              "confident": 2,
+              "proved": 4
+            },
+            "individual_confidence": {
+              "rated_edge_count": 6,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 99.0
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 1,
+              "named_count": 18,
+              "unavailable_count": 0,
+              "population": 19
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 2
+          }
+        },
+        "1600": {
+          "working": {
+            "population": 52,
+            "edge_count": 49,
+            "component_count": 5,
+            "largest_component_size": 48,
+            "largest_component_percent": 92.3076923076923,
+            "connected_pairs_percent": 85.06787330316742,
+            "joined_people_count": 48,
+            "joined_people_percent": 92.3076923076923,
+            "edge_status_counts": {
+              "confident": 3,
+              "possible": 7,
+              "probable": 5,
+              "proved": 11,
+              "strongly_supported": 2,
+              "uncertain": 21
+            },
+            "individual_confidence": {
+              "rated_edge_count": 49,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 56.95918367346939
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-john-glasgw-stirling-1475"
+            ],
+            "father_listing": {
+              "unknown_count": 4,
+              "named_count": 48,
+              "unavailable_count": 0,
+              "population": 52
+            },
+            "parent_bands": {
+              "population": 52,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 16,
+                "probable": 5,
+                "possible": 7,
+                "uncertain": 20,
+                "unmarked": 0,
+                "unknown": 4
+              },
+              "mother": {
+                "confident": 5,
+                "probable": 5,
+                "possible": 13,
+                "uncertain": 19,
+                "unmarked": 0,
+                "unknown": 10
+              }
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 1
+          },
+          "supported": {
+            "population": 52,
+            "edge_count": 21,
+            "component_count": 32,
+            "largest_component_size": 13,
+            "largest_component_percent": 25.0,
+            "connected_pairs_percent": 7.088989441930618,
+            "joined_people_count": 24,
+            "joined_people_percent": 46.15384615384615,
+            "edge_status_counts": {
+              "confident": 3,
+              "probable": 5,
+              "proved": 11,
+              "strongly_supported": 2
+            },
+            "individual_confidence": {
+              "rated_edge_count": 21,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 93.76190476190476
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586"
+            ],
+            "father_listing": {
+              "unknown_count": 4,
+              "named_count": 48,
+              "unavailable_count": 0,
+              "population": 52
+            },
+            "unattached_multi_child_roots": 3,
+            "family_root_count": 4
+          },
+          "confident": {
+            "population": 52,
+            "edge_count": 16,
+            "component_count": 36,
+            "largest_component_size": 5,
+            "largest_component_percent": 9.615384615384615,
+            "connected_pairs_percent": 2.7149321266968327,
+            "joined_people_count": 21,
+            "joined_people_percent": 40.38461538461539,
+            "edge_status_counts": {
+              "confident": 3,
+              "proved": 11,
+              "strongly_supported": 2
+            },
+            "individual_confidence": {
+              "rated_edge_count": 16,
+              "unrated_edge_count": 0,
+              "rated_edges_percent": 100.0,
+              "mean_percent": 98.625
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 4,
+              "named_count": 48,
+              "unavailable_count": 0,
+              "population": 52
+            },
+            "unattached_multi_child_roots": 4,
+            "family_root_count": 5
+          }
+        },
+        "1650": {
+          "working": {
+            "population": 191,
+            "edge_count": 183,
+            "component_count": 10,
+            "largest_component_size": 182,
+            "largest_component_percent": 95.28795811518324,
+            "connected_pairs_percent": 90.77431799393773,
+            "joined_people_count": 182,
+            "joined_people_percent": 95.28795811518324,
+            "edge_status_counts": {
+              "confident": 3,
+              "possible": 26,
+              "probable": 27,
+              "proved": 61,
+              "strongly_supported": 5,
+              "uncertain": 60,
+              "unmarked": 1
+            },
+            "individual_confidence": {
+              "rated_edge_count": 178,
+              "unrated_edge_count": 5,
+              "rated_edges_percent": 97.26775956284153,
+              "mean_percent": 61.90449438202247
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-john-glasgw-stirling-1475"
+            ],
+            "father_listing": {
+              "unknown_count": 8,
+              "named_count": 183,
+              "unavailable_count": 0,
+              "population": 191
+            },
+            "parent_bands": {
+              "population": 191,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 69,
+                "probable": 28,
+                "possible": 26,
+                "uncertain": 59,
+                "unmarked": 1,
+                "unknown": 8
+              },
+              "mother": {
+                "confident": 41,
+                "probable": 22,
+                "possible": 24,
+                "uncertain": 41,
+                "unmarked": 0,
+                "unknown": 63
+              }
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 1
+          },
+          "supported": {
+            "population": 191,
+            "edge_count": 96,
+            "component_count": 96,
+            "largest_component_size": 37,
+            "largest_component_percent": 19.3717277486911,
+            "connected_pairs_percent": 5.130890052356021,
+            "joined_people_count": 112,
+            "joined_people_percent": 58.638743455497384,
+            "edge_status_counts": {
+              "confident": 3,
+              "probable": 27,
+              "proved": 61,
+              "strongly_supported": 5
+            },
+            "individual_confidence": {
+              "rated_edge_count": 93,
+              "unrated_edge_count": 3,
+              "rated_edges_percent": 96.875,
+              "mean_percent": 92.25806451612904
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586"
+            ],
+            "father_listing": {
+              "unknown_count": 8,
+              "named_count": 183,
+              "unavailable_count": 0,
+              "population": 191
+            },
+            "unattached_multi_child_roots": 13,
+            "family_root_count": 15
+          },
+          "confident": {
+            "population": 191,
+            "edge_count": 69,
+            "component_count": 122,
+            "largest_component_size": 15,
+            "largest_component_percent": 7.853403141361256,
+            "connected_pairs_percent": 1.5100578671810416,
+            "joined_people_count": 86,
+            "joined_people_percent": 45.026178010471206,
+            "edge_status_counts": {
+              "confident": 3,
+              "proved": 61,
+              "strongly_supported": 5
+            },
+            "individual_confidence": {
+              "rated_edge_count": 68,
+              "unrated_edge_count": 1,
+              "rated_edges_percent": 98.55072463768116,
+              "mean_percent": 97.88235294117646
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 8,
+              "named_count": 183,
+              "unavailable_count": 0,
+              "population": 191
+            },
+            "unattached_multi_child_roots": 13,
+            "family_root_count": 14
+          }
+        },
+        "1700": {
+          "working": {
+            "population": 384,
+            "edge_count": 354,
+            "component_count": 32,
+            "largest_component_size": 348,
+            "largest_component_percent": 90.625,
+            "connected_pairs_percent": 82.11760226283725,
+            "joined_people_count": 356,
+            "joined_people_percent": 92.70833333333333,
+            "edge_status_counts": {
+              "confident": 5,
+              "possible": 49,
+              "probable": 57,
+              "proved": 120,
+              "strongly_supported": 9,
+              "uncertain": 112,
+              "unmarked": 2
+            },
+            "individual_confidence": {
+              "rated_edge_count": 346,
+              "unrated_edge_count": 8,
+              "rated_edges_percent": 97.74011299435028,
+              "mean_percent": 62.42485549132948
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-john-glasgw-stirling-1475"
+            ],
+            "father_listing": {
+              "unknown_count": 27,
+              "named_count": 357,
+              "unavailable_count": 0,
+              "population": 384
+            },
+            "parent_bands": {
+              "population": 384,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 134,
+                "probable": 58,
+                "possible": 49,
+                "uncertain": 114,
+                "unmarked": 2,
+                "unknown": 27
+              },
+              "mother": {
+                "confident": 91,
+                "probable": 50,
+                "possible": 37,
+                "uncertain": 55,
+                "unmarked": 1,
+                "unknown": 150
+              }
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 2
+          },
+          "supported": {
+            "population": 384,
+            "edge_count": 191,
+            "component_count": 194,
+            "largest_component_size": 38,
+            "largest_component_percent": 9.895833333333334,
+            "connected_pairs_percent": 1.9990208877284594,
+            "joined_people_count": 235,
+            "joined_people_percent": 61.197916666666664,
+            "edge_status_counts": {
+              "confident": 5,
+              "probable": 57,
+              "proved": 120,
+              "strongly_supported": 9
+            },
+            "individual_confidence": {
+              "rated_edge_count": 186,
+              "unrated_edge_count": 5,
+              "rated_edges_percent": 97.38219895287958,
+              "mean_percent": 92.18279569892474
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586"
+            ],
+            "father_listing": {
+              "unknown_count": 27,
+              "named_count": 357,
+              "unavailable_count": 0,
+              "population": 384
+            },
+            "unattached_multi_child_roots": 24,
+            "family_root_count": 27
+          },
+          "confident": {
+            "population": 384,
+            "edge_count": 134,
+            "component_count": 250,
+            "largest_component_size": 15,
+            "largest_component_percent": 3.90625,
+            "connected_pairs_percent": 0.6146649260226283,
+            "joined_people_count": 176,
+            "joined_people_percent": 45.833333333333336,
+            "edge_status_counts": {
+              "confident": 5,
+              "proved": 120,
+              "strongly_supported": 9
+            },
+            "individual_confidence": {
+              "rated_edge_count": 131,
+              "unrated_edge_count": 3,
+              "rated_edges_percent": 97.76119402985074,
+              "mean_percent": 97.82442748091603
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 27,
+              "named_count": 357,
+              "unavailable_count": 0,
+              "population": 384
+            },
+            "unattached_multi_child_roots": 25,
+            "family_root_count": 27
+          }
+        },
+        "1750": {
+          "working": {
+            "population": 771,
+            "edge_count": 663,
+            "component_count": 110,
+            "largest_component_size": 642,
+            "largest_component_percent": 83.26848249027238,
+            "connected_pairs_percent": 69.34020583826032,
+            "joined_people_count": 673,
+            "joined_people_percent": 87.28923476005188,
+            "edge_status_counts": {
+              "confident": 6,
+              "possible": 69,
+              "probable": 144,
+              "proved": 261,
+              "strongly_supported": 17,
+              "uncertain": 162,
+              "unmarked": 4
+            },
+            "individual_confidence": {
+              "rated_edge_count": 651,
+              "unrated_edge_count": 12,
+              "rated_edges_percent": 98.19004524886878,
+              "mean_percent": 68.678955453149
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-john-glasgw-stirling-1475"
+            ],
+            "father_listing": {
+              "unknown_count": 102,
+              "named_count": 669,
+              "unavailable_count": 0,
+              "population": 771
+            },
+            "parent_bands": {
+              "population": 771,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 286,
+                "probable": 146,
+                "possible": 69,
+                "uncertain": 164,
+                "unmarked": 4,
+                "unknown": 102
+              },
+              "mother": {
+                "confident": 239,
+                "probable": 91,
+                "possible": 71,
+                "uncertain": 81,
+                "unmarked": 3,
+                "unknown": 286
+              }
+            },
+            "unattached_multi_child_roots": 1,
+            "family_root_count": 2
+          },
+          "supported": {
+            "population": 771,
+            "edge_count": 428,
+            "component_count": 344,
+            "largest_component_size": 53,
+            "largest_component_percent": 6.874189364461738,
+            "connected_pairs_percent": 1.3937035726918996,
+            "joined_people_count": 511,
+            "joined_people_percent": 66.27756160830091,
+            "edge_status_counts": {
+              "confident": 6,
+              "probable": 144,
+              "proved": 261,
+              "strongly_supported": 17
+            },
+            "individual_confidence": {
+              "rated_edge_count": 422,
+              "unrated_edge_count": 6,
+              "rated_edges_percent": 98.59813084112149,
+              "mean_percent": 91.4218009478673
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586"
+            ],
+            "father_listing": {
+              "unknown_count": 102,
+              "named_count": 669,
+              "unavailable_count": 0,
+              "population": 771
+            },
+            "unattached_multi_child_roots": 45,
+            "family_root_count": 49
+          },
+          "confident": {
+            "population": 771,
+            "edge_count": 284,
+            "component_count": 487,
+            "largest_component_size": 26,
+            "largest_component_percent": 3.372243839169909,
+            "connected_pairs_percent": 0.45142924520356426,
+            "joined_people_count": 360,
+            "joined_people_percent": 46.69260700389105,
+            "edge_status_counts": {
+              "confident": 6,
+              "proved": 261,
+              "strongly_supported": 17
+            },
+            "individual_confidence": {
+              "rated_edge_count": 280,
+              "unrated_edge_count": 4,
+              "rated_edges_percent": 98.59154929577464,
+              "mean_percent": 97.35357142857143
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": []
+            },
+            "father_listing": {
+              "unknown_count": 102,
+              "named_count": 669,
+              "unavailable_count": 0,
+              "population": 771
+            },
+            "unattached_multi_child_roots": 47,
+            "family_root_count": 49
+          }
+        },
+        "1800": {
+          "working": {
+            "population": 1337,
+            "edge_count": 1017,
+            "component_count": 323,
+            "largest_component_size": 951,
+            "largest_component_percent": 71.12939416604338,
+            "connected_pairs_percent": 50.592084342907306,
+            "joined_people_count": 1062,
+            "joined_people_percent": 79.43156320119671,
+            "edge_status_counts": {
+              "confident": 9,
+              "possible": 108,
+              "probable": 252,
+              "proved": 371,
+              "strongly_supported": 37,
+              "uncertain": 235,
+              "unmarked": 5
+            },
+            "individual_confidence": {
+              "rated_edge_count": 998,
+              "unrated_edge_count": 19,
+              "rated_edges_percent": 98.13176007866274,
+              "mean_percent": 68.48496993987976
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": [
+                "record-william-glasgow-killycurragh-t1959"
+              ]
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-john-glasgw-stirling-1475",
+              "record-thomas-glasgo-campbell-1877"
+            ],
+            "father_listing": {
+              "unknown_count": 314,
+              "named_count": 1023,
+              "unavailable_count": 0,
+              "population": 1337
+            },
+            "parent_bands": {
+              "population": 1337,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 420,
+                "probable": 254,
+                "possible": 108,
+                "uncertain": 237,
+                "unmarked": 4,
+                "unknown": 314
+              },
+              "mother": {
+                "confident": 362,
+                "probable": 121,
+                "possible": 132,
+                "uncertain": 103,
+                "unmarked": 4,
+                "unknown": 615
+              }
+            },
+            "unattached_multi_child_roots": 5,
+            "family_root_count": 6
+          },
+          "supported": {
+            "population": 1337,
+            "edge_count": 669,
+            "component_count": 670,
+            "largest_component_size": 74,
+            "largest_component_percent": 5.534779356768886,
+            "connected_pairs_percent": 0.7865719570582097,
+            "joined_people_count": 818,
+            "joined_people_percent": 61.18175018698579,
+            "edge_status_counts": {
+              "confident": 9,
+              "probable": 252,
+              "proved": 371,
+              "strongly_supported": 37
+            },
+            "individual_confidence": {
+              "rated_edge_count": 660,
+              "unrated_edge_count": 9,
+              "rated_edges_percent": 98.65470852017937,
+              "mean_percent": 90.34848484848484
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": [
+                "record-william-glasgow-killycurragh-t1959"
+              ]
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-thomas-glasgo-campbell-1877"
+            ],
+            "father_listing": {
+              "unknown_count": 314,
+              "named_count": 1023,
+              "unavailable_count": 0,
+              "population": 1337
+            },
+            "unattached_multi_child_roots": 66,
+            "family_root_count": 75
+          },
+          "confident": {
+            "population": 1337,
+            "edge_count": 417,
+            "component_count": 920,
+            "largest_component_size": 29,
+            "largest_component_percent": 2.169035153328347,
+            "connected_pairs_percent": 0.2216957259751253,
+            "joined_people_count": 534,
+            "joined_people_percent": 39.94016454749439,
+            "edge_status_counts": {
+              "confident": 9,
+              "proved": 371,
+              "strongly_supported": 37
+            },
+            "individual_confidence": {
+              "rated_edge_count": 410,
+              "unrated_edge_count": 7,
+              "rated_edges_percent": 98.32134292565948,
+              "mean_percent": 96.92926829268292
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": [
+                "record-william-glasgow-killycurragh-t1959"
+              ]
+            },
+            "father_listing": {
+              "unknown_count": 314,
+              "named_count": 1023,
+              "unavailable_count": 0,
+              "population": 1337
+            },
+            "unattached_multi_child_roots": 68,
+            "family_root_count": 71
+          }
+        },
+        "1850": {
+          "working": {
+            "population": 2797,
+            "edge_count": 1973,
+            "component_count": 828,
+            "largest_component_size": 1590,
+            "largest_component_percent": 56.84662138005005,
+            "connected_pairs_percent": 32.3357899813974,
+            "joined_people_count": 2138,
+            "joined_people_percent": 76.43904183053272,
+            "edge_status_counts": {
+              "confident": 12,
+              "possible": 167,
+              "probable": 524,
+              "proved": 836,
+              "strongly_supported": 75,
+              "uncertain": 354,
+              "unmarked": 5
+            },
+            "individual_confidence": {
+              "rated_edge_count": 1940,
+              "unrated_edge_count": 33,
+              "rated_edges_percent": 98.32742017232641,
+              "mean_percent": 73.33505154639175
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": [
+                "record-william-glasgow-killycurragh-t1959"
+              ]
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-john-glasgw-stirling-1475",
+              "record-rev-samuel-stamford",
+              "record-thomas-glasgo-campbell-1877"
+            ],
+            "father_listing": {
+              "unknown_count": 814,
+              "named_count": 1983,
+              "unavailable_count": 0,
+              "population": 2797
+            },
+            "parent_bands": {
+              "population": 2797,
+              "unavailable_count": 0,
+              "father": {
+                "confident": 928,
+                "probable": 528,
+                "possible": 166,
+                "uncertain": 357,
+                "unmarked": 4,
+                "unknown": 814
+              },
+              "mother": {
+                "confident": 577,
+                "probable": 159,
+                "possible": 459,
+                "uncertain": 203,
+                "unmarked": 4,
+                "unknown": 1395
+              }
+            },
+            "unattached_multi_child_roots": 49,
+            "family_root_count": 61
+          },
+          "supported": {
+            "population": 2797,
+            "edge_count": 1447,
+            "component_count": 1353,
+            "largest_component_size": 108,
+            "largest_component_percent": 3.8612799427958526,
+            "connected_pairs_percent": 0.5036819032040767,
+            "joined_people_count": 1757,
+            "joined_people_percent": 62.81730425455846,
+            "edge_status_counts": {
+              "confident": 12,
+              "probable": 524,
+              "proved": 836,
+              "strongly_supported": 75
+            },
+            "individual_confidence": {
+              "rated_edge_count": 1434,
+              "unrated_edge_count": 13,
+              "rated_edges_percent": 99.10158949550795,
+              "mean_percent": 90.2092050209205
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": [
+                "record-william-glasgow-killycurragh-t1959"
+              ]
+            },
+            "connector_ids": [
+              "record-george-mureistoun-1586",
+              "record-rev-samuel-stamford",
+              "record-thomas-glasgo-campbell-1877"
+            ],
+            "father_listing": {
+              "unknown_count": 814,
+              "named_count": 1983,
+              "unavailable_count": 0,
+              "population": 2797
+            },
+            "unattached_multi_child_roots": 133,
+            "family_root_count": 154
+          },
+          "confident": {
+            "population": 2797,
+            "edge_count": 923,
+            "component_count": 1875,
+            "largest_component_size": 80,
+            "largest_component_percent": 2.8602073650339648,
+            "connected_pairs_percent": 0.19203591831223216,
+            "joined_people_count": 1147,
+            "joined_people_percent": 41.008223096174476,
+            "edge_status_counts": {
+              "confident": 12,
+              "proved": 836,
+              "strongly_supported": 75
+            },
+            "individual_confidence": {
+              "rated_edge_count": 912,
+              "unrated_edge_count": 11,
+              "rated_edges_percent": 98.80823401950163,
+              "mean_percent": 96.02960526315789
+            },
+            "quality": {
+              "cycles": [],
+              "cycle_edges_excluded": 0,
+              "later_born_ancestors_excluded": [],
+              "undated_ancestors": [
+                "record-william-glasgow-killycurragh-t1959"
+              ]
+            },
+            "connector_ids": [
+              "record-rev-samuel-stamford"
+            ],
+            "father_listing": {
+              "unknown_count": 814,
+              "named_count": 1983,
+              "unavailable_count": 0,
+              "population": 2797
+            },
+            "unattached_multi_child_roots": 118,
+            "family_root_count": 130
+          }
+        }
+      }
     }
   ]
 }

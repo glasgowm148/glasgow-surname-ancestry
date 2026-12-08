@@ -1,0 +1,47 @@
+{
+  "case_id": "Glasgow-4453",
+  "findings": [
+    {
+      "claim": "NRS CC9/7/47 records John of Boog’s probable death in February 1685 and names George as his second lawful son.",
+      "confidence": "high",
+      "reasoning": "Images 21–22 repeat the explicit sonship wording. Confirmation at Irvine on 6 November is separate from death.",
+      "source_urls": [
+        "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+      ]
+    }
+  ],
+  "objective": "Identify the family of John Glasgow of Boog, Stevenston, from his 1685 probate and land records.",
+  "questions": [
+    {
+      "answer": "Glasgow-4171 and the 1678 Kilwinning groom are candidates. The 1694 Stevenston return lists two Georges, one immediately above Matthew Alassone, a possible later occurrence of a debtor in the 1685 testament. The original registers and Boog tenancy records may distinguish the men.",
+      "id": "george",
+      "question": "Is George the 1702 Stevenston father or another local adult?",
+      "status": "open"
+    },
+    {
+      "answer": "The ordinal in the probate identifies his place in the family, but no name or survival date.",
+      "id": "elder-son",
+      "question": "Who was the unnamed elder lawful son?",
+      "status": "open"
+    },
+    {
+      "answer": "The original rent clause names the laird. The Ayr sasine minutes RS66/1 and full register RS14 remain to be searched.",
+      "id": "holding",
+      "question": "Which Auchinharvie tenancy included Boog?",
+      "status": "open"
+    }
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "generation": 0,
+      "id": "Glasgow-4453",
+      "kind": "wikitree",
+      "note": "Public profile, biography, sources and immediate relationships captured through the WikiTree API.",
+      "reason": "Initial subject and immediate family capture.",
+      "status": "complete",
+      "updated_at": "2026-11-30T01:13:22Z"
+    }
+  ],
+  "web_searches": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "james-quothquan-1624",
+  "intro": "James Glesgow, weaver in Quothquan, died in July 1623. His testament was confirmed on 26 July 1624.",
+  "steps": [
+    {
+      "id": "james-quothquan-1624-kin",
+      "title": "James appoints his wife and eldest son",
+      "page_label": "NRS CC14/5/2, image 737",
+      "image": "/assets/research/testament-crops/james-quothquan-1624-kin.jpg",
+      "alt": "James appoints his wife and eldest son in the original Lanark register",
+      "original": "I nominat my eldest sone and my wyff my ex[ecuto]ris",
+      "reading": "James gave his wife lifetime use of his goods, with the goods to be divided among his three sons after her death.",
+      "confidence": "The appointment is clear. Square brackets mark expansions or omitted wording.",
+      "explanation": "The executor appointment is followed by the lifetime use and distribution clauses. The next image names Margaret Threipland as the widow.",
+      "proves": "James had three sons and appointed his wife and eldest son as executors.",
+      "does_not_prove": "The clause leaves the children’s identities and ages unresolved."
+    },
+    {
+      "id": "james-son-reading",
+      "title": "The son’s abbreviated name",
+      "page_label": "CC14/5/2, image 738",
+      "image": "/assets/research/testament-crops/james-quothquan-1624-son-738.jpg",
+      "alt": "Lanark confirmation naming Margaret Threipland and a Glasgow son",
+      "original": "[Jo[n]?] Glesgow, sone to the defunct",
+      "reading": "John Glasgow, son of the deceased, is the best reading.",
+      "explanation": "The short name appears at the left of the line. Its opening looks like Jo-, and its ending is consistent with an abbreviated John. The clerk spells James out elsewhere in the testament.",
+      "proves": "The confirmation calls this man the testator’s son.",
+      "does_not_prove": "The entry gives no later identifier linking him to the 1650 Quothquan testator.",
+      "confidence": "Sonship is clear. The expansion John is probable."
+    }
+  ],
+  "evidence_basis": "original",
+  "card_kin_basis": "original",
+  "card_kin": {
+    "spouse": [
+      {
+        "name": "Margaret Threipland",
+        "relationship": "Widow and executor"
+      }
+    ],
+    "children": [
+      {
+        "name": "Three sons",
+        "relationship": "sons"
+      }
+    ],
+    "other_kin": []
+  },
+  "people": [
+    {
+      "name": "Margaret Threipland",
+      "role": "Widow and executor",
+      "status": "explicit",
+      "evidence_step": "james-quothquan-1624-kin",
+      "profile_id": "Threipland-8"
+    },
+    {
+      "name": "Three sons",
+      "role": "sons",
+      "status": "explicit",
+      "evidence_step": "james-quothquan-1624-kin"
+    },
+    {
+      "name": "John Glasgow",
+      "role": "Probably the abbreviated name of the son in the confirmation",
+      "status": "tentative",
+      "profile_id": "Glasgow-3296",
+      "evidence_step": "james-son-reading"
+    }
+  ]
+}

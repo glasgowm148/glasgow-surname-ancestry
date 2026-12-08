@@ -42,3 +42,7 @@ A Findmypast Scotland Monumental Inscriptions transcript records William Glasgow
 
 William’s uncertain 1783 birth and recorded death on 25 December 1873 are compatible with age 89. This remains a possible memorial comparison, not an identification. The cited Findagrave account and churchyard category associate him with Symington Churchyard, whereas the new transcript names St Johns Kirk, Biggar. The monument wording or image is needed to determine whether these describe the same man, different commemorations or different people. The transcript names no spouse or other relative. No cemetery, date or family field is changed.
 <!-- END FMP-PAGE36-20261104 Glasgow-2876 -->
+
+## Ayrshire Crossroads evidence review — 2 December 2026
+
+The indexed [St John’s Kirk inscription](/sources/s-ef94c8338387b8ad/) is from Symington, Lanarkshire. James Glasgow of Wiston calls William Glasgow of Broadlees (25 December 1873, aged 89) his father, and Thomas Glasgow (25 July 1866, aged 84) his uncle. The Ayrshire place is Coylton, where James himself died in 1895. William of Broadlees is a close comparison for William Glasgow-2876. The 1865 death on the other William profile needs checking against the statutory record before any merge.

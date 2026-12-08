@@ -1,0 +1,7 @@
+# Findings: Gemmel-161
+
+## Current conclusion
+
+The contributor’s transcription of George’s 23 March 1857 Beith marriage (581/11) gives him as a 37-year-old bachelor and master tailor. It names his father William Gemmell, a deceased tailor, and his mother Janet Gemmell (Sellars). The bride, [Rachel Dunlop Glasgow](/people/glasgow-3311.html), was a hand sewer of Gateside. Her father Robert Glasgow, a teacher, and her mother Jane Glasgow (McConcly) were both deceased. The index confirms the wedding, and the original register image remains uninspected. [FamilySearch, contributor’s marriage transcription](https://www.familysearch.org/en/tree/person/sources/M33V-7CW) · [FamilySearch, Beith marriage index](https://www.familysearch.org/ark:/61903/1:1:XTKT-WZ6).
+
+George Gemmel married [Rachel Dunlop Glasgow Gemmel](/people/glasgow-3311.html) on 23 March 1857 in Beith. Scotland’s People indexes the marriage as 581/11, and the dated Ancestry transcript supplies the day and month. The recorded ages of George Gemmil, 53 in 1871 (Beith 581/6/5), and George Gemmell, 62 in 1881 (Beith 581/6/23), suggest a birth around 1818. Rachel is indexed on the same page in both censuses. The original images remain to be checked for household details. [Indexed marriage](https://www.ancestry.co.uk/search/collections/60144/records/2187914) · [Scotland’s People censuses](https://www.scotlandspeople.gov.uk/search-records/census-returns/census) · [George’s WikiTree profile](https://www.wikitree.com/wiki/Gemmel-161).

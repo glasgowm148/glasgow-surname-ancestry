@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+Sanderson places Corsankell under **Parish of Stevenston** in the 1559–60 teind list. She lists Katherine Campbell, James Glasgow younger and James Glasgow elder there. The 9 February 1571 reversion places Corsinkell in the barony of Stevenston and names the elder James and his sons James and John among its occupiers. Transport Scotland preserves the place-name in its inventory of the A78 Corsankell Farm underpass. [Teind list, p. 331](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf#page=36) · [NRS, GD39/5/59, catalogue abstract](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59) · [A78 structures inventory, p. 105](https://www.transport.gov.scot/media/550lgit4/nmc-schedule-2-appendix-4-structures-south-west.pdf#page=105).
+
 **12 November 2026:** Katherine Campbell, called Katie in the historical study, shared a Corsankell holding with James Glasgow elder. Cross identifies her as his wife and describes the younger James as their son. The spouse relationship is strongly supported at 93%; maternity of James younger is probable at 86%, pending the original account’s precise wording. The earlier co-tenant-only conclusion is superseded by this published historical account; original manuscript wording remains uninspected. All existing father assessments remain unchanged.
 
 

@@ -15,6 +15,10 @@ Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its
 
 Follow-up, 24 October 2026: The 24 October saved child-entry review retains this profile as a qualified candidate comparison on identity HOLD; no family attachment, vital correction or new person is proposed for this comparison.
 
+## Kirknewton burial fee, January 1799
+
+The session cashbook records two shillings for the least velvet for Thomas Glasgow’s child between the entries for 13 and 20 January 1799. Thomas Glasgow and Margaret Chapman had children baptised in the parish, including Thomas in 1796 and David in 1798. Their household is a candidate for the fee. The clerk gives neither the child's name nor the mother's name or an address. The entry leaves the child's identity open and cannot by itself distinguish the Thomas baptisms of 1796 and 1800. [Original cashbook, CH2/412/8, p. 142](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-412-8/GAZ00020?image_number=143).
+
 ## Current conclusion — additional newspaper originals, 5 October 2026
 
 Thomas Glasgow, Kentucky postal addressee, 1799: Recorded exact 8 September1761 Currie birth permits adulthood; estimated c.1834 Midlothian death is not exact, and no Kentucky bridge is supplied. No existing profile is identified. Glasgow-3592 and Glasgow-1620 are weak chronology-only comparisons with no Kentucky or correspondence bridge. Other compatible namesakes remain open; a birthplace or absent migration field is not an exclusion. No family or life-date change follows.

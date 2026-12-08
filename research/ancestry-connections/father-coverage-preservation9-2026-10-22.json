@@ -339,14 +339,14 @@
       "reference_repairs": []
     },
     "Glasgow-3308": {
-      "current_sha256": "a52cdd24f4b25682a81dbbfb5b57b81d652ee72f8d6421a85b932224ba80454e",
-      "proposed_sha256": "8744857ea71254691749acadd707144c16cc899655babce1d50808f2bee8da66",
-      "previous_proposed_sha256": "a52cdd24f4b25682a81dbbfb5b57b81d652ee72f8d6421a85b932224ba80454e",
+      "current_sha256": "1ac1345c1ab0c8701a5a26b9dc8fd8a44cce450054ef1c8bb441dc6ae2e72b6c",
+      "proposed_sha256": "b70a924f622f6f63bdb28f97e23b6fa1a24fdbe909486226ff41d9f9883487d8",
+      "previous_proposed_sha256": "8744857ea71254691749acadd707144c16cc899655babce1d50808f2bee8da66",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage9-20261022/previous-proposals/Glasgow-3308.wiki",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-3308/father-confidence-2026-10-22i.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
+      "retained": "Full live biography and both citations retained. The newer exact birth and baptism, confirmed parent status and older 93% local research history are accounted for. The category remains a proposed addition.",
       "restored_source_passage_count": 0,
       "reference_repairs": []
     },
@@ -1248,13 +1248,13 @@
     },
     "Glasgow-3416": {
       "current_sha256": "e386130050111b710a2b0a86b4c04a2406f1a91e875aeb37e32000b0f6c3ae9d",
-      "proposed_sha256": "b08a389086ff58ef9c0b8b3adfb34022edcc11059bf97c514b1f653046ac27d1",
+      "proposed_sha256": "b0d5f1a40678828d7148cce02933d903f46712236f87313292568ed5de42bc5b",
       "previous_proposed_sha256": "e386130050111b710a2b0a86b4c04a2406f1a91e875aeb37e32000b0f6c3ae9d",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage9-20261022/previous-proposals/Glasgow-3416.wiki",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-3416/father-confidence-2026-10-22i.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
+      "retained": "Reviewed 1 December 2026 against the captured biography. Retained names, parent links, life years and Fasti citation. Expanded the biography with the cited baptism, notices and memorial, and updated the superseded father assessment.",
       "restored_source_passage_count": 0,
       "reference_repairs": []
     },

@@ -71,10 +71,7 @@ def repair_people(people: list[dict], merged: dict[str, str]) -> list[str]:
     return changes
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--check", action="store_true", help="report broken destinations; exit 1 if any")
-    args = parser.parse_args()
+def repair(*, check: bool = False) -> list[str]:
     merged = redirects()
     changes = []
     for path in MODELS:
@@ -83,7 +80,7 @@ def main() -> int:
         model = json.loads(path.read_text(encoding="utf-8"))
         found = [f"{path.relative_to(WEB)} {c}" for c in repair_people(model["people"], merged)]
         changes += found
-        if found and not args.check:
+        if found and not check:
             path.write_text(json.dumps(model, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     # The offline standalone Atlas embeds its own copy of the model.
     if STANDALONE.exists():
@@ -95,8 +92,16 @@ def main() -> int:
                                  lambda m, t=target.lower(): f'{m[1]}"{t}"', updated)
         if updated != text:
             changes.append("assets/research/atlas-standalone.html merged-profile links")
-            if not args.check:
+            if not check:
                 STANDALONE.write_text(updated, encoding="utf-8")
+    return changes
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--check", action="store_true", help="report broken destinations; exit 1 if any")
+    args = parser.parse_args()
+    changes = repair(check=args.check)
     for change in changes:
         print(("BROKEN: " if args.check else "fixed: ") + change)
     if args.check and changes:

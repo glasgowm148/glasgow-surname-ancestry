@@ -56,12 +56,16 @@
       "retained": "All captured source identities and prior complete approved draft retained. Superseded percentages and current-conclusion passages remain as dated history; record-only and full-adult identity scopes are distinguished. No parent detachment, maternal reassessment or vital change."
     },
     "Glasgow-1333": {
-      "current_sha256": "92b489175b6f1658770fb0be02d5edbda514c4495477f3a8e1b52134fe57ca53",
-      "proposed_sha256": "375aebb0d5ab8ef8bce2c5b3a14882a8ee4dfc110b557a19a2a8de595b7adb70",
+      "current_sha256": "916b829bdf94475088f8fb3cfdd9d88440161108987e20f0569d8926d486c53e",
+      "proposed_sha256": "7c8a9f01823b0915c390305a95d090738baecbc65b0b3021ad670519a741b063",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1333/parish-household-review-2026-10-23.wiki",
       "private_comparison": false,
-      "retained": "All captured source identities and prior complete approved draft retained. Superseded percentages and current-conclusion passages remain as dated history; record-only and full-adult identity scopes are distinguished. No parent detachment, maternal reassessment or vital change."
+      "retained": "All captured source identities and prior complete approved draft retained. Superseded percentages and current-conclusion passages remain as dated history; record-only and full-adult identity scopes are distinguished. No parent detachment, maternal reassessment or vital change.",
+      "west_calder_accounts_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the West Calder source with its identity qualification and verified all live citations."
+      }
     },
     "Glasgow-1336": {
       "current_sha256": "131402ca282cc73fa50081ebd38fdce401b12ce527cdaeade637410ac9990a2a",

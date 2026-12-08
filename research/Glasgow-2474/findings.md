@@ -184,3 +184,7 @@ Robert Glasgow baptised 16 November 1740 at Ayr, Robert Glasgow and Mary Borland
 - [R_692915770](https://www.findmypast.co.uk/transcript?id=R_692915770&tab=this) — Possible named father comparison only; child or sibling relationship not established.
 
 Next: inspect underlying originals where labels or family names conflict; a companion index does not by itself identify an adult or raise a relationship assessment.
+
+## London sailor and Mary Glasgow comparison
+
+A supplied reading of a 1766 heir-index entry describes Mary Glasgow as the daughter of **“Rt. Glasgow,”** probably Robert, a sailor in London, and niece of **James Glasgow, shipmaster in Irvine**. The documented Robert Glasgow who commanded the Irvine ship *Betty and Grizell* in 1738 is a comparison because of the maritime occupation and Irvine connection. The existing baptism and household records attributed to Glasgow-2474 supply no daughter Mary or London designation. The two occurrences therefore remain unlinked. [Mary and Isobel’s service-index comparison](/people/glasgow-1127.html#research-findings) · [Supplied index image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y1BH?view=fullText).

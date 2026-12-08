@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-22",
+  "reviewed": "2026-12-02",
   "method": "subjective_evidence_assessment",
   "note": "Individual estimates of belief from the maintained evidence and stated alternatives, not measured frequencies. The confidence categories are guides. Record-specific estimates do not certify an unresolved later identity. Unreviewed contributor marks have no assigned percentage.",
   "estimates": [
@@ -969,14 +969,14 @@
       "percent": 18,
       "assessment_status": "uncertain",
       "assertion_id": "C-working-20261016-quothquan-working-family-james-father",
-      "basis": "Consistency correction: this placement depends on the 22% John-3296 ← Stephen link plus an unproved James–John brotherhood, so it cannot exceed 22%.",
+      "basis": "Stephen Glasgow remains an alternative father of James, the Quothquan weaver. The former selection relied on a proposed brotherhood with John and on Stephen’s own insecure link to that later household.",
       "source_ids": [
         "quothquan-james-court-1612",
         "quothquan-james-testament-1624",
         "quothquan-john-testament-1650",
         "glasgow-protocol-2189-1575"
       ],
-      "reviewed": "2026-10-29",
+      "reviewed": "2026-11-30",
       "assessment_history": [
         {
           "percent": 26,
@@ -985,7 +985,12 @@
           "reviewed": "2026-10-17",
           "note": "earlier value of this view; it now derives from the current assessment"
         }
-      ]
+      ],
+      "working_selection": false,
+      "allow_new_relationship": true,
+      "lifecycle": "alternative",
+      "display": "alternative",
+      "hypothesis_status": "unselected"
     },
     {
       "subject_id": "Glasgow-3909",
@@ -994,13 +999,28 @@
       "percent": 23,
       "assessment_status": "uncertain",
       "assertion_id": "C-working-20261016-quothquan-working-family-helen-father",
-      "basis": "Select the Quothquan weaver James Glasgow-3910 as the uncertain working father of Helen Glasgow-3909, the married Thankerton woman whose testament was indexed in January 1627. The shared uncommon surname, neighbouring Quothquan/Thankerton locality and an adult weaver recorded at the 1612 hearing followed by a married woman dead by 1627 give a coherent father/daughter generation. Helen’s circa-1605 birth is an inherited estimate, not her stated age; it is compatible with a James born before the mid-1590s but is not independent proof of that generation. This is a low-confidence local family selection. No inspected record calls Helen James’s daughter.",
+      "basis": "Selected uncertain father of Helen Glasgow of Thankerton: James Glasgow, the Quothquan weaver. The two original Lanark testaments document nearby Glasgow households in compatible generations.",
       "source_ids": [
         "quothquan-james-court-1612",
         "quothquan-james-testament-1624",
         "thankerton-helen-testament-1627"
       ],
-      "reviewed": "2026-10-17"
+      "reviewed": "2026-11-30",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "hypothesis",
+      "hypothesis_status": "possible",
+      "role_correction": {
+        "Glasgow-3910": {
+          "from": [
+            "son"
+          ],
+          "to": "daughter"
+        }
+      },
+      "model_note": "The original register confirms the two households. Helen remains a possible daughter; the two testaments give no direct parentage clause."
     },
     {
       "subject_id": "Glasgow-3538",
@@ -2251,14 +2271,14 @@
       "relationship": "father",
       "percent": 22,
       "assessment_status": "uncertain",
-      "basis": "The proposed Stephen generation is chronologically compatible, but no shared holding, associate or named relative connects his Glasgow household to John’s uncertain Mid Calder, Montfoid and Quothquan identities. Retain the existing Stephen father model at 22%; the linked James hypothesis depends on this same weak edge. No mother selected. The 1650 omission of children is not an exclusion. Stephen’s documented sonship in 1575 establishes Stephen, not John or Bessie as his children.",
+      "basis": "Stephen Glasgow remains an alternative father of John, the 1650 Quothquan testator. The older working selection was based on the locality and an uncertain chain of adult identities.",
       "source_ids": [
         "quothquan-john-testament-1650",
         "midcalder-jhone-1608-father-jhone",
         "glasgow-protocol-2189-1575"
       ],
       "research_url": "/people/glasgow-3296.html#research-findings",
-      "reviewed": "2026-10-17",
+      "reviewed": "2026-11-30",
       "assertion_id": "C-review-20261017-quothquan-john3296-father",
       "identity_scope": "The 1650 Quothquan adult represented by John-3296, with earlier Mid Calder and Montfoid identities separately uncertain.",
       "prior_assessment": {
@@ -2292,7 +2312,12 @@
         "reopen_when": "A named relative, shared holding or succession links the Quothquan John to Stephen’s Glasgow family."
       },
       "last_test": "Quothquan testament, Mid Calder alternatives and Stephen’s1575 sonship already reviewed; no kin/holding bridge joins the households.",
-      "next_test": "A named relative, shared holding or succession links the Quothquan John to Stephen’s Glasgow family."
+      "next_test": "A named relative, shared holding or succession links the Quothquan John to Stephen’s Glasgow family.",
+      "working_selection": false,
+      "allow_new_relationship": true,
+      "lifecycle": "alternative",
+      "display": "alternative",
+      "hypothesis_status": "unselected"
     },
     {
       "subject_id": "record-queue-currituck-1746-sarah-glasgow",
@@ -9148,29 +9173,57 @@
       "subject_id": "Glasgow-1065",
       "relative_id": "Glasgow-2714",
       "relationship": "father",
-      "percent": 48,
-      "assessment_status": "possible",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022b-glasgow-1065-father",
-      "basis": "John’s 1683 Kilwinning index names Gorg/Gorge Glasgow. The selected Leith George-2714 is a feasible25-year-old father and is associated with the candidate Kilwinning George household, but no held record connects the 1658 child to this adult. The maternal Gardiner/Young index conflict does not identify which George he was.",
+      "basis": "The previous attachment combined the South Leith baptismal child with the Stevenston adult. The documented adult is now represented by Glasgow-4457. No held record identifies the Leith child as that adult.",
       "source_ids": [
-        "held-e-ae903862244b"
+        "kilwinning-john-glasgow-baptisms-1683"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Complete father-profile placement48%; the old George-1058 link is chronologically impossible for a 1683 father because that child was baptised 1687. No maternal choice is made."
+      "reviewed": "2026-11-30",
+      "scope": "Complete father-profile placement48%; the old George-1058 link is chronologically impossible for a 1683 father because that child was baptised 1687. No maternal choice is made.",
+      "assessment_history": [
+        {
+          "percent": 48,
+          "assessment_status": "possible",
+          "basis": "John’s 1683 Kilwinning index names Gorg/Gorge Glasgow. The selected Leith George-2714 is a feasible25-year-old father and is associated with the candidate Kilwinning George household, but no held record connects the 1658 child to this adult. The maternal Gardiner/Young index conflict does not identify which George he was.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "allow_new_relationship": true,
+      "lifecycle": "historical",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-2714",
       "relative_id": "Glasgow-1065",
       "relationship": "child",
-      "percent": 48,
-      "assessment_status": "possible",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022b-glasgow-1065-father",
-      "basis": "John’s 1683 Kilwinning index names Gorg/Gorge Glasgow. The selected Leith George-2714 is a feasible25-year-old father and is associated with the candidate Kilwinning George household, but no held record connects the 1658 child to this adult. The maternal Gardiner/Young index conflict does not identify which George he was.",
+      "basis": "The previous attachment combined the South Leith baptismal child with the Stevenston adult. The documented adult is now represented by Glasgow-4457. No held record identifies the Leith child as that adult.",
       "source_ids": [
-        "held-e-ae903862244b"
+        "kilwinning-john-glasgow-baptisms-1683"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Complete father-profile placement48%; the old George-1058 link is chronologically impossible for a 1683 father because that child was baptised 1687. No maternal choice is made."
+      "reviewed": "2026-11-30",
+      "scope": "Complete father-profile placement48%; the old George-1058 link is chronologically impossible for a 1683 father because that child was baptised 1687. No maternal choice is made.",
+      "assessment_history": [
+        {
+          "percent": 48,
+          "assessment_status": "possible",
+          "basis": "John’s 1683 Kilwinning index names Gorg/Gorge Glasgow. The selected Leith George-2714 is a feasible25-year-old father and is associated with the candidate Kilwinning George household, but no held record connects the 1658 child to this adult. The maternal Gardiner/Young index conflict does not identify which George he was.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "allow_new_relationship": true,
+      "lifecycle": "historical",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-1076",
@@ -11037,29 +11090,47 @@
       "subject_id": "Glasgow-3415",
       "relative_id": "Glasgow-1142",
       "relationship": "father",
-      "percent": 96,
-      "assessment_status": "proved",
+      "percent": 65,
+      "assessment_status": "possible",
       "assertion_id": "C-coverage-20261022c-glasgow-3415-father",
-      "basis": "The retained1855 civil-registration citation associates Robert with father James, and the biography identifies the full couple as James Glasgow and Jean Simpson. Robert’s1800 generation fits the selected couple and their named family; the statutory parent source is stronger than the unsourced sibling traditions.",
+      "basis": "The 1800 baptism index and 1855 death transcript agree that Captain Robert Glasgow was the son of James Glasgow and Jean Simpson. Crawfurd, Cairn vol. XXI, DGS 008090095 image 151, identifies the captain by the 1830 Margaret Williamson marriage and suggests either Robert of Montgreenan or his brother James as father. The named parents favour James. The 1803 trust reports a reputed natural son Robert of the late brother James, a compatible but unverified match.",
       "source_ids": [
         "held-e-1694745a00c5"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Confident96%; retained index and family attribution; the possible Robert-1598 identity is not merged or settled."
+      "reviewed": "2026-11-29",
+      "scope": "Crawfurd gives alternatives and no attribution source. The baptism index and death transcript give no independently verified identifier distinguishing the father as the James baptised at Kilbirnie in 1750. No voucher identifies the captain as the trust beneficiary.",
+      "assessment_history": [
+        {
+          "percent": 96,
+          "assessment_status": "proved",
+          "basis": "The retained1855 civil-registration citation associates Robert with father James, and the biography identifies the full couple as James Glasgow and Jean Simpson. Robert’s1800 generation fits the selected couple and their named family; the statutory parent source is stronger than the unsourced sibling traditions.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ]
     },
     {
       "subject_id": "Glasgow-1142",
       "relative_id": "Glasgow-3415",
       "relationship": "child",
-      "percent": 96,
-      "assessment_status": "proved",
+      "percent": 65,
+      "assessment_status": "possible",
       "assertion_id": "C-coverage-20261022c-glasgow-3415-father",
-      "basis": "The retained1855 civil-registration citation associates Robert with father James, and the biography identifies the full couple as James Glasgow and Jean Simpson. Robert’s1800 generation fits the selected couple and their named family; the statutory parent source is stronger than the unsourced sibling traditions.",
+      "basis": "The 1800 baptism index and 1855 death transcript agree that Captain Robert Glasgow was the son of James Glasgow and Jean Simpson. Crawfurd, Cairn vol. XXI, DGS 008090095 image 151, identifies the captain by the 1830 Margaret Williamson marriage and suggests either Robert of Montgreenan or his brother James as father. The named parents favour James. The 1803 trust reports a reputed natural son Robert of the late brother James, a compatible but unverified match.",
       "source_ids": [
         "held-e-1694745a00c5"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Confident96%; retained index and family attribution; the possible Robert-1598 identity is not merged or settled."
+      "reviewed": "2026-11-29",
+      "scope": "Crawfurd gives alternatives and no attribution source. The baptism index and death transcript give no independently verified identifier distinguishing the father as the James baptised at Kilbirnie in 1750. No voucher identifies the captain as the trust beneficiary.",
+      "assessment_history": [
+        {
+          "percent": 96,
+          "assessment_status": "proved",
+          "basis": "The retained1855 civil-registration citation associates Robert with father James, and the biography identifies the full couple as James Glasgow and Jean Simpson. Robert’s1800 generation fits the selected couple and their named family; the statutory parent source is stronger than the unsourced sibling traditions.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ]
     },
     {
       "subject_id": "Glasgow-3991",
@@ -11571,33 +11642,55 @@
       "subject_id": "Glasgow-1573",
       "relative_id": "Glasgow-1572",
       "relationship": "father",
-      "percent": 63,
-      "assessment_status": "probable",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022c-glasgow-1573-father",
-      "basis": "The Ancestry Scotland, Select Births and Baptisms index entry for James Glasgow, 8 Jul 1799 at Kilbirnie (https://www.ancestry.co.uk/search/collections/60143/records/23353167), names father James Glasgow and mother Ann Houston. The named couple is the catalogue couple: James Glasgow and Ann (Houston) Glasgow are recorded as spouses, so the entry places the child in the household already attached. The existing 63% (probable, assessed 2026-10-22) is kept: its stated uncertainty concerns the identification of James Glasgow himself with an earlier-born person or other points outside this baptism, which a child's baptism cannot settle, so the entry is added to the basis and the percentage is not lowered. Earlier reasoning retained: James’s retained account specifically names James Glasgow and Ann Houston as his parents. His c1799 birth fits James-1572’s c1774 generation and the particular household, but the parent statement has no linked contemporary source in the saved biography.",
+      "basis": "Historical research attachment to the circa-1774 profile Glasgow-1572. The prior 63% belongs to that particular profile identity. WikiTree now attaches Glasgow-1142, marked uncertain, and the original Nether Miln father’s exact profile identity remains unresolved.",
       "source_ids": [
-        "held-e-76031c3938c2",
-        "ancestry-60143-23353167"
+        "held-e-76031c3938c2"
       ],
-      "reviewed": "2026-11-05",
-      "scope": "The Ancestry Scotland, Select Births and Baptisms rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index; where the same entry was already held it is not counted twice. Index transcript only; original register uninspected. The entry gives no age, occupation or residence for the parents. Earlier limitation retained: Probable63%; inherited full-couple attribution, with the older James/Jean Simpson ancestry separately uncertain.",
-      "working_selection": false
+      "reviewed": "2026-11-29",
+      "scope": "Probable63%; inherited full-couple attribution, with the older James/Jean Simpson ancestry separately uncertain.",
+      "assessment_history": [
+        {
+          "percent": 63,
+          "assessment_status": "probable",
+          "basis": "James’s retained account specifically names James Glasgow and Ann Houston as his parents. His c1799 birth fits James-1572’s c1774 generation and the particular household, but the parent statement has no linked contemporary source in the saved biography.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "lifecycle": "superseded",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-1572",
       "relative_id": "Glasgow-1573",
       "relationship": "child",
-      "percent": 63,
-      "assessment_status": "probable",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022c-glasgow-1573-father",
-      "basis": "The Ancestry Scotland, Select Births and Baptisms index entry for James Glasgow, 8 Jul 1799 at Kilbirnie (https://www.ancestry.co.uk/search/collections/60143/records/23353167), names father James Glasgow and mother Ann Houston. The named couple is the catalogue couple: James Glasgow and Ann (Houston) Glasgow are recorded as spouses, so the entry places the child in the household already attached. The existing 63% (probable, assessed 2026-10-22) is kept: its stated uncertainty concerns the identification of James Glasgow himself with an earlier-born person or other points outside this baptism, which a child's baptism cannot settle, so the entry is added to the basis and the percentage is not lowered. Earlier reasoning retained: James’s retained account specifically names James Glasgow and Ann Houston as his parents. His c1799 birth fits James-1572’s c1774 generation and the particular household, but the parent statement has no linked contemporary source in the saved biography.",
+      "basis": "Historical research attachment to the circa-1774 profile Glasgow-1572. The prior 63% belongs to that particular profile identity. WikiTree now attaches Glasgow-1142, marked uncertain, and the original Nether Miln father’s exact profile identity remains unresolved.",
       "source_ids": [
-        "held-e-76031c3938c2",
-        "ancestry-60143-23353167"
+        "held-e-76031c3938c2"
       ],
-      "reviewed": "2026-11-05",
-      "scope": "The Ancestry Scotland, Select Births and Baptisms rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index; where the same entry was already held it is not counted twice. Index transcript only; original register uninspected. The entry gives no age, occupation or residence for the parents. Earlier limitation retained: Probable63%; inherited full-couple attribution, with the older James/Jean Simpson ancestry separately uncertain.",
-      "working_selection": false
+      "reviewed": "2026-11-29",
+      "scope": "Probable63%; inherited full-couple attribution, with the older James/Jean Simpson ancestry separately uncertain.",
+      "assessment_history": [
+        {
+          "percent": 63,
+          "assessment_status": "probable",
+          "basis": "James’s retained account specifically names James Glasgow and Ann Houston as his parents. His c1799 birth fits James-1572’s c1774 generation and the particular household, but the parent statement has no linked contemporary source in the saved biography.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "lifecycle": "superseded",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-1605",
@@ -13914,29 +14007,57 @@
       "subject_id": "Glasgow-1064",
       "relative_id": "Glasgow-2714",
       "relationship": "father",
-      "percent": 53,
-      "assessment_status": "possible",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022d-glasgow-1064-father",
-      "basis": "Agnes’s 1679 Kilwinning baptism names George Glasgow and Jean Gardiner. The selected George-2714, born in 1658 at South Leith, is old enough to be the 1678 husband and 1679 father, unlike the stale biography’s much younger George-1058.",
+      "basis": "The previous attachment combined the South Leith baptismal child with the Stevenston adult. The documented adult is now represented by Glasgow-4457. No held record identifies the Leith child as that adult.",
       "source_ids": [
-        "held-e-ade743c05053"
+        "kilwinning-john-glasgow-baptisms-1683"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Possible identification of the Kilwinning adult with the Leith-born George; no held bridge establishes that childhood-to-adult move. The 21/24 September date variation and any Isobell Young household remain separate."
+      "reviewed": "2026-11-30",
+      "scope": "Possible identification of the Kilwinning adult with the Leith-born George; no held bridge establishes that childhood-to-adult move. The 21/24 September date variation and any Isobell Young household remain separate.",
+      "assessment_history": [
+        {
+          "percent": 53,
+          "assessment_status": "possible",
+          "basis": "Agnes’s 1679 Kilwinning baptism names George Glasgow and Jean Gardiner. The selected George-2714, born in 1658 at South Leith, is old enough to be the 1678 husband and 1679 father, unlike the stale biography’s much younger George-1058.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "allow_new_relationship": true,
+      "lifecycle": "historical",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-2714",
       "relative_id": "Glasgow-1064",
       "relationship": "child",
-      "percent": 53,
-      "assessment_status": "possible",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022d-glasgow-1064-father",
-      "basis": "Agnes’s 1679 Kilwinning baptism names George Glasgow and Jean Gardiner. The selected George-2714, born in 1658 at South Leith, is old enough to be the 1678 husband and 1679 father, unlike the stale biography’s much younger George-1058.",
+      "basis": "The previous attachment combined the South Leith baptismal child with the Stevenston adult. The documented adult is now represented by Glasgow-4457. No held record identifies the Leith child as that adult.",
       "source_ids": [
-        "held-e-ade743c05053"
+        "kilwinning-john-glasgow-baptisms-1683"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Possible identification of the Kilwinning adult with the Leith-born George; no held bridge establishes that childhood-to-adult move. The 21/24 September date variation and any Isobell Young household remain separate."
+      "reviewed": "2026-11-30",
+      "scope": "Possible identification of the Kilwinning adult with the Leith-born George; no held bridge establishes that childhood-to-adult move. The 21/24 September date variation and any Isobell Young household remain separate.",
+      "assessment_history": [
+        {
+          "percent": 53,
+          "assessment_status": "possible",
+          "basis": "Agnes’s 1679 Kilwinning baptism names George Glasgow and Jean Gardiner. The selected George-2714, born in 1658 at South Leith, is old enough to be the 1678 husband and 1679 father, unlike the stale biography’s much younger George-1058.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "allow_new_relationship": true,
+      "lifecycle": "historical",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-1069",
@@ -29318,29 +29439,55 @@
       "subject_id": "Glasgow-3310",
       "relative_id": "Glasgow-2963",
       "relationship": "father",
-      "percent": 81,
-      "assessment_status": "probable",
+      "percent": 94,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022h-glasgow-3310-father",
-      "basis": "The held FamilySearch baptism account places Janet Glasgow in 1809 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConnochy. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+      "basis": "Janet’s 1809 Kilbirnie baptism names Robert Glasgow and Jean McConnochy. Rachel’s later baptism to the same couple and her 1857 marriage naming her deceased father Robert Glasgow, teacher, connect the couple to the 1841 Crooked Dam household.",
       "source_ids": [
-        "held-e-974fc14fdaf2"
+        "held-e-974fc14fdaf2",
+        "ancestry-60143-23331038",
+        "rachel-glasgow-george-gemmel-beith-marriage-1857"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
+      "reviewed": "2026-11-29",
+      "scope": "The baptism was reviewed through an index. The 1841 household gives no relationships. The parents’ own origins remain separate questions.",
+      "assessment_history": [
+        {
+          "percent": 81,
+          "assessment_status": "probable",
+          "basis": "The held FamilySearch baptism account places Janet Glasgow in 1809 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConnochy. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": true,
+      "attachment_status": "attached"
     },
     {
       "subject_id": "Glasgow-2963",
       "relative_id": "Glasgow-3310",
       "relationship": "child",
-      "percent": 81,
-      "assessment_status": "probable",
+      "percent": 94,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022h-glasgow-3310-father",
-      "basis": "The held FamilySearch baptism account places Janet Glasgow in 1809 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConnochy. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+      "basis": "Janet’s 1809 Kilbirnie baptism names Robert Glasgow and Jean McConnochy. Rachel’s later baptism to the same couple and her 1857 marriage naming her deceased father Robert Glasgow, teacher, connect the couple to the 1841 Crooked Dam household.",
       "source_ids": [
-        "held-e-974fc14fdaf2"
+        "held-e-974fc14fdaf2",
+        "ancestry-60143-23331038",
+        "rachel-glasgow-george-gemmel-beith-marriage-1857"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
+      "reviewed": "2026-11-29",
+      "scope": "The baptism was reviewed through an index. The 1841 household gives no relationships. The parents’ own origins remain separate questions.",
+      "assessment_history": [
+        {
+          "percent": 81,
+          "assessment_status": "probable",
+          "basis": "The held FamilySearch baptism account places Janet Glasgow in 1809 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConnochy. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": true,
+      "attachment_status": "attached"
     },
     {
       "subject_id": "Glasgow-1936",
@@ -30950,29 +31097,49 @@
       "subject_id": "Glasgow-3311",
       "relative_id": "Glasgow-2963",
       "relationship": "father",
-      "percent": 83,
-      "assessment_status": "probable",
+      "percent": 94,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022h-glasgow-3311-father",
-      "basis": "The held FamilySearch baptism account places Rachel Dunlop Glasgow in 1817 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConechie. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+      "basis": "The 1817 Kilwinning baptism names Robert Glasgow and Jean McConechie. The 1857 Beith marriage transcription names the same pair and identifies Robert as a deceased teacher. The occupation and family fit the 1837 Beith directory and 1841 Crooked Dam household. The 1883 death index independently matches the uncommon maternal surname and 1817 chronology.",
       "source_ids": [
-        "held-e-bde4f0cb7d14"
+        "held-e-bde4f0cb7d14",
+        "rachel-glasgow-george-gemmel-beith-marriage-1857"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
+      "reviewed": "2026-11-29",
+      "scope": "The 1857 contributor transcription remains to be compared with the original. Its age of 42 differs from the age of 39 implied by the 1817 birth. Assessment applies to Rachel’s father and supplies no evidence identifying Robert’s own father.",
+      "assessment_history": [
+        {
+          "percent": 83,
+          "assessment_status": "probable",
+          "basis": "The held FamilySearch baptism account places Rachel Dunlop Glasgow in 1817 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConechie. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ]
     },
     {
       "subject_id": "Glasgow-2963",
       "relative_id": "Glasgow-3311",
       "relationship": "child",
-      "percent": 83,
-      "assessment_status": "probable",
+      "percent": 94,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022h-glasgow-3311-father",
-      "basis": "The held FamilySearch baptism account places Rachel Dunlop Glasgow in 1817 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConechie. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+      "basis": "The 1817 Kilwinning baptism names Robert Glasgow and Jean McConechie. The 1857 Beith marriage transcription names the same pair and identifies Robert as a deceased teacher. The occupation and family fit the 1837 Beith directory and 1841 Crooked Dam household. The 1883 death index independently matches the uncommon maternal surname and 1817 chronology.",
       "source_ids": [
-        "held-e-bde4f0cb7d14"
+        "held-e-bde4f0cb7d14",
+        "rachel-glasgow-george-gemmel-beith-marriage-1857"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Selected father-profile identity and paternal relationship; maternal identity is separate."
+      "reviewed": "2026-11-29",
+      "scope": "The 1857 contributor transcription remains to be compared with the original. Its age of 42 differs from the age of 39 implied by the 1817 birth. Assessment applies to Rachel’s father and supplies no evidence identifying Robert’s own father.",
+      "assessment_history": [
+        {
+          "percent": 83,
+          "assessment_status": "probable",
+          "basis": "The held FamilySearch baptism account places Rachel Dunlop Glasgow in 1817 in the Robert Glasgow/Jean McConechie family, with mother spelled Jean McConechie. The repeated couple is persuasive, but the c.1780 child/trust-beneficiary story on Robert’s profile lacks an adult bridge.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ]
     },
     {
       "subject_id": "Glasgow-39",
@@ -33060,29 +33227,55 @@
       "subject_id": "Glasgow-3427",
       "relative_id": "Glasgow-3428",
       "relationship": "father",
-      "percent": 98,
-      "assessment_status": "proved",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022h-glasgow-3427-father",
-      "basis": "The held Beith extract explicitly gives Robert born 9 May 1825, christened27 January 1826, father Robert Glasgow and mother Jean Mcconnohy. The father profile repeats this exact indexed event, defining Robert-3428 as that adult despite his estimated 1800 birth.",
+      "basis": "Former attachment to Glasgow-3428. This duplicate-profile hypothesis and its prior 98% assessment are historical. The same 1825/1826 record is shared by the linked Beith household of Glasgow-2963 and McConechie-2.",
       "source_ids": [
         "held-e-60788fd1be35"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Whole selected father-profile proposition; maternity and upstream ancestry assessed separately."
+      "reviewed": "2026-11-29",
+      "scope": "Whole selected father-profile proposition; maternity and upstream ancestry assessed separately.",
+      "assessment_history": [
+        {
+          "percent": 98,
+          "assessment_status": "proved",
+          "basis": "The held Beith extract explicitly gives Robert born 9 May 1825, christened27 January 1826, father Robert Glasgow and mother Jean Mcconnohy. The father profile repeats this exact indexed event, defining Robert-3428 as that adult despite his estimated 1800 birth.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "lifecycle": "superseded",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-3428",
       "relative_id": "Glasgow-3427",
       "relationship": "child",
-      "percent": 98,
-      "assessment_status": "proved",
+      "percent": null,
+      "assessment_status": "superseded",
       "assertion_id": "C-coverage-20261022h-glasgow-3427-father",
-      "basis": "The held Beith extract explicitly gives Robert born 9 May 1825, christened27 January 1826, father Robert Glasgow and mother Jean Mcconnohy. The father profile repeats this exact indexed event, defining Robert-3428 as that adult despite his estimated 1800 birth.",
+      "basis": "Former attachment to Glasgow-3428. This duplicate-profile hypothesis and its prior 98% assessment are historical. The same 1825/1826 record is shared by the linked Beith household of Glasgow-2963 and McConechie-2.",
       "source_ids": [
         "held-e-60788fd1be35"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Whole selected father-profile proposition; maternity and upstream ancestry assessed separately."
+      "reviewed": "2026-11-29",
+      "scope": "Whole selected father-profile proposition; maternity and upstream ancestry assessed separately.",
+      "assessment_history": [
+        {
+          "percent": 98,
+          "assessment_status": "proved",
+          "basis": "The held Beith extract explicitly gives Robert born 9 May 1825, christened27 January 1826, father Robert Glasgow and mother Jean Mcconnohy. The father profile repeats this exact indexed event, defining Robert-3428 as that adult despite his estimated 1800 birth.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": false,
+      "attachment_status": "superseded",
+      "lifecycle": "superseded",
+      "display": "historical"
     },
     {
       "subject_id": "Glasgow-3637",
@@ -33372,29 +33565,53 @@
       "subject_id": "Glasgow-3309",
       "relative_id": "Glasgow-1573",
       "relationship": "father",
-      "percent": 80,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022i-glasgow-3309-father",
-      "basis": "Robert’s specific 1827 Kilbirnie birth and named James-and-Margaret family fit the independently cited baptism of younger George. His own source is a contributed tree rather than a held parent-bearing original.",
+      "basis": "The official Kilbirnie parish index (596/20/41) and accompanying full transcript identify Robert Glasgow as the son of James Glasgow and Margat Anderson. He is age thirteen in their 1841 Newton Street household.",
       "source_ids": [
-        "held-e-5e6bdc76b7e2"
+        "ancestry-60143-23169872",
+        "ancestry-60143-25273001"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Held citation and associated narrative supports this specific paternal assessment; no original was newly inspected."
+      "reviewed": "2026-11-28",
+      "scope": "Parish index and derivative transcript. The adult father’s own childhood identity is a separate question. The live profile already marked the father confident.",
+      "assessment_history": [
+        {
+          "percent": 80,
+          "assessment_status": "probable",
+          "basis": "Robert’s specific 1827 Kilbirnie birth and named James-and-Margaret family fit the independently cited baptism of younger George. His own source is a contributed tree rather than a held parent-bearing original.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": true,
+      "attachment_status": "attached"
     },
     {
       "subject_id": "Glasgow-1573",
       "relative_id": "Glasgow-3309",
       "relationship": "child",
-      "percent": 80,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022i-glasgow-3309-father",
-      "basis": "Robert’s specific 1827 Kilbirnie birth and named James-and-Margaret family fit the independently cited baptism of younger George. His own source is a contributed tree rather than a held parent-bearing original.",
+      "basis": "The official Kilbirnie parish index (596/20/41) and accompanying full transcript identify Robert Glasgow as the son of James Glasgow and Margat Anderson. He is age thirteen in their 1841 Newton Street household.",
       "source_ids": [
-        "held-e-5e6bdc76b7e2"
+        "ancestry-60143-23169872",
+        "ancestry-60143-25273001"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Held citation and associated narrative supports this specific paternal assessment; no original was newly inspected."
+      "reviewed": "2026-11-28",
+      "scope": "Parish index and derivative transcript. The adult father’s own childhood identity is a separate question. The live profile already marked the father confident.",
+      "assessment_history": [
+        {
+          "percent": 80,
+          "assessment_status": "probable",
+          "basis": "Robert’s specific 1827 Kilbirnie birth and named James-and-Margaret family fit the independently cited baptism of younger George. His own source is a contributed tree rather than a held parent-bearing original.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ],
+      "working_selection": true,
+      "attachment_status": "attached"
     },
     {
       "subject_id": "Glasgow-1719",
@@ -36662,29 +36879,51 @@
       "subject_id": "Glasgow-3416",
       "relative_id": "Glasgow-3415",
       "relationship": "father",
-      "percent": 79,
-      "assessment_status": "probable",
+      "percent": 97,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022i-glasgow-3416-father",
-      "basis": "Jane’s account names Robert and Margaret Williamson, with a 1834 Port Glasgow birth fitting the sibling group. The Fasti text locator is relevant to this family, but no Jane-specific parent clause is retained, so the linkage is less direct than Mary Leggat’s.",
+      "basis": "The 1857 marriage and 1885 death notices call Jane Elder McLaren the late Captain Glasgow’s daughter. The 1834 Port Glasgow baptism transcript names Robert Glasgow and Margaret Williamson; the memorial gives the same birth date and names her husband. The 1857 marriage took place on Bay Street, where the captain and his daughter Jane were enumerated in 1851.",
       "source_ids": [
-        "held-e-294b115d88ed"
+        "ancestry-60143-11983831",
+        "watt-1857-jane-elder-glasgow-marriage",
+        "watt-1885-jane-elder-glasgow-death"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate."
+      "reviewed": "2026-12-01",
+      "scope": "Newspaper notices and baptism were read through their indexes or transcripts. This assessment concerns Jane born in 1834 and does not allocate the 1839 same-name profile or identify the captain’s father.",
+      "assessment_history": [
+        {
+          "percent": 79,
+          "assessment_status": "probable",
+          "basis": "Jane’s account names Robert and Margaret Williamson, with a 1834 Port Glasgow birth fitting the sibling group. The Fasti text locator is relevant to this family, but no Jane-specific parent clause is retained, so the linkage is less direct than Mary Leggat’s.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ]
     },
     {
       "subject_id": "Glasgow-3415",
       "relative_id": "Glasgow-3416",
       "relationship": "child",
-      "percent": 79,
-      "assessment_status": "probable",
+      "percent": 97,
+      "assessment_status": "proved",
       "assertion_id": "C-coverage-20261022i-glasgow-3416-father",
-      "basis": "Jane’s account names Robert and Margaret Williamson, with a 1834 Port Glasgow birth fitting the sibling group. The Fasti text locator is relevant to this family, but no Jane-specific parent clause is retained, so the linkage is less direct than Mary Leggat’s.",
+      "basis": "The 1857 marriage and 1885 death notices call Jane Elder McLaren the late Captain Glasgow’s daughter. The 1834 Port Glasgow baptism transcript names Robert Glasgow and Margaret Williamson; the memorial gives the same birth date and names her husband. The 1857 marriage took place on Bay Street, where the captain and his daughter Jane were enumerated in 1851.",
       "source_ids": [
-        "held-e-294b115d88ed"
+        "ancestry-60143-11983831",
+        "watt-1857-jane-elder-glasgow-marriage",
+        "watt-1885-jane-elder-glasgow-death"
       ],
-      "reviewed": "2026-10-22",
-      "scope": "Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate."
+      "reviewed": "2026-12-01",
+      "scope": "Newspaper notices and baptism were read through their indexes or transcripts. This assessment concerns Jane born in 1834 and does not allocate the 1839 same-name profile or identify the captain’s father.",
+      "assessment_history": [
+        {
+          "percent": 79,
+          "assessment_status": "probable",
+          "basis": "Jane’s account names Robert and Margaret Williamson, with a 1834 Port Glasgow birth fitting the sibling group. The Fasti text locator is relevant to this family, but no Jane-specific parent clause is retained, so the linkage is less direct than Mary Leggat’s.",
+          "reviewed": "2026-10-22",
+          "note": "earlier value of this view; it now derives from the current assessment"
+        }
+      ]
     },
     {
       "subject_id": "Glasgow-3441",
@@ -47656,6 +47895,66 @@
       "reviewed": "2026-10-25"
     },
     {
+      "subject_id": "Glasgow-4464",
+      "relative_id": "Glasgow-4465",
+      "relationship": "father",
+      "percent": 99,
+      "assessment_status": "proved",
+      "assertion_id": "claim-kilwinning-1683-jon-father",
+      "basis": "The second entry of 16 September 1683 in Kilwinning OPR 599/10/45 FR57 names Gorge Glasgow (Glasgow-4465) as the father of lawful child Jon Glasgow (Glasgow-4464). The separate preceding baptism is to George Glasgow and Jean Gardiner of Stevenston. WikiTree’s public family data records this parent as confident.",
+      "reviewed": "2026-12-02",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "scope": "The assessment covers only the persons defined by the second baptism entry. The register supplies no later identity for the child or earlier identities for the parents.",
+      "attachment_status": "attached"
+    },
+    {
+      "subject_id": "Glasgow-4465",
+      "relative_id": "Glasgow-4464",
+      "relationship": "child",
+      "percent": 99,
+      "assessment_status": "proved",
+      "assertion_id": "claim-kilwinning-1683-jon-father",
+      "basis": "The second entry of 16 September 1683 in Kilwinning OPR 599/10/45 FR57 names Gorge Glasgow (Glasgow-4465) as the father of lawful child Jon Glasgow (Glasgow-4464). The separate preceding baptism is to George Glasgow and Jean Gardiner of Stevenston. WikiTree’s public family data records this parent as confident.",
+      "reviewed": "2026-12-02",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "scope": "The assessment covers only the persons defined by the second baptism entry. The register supplies no later identity for the child or earlier identities for the parents.",
+      "attachment_status": "attached"
+    },
+    {
+      "subject_id": "Glasgow-4464",
+      "relative_id": "Young-80159",
+      "relationship": "mother",
+      "percent": 99,
+      "assessment_status": "proved",
+      "assertion_id": "claim-kilwinning-1683-jon-mother",
+      "basis": "The second entry of 16 September 1683 in Kilwinning OPR 599/10/45 FR57 names Jonet Young (Young-80159) as the mother of lawful child Jon Glasgow (Glasgow-4464). The separate preceding baptism is to George Glasgow and Jean Gardiner of Stevenston. WikiTree’s public family data records this parent as confident.",
+      "reviewed": "2026-12-02",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "scope": "The assessment covers only the persons defined by the second baptism entry. The register supplies no later identity for the child or earlier identities for the parents.",
+      "attachment_status": "attached"
+    },
+    {
+      "subject_id": "Young-80159",
+      "relative_id": "Glasgow-4464",
+      "relationship": "child",
+      "percent": 99,
+      "assessment_status": "proved",
+      "assertion_id": "claim-kilwinning-1683-jon-mother",
+      "basis": "The second entry of 16 September 1683 in Kilwinning OPR 599/10/45 FR57 names Jonet Young (Young-80159) as the mother of lawful child Jon Glasgow (Glasgow-4464). The separate preceding baptism is to George Glasgow and Jean Gardiner of Stevenston. WikiTree’s public family data records this parent as confident.",
+      "reviewed": "2026-12-02",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "scope": "The assessment covers only the persons defined by the second baptism entry. The register supplies no later identity for the child or earlier identities for the parents.",
+      "attachment_status": "attached"
+    },
+    {
       "subject_id": "record-ancestry-glasgow-winifred-c-i-narrandera-1901",
       "relative_id": "Ross-17711",
       "relationship": "mother",
@@ -52415,6 +52714,54 @@
       "profile_names": {
         "record-ancestry-glasgow-70ca776967ba": "Abraham Glasgow, Birmingham",
         "record-mother-mary-wife-of-glasgow-3220": "Mary, mother in the Birmingham Robert/Mary family"
+      }
+    },
+    {
+      "subject_id": "Glasgow-4457",
+      "relative_id": "Glasgow-4453",
+      "relationship": "father",
+      "percent": 65,
+      "assessment_status": "probable",
+      "assertion_id": "clm-boog-stevenston-4457-father",
+      "basis": "The same name is documented at Stevenston in 1683 and as the second lawful son and executor of John Glasgow there in 1685. No record states the executor’s wife, farm or trade. The other Stevenston Georges keep the identification uncertain.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683",
+        "nrs-cc9-7-47-john-glasgow-boog-1685"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
+      }
+    },
+    {
+      "subject_id": "Glasgow-4453",
+      "relative_id": "Glasgow-4457",
+      "relationship": "child",
+      "percent": 65,
+      "assessment_status": "probable",
+      "assertion_id": "clm-boog-stevenston-4457-father",
+      "basis": "The same name is documented at Stevenston in 1683 and as the second lawful son and executor of John Glasgow there in 1685. No record states the executor’s wife, farm or trade. The other Stevenston Georges keep the identification uncertain.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683",
+        "nrs-cc9-7-47-john-glasgow-boog-1685"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
       }
     },
     {
@@ -70249,63 +70596,25 @@
       "subject_id": "Glasgow-2963",
       "relative_id": "Simpson-19200",
       "relationship": "mother",
-      "percent": 45,
-      "assessment_status": "possible",
+      "percent": 5,
+      "assessment_status": "uncertain",
       "assertion_id": "clm-c1-glasgow-2963-mother-20261106",
-      "basis": "No record in the research set (the canonical records and the Ancestry transcripts under glasgow-records, searched on the child's name and year and on the mother's name beside the father's) names Jean Simpson as the mother of Robert Glasgow. The attachment rests on the family tree alone. Circumstances: she is the one wife the tree gives the attached father; her own birth date is unknown, so her age at the birth cannot be tested. Assessed at 45% (possible), apart from the father link (46%).",
-      "reviewed": "2026-11-06",
-      "source_ids": [
-        "held-e-757bf6913a55",
-        "fmp-record-r-693243351",
-        "kilbirnie-john-robert-mcconnachy-baptism-1807"
-      ],
-      "scope": "Tree attachment with no record naming her with this child. No competing mother is recorded either, so the figure measures only how far the unsupported attachment can be trusted. The cited basis records (a record about the child) are context only: none of them names this mother as the mother of this child, so they do not prove or disprove the link.",
-      "working_selection": true,
-      "attachment_status": "attached",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/glasgow-2963.html#research-findings",
-          "label": "Mother link review (unmarked mothers)"
-        }
-      ],
-      "profile_names": {
-        "Glasgow-2963": "Robert Glasgow",
-        "Simpson-19200": "Jean Simpson"
-      }
+      "basis": "The Scottish 1841 census, Beith 581/12/11, records the teacher aged 60 and born outside Ayrshire. The 1851 West Kilbride census records Jean Stalker aged 76, born in that parish. If, as the 1841 household and her husband’s death transcript suggest, Jean Stalker was the captain’s mother Jean Simpson, she was a child herself when the teacher was born about 1776–1781. The teacher’s records give no mother. The earlier 45% estimate relied on untested chronology and an inherited tree attachment since removed. The 5% is a subjective estimate for this particular profile as the teacher’s mother.",
+      "reviewed": "2026-12-02",
+      "source_ids": [],
+      "scope": "Identification of the captain’s mother with Mrs Stalker remains probable. An otherwise unidentified older woman named Jean Simpson would be a separate proposition. Census transcriptions used; the teacher’s own baptism has not been identified."
     },
     {
       "subject_id": "Simpson-19200",
       "relative_id": "Glasgow-2963",
       "relationship": "child",
-      "percent": 45,
-      "assessment_status": "possible",
+      "percent": 5,
+      "assessment_status": "uncertain",
       "assertion_id": "clm-c1-glasgow-2963-mother-20261106",
-      "basis": "No record in the research set (the canonical records and the Ancestry transcripts under glasgow-records, searched on the child's name and year and on the mother's name beside the father's) names Jean Simpson as the mother of Robert Glasgow. The attachment rests on the family tree alone. Circumstances: she is the one wife the tree gives the attached father; her own birth date is unknown, so her age at the birth cannot be tested. Assessed at 45% (possible), apart from the father link (46%).",
-      "reviewed": "2026-11-06",
-      "source_ids": [
-        "held-e-757bf6913a55",
-        "fmp-record-r-693243351",
-        "kilbirnie-john-robert-mcconnachy-baptism-1807"
-      ],
-      "scope": "Tree attachment with no record naming her with this child. No competing mother is recorded either, so the figure measures only how far the unsupported attachment can be trusted. The cited basis records (a record about the child) are context only: none of them names this mother as the mother of this child, so they do not prove or disprove the link.",
-      "working_selection": true,
-      "attachment_status": "attached",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/glasgow-2963.html#research-findings",
-          "label": "Mother link review (unmarked mothers)"
-        }
-      ],
-      "profile_names": {
-        "Glasgow-2963": "Robert Glasgow",
-        "Simpson-19200": "Jean Simpson"
-      }
+      "basis": "The Scottish 1841 census, Beith 581/12/11, records the teacher aged 60 and born outside Ayrshire. The 1851 West Kilbride census records Jean Stalker aged 76, born in that parish. If, as the 1841 household and her husband’s death transcript suggest, Jean Stalker was the captain’s mother Jean Simpson, she was a child herself when the teacher was born about 1776–1781. The teacher’s records give no mother. The earlier 45% estimate relied on untested chronology and an inherited tree attachment since removed. The 5% is a subjective estimate for this particular profile as the teacher’s mother.",
+      "reviewed": "2026-12-02",
+      "source_ids": [],
+      "scope": "Identification of the captain’s mother with Mrs Stalker remains probable. An otherwise unidentified older woman named Jean Simpson would be a separate proposition. Census transcriptions used; the teacher’s own baptism has not been identified."
     },
     {
       "subject_id": "Glasgow-2969",
@@ -89101,17 +89410,19 @@
       "subject_id": "Glasgow-3849",
       "relative_id": "Anderson-57123",
       "relationship": "mother",
-      "percent": 43,
-      "assessment_status": "possible",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-c2-glasgow-3849-mother-20261106",
-      "basis": "No record found names the mother of John Glasgow (b. 1842). James Glasgow (Glasgow-1573) has one recorded wife, Margaret (Anderson) Glasgow (Anderson-57123). Margaret (Anderson) Glasgow is born 1804-01-11, so aged about 38 at the child's birth. 2 other children of James Glasgow are attached to her in the tree (George, b. 1829, Robert, b. 1827-03-21). The link is a household inference from the tree: the father is the child's known parent, and the wife the tree attaches to him is the only plausible mother on dates, but no baptism, marriage or death record has been found that names the child's mother. Held at 43% (possible) on the strength of the sibling attachment and the dates alone. Cited records: ancestry-60143-23169872, ancestry-60143-25273001, ancestry-60143-8124065 (they concern a sibling and the father); they do not name her as this child's mother.",
-      "reviewed": "2026-11-06",
+      "basis": "The 1836 Kilbirnie register names James Glasgow and Margaret Anderson. Ages agree in the 1841 and 1851 household transcriptions and three adult censuses. The adult married Margaret Whitford in 1859, was with her through the censuses, and his 1889 Kilbirnie death index independently gives Anderson as his mother's maiden name.",
+      "reviewed": "2026-11-28",
       "source_ids": [
-        "ancestry-60143-23169872",
-        "ancestry-60143-25273001",
-        "ancestry-60143-8124065"
+        "ancestry-60143-10377667",
+        "ancestry-60143-2397570",
+        "ancestry-60144-4240507",
+        "scotlandspeople-1889-596-95",
+        "https://www.freecen.org.uk/search_records/59027ab3e9379091b11be60c"
       ],
-      "scope": "Inference from tree structure, not from a record. A first or second marriage, or an unrecorded wife, would change the answer. The catalogue wife's dates are estimates. The cited records (ancestry-60143-23169872, ancestry-60143-25273001, ancestry-60143-8124065) do not name her as this child's mother; they are context for the household only.",
+      "scope": "Official death index records mother's maiden surname, not full parent names; statutory entry image uninspected. Adult James's own parentage remains under separate review.",
       "working_selection": true,
       "attachment_status": "attached",
       "allow_new_relationship": true,
@@ -89120,7 +89431,7 @@
       "analysis_links": [
         {
           "href": "/people/glasgow-3849.html#research-findings",
-          "label": "Mother link review (C2)"
+          "label": "Kilbirnie baptism, marriage, census and death"
         }
       ],
       "profile_names": {
@@ -89132,17 +89443,19 @@
       "subject_id": "Anderson-57123",
       "relative_id": "Glasgow-3849",
       "relationship": "child",
-      "percent": 43,
-      "assessment_status": "possible",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-c2-glasgow-3849-mother-20261106",
-      "basis": "No record found names the mother of John Glasgow (b. 1842). James Glasgow (Glasgow-1573) has one recorded wife, Margaret (Anderson) Glasgow (Anderson-57123). Margaret (Anderson) Glasgow is born 1804-01-11, so aged about 38 at the child's birth. 2 other children of James Glasgow are attached to her in the tree (George, b. 1829, Robert, b. 1827-03-21). The link is a household inference from the tree: the father is the child's known parent, and the wife the tree attaches to him is the only plausible mother on dates, but no baptism, marriage or death record has been found that names the child's mother. Held at 43% (possible) on the strength of the sibling attachment and the dates alone. Cited records: ancestry-60143-23169872, ancestry-60143-25273001, ancestry-60143-8124065 (they concern a sibling and the father); they do not name her as this child's mother.",
-      "reviewed": "2026-11-06",
+      "basis": "The 1836 Kilbirnie register names James Glasgow and Margaret Anderson. Ages agree in the 1841 and 1851 household transcriptions and three adult censuses. The adult married Margaret Whitford in 1859, was with her through the censuses, and his 1889 Kilbirnie death index independently gives Anderson as his mother's maiden name.",
+      "reviewed": "2026-11-28",
       "source_ids": [
-        "ancestry-60143-23169872",
-        "ancestry-60143-25273001",
-        "ancestry-60143-8124065"
+        "ancestry-60143-10377667",
+        "ancestry-60143-2397570",
+        "ancestry-60144-4240507",
+        "scotlandspeople-1889-596-95",
+        "https://www.freecen.org.uk/search_records/59027ab3e9379091b11be60c"
       ],
-      "scope": "Inference from tree structure, not from a record. A first or second marriage, or an unrecorded wife, would change the answer. The catalogue wife's dates are estimates. The cited records (ancestry-60143-23169872, ancestry-60143-25273001, ancestry-60143-8124065) do not name her as this child's mother; they are context for the household only.",
+      "scope": "Official death index records mother's maiden surname, not full parent names; statutory entry image uninspected. Adult James's own parentage remains under separate review.",
       "working_selection": true,
       "attachment_status": "attached",
       "allow_new_relationship": true,
@@ -89151,7 +89464,7 @@
       "analysis_links": [
         {
           "href": "/people/glasgow-3849.html#research-findings",
-          "label": "Mother link review (C2)"
+          "label": "Kilbirnie baptism, marriage, census and death"
         }
       ],
       "profile_names": {
@@ -89160,7 +89473,7 @@
       }
     },
     {
-      "subject_id": "Glasgow-3858",
+      "subject_id": "per-f580666dbba87c05",
       "relative_id": "Boyd-24519",
       "relationship": "mother",
       "percent": 48,
@@ -89192,7 +89505,7 @@
     },
     {
       "subject_id": "Boyd-24519",
-      "relative_id": "Glasgow-3858",
+      "relative_id": "per-f580666dbba87c05",
       "relationship": "child",
       "percent": 48,
       "assessment_status": "possible",
@@ -131412,23 +131725,24 @@
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-b90b9c9af397",
+      "subject_id": "Glasgow-4448",
       "relative_id": "record-ancestry-glasgow-0fd682fa9d18",
       "relationship": "father",
       "percent": 85,
       "assessment_status": "probable",
       "assertion_id": "clm-fa4-record-ancestry-glasgow-b90b9c9af397-father-20261116",
       "basis": "The index entry (James Glasgow — child christened; Scotland, Select Births and Baptisms, 1564-1950) names Robert Glasgow as the father of James Glasgow; the child and father are record-defined drafts created from that same entry, kept separate from numbered profiles. Carried at 85% because it is an index transcript and the original register is uninspected.",
-      "reviewed": "2026-11-16",
+      "reviewed": "2026-11-29",
       "source_ids": [
         "ancestry-60143-15162976"
       ],
       "scope": "Index transcript only; the original register is uninspected. Both parties are record-defined persons not merged with any numbered profile.",
-      "working_selection": true,
-      "attachment_status": "attached",
+      "working_selection": false,
+      "attachment_status": "candidate",
       "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
+      "lifecycle": "superseded",
+      "display": "historical",
+      "model_note": "Documentary father endpoint retained as history. The matching parish and civil records identify the existing WikiTree father Glasgow-2963.",
       "analysis_links": [
         {
           "href": "/people/record-ancestry-glasgow-b90b9c9af397.html#research-findings",
@@ -131442,22 +131756,23 @@
     },
     {
       "subject_id": "record-ancestry-glasgow-0fd682fa9d18",
-      "relative_id": "record-ancestry-glasgow-b90b9c9af397",
+      "relative_id": "Glasgow-4448",
       "relationship": "child",
       "percent": 85,
       "assessment_status": "probable",
       "assertion_id": "clm-fa4-record-ancestry-glasgow-b90b9c9af397-father-20261116",
       "basis": "The index entry (James Glasgow — child christened; Scotland, Select Births and Baptisms, 1564-1950) names Robert Glasgow as the father of James Glasgow; the child and father are record-defined drafts created from that same entry, kept separate from numbered profiles. Carried at 85% because it is an index transcript and the original register is uninspected.",
-      "reviewed": "2026-11-16",
+      "reviewed": "2026-11-29",
       "source_ids": [
         "ancestry-60143-15162976"
       ],
       "scope": "Index transcript only; the original register is uninspected. Both parties are record-defined persons not merged with any numbered profile.",
-      "working_selection": true,
-      "attachment_status": "attached",
+      "working_selection": false,
+      "attachment_status": "candidate",
       "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
+      "lifecycle": "superseded",
+      "display": "historical",
+      "model_note": "Documentary father endpoint retained as history. The matching parish and civil records identify the existing WikiTree father Glasgow-2963.",
       "analysis_links": [
         {
           "href": "/people/record-ancestry-glasgow-b90b9c9af397.html#research-findings",
@@ -131645,7 +131960,7 @@
     },
     {
       "subject_id": "record-ancestry-glasgow-c14c32d8d024",
-      "relative_id": "record-ancestry-glasgow-3501cf2f2001",
+      "relative_id": "Glasgow-4393",
       "relationship": "father",
       "percent": 85,
       "assessment_status": "probable",
@@ -131673,7 +131988,7 @@
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-3501cf2f2001",
+      "subject_id": "Glasgow-4393",
       "relative_id": "record-ancestry-glasgow-c14c32d8d024",
       "relationship": "child",
       "percent": 85,
@@ -133916,7 +134231,7 @@
       }
     },
     {
-      "subject_id": "Glasgow-3858",
+      "subject_id": "per-f580666dbba87c05",
       "relative_id": "Glasgow-3463",
       "relationship": "father",
       "percent": 15,
@@ -133946,7 +134261,7 @@
     },
     {
       "subject_id": "Glasgow-3463",
-      "relative_id": "Glasgow-3858",
+      "relative_id": "per-f580666dbba87c05",
       "relationship": "child",
       "percent": 15,
       "assessment_status": "uncertain",
@@ -136501,15 +136816,19 @@
       "subject_id": "Glasgow-3849",
       "relative_id": "Glasgow-1573",
       "relationship": "father",
-      "percent": 12,
-      "assessment_status": "uncertain",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-fa6-glasgow-3849-father-20261105",
-      "basis": "John Glasgow, born 1842 in Kilbirnie, Ayrshire, married Margaret Whitford. Two catalogue men of the right age were born at Kilbirnie: Glasgow-1573, James Glasgow (born 1799, wife Margaret Anderson, sons Robert 1827 and George 1829) and Glasgow-3507, James Glasgow (born 1804, no family recorded). James-1573 is picked because his family is recorded there.",
-      "reviewed": "2026-11-05",
+      "basis": "The 1836 Kilbirnie register names James Glasgow and Margaret Anderson. Ages agree in the 1841 and 1851 household transcriptions and three adult censuses. The adult married Margaret Whitford in 1859, was with her through the censuses, and his 1889 Kilbirnie death index independently gives Anderson as his mother's maiden name.",
+      "reviewed": "2026-11-28",
       "source_ids": [
-        "ancestry-60144-4240507"
+        "ancestry-60143-10377667",
+        "ancestry-60143-2397570",
+        "ancestry-60144-4240507",
+        "scotlandspeople-1889-596-95",
+        "https://www.freecen.org.uk/search_records/59027ab3e9379091b11be60c"
       ],
-      "scope": "Name and parish only; John is not a name of either James's recorded children, and the two Jameses are equally possible. No baptism has been found. The cited records (added 5 Nov 2026) are the child's own records that the inference rests on; none of them names this father.",
+      "scope": "Official death index records mother's maiden surname, not full parent names; statutory entry image uninspected. Adult James's own parentage remains under separate review.",
       "working_selection": true,
       "attachment_status": "attached",
       "allow_new_relationship": true,
@@ -136518,7 +136837,7 @@
       "analysis_links": [
         {
           "href": "/people/glasgow-3849.html#research-findings",
-          "label": "Tentative fathers FA6"
+          "label": "Kilbirnie baptism, marriage, census and death"
         }
       ],
       "profile_names": {
@@ -136530,15 +136849,19 @@
       "subject_id": "Glasgow-1573",
       "relative_id": "Glasgow-3849",
       "relationship": "child",
-      "percent": 12,
-      "assessment_status": "uncertain",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-fa6-glasgow-3849-father-20261105",
-      "basis": "John Glasgow, born 1842 in Kilbirnie, Ayrshire, married Margaret Whitford. Two catalogue men of the right age were born at Kilbirnie: Glasgow-1573, James Glasgow (born 1799, wife Margaret Anderson, sons Robert 1827 and George 1829) and Glasgow-3507, James Glasgow (born 1804, no family recorded). James-1573 is picked because his family is recorded there.",
-      "reviewed": "2026-11-05",
+      "basis": "The 1836 Kilbirnie register names James Glasgow and Margaret Anderson. Ages agree in the 1841 and 1851 household transcriptions and three adult censuses. The adult married Margaret Whitford in 1859, was with her through the censuses, and his 1889 Kilbirnie death index independently gives Anderson as his mother's maiden name.",
+      "reviewed": "2026-11-28",
       "source_ids": [
-        "ancestry-60144-4240507"
+        "ancestry-60143-10377667",
+        "ancestry-60143-2397570",
+        "ancestry-60144-4240507",
+        "scotlandspeople-1889-596-95",
+        "https://www.freecen.org.uk/search_records/59027ab3e9379091b11be60c"
       ],
-      "scope": "Name and parish only; John is not a name of either James's recorded children, and the two Jameses are equally possible. No baptism has been found. The cited records (added 5 Nov 2026) are the child's own records that the inference rests on; none of them names this father.",
+      "scope": "Official death index records mother's maiden surname, not full parent names; statutory entry image uninspected. Adult James's own parentage remains under separate review.",
       "working_selection": true,
       "attachment_status": "attached",
       "allow_new_relationship": true,
@@ -136547,7 +136870,7 @@
       "analysis_links": [
         {
           "href": "/people/glasgow-3849.html#research-findings",
-          "label": "Tentative fathers FA6"
+          "label": "Kilbirnie baptism, marriage, census and death"
         }
       ],
       "profile_names": {
@@ -137838,6 +138161,368 @@
       }
     },
     {
+      "subject_id": "Glasgow-4396",
+      "relative_id": "Glasgow-1573",
+      "relationship": "father",
+      "percent": 90,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4396-father-20261128",
+      "basis": "Ann Glasgow, aged two, and Elisabeth Glasgow, aged nine, were in the Newton Street household of James Glasgow and Margaret Anderson in 1841. The 1851 Kilbirnie census explicitly identifies Ann Glasgow as George Muir’s wife Elisabeth’s sister. Elisabeth’s 1832 baptism identifies her father as James Glasgow. The sisters’ shared birth surname, compatible ages, and documented residence together in James’s household support the inference that James was also Ann’s father. No conflicting parentage was found.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "https://www.freecen.org.uk/search_records/5a141faaf4040b9d6e0915b9",
+        "https://www.freecen.org.uk/search_records/59027ab4e9379091b11bec72",
+        "ancestry-60143-23587535"
+      ],
+      "scope": "This is a combined-record inference. No baptism or civil record directly naming Ann’s father has been identified. The 1851 record gives no independent identification of Ann’s mother.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "analysis_links": [
+        {
+          "href": "/people/glasgow-4396.html#research-findings",
+          "label": "Kilbirnie household evidence"
+        }
+      ]
+    },
+    {
+      "subject_id": "Glasgow-1573",
+      "relative_id": "Glasgow-4396",
+      "relationship": "child",
+      "percent": 90,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4396-father-20261128",
+      "basis": "Ann Glasgow, aged two, and Elisabeth Glasgow, aged nine, were in the Newton Street household of James Glasgow and Margaret Anderson in 1841. The 1851 Kilbirnie census explicitly identifies Ann Glasgow as George Muir’s wife Elisabeth’s sister. Elisabeth’s 1832 baptism identifies her father as James Glasgow. The sisters’ shared birth surname, compatible ages, and documented residence together in James’s household support the inference that James was also Ann’s father. No conflicting parentage was found.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "https://www.freecen.org.uk/search_records/5a141faaf4040b9d6e0915b9",
+        "https://www.freecen.org.uk/search_records/59027ab4e9379091b11bec72",
+        "ancestry-60143-23587535"
+      ],
+      "scope": "This is a combined-record inference. No baptism or civil record directly naming Ann’s father has been identified. The 1851 record gives no independent identification of Ann’s mother.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "analysis_links": [
+        {
+          "href": "/people/glasgow-4396.html#research-findings",
+          "label": "Kilbirnie household evidence"
+        }
+      ]
+    },
+    {
+      "subject_id": "Glasgow-4448",
+      "relative_id": "Glasgow-2963",
+      "relationship": "father",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4448-father-beith-1804",
+      "basis": "The indexed 1804 Beith baptism names Robert Glasgow and Jean Maconechy. The independently indexed 1864 Dalry death gives the same parental combination as Robert Glasgow and Janet Conochie Glasgow. Census birthplace, occupation and death age identify this as the same James. This is the parent pair independently documented for the existing Beith family. The live child and both parent profiles contain the reciprocal links.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-15162976",
+        "familysearch-6tgh-hlwz-dalry-death-1864"
+      ],
+      "scope": "Baptism and statutory death read as indexed transcripts. Their original pages have yet to be inspected. The parents’ own ancestry and competing marriage dates for James and Janet Barr are separate questions.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-2963",
+      "relative_id": "Glasgow-4448",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4448-father-beith-1804",
+      "basis": "The indexed 1804 Beith baptism names Robert Glasgow and Jean Maconechy. The independently indexed 1864 Dalry death gives the same parental combination as Robert Glasgow and Janet Conochie Glasgow. Census birthplace, occupation and death age identify this as the same James. This is the parent pair independently documented for the existing Beith family. The live child and both parent profiles contain the reciprocal links.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-15162976",
+        "familysearch-6tgh-hlwz-dalry-death-1864"
+      ],
+      "scope": "Baptism and statutory death read as indexed transcripts. Their original pages have yet to be inspected. The parents’ own ancestry and competing marriage dates for James and Janet Barr are separate questions.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4448",
+      "relative_id": "McConechie-2",
+      "relationship": "mother",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4448-mother-beith-1804",
+      "basis": "The indexed 1804 Beith baptism names Robert Glasgow and Jean Maconechy. The independently indexed 1864 Dalry death gives the same parental combination as Robert Glasgow and Janet Conochie Glasgow. Census birthplace, occupation and death age identify this as the same James. This is the parent pair independently documented for the existing Beith family. The live child and both parent profiles contain the reciprocal links.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-15162976",
+        "familysearch-6tgh-hlwz-dalry-death-1864"
+      ],
+      "scope": "Baptism and statutory death read as indexed transcripts. Their original pages have yet to be inspected. The parents’ own ancestry and competing marriage dates for James and Janet Barr are separate questions.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "McConechie-2",
+      "relative_id": "Glasgow-4448",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4448-mother-beith-1804",
+      "basis": "The indexed 1804 Beith baptism names Robert Glasgow and Jean Maconechy. The independently indexed 1864 Dalry death gives the same parental combination as Robert Glasgow and Janet Conochie Glasgow. Census birthplace, occupation and death age identify this as the same James. This is the parent pair independently documented for the existing Beith family. The live child and both parent profiles contain the reciprocal links.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-15162976",
+        "familysearch-6tgh-hlwz-dalry-death-1864"
+      ],
+      "scope": "Baptism and statutory death read as indexed transcripts. Their original pages have yet to be inspected. The parents’ own ancestry and competing marriage dates for James and Janet Barr are separate questions.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4450",
+      "relative_id": "Glasgow-928",
+      "relationship": "father",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4450-father-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-3ea3cf1aa1c00504"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-928",
+      "relative_id": "Glasgow-4450",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4450-father-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-3ea3cf1aa1c00504"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4450",
+      "relative_id": "Leathem-57",
+      "relationship": "mother",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4450-mother-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-3ea3cf1aa1c00504"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Leathem-57",
+      "relative_id": "Glasgow-4450",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4450-mother-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-3ea3cf1aa1c00504"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4451",
+      "relative_id": "Glasgow-928",
+      "relationship": "father",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4451-father-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-4bfc2da324384abb"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-928",
+      "relative_id": "Glasgow-4451",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4451-father-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-4bfc2da324384abb"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4451",
+      "relative_id": "Leathem-57",
+      "relationship": "mother",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4451-mother-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-4bfc2da324384abb"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Leathem-57",
+      "relative_id": "Glasgow-4451",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4451-mother-nz-1948",
+      "basis": "Rebecca Jane Glasgow’s indexed obituary names Hugh Glasgow and both sons. The 1926 marriage and civil death records distinguish this parental pair and their sons. The links were verified Confident on live WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-4bfc2da324384abb"
+      ],
+      "scope": "Original 1948 newspaper image has not been inspected.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4452",
+      "relative_id": "Glasgow-904",
+      "relationship": "father",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4452-father-nz-1924",
+      "basis": "The birth index names William and Clara Emma. The wartime name is Stanley Robert and the 1944 roll names Mrs C. Glasgow as mother. His death index agrees on day and month of birth and gives the preceding year. Both WikiTree claims were verified Confident.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-24812908779cfd23",
+        "rec-ee1ab2d85f0a2faa"
+      ],
+      "scope": "The civil records were read as indexes. The birth index uses Stavley and the later death gives a different year.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-904",
+      "relative_id": "Glasgow-4452",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4452-father-nz-1924",
+      "basis": "The birth index names William and Clara Emma. The wartime name is Stanley Robert and the 1944 roll names Mrs C. Glasgow as mother. His death index agrees on day and month of birth and gives the preceding year. Both WikiTree claims were verified Confident.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-24812908779cfd23",
+        "rec-ee1ab2d85f0a2faa"
+      ],
+      "scope": "The civil records were read as indexes. The birth index uses Stavley and the later death gives a different year.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4452",
+      "relative_id": "Wilton-1240",
+      "relationship": "mother",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4452-mother-nz-1924",
+      "basis": "The birth index names William and Clara Emma. The wartime name is Stanley Robert and the 1944 roll names Mrs C. Glasgow as mother. His death index agrees on day and month of birth and gives the preceding year. Both WikiTree claims were verified Confident.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-24812908779cfd23",
+        "rec-ee1ab2d85f0a2faa"
+      ],
+      "scope": "The civil records were read as indexes. The birth index uses Stavley and the later death gives a different year.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Wilton-1240",
+      "relative_id": "Glasgow-4452",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "clm-glasgow-4452-mother-nz-1924",
+      "basis": "The birth index names William and Clara Emma. The wartime name is Stanley Robert and the 1944 roll names Mrs C. Glasgow as mother. His death index agrees on day and month of birth and gives the preceding year. Both WikiTree claims were verified Confident.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-24812908779cfd23",
+        "rec-ee1ab2d85f0a2faa"
+      ],
+      "scope": "The civil records were read as indexes. The birth index uses Stavley and the later death gives a different year.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
       "subject_id": "record-john-cameron-glasgow-infant-before-1846",
       "relative_id": "Glasgow-589",
       "relationship": "father",
@@ -138015,6 +138700,98 @@
       "profile_names": {
         "Glasgow-3463": "John Glasgow",
         "McConechie-2": "Jean McConechie"
+      }
+    },
+    {
+      "subject_id": "Glasgow-1064",
+      "relative_id": "Glasgow-4457",
+      "relationship": "father",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-kilwinning-1064-4457-father",
+      "basis": "The 1679 Kilwinning baptism names George Glasgow and Jean Gardiner as Agnes’s parents. Glasgow-4457 represents this named husband and father.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "held-e-ade743c05053"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
+      }
+    },
+    {
+      "subject_id": "Glasgow-4457",
+      "relative_id": "Glasgow-1064",
+      "relationship": "child",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-kilwinning-1064-4457-father",
+      "basis": "The 1679 Kilwinning baptism names George Glasgow and Jean Gardiner as Agnes’s parents. Glasgow-4457 represents this named husband and father.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "held-e-ade743c05053"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
+      }
+    },
+    {
+      "subject_id": "Glasgow-1065",
+      "relative_id": "Glasgow-4457",
+      "relationship": "father",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-kilwinning-1065-4457-father",
+      "basis": "The original 1683 Kilwinning baptism names George Glasgow and Jean Gardiner in Stevenston. Glasgow-4457 represents the named father.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
+      }
+    },
+    {
+      "subject_id": "Glasgow-4457",
+      "relative_id": "Glasgow-1065",
+      "relationship": "child",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-kilwinning-1065-4457-father",
+      "basis": "The original 1683 Kilwinning baptism names George Glasgow and Jean Gardiner in Stevenston. Glasgow-4457 represents the named father.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
       }
     },
     {
@@ -138351,6 +139128,108 @@
       "profile_names": {
         "Anderson-83920": "Jean Anderson",
         "record-ancestry-glasgow-001344713cac": "James Glasgow"
+      }
+    },
+    {
+      "subject_id": "Glasgow-3296",
+      "relative_id": "Glasgow-3910",
+      "relationship": "father",
+      "percent": 30,
+      "assessment_status": "uncertain",
+      "assertion_id": "clm-quothquan-3296-weaver-3910",
+      "basis": "Selected uncertain father of John Glasgow, the 1650 Quothquan testator: James Glasgow, weaver of Quothquan. James’s 1624 confirmation identifies a son whose first name may be John. The shared locality gives a plausible identity for comparison.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "quothquan-james-testament-1624",
+        "quothquan-john-testament-1650"
+      ],
+      "scope": "The first name is difficult to read, and John’s testament names his lawful sister Bessie but no parent. Identification with the earlier adult of Mid Calder or Montfoid remains disputed. Margaret Threipland’s maternity is unproved.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "hypothesis",
+      "hypothesis_status": "possible",
+      "profile_names": {
+        "Glasgow-3296": "John Glasgow of Quothquan",
+        "Glasgow-3910": "James Glasgow of Quothquan"
+      }
+    },
+    {
+      "subject_id": "Glasgow-3910",
+      "relative_id": "Glasgow-3296",
+      "relationship": "child",
+      "percent": 30,
+      "assessment_status": "uncertain",
+      "assertion_id": "clm-quothquan-3296-weaver-3910",
+      "basis": "Selected uncertain father of John Glasgow, the 1650 Quothquan testator: James Glasgow, weaver of Quothquan. James’s 1624 confirmation identifies a son whose first name may be John. The shared locality gives a plausible identity for comparison.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "quothquan-james-testament-1624",
+        "quothquan-john-testament-1650"
+      ],
+      "scope": "The first name is difficult to read, and John’s testament names his lawful sister Bessie but no parent. Identification with the earlier adult of Mid Calder or Montfoid remains disputed. Margaret Threipland’s maternity is unproved.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "hypothesis",
+      "hypothesis_status": "possible",
+      "profile_names": {
+        "Glasgow-3296": "John Glasgow of Quothquan",
+        "Glasgow-3910": "James Glasgow of Quothquan"
+      }
+    },
+    {
+      "subject_id": "Glasgow-3910",
+      "relative_id": "Glasgow-3921",
+      "relationship": "father",
+      "percent": 15,
+      "assessment_status": "uncertain",
+      "assertion_id": "clm-quothquan-3910-corsankell-3921",
+      "basis": "Selected uncertain father of James, the Quothquan weaver: James younger of Corsankell, Glasgow-3921. The 1559–60 teind list and 1571 reversion identify the older-generation candidate. The chronology permits parenthood.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "corsankell-teinds-1559-60",
+        "quothquan-james-court-1612",
+        "quothquan-james-testament-1624"
+      ],
+      "scope": "The documented households are Corsankell and Quothquan. No record connects them as father and son, and no shared tenancy or migration is established.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "hypothesis",
+      "hypothesis_status": "possible",
+      "profile_names": {
+        "Glasgow-3910": "James Glasgow of Quothquan",
+        "Glasgow-3921": "James Glasgow of Corsankell"
+      }
+    },
+    {
+      "subject_id": "Glasgow-3921",
+      "relative_id": "Glasgow-3910",
+      "relationship": "child",
+      "percent": 15,
+      "assessment_status": "uncertain",
+      "assertion_id": "clm-quothquan-3910-corsankell-3921",
+      "basis": "Selected uncertain father of James, the Quothquan weaver: James younger of Corsankell, Glasgow-3921. The 1559–60 teind list and 1571 reversion identify the older-generation candidate. The chronology permits parenthood.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "corsankell-teinds-1559-60",
+        "quothquan-james-court-1612",
+        "quothquan-james-testament-1624"
+      ],
+      "scope": "The documented households are Corsankell and Quothquan. No record connects them as father and son, and no shared tenancy or migration is established.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "hypothesis",
+      "hypothesis_status": "possible",
+      "profile_names": {
+        "Glasgow-3910": "James Glasgow of Quothquan",
+        "Glasgow-3921": "James Glasgow of Corsankell"
       }
     },
     {
@@ -138969,15 +139848,15 @@
       "subject_id": "record-ancestry-glasgow-050c063634eb",
       "relative_id": "Glasgow-1573",
       "relationship": "father",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-050c063634eb-father-20261105",
-      "basis": "Margaret Glasgow's baptism at Kilbirnie on 18 May 1834 (https://www.ancestry.co.uk/search/collections/60143/records/16385391) names James Glasgow and Margaret Anderson. The full transcript's mother's surname places Margaret in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. Margaret joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "Margaret's Kilbirnie register transcript gives birth on 16 March and baptism on 18 May 1834 and directly names James Glasgow and Margaret Anderson. The same couple recur in six sibling entries and an age-seven Margaret is in the 1841 Newton Street household.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-16385391"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "The uncertain identification with Mrs Margaret Cadwell is independent of the child’s documented parents. The parish source is a transcript.",
       "working_selection": true,
       "attachment_status": "hypothesis",
       "allow_new_relationship": true,
@@ -138998,15 +139877,15 @@
       "subject_id": "Glasgow-1573",
       "relative_id": "record-ancestry-glasgow-050c063634eb",
       "relationship": "child",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-050c063634eb-father-20261105",
-      "basis": "Margaret Glasgow's baptism at Kilbirnie on 18 May 1834 (https://www.ancestry.co.uk/search/collections/60143/records/16385391) names James Glasgow and Margaret Anderson. The full transcript's mother's surname places Margaret in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. Margaret joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "Margaret's Kilbirnie register transcript gives birth on 16 March and baptism on 18 May 1834 and directly names James Glasgow and Margaret Anderson. The same couple recur in six sibling entries and an age-seven Margaret is in the 1841 Newton Street household.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-16385391"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "The uncertain identification with Mrs Margaret Cadwell is independent of the child’s documented parents. The parish source is a transcript.",
       "working_selection": true,
       "attachment_status": "hypothesis",
       "allow_new_relationship": true,
@@ -139027,15 +139906,15 @@
       "subject_id": "record-ancestry-glasgow-050c063634eb",
       "relative_id": "Anderson-57123",
       "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-050c063634eb-mother-20261105",
-      "basis": "The baptism of 18 May 1834 (https://www.ancestry.co.uk/search/collections/60143/records/16385391) names the mother Margaret Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of Margaret's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "Margaret's Kilbirnie register transcript gives birth on 16 March and baptism on 18 May 1834 and directly names James Glasgow and Margaret Anderson. The same couple recur in six sibling entries and an age-seven Margaret is in the 1841 Newton Street household.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-16385391"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "The uncertain identification with Mrs Margaret Cadwell is independent of the child’s documented parents. The parish source is a transcript.",
       "working_selection": true,
       "attachment_status": "hypothesis",
       "allow_new_relationship": true,
@@ -139056,15 +139935,15 @@
       "subject_id": "Anderson-57123",
       "relative_id": "record-ancestry-glasgow-050c063634eb",
       "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-050c063634eb-mother-20261105",
-      "basis": "The baptism of 18 May 1834 (https://www.ancestry.co.uk/search/collections/60143/records/16385391) names the mother Margaret Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of Margaret's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "Margaret's Kilbirnie register transcript gives birth on 16 March and baptism on 18 May 1834 and directly names James Glasgow and Margaret Anderson. The same couple recur in six sibling entries and an age-seven Margaret is in the 1841 Newton Street household.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-16385391"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "The uncertain identification with Mrs Margaret Cadwell is independent of the child’s documented parents. The parish source is a transcript.",
       "working_selection": true,
       "attachment_status": "hypothesis",
       "allow_new_relationship": true,
@@ -139082,119 +139961,119 @@
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-0fa7ffc14439",
+      "subject_id": "Glasgow-4395",
       "relative_id": "Glasgow-1573",
       "relationship": "father",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-0fa7ffc14439-father-20261105",
-      "basis": "Elizabeth Glasgow's baptism at Kilbirnie on 18 Mar 1832 (https://www.ancestry.co.uk/search/collections/60143/records/23587535) names James Glasgow and Margaret Anderson. The full transcript's mother's surname places Elizabeth in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. Elizabeth joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "Elizabeth's Kilbirnie baptism names James Glasgow and Margaret Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-23587535"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-0fa7ffc14439.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4395.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-0fa7ffc14439": "Elizabeth Glasgow"
+        "Glasgow-4395": "Elizabeth Glasgow"
       }
     },
     {
       "subject_id": "Glasgow-1573",
-      "relative_id": "record-ancestry-glasgow-0fa7ffc14439",
+      "relative_id": "Glasgow-4395",
       "relationship": "child",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-0fa7ffc14439-father-20261105",
-      "basis": "Elizabeth Glasgow's baptism at Kilbirnie on 18 Mar 1832 (https://www.ancestry.co.uk/search/collections/60143/records/23587535) names James Glasgow and Margaret Anderson. The full transcript's mother's surname places Elizabeth in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. Elizabeth joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "Elizabeth's Kilbirnie baptism names James Glasgow and Margaret Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-23587535"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-0fa7ffc14439.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4395.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-0fa7ffc14439": "Elizabeth Glasgow"
+        "Glasgow-4395": "Elizabeth Glasgow"
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-0fa7ffc14439",
+      "subject_id": "Glasgow-4395",
       "relative_id": "Anderson-57123",
       "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-0fa7ffc14439-mother-20261105",
-      "basis": "The baptism of 18 Mar 1832 (https://www.ancestry.co.uk/search/collections/60143/records/23587535) names the mother Margaret Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of Elizabeth's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "Elizabeth's Kilbirnie baptism names James Glasgow and Margaret Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-23587535"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-0fa7ffc14439.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4395.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-0fa7ffc14439": "Elizabeth Glasgow"
+        "Glasgow-4395": "Elizabeth Glasgow"
       }
     },
     {
       "subject_id": "Anderson-57123",
-      "relative_id": "record-ancestry-glasgow-0fa7ffc14439",
+      "relative_id": "Glasgow-4395",
       "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-0fa7ffc14439-mother-20261105",
-      "basis": "The baptism of 18 Mar 1832 (https://www.ancestry.co.uk/search/collections/60143/records/23587535) names the mother Margaret Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of Elizabeth's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "Elizabeth's Kilbirnie baptism names James Glasgow and Margaret Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-23587535"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-0fa7ffc14439.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4395.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-0fa7ffc14439": "Elizabeth Glasgow"
+        "Glasgow-4395": "Elizabeth Glasgow"
       }
     },
     {
@@ -139978,119 +140857,119 @@
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-3501cf2f2001",
+      "subject_id": "Glasgow-4393",
       "relative_id": "Glasgow-1573",
       "relationship": "father",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-3501cf2f2001-father-20261105",
-      "basis": "William Glasgow's baptism at Kilbirnie on 5 Oct 1823 (https://www.ancestry.co.uk/search/collections/60143/records/13964869) names James Glasgow and Margat Anderson. The full transcript's mother's surname places William in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. William joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "William's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-13964869"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-3501cf2f2001.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4393.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-3501cf2f2001": "William Glasgow"
+        "Glasgow-4393": "William Glasgow"
       }
     },
     {
       "subject_id": "Glasgow-1573",
-      "relative_id": "record-ancestry-glasgow-3501cf2f2001",
+      "relative_id": "Glasgow-4393",
       "relationship": "child",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-3501cf2f2001-father-20261105",
-      "basis": "William Glasgow's baptism at Kilbirnie on 5 Oct 1823 (https://www.ancestry.co.uk/search/collections/60143/records/13964869) names James Glasgow and Margat Anderson. The full transcript's mother's surname places William in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. William joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "William's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-13964869"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-3501cf2f2001.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4393.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-3501cf2f2001": "William Glasgow"
+        "Glasgow-4393": "William Glasgow"
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-3501cf2f2001",
+      "subject_id": "Glasgow-4393",
       "relative_id": "Anderson-57123",
       "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-3501cf2f2001-mother-20261105",
-      "basis": "The baptism of 5 Oct 1823 (https://www.ancestry.co.uk/search/collections/60143/records/13964869) names the mother Margat Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of William's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "William's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-13964869"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-3501cf2f2001.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4393.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-3501cf2f2001": "William Glasgow"
+        "Glasgow-4393": "William Glasgow"
       }
     },
     {
       "subject_id": "Anderson-57123",
-      "relative_id": "record-ancestry-glasgow-3501cf2f2001",
+      "relative_id": "Glasgow-4393",
       "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-3501cf2f2001-mother-20261105",
-      "basis": "The baptism of 5 Oct 1823 (https://www.ancestry.co.uk/search/collections/60143/records/13964869) names the mother Margat Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of William's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "William's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-13964869"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-3501cf2f2001.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4393.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-3501cf2f2001": "William Glasgow"
+        "Glasgow-4393": "William Glasgow"
       }
     },
     {
@@ -140771,122 +141650,6 @@
       "profile_names": {
         "Whitehead-9630": "Agnes (Whitehead) Glasgow",
         "record-ancestry-glasgow-49c697fa7452": "Isobel Glasgow"
-      }
-    },
-    {
-      "subject_id": "record-ancestry-glasgow-4c1543b70f2e",
-      "relative_id": "Glasgow-1573",
-      "relationship": "father",
-      "percent": 85,
-      "assessment_status": "probable",
-      "assertion_id": "clm-r3-4c1543b70f2e-father-20261105",
-      "basis": "John Glasgow's baptism at Kilbirnie on 4 Aug 1836 (https://www.ancestry.co.uk/search/collections/60143/records/10377667) names James Glasgow and Margaret Anderson. The full transcript's mother's surname places John in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. John joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
-      "source_ids": [
-        "ancestry-60143-10377667"
-      ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
-      "working_selection": true,
-      "attachment_status": "hypothesis",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/record-ancestry-glasgow-4c1543b70f2e.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
-        }
-      ],
-      "profile_names": {
-        "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-4c1543b70f2e": "John Glasgow"
-      }
-    },
-    {
-      "subject_id": "Glasgow-1573",
-      "relative_id": "record-ancestry-glasgow-4c1543b70f2e",
-      "relationship": "child",
-      "percent": 85,
-      "assessment_status": "probable",
-      "assertion_id": "clm-r3-4c1543b70f2e-father-20261105",
-      "basis": "John Glasgow's baptism at Kilbirnie on 4 Aug 1836 (https://www.ancestry.co.uk/search/collections/60143/records/10377667) names James Glasgow and Margaret Anderson. The full transcript's mother's surname places John in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. John joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
-      "source_ids": [
-        "ancestry-60143-10377667"
-      ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
-      "working_selection": true,
-      "attachment_status": "hypothesis",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/record-ancestry-glasgow-4c1543b70f2e.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
-        }
-      ],
-      "profile_names": {
-        "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-4c1543b70f2e": "John Glasgow"
-      }
-    },
-    {
-      "subject_id": "record-ancestry-glasgow-4c1543b70f2e",
-      "relative_id": "Anderson-57123",
-      "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
-      "assertion_id": "clm-r3-4c1543b70f2e-mother-20261105",
-      "basis": "The baptism of 4 Aug 1836 (https://www.ancestry.co.uk/search/collections/60143/records/10377667) names the mother Margaret Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of John's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
-      "source_ids": [
-        "ancestry-60143-10377667"
-      ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
-      "working_selection": true,
-      "attachment_status": "hypothesis",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/record-ancestry-glasgow-4c1543b70f2e.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
-        }
-      ],
-      "profile_names": {
-        "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-4c1543b70f2e": "John Glasgow"
-      }
-    },
-    {
-      "subject_id": "Anderson-57123",
-      "relative_id": "record-ancestry-glasgow-4c1543b70f2e",
-      "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
-      "assertion_id": "clm-r3-4c1543b70f2e-mother-20261105",
-      "basis": "The baptism of 4 Aug 1836 (https://www.ancestry.co.uk/search/collections/60143/records/10377667) names the mother Margaret Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of John's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
-      "source_ids": [
-        "ancestry-60143-10377667"
-      ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
-      "working_selection": true,
-      "attachment_status": "hypothesis",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/record-ancestry-glasgow-4c1543b70f2e.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
-        }
-      ],
-      "profile_names": {
-        "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-4c1543b70f2e": "John Glasgow"
       }
     },
     {
@@ -141664,119 +142427,119 @@
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-ba1f435aba0d",
+      "subject_id": "Glasgow-4394",
       "relative_id": "Glasgow-1573",
       "relationship": "father",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-ba1f435aba0d-father-20261105",
-      "basis": "James Glasgow's baptism at Kilbirnie on 24 Apr 1825 (https://www.ancestry.co.uk/search/collections/60143/records/2397785) names James Glasgow and Margat Anderson. The full transcript's mother's surname places James in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. James joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "James's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-2397785"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-ba1f435aba0d.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4394.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-ba1f435aba0d": "James Glasgow"
+        "Glasgow-4394": "James Glasgow"
       }
     },
     {
       "subject_id": "Glasgow-1573",
-      "relative_id": "record-ancestry-glasgow-ba1f435aba0d",
+      "relative_id": "Glasgow-4394",
       "relationship": "child",
-      "percent": 85,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-ba1f435aba0d-father-20261105",
-      "basis": "James Glasgow's baptism at Kilbirnie on 24 Apr 1825 (https://www.ancestry.co.uk/search/collections/60143/records/2397785) names James Glasgow and Margat Anderson. The full transcript's mother's surname places James in the same couple's family as the attached children George (1829, Glasgow-3308), whose father is James Glasgow Glasgow-1573. James joins that sibling group at 85% probable, the level of the attached siblings' own father links.",
-      "reviewed": "2026-11-05",
+      "basis": "James's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-2397785"
       ],
-      "scope": "The draft was created (or held for identity review) only against unrelated same-name drafts; no catalogue child of this name and date exists in the family. The father percentage inherits the siblings' father-profile uncertainty. The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-ba1f435aba0d.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4394.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Glasgow-1573": "James Glasgow",
-        "record-ancestry-glasgow-ba1f435aba0d": "James Glasgow"
+        "Glasgow-4394": "James Glasgow"
       }
     },
     {
-      "subject_id": "record-ancestry-glasgow-ba1f435aba0d",
+      "subject_id": "Glasgow-4394",
       "relative_id": "Anderson-57123",
       "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-ba1f435aba0d-mother-20261105",
-      "basis": "The baptism of 24 Apr 1825 (https://www.ancestry.co.uk/search/collections/60143/records/2397785) names the mother Margat Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of James's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "James's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-2397785"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-ba1f435aba0d.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4394.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-ba1f435aba0d": "James Glasgow"
+        "Glasgow-4394": "James Glasgow"
       }
     },
     {
       "subject_id": "Anderson-57123",
-      "relative_id": "record-ancestry-glasgow-ba1f435aba0d",
+      "relative_id": "Glasgow-4394",
       "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-ba1f435aba0d-mother-20261105",
-      "basis": "The baptism of 24 Apr 1825 (https://www.ancestry.co.uk/search/collections/60143/records/2397785) names the mother Margat Anderson, matched to Margaret (Anderson) Glasgow Anderson-57123, the attached mother of James's brothers and sisters. Assessed 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "James's Kilbirnie baptism names James Glasgow and Margat Anderson. The same couple recur in the Kilbirnie baptism sequence and are attached to George and Robert. The household evidence distinguishes this family from the local same-name couples.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-2397785"
       ],
-      "scope": "The Ancestry rows are Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, not counted twice where already cited. Index transcripts only; original registers uninspected.",
+      "scope": "Indexed parish-register transcript. Whether the adult James was the child baptised to Ann Houston in 1799 is a separate question.",
       "working_selection": true,
-      "attachment_status": "hypothesis",
+      "attachment_status": "attached",
       "allow_new_relationship": true,
       "lifecycle": "current",
       "display": "current",
       "analysis_links": [
         {
-          "href": "/people/record-ancestry-glasgow-ba1f435aba0d.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
+          "href": "/people/glasgow-4394.html#research-findings",
+          "label": "Kilbirnie family review"
         }
       ],
       "profile_names": {
         "Anderson-57123": "Margaret (Anderson) Glasgow",
-        "record-ancestry-glasgow-ba1f435aba0d": "James Glasgow"
+        "Glasgow-4394": "James Glasgow"
       }
     },
     {
@@ -154691,15 +155454,15 @@
       "subject_id": "Glasgow-3308",
       "relative_id": "Anderson-57123",
       "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-glasgow-3308-mother-20261105",
-      "basis": "George Glasgow's baptism entry at Kilbirnie for 21 March 1829 (https://www.ancestry.co.uk/search/collections/60143/records/8124065) names father James Glasgow and mother Margaret Anderson. Margaret (Anderson) Glasgow, Anderson-57123, is George's attached WikiTree mother and the wife of the attached father James Glasgow (Glasgow-1573). The same couple's entries name her for Robert (1827, Glasgow-3309). The register confirms her as mother: 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "George's 1829 Kilbirnie baptism names James Glasgow and Margaret Anderson. The same named couple recur in the Kilbirnie baptism sequence and the family's 1841 census household links George to Margaret.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-8124065"
       ],
-      "scope": "The profile's birth year matches the entry but its exact date is not recorded. The Ancestry row is Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, so it is not counted twice where that index was already cited; the mother is assessed on her own from the register's mother clause, not inferred from the father. Index transcript only; original register uninspected.",
+      "scope": "The reviewed sources are parish and census transcriptions.",
       "working_selection": true,
       "attachment_status": "attached",
       "allow_new_relationship": true,
@@ -154720,15 +155483,15 @@
       "subject_id": "Anderson-57123",
       "relative_id": "Glasgow-3308",
       "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
+      "percent": 96,
+      "assessment_status": "proved",
       "assertion_id": "clm-r3-glasgow-3308-mother-20261105",
-      "basis": "George Glasgow's baptism entry at Kilbirnie for 21 March 1829 (https://www.ancestry.co.uk/search/collections/60143/records/8124065) names father James Glasgow and mother Margaret Anderson. Margaret (Anderson) Glasgow, Anderson-57123, is George's attached WikiTree mother and the wife of the attached father James Glasgow (Glasgow-1573). The same couple's entries name her for Robert (1827, Glasgow-3309). The register confirms her as mother: 88% probable.",
-      "reviewed": "2026-11-05",
+      "basis": "George's 1829 Kilbirnie baptism names James Glasgow and Margaret Anderson. The same named couple recur in the Kilbirnie baptism sequence and the family's 1841 census household links George to Margaret.",
+      "reviewed": "2026-11-28",
       "source_ids": [
         "ancestry-60143-8124065"
       ],
-      "scope": "The profile's birth year matches the entry but its exact date is not recorded. The Ancestry row is Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, so it is not counted twice where that index was already cited; the mother is assessed on her own from the register's mother clause, not inferred from the father. Index transcript only; original register uninspected.",
+      "scope": "The reviewed sources are parish and census transcriptions.",
       "working_selection": true,
       "attachment_status": "attached",
       "allow_new_relationship": true,
@@ -157111,64 +157874,6 @@
       "profile_names": {
         "Ferguson-15168": "Agnes (Ferguson) Glasgow",
         "Glasgow-3426": "Hugh Glasgow"
-      }
-    },
-    {
-      "subject_id": "Glasgow-3427",
-      "relative_id": "McConnachie-196",
-      "relationship": "mother",
-      "percent": 88,
-      "assessment_status": "probable",
-      "assertion_id": "clm-r3-glasgow-3427-mother-20261105",
-      "basis": "Robert Glasgow's baptism entry at Beith for 9 May 1825 (https://www.ancestry.co.uk/search/collections/60143/records/22822578) names father Robert Glasgow and mother Jean Mcconnohy. Jane (McConnachie) Glasgow, McConnachie-196, is the catalogue woman matching that mother and the wife of the attached father Robert Glasgow (Glasgow-3428). The register spells her Mcconnohy; the profile's McConnachie. Jane (McConnachie) Glasgow-196 is the catalogue wife of Robert-3428, not yet attached to Robert-3427 as mother. The register names her as mother: 88% probable.",
-      "reviewed": "2026-11-05",
-      "source_ids": [
-        "ancestry-60143-22822578"
-      ],
-      "scope": "The Ancestry row is Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, so it is not counted twice where that index was already cited; the mother is assessed on her own from the register's mother clause, not inferred from the father. Index transcript only; original register uninspected.",
-      "working_selection": true,
-      "attachment_status": "hypothesis",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/glasgow-3427.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
-        }
-      ],
-      "profile_names": {
-        "Glasgow-3427": "Robert Glasgow",
-        "McConnachie-196": "Jane (McConnachie) Glasgow"
-      }
-    },
-    {
-      "subject_id": "McConnachie-196",
-      "relative_id": "Glasgow-3427",
-      "relationship": "child",
-      "percent": 88,
-      "assessment_status": "probable",
-      "assertion_id": "clm-r3-glasgow-3427-mother-20261105",
-      "basis": "Robert Glasgow's baptism entry at Beith for 9 May 1825 (https://www.ancestry.co.uk/search/collections/60143/records/22822578) names father Robert Glasgow and mother Jean Mcconnohy. Jane (McConnachie) Glasgow, McConnachie-196, is the catalogue woman matching that mother and the wife of the attached father Robert Glasgow (Glasgow-3428). The register spells her Mcconnohy; the profile's McConnachie. Jane (McConnachie) Glasgow-196 is the catalogue wife of Robert-3428, not yet attached to Robert-3427 as mother. The register names her as mother: 88% probable.",
-      "reviewed": "2026-11-05",
-      "source_ids": [
-        "ancestry-60143-22822578"
-      ],
-      "scope": "The Ancestry row is Ancestry's copy of the FamilySearch Scotland Births and Baptisms index, so it is not counted twice where that index was already cited; the mother is assessed on her own from the register's mother clause, not inferred from the father. Index transcript only; original register uninspected.",
-      "working_selection": true,
-      "attachment_status": "hypothesis",
-      "allow_new_relationship": true,
-      "lifecycle": "current",
-      "display": "current",
-      "analysis_links": [
-        {
-          "href": "/people/glasgow-3427.html#research-findings",
-          "label": "Ancestry Scottish baptism transcripts review"
-        }
-      ],
-      "profile_names": {
-        "Glasgow-3427": "Robert Glasgow",
-        "McConnachie-196": "Jane (McConnachie) Glasgow"
       }
     },
     {
@@ -160328,6 +161033,190 @@
       }
     },
     {
+      "subject_id": "Riddet-8",
+      "relative_id": "Riddet-10",
+      "relationship": "father",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-riddet-8-10-father",
+      "basis": "The 1828 parish index names John Riddat and May Barclay. The 1841 and 1851 family returns identify the same Janet and name John and his wife Marion. Both Marion Barclay and Marion Riddet are indexed at the same 1868 death reference. The surviving live profiles match the couple and the census family.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilbirnie-janet-riddat-index-1828",
+        "kilbirnie-janet-riddet-census-1851",
+        "kilbirnie-john-riddet-may-barclay-marriage-1819",
+        "kilbirnie-marion-barclay-riddet-death-1868"
+      ],
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Barclay-5050": "May (Marion) Barclay",
+        "Riddet-10": "John Riddet",
+        "Riddet-8": "Janet Riddet"
+      }
+    },
+    {
+      "subject_id": "Riddet-10",
+      "relative_id": "Riddet-8",
+      "relationship": "child",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-riddet-8-10-father",
+      "basis": "The 1828 parish index names John Riddat and May Barclay. The 1841 and 1851 family returns identify the same Janet and name John and his wife Marion. Both Marion Barclay and Marion Riddet are indexed at the same 1868 death reference. The surviving live profiles match the couple and the census family.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilbirnie-janet-riddat-index-1828",
+        "kilbirnie-janet-riddet-census-1851",
+        "kilbirnie-john-riddet-may-barclay-marriage-1819",
+        "kilbirnie-marion-barclay-riddet-death-1868"
+      ],
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Barclay-5050": "May (Marion) Barclay",
+        "Riddet-10": "John Riddet",
+        "Riddet-8": "Janet Riddet"
+      }
+    },
+    {
+      "subject_id": "Riddet-8",
+      "relative_id": "Barclay-5050",
+      "relationship": "mother",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-riddet-8-barclay-5050-mother",
+      "basis": "The 1828 parish index names John Riddat and May Barclay. The 1841 and 1851 family returns identify the same Janet and name John and his wife Marion. Both Marion Barclay and Marion Riddet are indexed at the same 1868 death reference. The surviving live profiles match the couple and the census family.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilbirnie-janet-riddat-index-1828",
+        "kilbirnie-janet-riddet-census-1851",
+        "kilbirnie-john-riddet-may-barclay-marriage-1819",
+        "kilbirnie-marion-barclay-riddet-death-1868"
+      ],
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Barclay-5050": "May (Marion) Barclay",
+        "Riddet-10": "John Riddet",
+        "Riddet-8": "Janet Riddet"
+      }
+    },
+    {
+      "subject_id": "Barclay-5050",
+      "relative_id": "Riddet-8",
+      "relationship": "child",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-riddet-8-barclay-5050-mother",
+      "basis": "The 1828 parish index names John Riddat and May Barclay. The 1841 and 1851 family returns identify the same Janet and name John and his wife Marion. Both Marion Barclay and Marion Riddet are indexed at the same 1868 death reference. The surviving live profiles match the couple and the census family.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilbirnie-janet-riddat-index-1828",
+        "kilbirnie-janet-riddet-census-1851",
+        "kilbirnie-john-riddet-may-barclay-marriage-1819",
+        "kilbirnie-marion-barclay-riddet-death-1868"
+      ],
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Barclay-5050": "May (Marion) Barclay",
+        "Riddet-10": "John Riddet",
+        "Riddet-8": "Janet Riddet"
+      }
+    },
+    {
+      "subject_id": "record-ancestry-glasgow-b6870d83682b",
+      "relative_id": "Glasgow-1142",
+      "relationship": "father",
+      "percent": 90,
+      "assessment_status": "proved",
+      "assertion_id": "clm-stevenston-1801-william-father-glasgow-1142",
+      "basis": "The original Stevenston kirk session minute, 29 November 1801, records Helen Gibson naming James Glasgow of Ardeer as her child’s father and producing his signed acknowledgment of their relationship and letters written after his departure for the West Indies about 1800. The subsequent Stevenston baptism names the same parents for William. Crawfurd independently identifies James baptised at Kilbirnie in 1750 as an Ayrshire man who went to St Vincent, and records Brodie’s recollection of his earlier trade in Lochwinnoch. Name, locality, migration and chronology converge on Glasgow-1142. The Ayrshire namesake already fathering a child in 1744 is a weaker fit by chronology, while the West Calder James has different parents and no documented Ardeer or West Indies connection.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "stevenston-gibson-glasgow-session-1801",
+        "ancestry-60143-3241869",
+        "crawfurd-glasgow-1750-st-vincent"
+      ],
+      "scope": "The original minute supplies no age, parentage or island for James and the acknowledgment and correspondence have yet to be located. The specific adult identification is inferred. The published 1803 trust summary names two other reputed sons and does not mention William. The finding gives no proof of a marriage or of the other claimed children.",
+      "last_test": "Original Stevenston minutes, CH2/336/2, image 49, compared with the baptism and Crawfurd manuscript.",
+      "next_test": "Locate the signed acknowledgment, letters or an Ardeer record naming this James more fully.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-1142",
+      "relative_id": "record-ancestry-glasgow-b6870d83682b",
+      "relationship": "child",
+      "percent": 90,
+      "assessment_status": "proved",
+      "assertion_id": "clm-stevenston-1801-william-father-glasgow-1142",
+      "basis": "The original Stevenston kirk session minute, 29 November 1801, records Helen Gibson naming James Glasgow of Ardeer as her child’s father and producing his signed acknowledgment of their relationship and letters written after his departure for the West Indies about 1800. The subsequent Stevenston baptism names the same parents for William. Crawfurd independently identifies James baptised at Kilbirnie in 1750 as an Ayrshire man who went to St Vincent, and records Brodie’s recollection of his earlier trade in Lochwinnoch. Name, locality, migration and chronology converge on Glasgow-1142. The Ayrshire namesake already fathering a child in 1744 is a weaker fit by chronology, while the West Calder James has different parents and no documented Ardeer or West Indies connection.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "stevenston-gibson-glasgow-session-1801",
+        "ancestry-60143-3241869",
+        "crawfurd-glasgow-1750-st-vincent"
+      ],
+      "scope": "The original minute supplies no age, parentage or island for James and the acknowledgment and correspondence have yet to be located. The specific adult identification is inferred. The published 1803 trust summary names two other reputed sons and does not mention William. The finding gives no proof of a marriage or of the other claimed children.",
+      "last_test": "Original Stevenston minutes, CH2/336/2, image 49, compared with the baptism and Crawfurd manuscript.",
+      "next_test": "Locate the signed acknowledgment, letters or an Ardeer record naming this James more fully.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4457",
+      "relative_id": "Gardiner-6839",
+      "relationship": "spouse",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-stevenston-4457-gardiner-6839-spouse",
+      "basis": "The 1678 Kilwinning marriage index and both children’s baptism entries name this pair.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
+      }
+    },
+    {
+      "subject_id": "Gardiner-6839",
+      "relative_id": "Glasgow-4457",
+      "relationship": "spouse",
+      "percent": 98,
+      "assessment_status": "proved",
+      "assertion_id": "clm-stevenston-4457-gardiner-6839-spouse",
+      "basis": "The 1678 Kilwinning marriage index and both children’s baptism entries name this pair.",
+      "reviewed": "2026-11-30",
+      "source_ids": [
+        "kilwinning-john-glasgow-baptisms-1683"
+      ],
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "profile_names": {
+        "Gardiner-6839": "Jean Gardiner",
+        "Glasgow-1064": "Agnes Glasgow",
+        "Glasgow-1065": "John Glasgow",
+        "Glasgow-4453": "John Glasgow of Boog",
+        "Glasgow-4457": "George Glasgow of Stevenston"
+      }
+    },
+    {
       "subject_id": "Glasgow-2878",
       "relative_id": "Glasgow-1238",
       "relationship": "father",
@@ -160612,6 +161501,280 @@
         "william590-1888-biographical-parentage"
       ],
       "scope": "Subjective 96% for this complete existing profile pair. The original 1888 published biography names both parents and matches William’s distinctive name, Geneva College graduation in 1880, Allegheny Seminary and Baltimore pastorate. This is the author’s own lifetime biographical statement, not a contemporary birth register. The attributed author also wrote the held family typescript, so the two accounts are not independent witnesses. Page 526 reports birth on 1 July 1856 at Northwood, Logan County; the retained profile says 5 July 1856 at Youngstown, Mahoning County. That vital conflict remains open and no vital field is changed. The retained 1850 William Glasgow census citation cannot describe this 1856-born subject and is not corroboration. Existing family attachments and live WikiTree certainty flags are unchanged; an unmarked prior flag is not a 0% baseline."
+    },
+    {
+      "subject_id": "Williamson-22514",
+      "relative_id": "Sym-76",
+      "relationship": "mother",
+      "percent": 97,
+      "assessment_status": "proved",
+      "assertion_id": "clm-williamson-22514-sym-76-mother-20261201",
+      "basis": "The 1807 index names Margaret Sym and Archibald Williamson as parents. The 1830 wedding notice names the bride’s father as the Rev. Archibald Williamson of Glasgow. The 1804 entries establish the parental couple and her daughter Margaret Sym Glasgow provides additional corroboration.",
+      "reviewed": "2026-12-01",
+      "source_ids": [
+        "sp-opr-7697346-margaret-williamson",
+        "sp-opr-glasgow-1804-williamson-sym",
+        "sp-opr-port-glasgow-1804-williamson-sime"
+      ],
+      "scope": "The original 1807 register image remains unread. The identity of the older Margaret with the 1849 widow is separate.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "analysis_links": [
+        {
+          "href": "/people/williamson-22514.html#research-findings",
+          "label": "1807 parish register and 1804 marriage evidence"
+        }
+      ],
+      "profile_names": {
+        "Sym-76": "Margaret (Sym) Williamson",
+        "Williamson-22514": "Margaret (Williamson) Glasgow"
+      }
+    },
+    {
+      "subject_id": "Sym-76",
+      "relative_id": "Williamson-22514",
+      "relationship": "child",
+      "percent": 97,
+      "assessment_status": "proved",
+      "assertion_id": "clm-williamson-22514-sym-76-mother-20261201",
+      "basis": "The 1807 index names Margaret Sym and Archibald Williamson as parents. The 1830 wedding notice names the bride’s father as the Rev. Archibald Williamson of Glasgow. The 1804 entries establish the parental couple and her daughter Margaret Sym Glasgow provides additional corroboration.",
+      "reviewed": "2026-12-01",
+      "source_ids": [
+        "sp-opr-7697346-margaret-williamson",
+        "sp-opr-glasgow-1804-williamson-sym",
+        "sp-opr-port-glasgow-1804-williamson-sime"
+      ],
+      "scope": "The original 1807 register image remains unread. The identity of the older Margaret with the 1849 widow is separate.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "analysis_links": [
+        {
+          "href": "/people/williamson-22514.html#research-findings",
+          "label": "1807 parish register and 1804 marriage evidence"
+        }
+      ],
+      "profile_names": {
+        "Sym-76": "Margaret (Sym) Williamson",
+        "Williamson-22514": "Margaret (Williamson) Glasgow"
+      }
+    },
+    {
+      "subject_id": "Glasgow-3427",
+      "relative_id": "Glasgow-2963",
+      "relationship": "father",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-3427-live-glasgow-2963-20261129",
+      "basis": "The Beith baptism records Robert’s 9 May 1825 birth and names his father Robert Glasgow. The former father profile cited that exact event and was merged with Glasgow-2963. The 1841 Crooked Dam household includes a younger Robert of consistent age with Robert Glasgow, teacher, Jean and Rachel.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-22822578"
+      ],
+      "scope": "The baptism was reviewed through an index. The 1841 household gives no relationships. The parents’ own origins remain separate questions.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current",
+      "profile_names": {
+        "Glasgow-2963": "Robert Glasgow",
+        "Glasgow-3427": "Robert Glasgow"
+      }
+    },
+    {
+      "subject_id": "Glasgow-2963",
+      "relative_id": "Glasgow-3427",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-3427-live-glasgow-2963-20261129",
+      "basis": "The Beith baptism records Robert’s 9 May 1825 birth and names his father Robert Glasgow. The former father profile cited that exact event and was merged with Glasgow-2963. The 1841 Crooked Dam household includes a younger Robert of consistent age with Robert Glasgow, teacher, Jean and Rachel.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-22822578"
+      ],
+      "scope": "The baptism was reviewed through an index. The 1841 household gives no relationships. The parents’ own origins remain separate questions.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current",
+      "profile_names": {
+        "Glasgow-2963": "Robert Glasgow",
+        "Glasgow-3427": "Robert Glasgow"
+      }
+    },
+    {
+      "subject_id": "Glasgow-3427",
+      "relative_id": "McConechie-2",
+      "relationship": "mother",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-3427-live-mcconechie-2-20261129",
+      "basis": "The Beith baptism names Jean Mcconnohy as Robert’s mother. The former mother profile cited that exact event and was merged with McConechie-2. The 1841 Crooked Dam household includes Jean and a younger Robert of consistent age with Robert Glasgow, teacher, and Rachel.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-22822578"
+      ],
+      "scope": "The baptism was reviewed through an index. The 1841 household gives no relationships. The parents’ own origins remain separate questions.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current",
+      "profile_names": {
+        "Glasgow-3427": "Robert Glasgow",
+        "McConechie-2": "Jean McConechie"
+      }
+    },
+    {
+      "subject_id": "McConechie-2",
+      "relative_id": "Glasgow-3427",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-3427-live-mcconechie-2-20261129",
+      "basis": "The Beith baptism names Jean Mcconnohy as Robert’s mother. The former mother profile cited that exact event and was merged with McConechie-2. The 1841 Crooked Dam household includes Jean and a younger Robert of consistent age with Robert Glasgow, teacher, and Rachel.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "ancestry-60143-22822578"
+      ],
+      "scope": "The baptism was reviewed through an index. The 1841 household gives no relationships. The parents’ own origins remain separate questions.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current",
+      "profile_names": {
+        "Glasgow-3427": "Robert Glasgow",
+        "McConechie-2": "Jean McConechie"
+      }
+    },
+    {
+      "subject_id": "Glasgow-4449",
+      "relative_id": "Glasgow-1573",
+      "relationship": "father",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-assertion:clm-glasgow-4449-father-kilbirnie-1866",
+      "basis": "The 1866 civil death index names both parents. The same pair and parish are supported by parish baptisms of their other children and James’s 1862 death register. Both links are attached and marked Confident on WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-655050305b4c7e0b"
+      ],
+      "scope": "The indexed reading was inspected. The original register, baptism and Allan’s census households remain unverified.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-1573",
+      "relative_id": "Glasgow-4449",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-assertion:clm-glasgow-4449-father-kilbirnie-1866",
+      "basis": "The 1866 civil death index names both parents. The same pair and parish are supported by parish baptisms of their other children and James’s 1862 death register. Both links are attached and marked Confident on WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-655050305b4c7e0b"
+      ],
+      "scope": "The indexed reading was inspected. The original register, baptism and Allan’s census households remain unverified.",
+      "working_selection": true,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4449",
+      "relative_id": "Anderson-57123",
+      "relationship": "mother",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-assertion:clm-glasgow-4449-mother-kilbirnie-1866",
+      "basis": "The 1866 civil death index names both parents. The same pair and parish are supported by parish baptisms of their other children and James’s 1862 death register. Both links are attached and marked Confident on WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-655050305b4c7e0b"
+      ],
+      "scope": "The indexed reading was inspected. The original register, baptism and Allan’s census households remain unverified.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Anderson-57123",
+      "relative_id": "Glasgow-4449",
+      "relationship": "child",
+      "percent": 95,
+      "assessment_status": "proved",
+      "assertion_id": "glasgow-assertion:clm-glasgow-4449-mother-kilbirnie-1866",
+      "basis": "The 1866 civil death index names both parents. The same pair and parish are supported by parish baptisms of their other children and James’s 1862 death register. Both links are attached and marked Confident on WikiTree.",
+      "reviewed": "2026-11-29",
+      "source_ids": [
+        "rec-655050305b4c7e0b"
+      ],
+      "scope": "The indexed reading was inspected. The original register, baptism and Allan’s census households remain unverified.",
+      "working_selection": false,
+      "attachment_status": "attached",
+      "allow_new_relationship": true,
+      "lifecycle": "current",
+      "display": "current"
+    },
+    {
+      "subject_id": "Glasgow-4463",
+      "relative_id": "Glasgow-4157",
+      "relationship": "father",
+      "percent": 98,
+      "assessment_status": "selected",
+      "assertion_id": "glasgow-assertion:glasgow-4463-father-glasgow-4157",
+      "basis": "The Irvine index of 7 November 1744 names father James Glasgow and mother Helen Nasmith. Their named Irvine household is represented by Glasgow-4157 and other recorded children.",
+      "reviewed": "2026-12-02",
+      "source_ids": [],
+      "scope": "Checked index transcripts of the same entry. The father’s birth identity and the child’s adult life are separate questions."
+    },
+    {
+      "subject_id": "Glasgow-4157",
+      "relative_id": "Glasgow-4463",
+      "relationship": "child",
+      "percent": 98,
+      "assessment_status": "selected",
+      "assertion_id": "glasgow-assertion:glasgow-4463-father-glasgow-4157",
+      "basis": "The Irvine index of 7 November 1744 names father James Glasgow and mother Helen Nasmith. Their named Irvine household is represented by Glasgow-4157 and other recorded children.",
+      "reviewed": "2026-12-02",
+      "source_ids": [],
+      "scope": "Checked index transcripts of the same entry. The father’s birth identity and the child’s adult life are separate questions."
+    },
+    {
+      "subject_id": "Glasgow-4463",
+      "relative_id": "Nasmith-37",
+      "relationship": "mother",
+      "percent": 98,
+      "assessment_status": "selected",
+      "assertion_id": "glasgow-assertion:glasgow-4463-mother-nasmith-37",
+      "basis": "The Irvine index dated 7 November 1744 explicitly identifies Helen Nasmith as the mother. The same parent pair recurs in the Irvine baptisms for John, Allan and Susanna.",
+      "reviewed": "2026-12-02",
+      "source_ids": [],
+      "scope": "Checked index transcripts; no separate life record for the child was identified."
+    },
+    {
+      "subject_id": "Nasmith-37",
+      "relative_id": "Glasgow-4463",
+      "relationship": "child",
+      "percent": 98,
+      "assessment_status": "selected",
+      "assertion_id": "glasgow-assertion:glasgow-4463-mother-nasmith-37",
+      "basis": "The Irvine index dated 7 November 1744 explicitly identifies Helen Nasmith as the mother. The same parent pair recurs in the Irvine baptisms for John, Allan and Susanna.",
+      "reviewed": "2026-12-02",
+      "source_ids": [],
+      "scope": "Checked index transcripts; no separate life record for the child was identified."
     }
   ]
 }

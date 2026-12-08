@@ -4,23 +4,37 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const script = fs.readFileSync('tools/record_search.js', 'utf8');
 const tick = () => new Promise(resolve => setImmediate(resolve));
-async function start(search, rows, selected = null) {
+async function start(search, rows, selected = null, sourceIndex = null) {
   const events = {}, elements = {};
   for (const id of ['record-query','record-from','record-to','record-region','record-category','record-quality','r-record-citation','record-sort','record-count','record-results','record-reset','records-scope']) {
     elements[id] = {value:'',tagName:'INPUT',textContent:'',innerHTML:'',addEventListener(){},querySelectorAll(){return []},querySelector(){return null},insertAdjacentHTML(_,html){this.innerHTML+=html},scrollIntoView(){}};
   }
+  if (sourceIndex) {
+    for (const id of ['unified-source-count','unified-source-results','more-source-results','record-place']) {
+      elements[id] = {value:'',textContent:'',innerHTML:'',addEventListener(){}};
+    }
+  }
   const location = {search,pathname:'/records/',href:'http://site/records/'+search};
   let context = selected;
   const research = {ready:Promise.resolve(),canonical:id=>String(id).toLowerCase(),context:()=>context,scopeIds:async c=>new Set(c.scope==='family'?['person','relative']:['person'])};
-  const sandbox = {URL,URLSearchParams,AbortController,DOMException,setTimeout,clearTimeout,CustomEvent:class{},location,
+  const sandbox = {URL,URLSearchParams,AbortController,AbortSignal,DOMException,setTimeout,clearTimeout,CustomEvent:class{},location,
     history:{replaceState(_,__,url){location.search=new URL(url,'http://site').search}},
     document:{currentScript:{src:'http://site/records/search.js'},querySelector(selector){return elements[selector.split(',').at(-1).slice(1)]},addEventListener(name,callback){events[name]=callback}},
-    window:{GlasgowResearch:research,dispatchEvent(){}},fetch:async()=>({ok:true,json:async()=>rows})};
+    window:{GlasgowResearch:research,dispatchEvent(){}},fetch:async url=>({ok:true,json:async()=>String(url).includes('master-index') ? sourceIndex : rows})};
   vm.runInNewContext(script,sandbox);await tick();await tick();
   return {elements,async select(next,query){context=next;location.search=query;events['glasgow:context']();await tick();await tick();}};
 }
 const row=(id,region)=>({catalogue_id:id,person:id,filter_year:1800,region});
 (async()=>{
+  const reference = {i:'c-a',t:'Parish register',pl:['Lisnagaver'],y:1850,a:'c',p:[['Selected person','/people/person.html']]};
+  const sourceIndex = {evidence:{c:'Citation only'},rows:[reference,
+    {...reference,i:'c-b',y:1851}, {...reference,i:'c-c',pl:['Kilrea']},
+    {...reference,i:'c-d',p:[['Someone else','/people/another.html']]}]};
+  const grouped = await start('?person=Person&place=Lisnagaver&from=1850&to=1850', [],
+    {kind:'person',id:'Person',name:'Selected person'}, sourceIndex);
+  assert.equal(grouped.elements['unified-source-count'].textContent,'1');
+  assert.match(grouped.elements['unified-source-results'].innerHTML,/id=c-a#source-list/);
+  assert.match(grouped.elements['unified-source-results'].innerHTML,/Citation only/);
   const rows=[...Array.from({length:6},()=>row('person','Ireland')),...Array.from({length:31},()=>row('relative','Ireland'))];
   const page=await start('?person=Person',rows,{kind:'person',id:'Person',name:'Selected person',scope:'person'});
   assert.match(page.elements['record-count'].textContent,/of 6 record entries/);

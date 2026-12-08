@@ -237,6 +237,7 @@ def render_walkthrough(review):
         ident = step_id(step, number)
         overlay, key = marks_markup(step.get("marks", []))
         caption = step.get("page_label", review["record"])
+        credit = step.get("image_credit", "Crown copyright, National Records of Scotland / ScotlandsPeople.")
         if approved_preview(step.get("image")):
             url = image_url(step)
             figure = (f'<a class="tx-image-link" href="{e(url)}" data-tx-zoom data-tx-caption="{e(caption)}" '
@@ -246,7 +247,7 @@ def render_walkthrough(review):
                       '<div class="tx-image-tools"><span>Click the manuscript to enlarge</span>'
                       '<button type="button" data-tx-toggle aria-pressed="true">Highlights on</button></div>'
                       + key + f'<figcaption>{e(caption)}. Cropped from the supplied original; '
-                      '&copy; Crown copyright, National Records of Scotland / ScotlandsPeople. '
+                      f'&copy; {e(credit)} '
                       'Coloured boxes are reading aids, not part of the manuscript.</figcaption>')
         else:
             figure = f'<p class="tx-licensed-withheld">{WITHHELD_NOTICE}</p><figcaption>{e(caption)}. {WITHHELD_NOTICE}.</figcaption>'

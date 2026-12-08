@@ -1,6 +1,6 @@
 {
   "id": "research-irish-moneymore",
-  "reviewed": "2026-11-18",
+  "reviewed": "2026-11-27",
   "kicker": "Profile and locality reconciliation",
   "title": "Moneymore: a labelled tree under review",
   "standfirst": "The American brothers’ father remains a possible Moneymore candidate. The letter-defined Irish sibling family has probable parent links of its own; Corvanaghan, Scottish ancestry and migration remain separate unresolved identities.",
@@ -29,6 +29,34 @@
   "question": "Can Irish evidence identify William Walter Glasgow or reconcile the competing attached fathers?",
   "answer": "The established Robert–Arthur–Joseph brotherhood and John of Peters Township’s probable sibling placement do not identify their father. The saved James-of-Moneymore proposals are Robert-12 30%, Arthur-649 and Joseph-1543 35% each, John-4027 30%, and Mary-4030 22%. The Irish family letter separately supports James-1024, Samuel-1492, Robert-2425 and William-2426 as sons of James-1025 at 78%, 76%, 77% and 84%; those family roles do not identify the American emigrants, the Corvanaghan householder or the Drumcarn testator. The original 1779 Peters register now names John’s own household, while Nancy/Agnes remains only a possible later identity. The older William’s selected Scottish family comparisons and the new Bankhead trade/residence supply no Irish migration record. The Galway/Ulster locality conflict and competing adult identities remain open.",
   "chapters": [
+    {
+      "id": "early-american-newspapers",
+      "title": "Newspaper evidence in Virginia and Pennsylvania",
+      "period": "1812–1840 · original newspaper passages",
+      "body": [
+        "The 1818 Richmond Enquirer describes land on North River above Arthur Glasgow’s land and a separate tract adjoining him. The name and Rockbridge locality strongly identify the landholder as Arthur Glasgow, Glasgow-649. The report supplies a title search for Arthur’s own parcels.",
+        "The 1828 Rockbridge canal petitioner is most likely Joseph Glasgow, Glasgow-648. Robert Arthur Glasgow, Glasgow-902, is the leading candidate for the 1840 Rockbridge convention delegate. Both profile identifications remain provisional. The 1813 advertiser named Joseph Glasgow is assessed separately.",
+        "Pennsylvania Democrats recommended the York County Hugh Glasgow as a presidential elector in 1812. These records document American associations. The immigrant family’s Irish parentage still requires evidence from the proposed origin locality."
+      ],
+      "evidence": [
+        {
+          "label": "Arthur Glasgow’s Rockbridge land",
+          "url": "/people/glasgow-649.html#research-findings"
+        },
+        {
+          "label": "Joseph Glasgow and the Blue Ridge canal petition",
+          "url": "/people/glasgow-648.html#research-findings"
+        },
+        {
+          "label": "Robert Arthur Glasgow and the 1840 delegate list",
+          "url": "/people/glasgow-902.html#research-findings"
+        },
+        {
+          "label": "Hugh Glasgow’s electoral nomination",
+          "url": "/people/glasgow-2873.html#research-findings"
+        }
+      ]
+    },
     {
       "id": "nancy-faris-quoted-father",
       "anchor_alias": "nancy-faris-quoted-father",
@@ -874,5 +902,5 @@
     }
   ],
   "sources_note": "The study links to maintained person findings and the cited printed family history, record indexes and inspected register copies. Record identity, family role and profile identity are assessed separately. The Kirknewton marriage and baptism originals, the underlying York sources and the Greenwich Packet prize papers remain uninspected.",
-  "reviewed_on": "2026-11-18"
+  "reviewed_on": "2026-11-27"
 }

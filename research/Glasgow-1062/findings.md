@@ -43,3 +43,11 @@ Next useful test: Check the original parish page if a transcript-date conflict a
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: John Glasgow, 02 Jul 1721, record SCOT/OPR/BAP/3626585](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3626585&tab=this)
+
+## Ayrshire Crossroads evidence review — 2 December 2026
+
+The Byres residence in the 1721 baptism gives this John priority as a candidate for [Mary Auld’s husband](/people/glasgow-2467.html) recorded at Byres in 1750, and for comparison with his namesake, the merchant at Byres in [Hugh’s 1751 testament](/research/transcriptions/hugh-1751/). The 1721 entry documents his parents. The two adult identifications are conditional.
+
+## John Glasgow in the original seat-rent accounts
+
+[Original Kilwinning seat-rent accounts, CH2/591/26, image 25](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-591-26/GAZ00689?image_number=25), east-end standing desks 1 and 5, name Mary Gemmell, spouse to John Glasgow, for rent through Whitsunday 1748. At desk 5, the account says “Ditto Service and John Glasgow in Byreloan” owed a year’s rent at Whitsunday 1748. The following line lists John Glasgow and Alexander Stewart, gardener, at Whitsunday 1748 with three years of rent due at Whitsunday 1751. [Image 29](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-591-26/GAZ00689?image_number=29) repeats the Byreloan designation. [Image 33](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-591-26/GAZ00689?image_number=33) names John Glasgow in Byreloan for five years’ rent through Whitsunday 1752. This is independent evidence for an adult John at Byreloan during the 1750 baptism and 1751 probate. The occupation ‘gardener’ describes Stewart. The rents omit John’s wife at desk 5 and give no trade. Mary Gemmell’s entry supplies a competing contemporary household, so the two Johns cannot be collapsed on name alone.

@@ -35,3 +35,9 @@ Next useful test: Compare later Robert records against this exact birth and coup
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: Robert Glasgow, 23 Jul 1728, record SCOT/OPR/BAP/3574325](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3574325&tab=this)
+
+## Irvine heirs index — 1806
+
+On 28 November 1806 Robert was served heir to a share of the estate of his sister [Janet](/people/glasgow-3423.html), daughter of [John Glasgow](/people/glasgow-1077.html), merchant in Irvine. Their niece Agnes Glasgow, also called Mudie or Ferguson, was served heir to both Janet and [Sarah](/people/glasgow-4122.html). Robert’s own entry names Janet alone. This is a dated record of Robert as an adult. Robert of Montgreenan was the son of Dr Robert Glasgow. [Printed index, 1800–1809, vol. III, p. 23, monthly nos. 12–13](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9MR-F).
+
+The later services of Hugh and Janet Moodie describe their mother as Agnes Ferguson of Chamberhouses, wife of Captain James Moodie in Irvine. With the Irvine place and the two surnames, this is a strong match for Janet and Sarah’s niece. The 1806 entries give no name for Agnes’s parent. [Printed index, 1810–1819, Moodie entries](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9M5-R).

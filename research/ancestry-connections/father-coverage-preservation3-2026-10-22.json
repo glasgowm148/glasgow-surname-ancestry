@@ -291,13 +291,21 @@
       "restored_source_passage_count": 0
     },
     "Glasgow-2952": {
-      "current_sha256": "3cfcaff322705fa29cb490e725c5ef43db304c007a88033146b945cf6453daa0",
-      "proposed_sha256": "03879baa29cf6b71ca554ec439a54b013a6b9d7f179a9bb0fd57c7fb2236b688",
+      "current_sha256": "252f04caaf812382638a930cd7eb3fa1aacaae94eaf926f6b0abea4743ce9e4e",
+      "proposed_sha256": "aacce02f93f4cf1d3ee4efcfc72400e7f7836a1e9b106906831496621ec14d9e",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-2952/father-confidence-2026-10-22c.wiki",
       "private_comparison": false,
       "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
-      "restored_source_passage_count": 0
+      "restored_source_passage_count": 0,
+      "st_vincent_1817_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Kept the verified 1817 additions and restored live passages carrying any missing citations."
+      },
+      "st_vincent_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the new St Vincent records and brought forward existing live citations."
+      }
     },
     "Glasgow-3077": {
       "current_sha256": "05ce6f6ef655ab9550aafa29403ae42ff99376fbf1b38bc9f56a3ab70abf5e75",
@@ -390,13 +398,17 @@
       "whitespace_normalized": true
     },
     "Glasgow-1572": {
-      "current_sha256": "b10474a17d40d6700d47b9d15fbeaebc7760d9089362125d6241751b6aae3af8",
-      "proposed_sha256": "e728cb79e4836f67ee284c5530dd9a9f542def1b9f0f835c2629542deeeb0913",
+      "current_sha256": "8f8b830bf94c473b43c9923f318432c31890a0e6a5fd98e20a9b521b4bebb8a8",
+      "proposed_sha256": "0b16b3d764ca1ff88f4e7f89225430ed39971ead9c0900b4c9f21b10374819e8",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1572/father-confidence-2026-10-22c.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
-      "restored_source_passage_count": 0
+      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label. Re-reviewed 28 November 2026: the entire preceding draft is retained and the newly inspected Kirk Session minute and qualified identity conclusion are added.",
+      "restored_source_passage_count": 0,
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Started from the verified live biography, kept the source list, and retained the distinct pending evidence."
+      }
     },
     "Glasgow-1574": {
       "current_sha256": "b333a7b12d46c696c8c32b2d1067a6fe7a2c005f5f1005b2159714945b26f31e",
@@ -464,13 +476,17 @@
       "restored_source_passage_count": 0
     },
     "Glasgow-3415": {
-      "current_sha256": "287b718e29bd5dc40429ce54b1c7880b0e2ed7cdbab2275f926f44427bb64223",
-      "proposed_sha256": "c34a2648a6af9408ed9f92539cae7d82b3977b99079d9b05b876d7068e1dbebc",
+      "current_sha256": "3c0506c2edf7b5ebd982f17b1f382cdf5804cdf6d62a387744c5feda468c0948",
+      "proposed_sha256": "6fa90536030bcab5646dc23ecf9bcfbdc63cc2fd90bd70b58b241a6971e53680",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-3415/father-confidence-2026-10-22c.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
-      "restored_source_passage_count": 0
+      "retained": "Retains the named parents, approximate birth, death and newspaper, potential grandson, Fasti and civil-registration citations. Explains why the Barony namesake and the older Beith teacher are distinct. Adds Crawfurd and qualifies the earlier link to the 1750 man. Adds the residence field, the 1841 and 1851 households, and the Stalker death evidence with its limits. Repairs the Crawfurd image link and adds the direct digitised death notice, the fuller 1830 banns transcript, the indexed wedding notice, and the directory and voyage evidence for the Shepherdess.",
+      "restored_source_passage_count": 0,
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "Compared the complete saved biography and the earlier draft. Retained the family evidence table, the named children, the three longer local research passages and all earlier source links. Replaced ID-only references and cited the Greenock birth notice in the possible-grandson row."
+      }
     },
     "Glasgow-3991": {
       "current_sha256": "45d57da82bf423add15682d79fa9336709406706988bb5cc24dbbec065a10049",
@@ -612,12 +628,12 @@
       "restored_source_passage_count": 0
     },
     "Glasgow-1573": {
-      "current_sha256": "fa207b4ec0fdfcbd719ce9ac3834b94916f97318b0a8200a44e4db17eb09758d",
-      "proposed_sha256": "fbe08a254b011c7f201db853551872a46b344f0328a4092d5409f162154cd553",
+      "current_sha256": "95e475f9f323cd2d8368b94477687d6917f882585349da8b488055324635c03f",
+      "proposed_sha256": "bde46b465c546fc4a12b02c536f0d50b5ed1e4df91f2c7ce1627d4c452b4b070",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1573/father-confidence-2026-10-22c.wiki",
       "private_comparison": false,
-      "retained": "Complete prior father-review basis, grades, source identities and unrelated narrative retained. Estimated Date template retained for uncertain death. The prior broad/estimated birth sentence and now-resolved next-test wording are replaced with the explicit birth/baptism fields; maternal/adult continuity limits remain.",
+      "retained": "Retains the recaptured biography, sources, father-identification caveats and death-window analysis. Adds the transcript field and corrects the death discussion using the original record while retaining the distinct child and misindexed date.",
       "restored_source_passage_count": 0,
       "previous_proposed_sha256": "4a1cb56b7f7e8b3647d7736520ce4569180e1effddfcfab961a5b61458e58387",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/findmypast-pages12-16-20261023/previous-proposals/Glasgow-1573.wiki",
@@ -627,7 +643,15 @@
       "superseded_passages": [
         "James was born about 1799. He was the son of [[Glasgow-1572|James Glasgow]] and [[Houston-4780|Ann Houston]].  He passed away about 1862. ",
         "Next useful test: Find the 1799 baptism or later death parent fields."
-      ]
+      ],
+      "original_register_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Used the verified live biography as the base, preserved all its sources and carried forward the distinct evidence in the queued draft. Retained the indexed July 1862 child as a separate citation."
+      },
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Started from the verified live biography, kept the source list, and retained the distinct pending evidence."
+      }
     },
     "Glasgow-1605": {
       "current_sha256": "60c3847f2591176ebdd3142aff793ce2989a22c95b1c78ff3adca91282242c14",

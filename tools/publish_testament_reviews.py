@@ -23,6 +23,12 @@ except ModuleNotFoundError:
         load_walkthrough, render_walkthrough, preview_walkthrough, render_supplied_original,
     )
 
+try:
+    from tools.render_transcription_compact_cards import render_compact_card, testator_profile_link
+except ModuleNotFoundError:
+    from render_transcription_compact_cards import render_compact_card, testator_profile_link
+
+
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "www"
 OUT = WEB / "research/transcriptions"
@@ -117,14 +123,6 @@ def kin_card(walkthrough):
     except ModuleNotFoundError:
         from render_transcription_kin_cards import render_kin_card
     return render_kin_card(walkthrough)
-
-
-def compact_card(item, walkthrough, *, preview, index_only, related):
-    try:
-        from tools.render_transcription_compact_cards import render_compact_card
-    except ModuleNotFoundError:
-        from render_transcription_compact_cards import render_compact_card
-    return render_compact_card(item, walkthrough, preview=preview, index_only=index_only, related=related)
 
 
 def review_body(review):
@@ -241,7 +239,8 @@ def repair(extracted_text, render_reading, *, update_dossiers=True):
     for ident, review in fresh.items():
         if ident not in cases:
             cases[ident] = {"id": ident, "title": review["title"], "date": review.get("date", ""),
-                            "record": review["record"], "profiles": review.get("profiles", [])}
+                            "record": review["record"], "profiles": review.get("profiles", []),
+                            "testator_profile": review.get("testator_profile")}
 
     def write(path, content):
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -276,9 +275,9 @@ def repair(extracted_text, render_reading, *, update_dossiers=True):
         if index_only:
             action = "View indexed record"
         walkthrough = load_walkthrough(ident)
-        card = compact_card(item, walkthrough,
+        card = render_compact_card(item, walkthrough,
                             preview=preview_walkthrough(ident, item.get("original_preview") if supplied_sources else None),
-                            index_only=index_only, related=ident in AUXILIARY)
+                            index_only=index_only, related=ident in AUXILIARY, status=label)
         (related if ident in AUXILIARY else cards).append(card)
         if ident not in AUXILIARY:
             area = court_area(record)
@@ -322,6 +321,7 @@ def repair(extracted_text, render_reading, *, update_dossiers=True):
                 f'<a href="/research/">Research</a><span>/</span><a href="/research/transcriptions/">Transcriptions</a></nav>'
                 f'<header class="tx-hero"><p class="r-kicker">{e(label)}</p><h1>{e(title)}</h1>'
                 f'<p>{e(date)}</p><p class="tx-reference">{e(record)}</p></header>'
+                + testator_profile_link(item.get("testator_profile"))
                 + body + '<details class="tx-associated"><summary>All associated profiles and identity comparisons'
                 '<span>Includes possible and rejected associations, not just proved relatives.</span></summary>'
                 + profile_links(profiles) + '</details>' + history

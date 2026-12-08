@@ -35,3 +35,9 @@ Next useful test: Compare the marriage and Irvine adult records for identity con
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: Jane Glasgow, 13 Sep 1747, record SCOT/OPR/BAP/3575518](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3575518&tab=this)
+
+## Jean Glasgow’s 1799 Irvine deposition
+
+On **10 September 1799**, a **Jean Glasgow, aged 50, resident in Irvine**, testified at Ayr in the dispute about which parish should support James Wallace. She said that Wallace, a dancing master, had boarded with her for a winter about seven years earlier and repeatedly kept a school there. She said he taught in neighbouring places after the winter. There is no address beyond Irvine and she gives no spouse or relatives. [Printed proof for the town and parish of Irvine, appendix p. 2](https://iiif.lib.virginia.edu/iiiflaw/law:scos:1017975/full/1450,/0/default.jpg) · [Petition of 5 June 1800, scan image 22](https://scos.law.virginia.edu/node/2281?page=21).
+
+Jane, daughter of Michael Glasgow and Mary Crauford, was born in Irvine on **7 September 1747** and would have just turned **52**. Jean and Jane are compatible forms, and the place matches. The two-year difference and absence of a relative, address or other identifier leave the match possible. The about-1832 Ontario death on the tree has no accompanying record in the live biography, so it does not establish where Jane was in 1799. The other identified Irvine baptism for Jean Glasgow, daughter of George Glasgow and Margaret Martin in 1731, would put her at about 68. [Jane’s baptism transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3575518&tab=this) · [Jean baptised in 1731](/people/record-ancestry-glasgow-ee34f161fe43.html).

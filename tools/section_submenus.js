@@ -1,5 +1,33 @@
 /* Selected-section navigation mirrors the page's maintained local navigation. */
 (() => {
+  function showBiographyReturn() {
+    const query = new URLSearchParams(location.search);
+    const slug = query.get('fromPerson');
+    if (!slug || !/^[a-z0-9][a-z0-9_-]*$/i.test(slug)) return;
+    const current = document.querySelector('.g-crumbs strong');
+    if (!current || current.parentElement.querySelector('[data-biography-return]')) return;
+    const name = query.get('fromName')?.trim();
+    const link = document.createElement('a');
+    link.dataset.biographyReturn = '';
+    link.className = 'g-crumb-section';
+    link.href = '/people/' + encodeURIComponent(slug.toLowerCase()) + '.html';
+    link.textContent = name ? 'Back to ' + name : 'Back to biography';
+    const divider = document.createElement('i');
+    divider.setAttribute('aria-hidden', 'true');
+    divider.textContent = '/';
+    current.before(link, divider);
+    if (location.hash === '#study-families') {
+      const member = document.getElementById('study-person-' + slug.toLowerCase());
+      if (member) {
+        for (let parent = member.parentElement; parent; parent = parent.parentElement) {
+          if (parent.tagName === 'DETAILS') parent.open = true;
+        }
+        const target = member.closest('.local-family-card') || member;
+        location.replace(location.pathname + location.search + '#' + target.id);
+      }
+    }
+  }
+
   function mobileNavigation(rail) {
     const drawer = rail.closest('.g-rail');
     if (!drawer) return null;
@@ -46,6 +74,13 @@
   }
 
   function start() {
+    showBiographyReturn();
+    if ((document.body.dataset.rPerson || document.body.classList.contains('g-kind-person')) && !document.querySelector('script[data-person-journey]')) {
+      const script = document.createElement('script');
+      script.dataset.personJourney = '';
+      script.src = '/assets/unified/person-journey.js?v=73196c1cec';
+      document.head.append(script);
+    }
     const rail = document.querySelector('.g-nav');
     if (!rail) return;
     // This script can be included from both a page-local and shared asset URL.
@@ -156,6 +191,7 @@
         make('/sources/marriages/', 'Marriages & banns'),
         make('/sources/deaths/', 'Deaths & burials'),
         make('/records/', 'Records by person'),
+        make('/records/source-copies/', 'Source copies to obtain'),
         make('/research/transcriptions/', 'Wills & transcriptions'),
       ];
       if (root === '/about/') return [

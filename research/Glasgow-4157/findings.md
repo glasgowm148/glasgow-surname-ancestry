@@ -74,3 +74,15 @@ Next question: Check original Irvine register and child/candidate accounts for a
 
 Birth, baptism, death and burial retain their distinct source roles. Comparison roles do not assign an event or parents to this profile. The approved birth refinements for Isabel-3482 and James-1573 are separate from unchanged relationship assessments; an additional index does not increase a percentage. [Shared current account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800).
 <!-- END FMP-BIRTH-SCOPE-PAGES12-16-20261023 -->
+
+## James, born in Irvine in November 1744
+
+A fourth child, [James Glasgow](/people/glasgow-4463.html), was born on 4 November and baptised on 7 November 1744 in Irvine. The index names James Glasgow and Helen Nasmith. Both parents are now linked on [Glasgow-4463](https://www.wikitree.com/wiki/Glasgow-4463), and [Allan](https://www.wikitree.com/wiki/Glasgow-4110)'s missing structured father link was restored from Allan's separate baptism. The family still has no independently identified marriage record, and the shipmaster identity remains open. [Ancestry baptism transcript](https://www.ancestry.co.uk/search/collections/60143/records/6552185) · [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=R_685316789&tab=this).
+
+## Janet Campbell and the deceased James, 1766
+
+In **May 1766** an original Irvine session minute records **Janet Campbell** answering questions about her pregnancy. She named a James Glasgow who was already dead:
+
+> … that the Deceast James Glasgow was the father of it.
+
+The minute supplies neither the deceased man's age nor his parents, trade or address. The day appears to be **28 May**, consistent with the clerk's separate account of session precepts dated 28 May. The account lists a sum against that day without naming the recipients. The 1766 service index separately names nieces of a deceased Irvine shipmaster called James Glasgow. The similar date and parish make him a candidate for the man named by Janet. The child born in Irvine in 1744 could also fit the age of a father in 1766. No source yet assigns this death to either man. If the man named by Janet was the 1744 child, he can be excluded as father of the 1799 James. If he was the shipmaster the identity of the 1744 child stays open. No named child of Janet and James has emerged. [Irvine kirk session, CH2/1505/3, p. 41](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-1505-3/GAZ00629?image_number=41) · [Session clerk's account, CH2/1505/13, p. 57](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-1505-13/GAZ00629?image_number=57) · [Decennial index of services, p. 15](https://www.familysearch.org/library/books/viewer/874324/?offset=0#page=97&viewer=picture&o=info&n=0&q=).

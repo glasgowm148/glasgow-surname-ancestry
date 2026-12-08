@@ -271,6 +271,46 @@
       "authorization": "Owner requested more source snippets and visuals in the Glasgow-951 account and approved the resulting account for the new tar on 30 September 2026. This crop is already marked approved in research/Glasgow-951/record-excerpts/manifest.json.",
       "source_manifest": "research/Glasgow-951/record-excerpts/manifest.json",
       "source_url": "https://www.nyshistoricnewspapers.org/?a=d&d=plts18911106-01.1.8"
+    },
+    {
+      "url": "/assets/research/testament-crops/john-boog-1685-kin.jpg",
+      "sha256": "70ad1a059a6d81150f1bd315d1a1b15504a006da8f5e9939e41e9e5c1751432a",
+      "approval_basis": "Explicit 30 November 2026 user request for an original will snippet on the John of Boog transcription preview."
+    },
+    {
+      "url": "/assets/research/testament-crops/james-swift-1716-kin.jpg",
+      "sha256": "f2c18391761aacef3062dcdad67232264d6cb8b47b532b4e3bf0f6a4f7cb6183",
+      "approval_basis": "Explicit 30 November 2026 user request for actual will snippets on all reviewed transcriptions; crop limited to the mother and sister passage of PROB 11/569/479."
+    },
+    {
+      "url": "/assets/research/testament-crops/james-quothquan-1624-kin.jpg",
+      "sha256": "0e8625e5428d6c97c37520d8b0b3ed7be78518b67fa7e487956c4e73bccd85df",
+      "approval_basis": "30 November 2026 user instruction to show preview snippets of the transcribed wills; limited to the family clause."
+    },
+    {
+      "url": "/assets/research/testament-crops/helen-thankertoun-1627-kin.jpg",
+      "sha256": "87bd9ee441db3afd77fdcf51c885c0367349b5893fd708312c6f3cfd7cd6c09f",
+      "approval_basis": "30 November 2026 user instruction to show preview snippets of the transcribed wills; limited to the family clause."
+    },
+    {
+      "url": "/assets/research/testament-crops/james-quothquan-1624-son-738.jpg",
+      "sha256": "97eff52449f44da9f4313b3b42c63901603a870cf6ba5bf25b70df542b1b62fc",
+      "approval_basis": "30 November 2026 user request for will snippets, applied to the small clause naming the son."
+    },
+    {
+      "url": "/assets/research/testament-crops/margaret-threipland-1626-sons.jpg",
+      "sha256": "5a9d5e2c27d128a539b599b0a92c0a5421998113c67eeb99f40417a6b5c53d56",
+      "approval_basis": "30 November user request for testament preview snippets, limited to the family clause."
+    },
+    {
+      "url": "/assets/research/testament-crops/peter-broun-thankertoun-1628-clause.jpg",
+      "sha256": "6be5c4920054f1736f8ae9783ede8cc572adf8265e197f0669a67d983b24ade5",
+      "approval_basis": "User instruction to show preview snippets of transcribed wills, limited to the identifying clause."
+    },
+    {
+      "url": "/assets/research/testament-crops/helen-howisone-quodquen-1621-clause.jpg",
+      "sha256": "a77752b2259624191b16951c38ec37860ddbdc65f9cf50ccba91ce262640b247",
+      "approval_basis": "User instruction to show preview snippets of transcribed wills, limited to the identifying clause."
     }
   ]
 }

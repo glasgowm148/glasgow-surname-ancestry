@@ -178,3 +178,11 @@ Next question: Compare the derivative maternal reading with the original OPR; re
 
 Birth, baptism, death and burial retain their distinct source roles. Comparison roles do not assign an event or parents to this profile. The approved birth refinements for Isabel-3482 and James-1573 are separate from unchanged relationship assessments; an additional index does not increase a percentage. [Shared current account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800).
 <!-- END FMP-BIRTH-SCOPE-PAGES12-16-20261023 -->
+
+## Ayrshire Crossroads evidence review — 2 December 2026
+
+The two additional children recorded to George Glasgow and Margaret Martin in Irvine are [Jean, baptised 4 May 1731](https://www.findmypast.co.uk/transcript?id=R_685314696) and [Margaret, baptised 19 June 1735](https://www.findmypast.co.uk/transcript?id=R_685314697). Combined with the eight linked children, these complete the known ten-child household in the parish transcripts. The three later girls’ entries name the mother as Martin or Martine. The 1687 baptism-to-adult identity remains probable and the two George profiles remain separate.
+
+## WikiTree household links — 2 December 2026
+
+The linked [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-4466) and [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-4467) profiles were verified with both recorded parent names. The reviewed Martin or Martine entries also support the live maternal links to [Isabel](https://www.wikitree.com/wiki/Glasgow-4121), [Magdalen](https://www.wikitree.com/wiki/Glasgow-4103) and [Mary](https://www.wikitree.com/wiki/Glasgow-4126). The two George accounts retain their respective child links while the 1687 baptism-to-adult identity remains probable.

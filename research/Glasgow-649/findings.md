@@ -146,3 +146,7 @@ David Faris, The Glasgow Family of Adams County, Ohio (Baltimore: Gateway Press,
 [Book, pp.12–13](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-H9VW-9), [chart, pp.10–11](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-H9FN-6), [Peters reconstruction, pp.14–15](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-H9FV-S), [FamilySearch catalogue](https://www.familysearch.org/en/search/catalog/koha:646654).
 
 [Shared family review](/branches/research-irish-moneymore/#moneymore-probable-father); [James’s complete research account](/people/glasgow-1024.html#research-findings).
+
+## US newspaper evidence, 27 November 2026
+
+In its account of John Robinson’s deed to the Literary Fund, the Enquirer describes 113 acres on North River above Arthur Glasgow’s land and a separate 500-acre tract adjoining Arthur Glasgow, Benjamin Cambden and David Edmondson. The name, date and Rockbridge land context strongly fit Arthur Glasgow (Glasgow-649). The acreages describe Robinson’s tracts. The original deed and chain of title could establish Arthur’s own tract boundaries. [Richmond Enquirer, 1818-12-10, image 3, Chronicling America](https://www.loc.gov/resource/sn84024735/1818-12-10/ed-1/?sp=3) · [Newspaper review](/sources/newspapers/#newspaper-loc-sn84024735-1818-12-10-ed1-p3).

@@ -424,3 +424,18 @@ The final two controlled retrievals completed successfully before the pause. The
 - `SCOT/OPR/BAP/4602371` — `data/private/findmypast-captures/2026-11-04/search-hold-recovery/SCOT_OPR_BAP_4602371.json`, SHA256 `1d66ffa65fd767d99a45451346c71804c1037d453eead7d8b75a02472fba857a`.
 
 On resume, reuse these receipts and existing canonical/source IDs; do not fetch them again. Reconcile the two former search-only leads, then continue the 79 saved receipts from pages 39–42. The task-owned browser target was absent at final inventory; no new browser process was launched.
+
+## Priority-region capture and companion indexing — 30 November 2026
+
+Owner-directed pass on missing records for Ayrshire, Biggar, Kilbirnie, Kilwinning, Liberton/Libberton and Lanarkshire, with the subscription still active.
+
+- **Coverage set frozen:** `data/private/findmypast-captures/2026-11-30/priority-gaps.json` lists 171 remaining in-scope gaps from the 1–1750 audit (162 provider retrievals + 9 offline reconciliations). Midlothian Calder/Kirknewton and United States rows that had matched broad place words were excluded from this pass.
+- **Capture:** all 162 provider transcripts were opened sequentially in one owned signed-in tab and saved under `.../2026-11-30/receipts/` (fields, access status, final URL, capture time). All returned accessible, including six Scotland Monumental Inscriptions records previously blocked as `subscription_locked` and seven temporary daily-limit records; no daily-limit stop occurred. Receipts are private evidence, not public assets.
+- **Integrated (17 records, events up to 1646):** 15 are Findmypast companion indexes of events already held under Ancestry provider IDs (High Church Glasgow baptisms 1622–1645, a 1624 Glasgow marriage, Libberton 1624 and Thankerton 1627 testaments, and the 1637 Saltcoats/Ardrossan testament). Their canonical rows carry the held index's existing profile links with an explicit "not reassessed" marker; no person, vital or relationship decision changed. Two remain source-only identity HOLDs: the 1636 Kilwinning and 1626 Libberton testament indexes.
+- **Completed in the same pass:** the 36 records for 1650–1699, the 94 for 1700–1750, and 4 of the 6 Monumental Inscriptions were also reconciled. 151 canonical rows are now published (17 + 36 + 94 + 4), all present in the public record index and source library. 30 of the 1650–1699 rows and 52 of the 1700–1750 rows are companion indexes of already-held events; the rest are source-only identity HOLDs (wills, marriages and inscriptions with no proved identity).
+- **Monumental Inscriptions dispositions:** the Leadhills/Crawford indexes are companion renderings of the already-held Hopetoun gamekeeper memorial (`crawford-william-gamekeeper-memorial-1853`, Glasgow-2715/638) and are indexed as such; the Ayr 1914 and Lanark 1922 stones have no pre-1800 Glasgow subject; the two Girvan entries name stonemasons' firms ("Burnett & Fraser Glasgow", "Scott & Rae Glasgow"); the Salsburgh probe has no inscription.
+- **Offline entries:** the 1662, 1633 and 1581 burgess rows are archbishop titles (rejected); the 1682 "Glasgow" is the College of Glasgow (rejected); the Kansas marriage is outside the Scottish scope; the four remaining IDs were already represented in the record/source indexes.
+- Review scaffolding and dispositions: `.../review-set.json`, `.../batch-a|b|c|d/`, `.../batch-d/dispositions.json`.
+- Verification: 17/17 rows in the public record index and source library; `make check-workbench-views` 354/354; research publication check (19 subjects) zero new failures. Generated source pages were produced locally but left uncommitted in the shared dirty worktree. Coverage remains **INCOMPLETE**.
+
+

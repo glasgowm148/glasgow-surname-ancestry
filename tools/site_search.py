@@ -32,6 +32,7 @@ PUBLIC_ROUTES = (
     ("Map", "/map/", "map", "Mapped records and places", "Family map"),
     ("Places", "/places/", "pin", "Browse places linked to people and records", "Localities"),
     ("Records by person", "/records/", "records", "People mentioned in records", "Record associations"),
+    ("Source copies to obtain", "/records/source-copies/", "records", "Archive references and access routes for outstanding original records", "Missing source PDFs Original scans Copies to request"),
     ("Life events", "/events/", "timeline", "Personal events, mentions and family evidence", "Events"),
     ("Timeline", "/timeline/", "timeline", "The historical and genetic timeline", "Historical timeline"),
     ("DNA story", "/dna/", "dna", "The genetic branches in historical context", "DNA connections"),

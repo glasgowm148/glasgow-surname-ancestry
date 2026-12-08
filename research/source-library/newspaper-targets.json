@@ -8886,6 +8886,187 @@
       "evidence_tags": [],
       "summary": "John Glasgow occurs in the Loyal National Repeal Association subscription report, under “Per Mr. Edward Byrne, Dundrum,” published on 19 October 1840. This is a personal surname occurrence in a named collection list.",
       "reading_sha256": "27bcf9cf9599c1bd7ba7d5271b683b80c80cc170e61640853673fa2fe20864d1"
+    },
+    "loc-sn84024710-1812-03-26-ed1-p3": {
+      "record_type": "Electoral nomination",
+      "evidence_tags": [],
+      "summary": "At Lancaster on 7 March 1812, Democratic members of the Pennsylvania legislature recommended Hugh Glasgow as a presidential elector for the Fourth District.",
+      "people": [
+        {
+          "name": "Hugh Glasgow",
+          "place": "Lancaster, Pennsylvania, United States"
+        }
+      ],
+      "reading_sha256": "ad0c8aa08ebc4c24f0ff602b1d529c3939d0366600ce4c61dabc450ea2957fc9"
+    },
+    "loc-sn84024735-1818-12-10-ed1-p3": {
+      "record_type": "Land and boundary report",
+      "evidence_tags": [
+        "residence"
+      ],
+      "summary": "In its account of John Robinson’s deed to the Literary Fund, the Enquirer describes 113 acres on North River above Arthur Glasgow’s land and a separate 500-acre tract adjoining Arthur Glasgow, Benjamin Cambden and David Edmondson.",
+      "people": [
+        {
+          "name": "Arthur Glasgow",
+          "place": "Rockbridge County, Virginia, United States"
+        }
+      ],
+      "reading_sha256": "ce082effd05a762edb969861ec7aefaf093c1eca197fe6613998a57568121fa3"
+    },
+    "loc-sn84024736-1813-04-13-ed1-p3": {
+      "record_type": "Advertisement concerning slavery",
+      "evidence_tags": [
+        "residence"
+      ],
+      "summary": "Joseph Glasgow signed a Rockbridge County advertisement seeking the return of George, an enslaved man who had left. The notice names George and Joseph separately.",
+      "people": [
+        {
+          "name": "Joseph Glasgow",
+          "place": "Rockbridge County, Virginia, United States"
+        }
+      ],
+      "reading_sha256": "852d3a733f4f4a043d812dedd1c084bf076910ea1f94b35176846ebf4b16d0f9"
+    },
+    "loc-sn84024735-1828-01-22-ed1-p3": {
+      "record_type": "Legislative claims report",
+      "evidence_tags": [
+        "residence"
+      ],
+      "summary": "The Virginia House report names Jos. Glasgow of Rockbridge in connection with a petition for damages sustained in construction of the canal through the Blue Ridge. The House concurred in the Committee of Claims’ resolution that the petition was reasonable.",
+      "people": [
+        {
+          "name": "Joseph Glasgow",
+          "place": "Rockbridge County, Virginia, United States"
+        }
+      ],
+      "reading_sha256": "e9509af114c8060f404953452f8c7c75535c2973f46e7221c49ad46363745af6"
+    },
+    "loc-sn84024735-1840-09-01-ed1-p4": {
+      "record_type": "Convention delegation",
+      "evidence_tags": [],
+      "summary": "The Rockbridge County Democratic meeting named Robert Glasgow among its delegates to the general convention scheduled for 9 September 1840 in Charlottesville.",
+      "people": [
+        {
+          "name": "Robert Glasgow",
+          "place": "Rockbridge County, Virginia, United States"
+        }
+      ],
+      "reading_sha256": "ae4ff2cad43f9b4627ac81712c14898ab356a18c73ef9a6d766480af6b2750f3"
+    },
+    "loc-sn85025815-1810-02-23-ed1-p1": {
+      "record_type": "Marine Corps desertion notice",
+      "evidence_tags": [
+        "birth",
+        "occupation"
+      ],
+      "summary": "Lieutenant William Anderson’s notice lists James Glasgow as a private who left the Gosport Navy Yard on 17 February 1810. It describes him as a North Carolina-born farmer aged 21.",
+      "people": [
+        {
+          "name": "James Glasgow",
+          "place": "Gosport Navy Yard, Virginia, United States",
+          "birth_label": "About 1788–1789",
+          "birth_basis": "Reported age 21 in February 1810."
+        }
+      ],
+      "reading_sha256": "0737ef0b05411dfb0038da50f304ba30b91e7f9fa4af86e01637a7631a6e8faa"
+    },
+    "loc-sn83026172-1820-10-28-ed1-p3": {
+      "record_type": "Death notice",
+      "evidence_tags": [
+        "death",
+        "spouse"
+      ],
+      "summary": "The Daily National Intelligencer reported Ellen Glasco among the deaths from fever at Savannah and named Thomas U. P. Charlton, mayor of Savannah, as her husband.",
+      "people": [
+        {
+          "name": "Ellen Glasco Charlton",
+          "place": "Savannah, Chatham County, Georgia, United States"
+        }
+      ],
+      "reading_sha256": "06e3096bb1786bf6a9c1cb3b7bc628737f6a8165e543e8fc82a9ce0c554e6802"
+    },
+    "loc-sn83025588-1820-11-07-ed1-p3": {
+      "record_type": "Death notice",
+      "evidence_tags": [
+        "death",
+        "spouse"
+      ],
+      "summary": "Under Savannah deaths the New Hampshire Gazette records Mrs. Ellen Glasco, wife of Savannah mayor Thomas U. P. Charlton, on the 16th of the previous month, 16 October 1820.",
+      "people": [
+        {
+          "name": "Ellen Glasco Charlton",
+          "place": "Savannah, Chatham County, Georgia, United States"
+        }
+      ],
+      "reading_sha256": "f5539a6b244e9ef9867b84e5a21f4c434488908b9ee12b9d2e8f9a425309633f"
+    },
+    "loc-sn83026172-1821-07-14-ed1-p3": {
+      "record_type": "Administration notice",
+      "evidence_tags": [
+        "death",
+        "residence"
+      ],
+      "summary": "In a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.",
+      "people": [
+        {
+          "name": "John Glasco",
+          "place": "Washington County, District of Columbia, United States"
+        },
+        {
+          "name": "Rachel Glasco",
+          "place": "Washington County, District of Columbia, United States"
+        }
+      ],
+      "reading_sha256": "3997ac4dad5da5717e8e32f5639b2c1b9b00d5a38bf5fdee0bc0ff7580ec485e"
+    },
+    "loc-sn83026172-1821-08-25-ed1-p3": {
+      "record_type": "Estate sale notice",
+      "evidence_tags": [
+        "residence"
+      ],
+      "summary": "Rachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.",
+      "people": [
+        {
+          "name": "John Glasco",
+          "place": "Washington County, District of Columbia, United States"
+        },
+        {
+          "name": "Rachel Glasco",
+          "place": "Washington County, District of Columbia, United States"
+        }
+      ],
+      "reading_sha256": "7190031352883cab9b51ef705bcaefc5471c207fda79a2fdb8583fddf3ac2c4c"
+    },
+    "loc-sn83026172-1822-10-15-ed1-p3": {
+      "record_type": "Foundry advertisement",
+      "evidence_tags": [
+        "residence"
+      ],
+      "summary": "John Robertson and S. McArdel advertised castings at the Rock Creek Bridge, at John Glascoe’s place, on 15 October 1822.",
+      "people": [
+        {
+          "name": "John Glasco",
+          "place": "Washington County, District of Columbia, United States"
+        }
+      ],
+      "reading_sha256": "7db14f7cb271db104633912a5ac5252e4885322ee1f39093ac64701d35cde809"
+    },
+    "loc-sn83026172-1830-05-10-ed1-p4": {
+      "record_type": "Jail notice concerning slavery",
+      "evidence_tags": [
+        "birth",
+        "residence"
+      ],
+      "summary": "A Washington County jail notice records Traverse Glasco, aged about 24, detained on 20 April 1830. It reports that he and Michael Thomas said Charles Tayloe of King George County, Virginia, held them in slavery.",
+      "people": [
+        {
+          "name": "Traverse Glasco",
+          "place": "Washington County, District of Columbia, United States",
+          "birth_label": "About 1806",
+          "birth_basis": "Reported aged about 24 when detained in April 1830."
+        }
+      ],
+      "reading_sha256": "315c1eeb6f2c5dabaf6612261c4d4a830e41bc78cee0089474a1d065fa74b6f0"
     }
   }
 }

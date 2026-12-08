@@ -14,6 +14,17 @@ from tools import publish_opr_marriage_review
 
 
 class LatestFindingsTests(unittest.TestCase):
+    def test_glance_uses_last_same_method_count_per_day(self):
+        def snapshot(day, count, method=4):
+            return {'date': day, 'method_version': method, 'fixed_cohort': {'working': {
+                'population': 100, 'parent_bands': {'father': {'confident': count}}}}}
+        data = {'history_method_version': 4, 'history_baseline': {'population': 100},
+                'progress_history': [snapshot('2026-11-01', 50, 3), snapshot('2026-11-02', 48),
+                                     snapshot('2026-11-02', 49), snapshot('2026-11-25', 52)]}
+        soup = BeautifulSoup(findings.father_progress_glance(data), 'html.parser')
+        self.assertEqual(['49', '52'], [meter['value'] for meter in soup.select('meter')])
+        self.assertEqual(['2026-11-02', '2026-11-25'], [date['datetime'] for date in soup.select('time')])
+
     def test_progress_sections_are_only_on_opening_page_and_can_be_reapplied(self):
         with tempfile.TemporaryDirectory() as directory:
             web = Path(directory)
@@ -26,8 +37,8 @@ class LatestFindingsTests(unittest.TestCase):
                 'js': '/assets/research/ancestry-progress.js?v=1',
             }))
             opening = findings.with_progress(findings.render_main([]), web)
-            self.assertLess(opening.index('id="research-progress"'), opening.index('id="lf-feed-title"'))
-            self.assertLess(opening.index('id="lf-feed-title"'), opening.index('id="individual-findings"'))
+            self.assertLess(opening.index('id="lf-feed-title"'), opening.index('id="research-progress"'))
+            self.assertLess(opening.index('id="research-progress"'), opening.index('id="individual-findings"'))
             self.assertEqual(opening, findings.with_progress(opening, web))
             archive = findings.render_main([], page_number=1)
             self.assertEqual(archive, findings.with_progress(archive, web))

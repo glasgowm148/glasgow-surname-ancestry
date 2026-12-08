@@ -4,17 +4,19 @@
   "profiles": {
     "Glasgow-3910": {
       "current_sha256": "3059c342603eec22197fa38f0e5bdda3fc968092b5d55ba5ba943720764114fc",
-      "proposed_sha256": "72d1f9273a7f1fa1c3fa353ee00ef1a8ac270b84e51804d3e269b1c4f571b592",
+      "proposed_sha256": "fcb4b85b2b54bcd083fd52f5507182056c3173e8d9977a1485796ef5da982723",
       "all_substantive_passages_accounted_for": true,
       "passages": [
         "Every previous complete public proposal/comparison or normalized capture paragraph and captured source URL retained.",
         "New parent choices remain uncertain; named-child parent clauses are distinguished from adult identity.",
-        "Mothers assessed separately; all date discrepancies, alternative father generations, older scaffolds and pending work retained."
+        "Mothers assessed separately; all date discrepancies, alternative father generations, older scaffolds and pending work retained.",
+        "The original testament now supersedes earlier vital and household suggestions. The captured index citations and earlier uncertain family comparisons have been retained."
       ],
       "source_urls_retained": [
         "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=111",
         "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50"
-      ]
+      ],
+      "reviewed_on": "2026-11-30"
     },
     "Glasgow-1029": {
       "current_sha256": "edc9544adb0ad06a930fe5d7449ebde7e7a67e04b307ac88f40fe679ca622069",
@@ -37,16 +39,18 @@
     },
     "Glasgow-3909": {
       "current_sha256": "3545774d4856924a6b08fee3de1a25dbb8358f8d253145470010692aef01a68a",
-      "proposed_sha256": "bc50bd5ed8d4ecf0d43465fee45651c1d4523df97221b758dd8b37b058b6393c",
+      "proposed_sha256": "95708dedf7193fdc46d3ebeaef8a79ac35c54cceded9bb867a7a5da60439be0e",
       "all_substantive_passages_accounted_for": true,
       "passages": [
         "Every previous complete public proposal/comparison or normalized capture paragraph and captured source URL retained.",
         "New parent choices remain uncertain; named-child parent clauses are distinguished from adult identity.",
-        "Mothers assessed separately; all date discrepancies, alternative father generations, older scaffolds and pending work retained."
+        "Mothers assessed separately; all date discrepancies, alternative father generations, older scaffolds and pending work retained.",
+        "The original testament now supersedes earlier vital and household suggestions. The captured index citations and earlier uncertain family comparisons have been retained."
       ],
       "source_urls_retained": [
         "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50"
-      ]
+      ],
+      "reviewed_on": "2026-11-30"
     },
     "Glasgow-3296": {
       "current_sha256": "4e5960378ace6d643384b0cf64388357e46e5b41b575b5d29eff02a832299298",

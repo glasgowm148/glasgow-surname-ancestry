@@ -107,3 +107,7 @@ Andrew Glasgow is recorded on the family tree as born before 11 January 1747 at 
 - [fmp-record-r-686351978](https://www.findmypast.co.uk/transcript?id=R_686351978&tab=this).
 - [fmp-record-r-687778368](https://www.findmypast.co.uk/transcript?id=R_687778368&tab=this).
 - [https://www.familysearch.org/ark:/61903/1:1:VQ4T-G4L](https://www.familysearch.org/ark:/61903/1:1:VQ4T-G4L).
+
+## The 1801 West Calder mortcloth entry
+
+The West Calder kirk-session cashbook records **7s 6d** under **13 December 1801** for the best mortcloth for Andrew Glasgow. The clerk gives his abbreviated forename and surname, without an age, occupation or relative. The fee dates the entry and gives an approximate burial period. [Original accounts, CH2/366/12, p. 90](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-366-12/GAZ00020?image_number=90). Andrew baptised locally in 1747 is a candidate, as is [Andrew baptised in West Calder in 1764](/people/glasgow-3404.html). The record has no miller designation and gives no independent link to the man described as a miller at Calder in 1772.

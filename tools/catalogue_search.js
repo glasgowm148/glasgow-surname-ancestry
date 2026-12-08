@@ -127,7 +127,7 @@
   let birthSurnameOnly='',marriageSurnameOnly='';
   let locationGroupSort='geography';
   let familyGroupSort='name:asc';
-  const collapsedFamilies=new Set();
+  const expandedGroups=new Set();
   const collapsedTreePeople=new Set();
   const expandedTreePeople=new Set();
   let treeAncestorDepth='0';
@@ -598,10 +598,130 @@
     if(level==='2') return `${group.country}|${group.area}`;
     return `${group.country}|${group.area}|${group.locality}`;
   }
+  // These place names have a reviewed area in the catalogue. Only use this
+  // table for a bare locality with no conflicting area or finer jurisdiction.
+  const scottishGroupingAreas={
+    Ayrshire:['Ardrossan','Ayr','Dundonald','Irvine','Kilbirnie','Kilwinning','Saltcoats','Stevenston'],
+    Argyll:['Campbeltown'],Berwickshire:['Gordon'],Fife:['Torryburn'],Lanarkshire:['Glasgow'],
+    Midlothian:['Edinburgh','Inveresk','Leith'],Roxburghshire:['Cavers'],
+    'West Lothian':['Linlithgow','Livingston','Mid Calder']
+  };
+  const stateSpelling={AR:'Arkansas',NC:'North Carolina',PA:'Pennsylvania',SC:'South Carolina',TN:'Tennessee',
+    LA:'Louisiana','NEW YORK':'New York','DISTRICT OF COLUMBIA':'District of Columbia'};
+  // Keys retain all the locality components left after removing the matching
+  // country and area. Never match a town by its first word or by map pin alone.
+  const placeHeadingAliases={
+    Scotland:{
+      'Midcalder':['West Lothian','Mid Calder'],'Midcalder, Midlothian':['West Lothian','Mid Calder'],
+      '59 McKechnie St, Calton, Glasgow.':['Lanarkshire','59 McKechnie St, Glasgow.'],
+      '59 McKechnie St, Glasgow.':['Lanarkshire','59 McKechnie St, Glasgow.']
+    },
+    Ireland:{
+      'Dublin':['County Dublin','Dublin'],'Drumgreenagh townland County Armagh':['County Armagh','Drumgreenagh townland'],
+      'Drumgreenagh':['County Armagh','Drumgreenagh townland'],
+      'Dublin, Ireland (court venue; residence not stated)':['County Dublin','Dublin (court venue; residence unstated)'],
+      'Dublin, Ireland (court venue; residence unstated)':['County Dublin','Dublin (court venue; residence unstated)'],
+      'Inishrush, Tamlaght O\'Crilly':['County Londonderry','Inishrush'],
+      "Tamlaght O'Crilly":['County Londonderry',"Tamlaght O'Crilly civil parish"],
+      'Oritor':['County Tyrone','Oritor townland'],'Oritor townland County Tyrone':['County Tyrone','Oritor townland'],
+      'Killycurragh, Derryloran':['County Tyrone','Killycurragh townland — Oritor/Derryloran'],
+      'Tullyveagh townland County Tyrone':['County Tyrone','Tullyveagh townland'],
+      'Glenleslie':['County Antrim','Glenleslie townland']
+    },
+    Canada:{
+      'St. John':['New Brunswick','Saint John'],'Saint John, St. John':['New Brunswick','Saint John'],
+      'Halifax, Halifax':['Nova Scotia','Halifax'],'Edmonton, Edmonton Metropolitan Region':['Alberta','Edmonton'],
+      'Montreal':['Quebec','Montreal',['Canada East']],'Prescott Ontario':['Ontario','Prescott',['Prescott Ontario']],'Prescott':['Ontario','Prescott',['Canada West']],
+      'Stamford, Welland':['Canada West','Stamford',['Upper Canada']],'Stamford':['Canada West','Stamford',['Upper Canada']]
+    },
+    'New Zealand':{
+      'Awhitu':['Auckland','Āwhitu'],'Turakina':['Manawatū-Whanganui','Turakina',['Rangitikei', 'Turakina']],
+      'Turakina, Rangitikei':['Manawatū-Whanganui','Turakina',['Manawatu-Wanganui']],'Waihi, Hauraki':['Waikato','Waihi'],
+      'Wanganui':['Manawatū-Whanganui','Whanganui',['Wanganui']],'Wanganui Manawatu-Wanganui':['Manawatū-Whanganui','Whanganui',['Wanganui Manawatu-Wanganui']]
+    },
+    'United States':{
+      'New York, New York':['New York','New York City'],'Saint Louis':['Missouri','St. Louis'],
+      'St. Louis, St. Louis':['Missouri','St. Louis'],'Antis, Blair':['Pennsylvania','Antis Township, Blair'],
+      'Denver, City and County of Denver':['Colorado','Denver'],'Los Angeles, Los Angeles':['California','Los Angeles'],
+      'Brooklyn, Kings':['New York','Brooklyn'],'Cleveland, Cuyahoga':['Ohio','Cleveland'],
+      'Cobden, Union':['Illinois','Cobden'],'Fincastle, Botetourt':['Virginia','Fincastle'],
+      'Lexington, Rockbridge':['Virginia','Lexington'],'Memphis, Shelby':['Tennessee','Memphis'],
+      'Omaha, Douglas':['Nebraska','Omaha'],'Philadelphia, Philadelphia':['Pennsylvania','Philadelphia'],
+      'Richmond, Richmond City':['Virginia','Richmond'],'Tyrone, Blair':['Pennsylvania','Tyrone'],
+      'Wichita, Sedgwick':['Kansas','Wichita'],'Warren, Bradley':['Arkansas','Warren'],
+      'Tranquility, Scott Township, Adams':['Ohio','Tranquility, Adams'],
+      'Bakerstown, Richland Township, Allegheny':['Pennsylvania','Bakerstown, Allegheny']
+    },
+    Portugal:{'Funchal':['Madeira','Funchal',['Funchal']]}
+  };
+  const usHeadingSpellings={
+    'Pittsburg Allegheny Co Pennsylvania':'Pittsburgh, Allegheny, Pennsylvania',
+    'Newberry South Carolina':'Newberry, South Carolina','Rector (Clay) Arkansas, USA':'Rector, Clay, Arkansas',
+    'Pulaski County Virginia':'Pulaski County, Virginia','Wythe County Virginia':'Wythe County, Virginia',
+    'Edwards County Illinois':'Edwards County, Illinois','Texas. USA':'Texas, USA'
+  };
+  function catalogueLocationHeading(group){
+    let {country,area,locality}=group;
+    if(!locality) return group;
+    if(country==='United States' && Object.hasOwn(usHeadingSpellings,locality)) locality=usHeadingSpellings[locality];
+    let parts=locality.split(/\s*,\s*|\s+—\s+/).filter(Boolean);
+    // An explicit country suffix resolves the handful of misfiled headings.
+    if(/^(United States|USA)$/i.test(parts.at(-1)) || (country==='Ireland' && locality==='Tyrone, PA')) country='United States';
+    if(locality==='Drumgreenagh, County Armagh, Ireland') country='Ireland';
+    const parentSuffix=part=>part===country || (country==='United States' && /^(USA|United States(?: of America)?)$/i.test(part))
+      || (['England','Scotland','Wales'].includes(country) && part==='United Kingdom');
+    while(parts.length && parentSuffix(parts.at(-1))) parts.pop();
+    if(!parts.length) return {...group,country,area:'Area not specified',locality:country};
+
+    if(country==='United States'){
+      const state=parts.at(-1);
+      const canonicalState=stateSpelling[state.replace(/\./g,'').toUpperCase()] || state;
+      if(!locality.includes(' — ') && (parts.length>1 || canonicalState!==state || state===area || locality!==group.locality)) area=canonicalState;
+      parts[parts.length-1]=canonicalState;
+      parts=parts.map((part,index)=>{
+        if(index===0) return part.replace(/\s+Co\.$/i,' County');
+        return part.replace(/\s+(?:County|Co\.)$/i,'');
+      });
+    }
+    const repeatedArea=country==='United States' && parts.length===2 && parts.every(part=>part===area);
+    if(country==='Ireland'){
+      const county=parts.at(-1);
+      if(/^County [A-Z]/.test(county)) area=county;
+    }
+    if(country==='England' && area==='Durham') area='County Durham';
+    if(country==='Australia' && area==='Queensland (Australia)'){
+      area='Queensland';
+      if(parts.at(-1)==='Queensland (Australia)') parts[parts.length-1]=area;
+    }
+    const tail=parts.at(-1);
+    if(!repeatedArea && parts.length>1 && (tail===area || (area==='County Durham' && tail==='Durham') ||
+        (area==='East Lothian' && tail==='Haddingtonshire') || (area==='Lanarkshire' && tail==='Lanark'))) parts.pop();
+    // Preserve qualifiers, compound places and street addresses as written.
+    locality=parts.join(', ');
+    if(group.locality.includes(' — ') && group.locality.split(' — ').at(-1)!==area) locality=group.locality;
+    if(country==='Scotland' && area==='Area not specified'){
+      for(const [county,names] of Object.entries(scottishGroupingAreas)){
+        if(names.includes(locality)){area=county;break;}
+      }
+    }
+    const alias=placeHeadingAliases[country]?.[locality];
+    if(Array.isArray(alias)){
+      const [newArea,newLocality,otherAreas=[]]=alias;
+      if(area===newArea || /not specified$/i.test(area) || otherAreas.includes(area)){
+        area=newArea;
+        locality=newLocality;
+      }
+    }
+    return {...group,country,area,locality};
+  }
+  const locationHeadings=new WeakMap();
   function personLocationGroups(person){
-    return (person.location_groups&&person.location_groups.length)?person.location_groups:[{
+    const groups=person.location_groups;
+    if(!groups?.length) return [{
       country:(person.regions||[])[0]||'Region not specified',area:'Area not specified',locality:'Location not specified'
     }];
+    if(!locationHeadings.has(groups)) locationHeadings.set(groups,groups.map(catalogueLocationHeading));
+    return locationHeadings.get(groups);
   }
   function locationRepeat(person,currentKey){
     if(!groupLocations||!currentKey) return '';
@@ -694,22 +814,21 @@
       return (ai<0?999:ai)-(bi<0?999:bi)||a.country.localeCompare(b.country)||a.area.localeCompare(b.area)||a.locality.localeCompare(b.locality);
     });
   }
-  function locationHeading(kind,bucket){
-    const parts=[bucket.country,locationLevel!=='1'&&bucket.area,locationLevel==='3'&&bucket.locality].filter(Boolean);
-    const path=parts.map((part,index)=>`${index?'<i aria-hidden="true">›</i>':''}<b>${esc(part)}</b>`).join('');
-    const level=locationLevel==='1'?'Country / region':locationLevel==='2'?'County / area':'Townland / locality';
-    const count=bucket.people.size;
-    if(kind==='table') return `<tr class="catalogue-location-group catalogue-location-path-group"><th colspan="${showProfiles?9:8}"><span>${level}</span><div class="catalogue-location-path"><strong>${path}</strong><small>${count} individual${count===1?'':'s'}</small></div></th></tr>`;
-    return `<h3 class="catalogue-location-card-heading catalogue-location-path-group catalogue-location-path"><span>${level}</span><strong>${path}</strong><small>${count} individual${count===1?'':'s'}</small></h3>`;
+  function groupToggle(key,label,collapsed,content,classes=''){
+    return `<button type="button" class="${classes}" data-family-toggle="${esc(key)}" data-family-label="${esc(label)}" aria-expanded="${!collapsed}" aria-label="${collapsed?'Expand':'Collapse'} ${esc(label)}"><span aria-hidden="true">${collapsed?'▸':'▾'}</span> ${content}</button>`;
   }
   function groupedResults(source){
     const rows=[],cards=[];
     locationBuckets(source).forEach(bucket=>{
-      rows.push(locationHeading('table',bucket));
-      cards.push(locationHeading('card',bucket));
+      const parts=[bucket.country,locationLevel!=='1'&&bucket.area,locationLevel==='3'&&bucket.locality].filter(Boolean);
+      const label=parts.join(' › '), count=bucket.people.size;
+      const key='location:'+bucket.key, collapsed=!expandedGroups.has(key);
+      const toggle=groupToggle(key,label,collapsed,`${esc(label)} · ${count} individual${count===1?'':'s'}`);
+      rows.push(`<tr class="catalogue-location-group catalogue-location-path-group"><th colspan="${showProfiles?9:8}">${toggle}</th></tr>`);
+      cards.push(`<h3 class="catalogue-location-card-heading catalogue-location-path-group">${toggle}</h3>`);
       bucket.people.forEach(person=>{
-        rows.push(resultRow(person,bucket.key,'location'));
-        cards.push(resultCard(person,bucket.key,'location'));
+        rows.push(resultRow(person,bucket.key,'location',key,collapsed));
+        cards.push(resultCard(person,bucket.key,'location',key,collapsed));
       });
     });
     return {rows:rows.join(''),cards:cards.join('')};
@@ -719,7 +838,7 @@
   }
   function familyHeading(kind,root,count,key,collapsed){
     const familyLabel=root.name||'unconnected profiles';
-    const toggle=`<button class="catalogue-family-toggle" type="button" data-family-toggle="${esc(key)}" data-family-label="${esc(familyLabel)}" aria-expanded="${collapsed?'false':'true'}" aria-label="${collapsed?'Expand':'Collapse'} ${esc(familyLabel)} branch"><span aria-hidden="true">${collapsed?'▸':'▾'}</span><b>${collapsed?'Expand':'Collapse'} branch</b></button>`;
+    const toggle=groupToggle(key,familyLabel+' branch',collapsed,'','catalogue-family-toggle');
     if(!root.id){
       const note=`<small>${count} individual${count===1?'':'s'} · no shared exported ancestor; not a family branch</small>`;
       const copy=`<div class="catalogue-family-heading-copy"><span>Unconnected profiles</span>No shared exported parent chain ${note}</div>`;
@@ -727,10 +846,9 @@
       return `<section class="catalogue-location-card-heading catalogue-family-group catalogue-family-unconnected" data-family-heading="${esc(key)}">${toggle}${copy}</section>`;
     }
     const name=root.catalogue_id?`<a href="${esc(personUrl({id:root.catalogue_id}))}">${esc(root.name)}</a>`:esc(root.name);
-    const id=root.id?` <small><a href="https://www.wikitree.com/wiki/${encodeURIComponent(root.id)}" target="_blank" rel="noopener noreferrer">${esc(root.id)}</a> · ${count} individual${count===1?'':'s'} in these results</small>`:` <small>· ${count} individual${count===1?'':'s'}</small>`;
-    const birth=[root.birth?`Born ${esc(root.birth)}`:'Birth year not recorded',root.birth_location?esc(root.birth_location):'Birthplace not recorded'].join(' · ');
-    const vitals=`<small class="catalogue-family-root-vitals">${birth}</small>`;
-    const copy=`<div class="catalogue-family-heading-copy"><span>Earliest exported ancestor</span>${name}${id}${vitals}</div>`;
+    const birth=[familyRootYear(root),root.birth_location?.split(',')[0]].filter(Boolean).join(', ');
+    const wiki=`<a href="https://www.wikitree.com/wiki/${encodeURIComponent(root.id)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(root.name)} on WikiTree (opens in a new tab)"><img src="/people/link-icons/wikitree.ico" width="16" height="16" alt=""> WT</a>`;
+    const copy=`<div class="catalogue-family-heading-copy">${name}${birth?` <abbr title="${esc([root.birth,root.birth_location].filter(Boolean).join(' · '))}">(${esc(birth)})</abbr>`:''} - ${wiki} - ${count} descendant${count===1?'':'s'}</div>`;
     if(kind==='table') return `<tr class="catalogue-location-group catalogue-family-group" data-family-heading="${esc(key)}"><th colspan="${showProfiles?9:8}">${toggle}${copy}</th></tr>`;
     return `<section class="catalogue-location-card-heading catalogue-family-group" data-family-heading="${esc(key)}">${toggle}${copy}</section>`;
   }
@@ -762,7 +880,7 @@
     });
     const rows=[],cards=[];
     [...groups.values()].sort(compareFamilyGroups).forEach(group=>{
-      const key=group.root.id||'__unlinked__',collapsed=collapsedFamilies.has(key);
+      const key=group.root.id||'__unlinked__',collapsed=!expandedGroups.has(key);
       rows.push(familyHeading('table',group.root,group.people.length,key,collapsed));
       cards.push(familyHeading('card',group.root,group.people.length,key,collapsed));
       group.people.forEach(person=>{rows.push(resultRow(person,'','family',key,collapsed));cards.push(resultCard(person,'','family',key,collapsed));});
@@ -1287,9 +1405,9 @@
     const familyToggle=event.target.closest('button[data-family-toggle]');
     if(familyToggle){
       const key=familyToggle.dataset.familyToggle,collapse=familyToggle.getAttribute('aria-expanded')==='true';
-      if(collapse) collapsedFamilies.add(key); else collapsedFamilies.delete(key);
+      if(collapse) expandedGroups.delete(key); else expandedGroups.add(key);
       out.querySelectorAll('[data-family-member]').forEach(item=>{if(item.dataset.familyMember===key) item.hidden=collapse;});
-      out.querySelectorAll('button[data-family-toggle]').forEach(button=>{if(button.dataset.familyToggle===key){button.setAttribute('aria-expanded',String(!collapse));button.setAttribute('aria-label',`${collapse?'Expand':'Collapse'} ${button.dataset.familyLabel} branch`);button.querySelector('span').textContent=collapse?'▸':'▾';button.querySelector('b').textContent=collapse?'Expand branch':'Collapse branch';}});
+      out.querySelectorAll('button[data-family-toggle]').forEach(button=>{if(button.dataset.familyToggle===key){button.setAttribute('aria-expanded',String(!collapse));button.setAttribute('aria-label',`${collapse?'Expand':'Collapse'} ${button.dataset.familyLabel}`);button.querySelector('span').textContent=collapse?'▸':'▾';}});
       return;
     }
     const pageButton=event.target.closest('button[data-page]');

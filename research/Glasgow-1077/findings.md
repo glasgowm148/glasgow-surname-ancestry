@@ -2,6 +2,12 @@
 
 Last updated: 2026-10-07
 
+## Irvine heirs index — 1806
+
+The entry for [Robert Glasgow](/people/glasgow-1132.html) identifies his sister [Janet](/people/glasgow-3423.html) as the daughter of John Glasgow, merchant in Irvine. Their niece Agnes Glasgow, also called Mudie or Ferguson, was served heir to both Janet and [Sarah](/people/glasgow-4122.html). All three services are dated 28 November 1806 and recorded on 12 December. This distinguishes the merchant’s family from that of Dr Robert Glasgow of Kilbirnie, father of Robert of Montgreenan. [Printed index, 1800–1809, vol. III, p. 23, monthly nos. 12–13](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9MR-F).
+
+The later services of Hugh and Janet Moodie describe their mother as Agnes Ferguson of Chamberhouses, wife of Captain James Moodie in Irvine. With the Irvine place and the two surnames, this is a strong match for Janet and Sarah’s niece. The 1806 entries give no name for Agnes’s parent. [Printed index, 1810–1819, Moodie entries](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9M5-R).
+
 
 ## Current conclusion
 
@@ -90,3 +96,19 @@ Original registers and inscriptions remain uninspected. Companion entries repeat
 Isobel Glasgow-1127’s 1766 service-index entry now verifies an uncle James Glasgow, shipmaster in Irvine. It does not name her father. Her existing 79% paternal assessment therefore remains unchanged; the uncle must not automatically be made this John’s brother or identified with the Castle minister. The printed Decennial Indexes, volume II, index 1760–1769, p. 15 (FamilySearch book 874324, image 97), names Isobel Rankine (or Glasgow), wife of John Rankine, wright in Irvine, as heir-portioner-general to her uncle James Glasgow, shipmaster there. The entry is dated 9 May 1766, recorded 9 May 1766, monthly number 21. The full married names, Glasgow surname and Irvine setting identify the existing Isobel Glasgow-1127 account with high confidence. The underlying service has not been read. The uncle’s precise profile identity, his birth and death dates and whether he was the 1740 Prosperity master remain unresolved. The index supplies no parent for Isobel or James and identifies no particular property; it does not support describing this as moveable property.
 
 [Decennial Indexes, vol.II, 1760–1769, p.15, image97, monthly21](https://www.familysearch.org/library/books/viewer/874324/?offset=0#page=97&viewer=picture&o=info&n=0&q=); [Ancestry60144/1323929, Greenock marriage24July1718](https://www.ancestry.co.uk/search/collections/60144/records/1323929); [Irvine baptism11April1721, SCOT/OPR/BAP/3573667](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573667&tab=this). The heir-index page was newly inspected; the marriage is a fresh reading of an already held index, not an original register image.
+
+## Irvine burgess entries supplied for 1740
+
+A supplied transcription of the Irvine burgess record adds two civic entries dated 1740. On **21 June**, **John Glasgow** appears as a sitting bailie alongside James Fairlie. On **5 September**, **Captain James Glasgow**, master of the *Prosperity* of Irvine, was admitted as a burgess. The transcription says that Provost James Cuninghame requested remission of James's usual admission fine. The source image and its archive reference were not independently inspected in this batch, so the wording and date are retained as supplied evidence pending verification.
+
+The ship, home port and master's name match the August 1740 shipping notice. The civic entry supplies no age, residence or family relationship for James. The [four-candidate comparison](/people/glasgow-4100.html#research-findings) remains open.
+
+The two bailie entries are compatible with the later Irvine provost/bailie account represented by this profile, but it supplies no parentage or family bridge. It should not be conflated with the separate John Glasgow shipmaster whose heirs were recorded in 1734, or with Rev John Glasgow-1073 of Kilbirnie. The two entries add civic context only and do not establish a connection to the 1799 Kilbirnie baptism.
+
+> “Captain James Glasgow, Master of the *Prosperity* of Irvine … is admitted Burgess of this Burgh.”
+
+The supplied transcription reads 1740 for both entries, correcting the 1840 reported in FamilySearch’s automated text. [Irvine burgess record image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ6-CJT1?view=fullText).
+
+## Agnes Ferguson’s granduncle
+
+The [service index](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y996-V?view=fullText) names [Agnes Ferguson or Glasgow](/people/ferguson-15168.html) as wife of **John Glasgow, merchant in Irvine**, and heir general to her granduncle **Hugh Fergusson of Mains of Carletown**, in a supplied reading. The designation agrees with the Irvine merchant household; the date ends in an unresolved digit and the original service remains to be checked.

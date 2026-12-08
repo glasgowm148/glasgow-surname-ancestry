@@ -1,0 +1,128 @@
+{
+  "id": "james-quothquan-1624",
+  "testator_profile": "Glasgow-3910",
+  "title": "James Glesgow, weaver in Quothquan",
+  "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, register images 737–738",
+  "date": "Died July 1623; confirmed 26 July 1624",
+  "reviewed_at": "2026-11-30",
+  "source_files": [
+    "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00737-.pdf"
+  ],
+  "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills",
+  "source_label": "Scotland’s People wills and testaments",
+  "source_access_note": "The full licensed register images are held in the research archive. Preview: Crown copyright, National Records of Scotland / Scotland’s People.",
+  "reviewed_pages": [
+    737,
+    738
+  ],
+  "coverage": "Working transcription of the original register entry, with gaps and tentative readings in the accounts and worn passages.",
+  "provenance": {
+    "method": "Visual review of the relevant original register clauses.",
+    "source_sha256": {
+      "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00737-.pdf": "c797fe4a52eb9e33cfc9be55bba8d0d3cc2a686d2ffd7afc6f31645a17103157"
+    }
+  },
+  "plain_english": [
+    "James Glesgow, weaver in Quothquan, died in July 1623. His testament was confirmed on 26 July 1624.",
+    "James appointed his wife and eldest son. The confirmation names Margaret Threipland as his widow and identifies a son whose abbreviated forename is best read as John.",
+    "James gives his wife lifetime use of the property covered by this provision. After her death, it is to be divided among his three sons."
+  ],
+  "findings": [
+    "The confirmation identifies Margaret Threipland as widow of this testator. That establishes the relationship which the 1624 and 1626 printed index entries had only suggested.",
+    "The testament identifies an eldest son. It gives no evidence that James was father of Helen Glesgow of Thankerton.",
+    "The clerk writes out James elsewhere. The son’s abbreviated forename begins Jo and ends with a short n-like stroke. John is the best reading; matching him to the 1650 testator requires additional evidence."
+  ],
+  "changes_from_previous": [
+    "Original register images replace the earlier index-only evidence."
+  ],
+  "unresolved": [
+    "The exact day of death and the executor’s identity with John Glasgow of Quothquan, the 1650 testator. The abbreviated name John is a probable reading."
+  ],
+  "profiles": [
+    [
+      "Glasgow-3910",
+      "James Glesgow"
+    ],
+    [
+      "Threipland-8",
+      "Margaret Threipland, widow and executor"
+    ],
+    [
+      "Glasgow-3296",
+      "John Glasgow of Quothquan, possible identity for the son"
+    ]
+  ],
+  "confidence_statement": "Family clauses and death months are readable. Brackets mark expanded abbreviations, doubtful words or missing text. Some sums, personal names and exact death days remain unresolved.",
+  "reviewer": "Original register review by the research lead.",
+  "transcription": [
+    {
+      "page": "737, opening, inventory, debts and latterwill",
+      "lines": [
+        "The testament testamentar & Inventar of the guidis geir soumes of",
+        "money & debtis pertening to umqle James Glesgow wobster in",
+        "Quodquen within the parochin yrof And [register?] of Lan[e]rk the tyme of",
+        "his deceis Quha deceissit upoun the [day uncertain] day of July the ȝeir",
+        "of god 1623 ȝeir faithfullie maid & gevin up be him self upoun",
+        "the xiiij day of Julij the ȝeir of god foirsaid Befoir thir witness[is]",
+        "John Leyis in Quodquen ane serv[an]t at [Bont?] etc",
+        "",
+        "In the first the said umqle James Glesgow had the guidis geir soumes of money",
+        "and debtis of the availl & pryces efterfollowing pertening to him the tyme of",
+        "his deceis foirsaid viz Item ane naig pryce vj li Item ane [schort?] [quhyt?]",
+        "[vj li] Item twa [meilk] ky with ane stirk pryce of the peice [xi li] Inde xxij li",
+        "Item twa que[yis] [of] thre ȝeir old pryce of the peice vij li Inde xiiij li Item ane ȝowe &",
+        "ane lamb pryce [xxx?] schillingis Item ten bollis aittis sawin estimat to",
+        "the thrid corne extending to xxx bollis aittis pryce of the boll with the fodder",
+        "[fyve pund?] Inde [jᶜ l?] li Item thrie bollis beir sawin estimat to the thrid",
+        "corne extending to [nyne] bollis beir pryce of the boll with the fodder vj li",
+        "Inde liiij li Item in utenceillis & domiceillis with the defunctis cloathes &",
+        "abuilȝementis of his bodie estimat to xij li",
+        "Summa of the Inventar — ijᶜ iiijxx v li [x?] s",
+        "Followis the debtis awin to the deid",
+        "",
+        "Item thair wes awin to the said umqle James Glesgow the tyme of his deceis foirsaid",
+        "be the haill [tennentis?] in Nethir & Ovir Quodquen — Lij li vj s viij d quhilk the said",
+        "umqle James impignorat upoun ane aiker of the said [John?] his land callit the mylne",
+        "aiker.",
+        "Summa of the debtis awin to the deid — Lij li vj s viij d",
+        "Summa of the Inventar & debtis — [iijᶜ xxxvij li]",
+        "Followis the debtis awin be the deid",
+        "",
+        "Item thair wes awin be the said umqle James Glesgow the tyme of his deceis foirsaid",
+        "to give bak twa [flatt?] of the [outfield?] [twa?] the cropis of the ȝeiris [preceding] his deceis foirsaid the crop ane boll",
+        "Inde xlviii li Item to the erle of Mar for his fewferme of land of the crop of the ȝeir",
+        "[?] ane boll thrie firlottis thrie peckis malt pryce of the boll [v li?] extending",
+        "Inde x li xiij s iiij d Item to the said noble lord [annuall?] beir ane firlott aucht",
+        "ane peck [pryce?] [the quantity?] — v s Item to Patrik [Achter?] [Arbiter?] [tenant?] in [Lonbak?] xvj li",
+        "Item to Mathow Muir in Quhitcastell xxxv merkis vj s viij d Item to Johne",
+        "Purvie in [Str...?] sum[ma] iij li Item to Wm Gledstanes in Biggar vj li Item to",
+        "Jonet Tennent in [C?]amingtoun iiij li Item to Rot [W]auch his guidsone for",
+        "the remanent of his toch[e]r ijc [?] merkis Item to John [Leyd?]s in Quodquen",
+        "xvij merkis Item to Mr [Jon?] payntir in [Ingrist?] xx merkis Item mair to the saidis [barnis?]",
+        "his ane boll thrie firlottis thrie peckis rentale [thir?] malt pryce foirsaid Inde",
+        "xv li x s",
+        "Summa of the debtis awin be the deid — jᶜ iijxx xvij li x s",
+        "Restis of frie geir the debttis deductit — jᶜ iijxx li v s",
+        "To be devydit in thrie partis deid part — L iij li x s",
+        "Followis the deidis legacie & latterwill",
+        "",
+        "At [Quodqun?] the xiiij day of Julij the ȝeir of god 1623 ȝeir The quhilk day the",
+        "said umqle James Glesgow maid his legacie & latterwill as followis viz I",
+        "nominat my eldest sone and my wyff my ex[ecuto]ris I leiff my haill gudis & frie geir",
+        "to my wyff to be usit be hir during hir lyftyme & efter to be devydit betuix",
+        "my thre sonnes. Sic subscribitur M[a]the[w?] [surname?] in Quodquen."
+      ]
+    },
+    {
+      "page": "738, confirmation",
+      "lines": [
+        "I George Hammiltoun of [Halcraig?] commiss[a]r of Lan[er]k etc, speciallie constitute for",
+        "confirmatioun of testamentis […] be the tenor heirof ratifeis […]",
+        "& committis the intromissioun with the samyn to the said Mar[gare]t Threipland, relict, &",
+        "[Jo[n]?] Glesgow, sone to the defunct, onlie ex[ecuto]r[is] test[amenta]r nominat be him […]",
+        "And the saidis […] beand suorne in jugement […]",
+        "[…] cautioun […] And ane act maid thairupoun beiris."
+      ]
+    }
+  ]
+}

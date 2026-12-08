@@ -71,3 +71,11 @@ Next useful test: Inspect p16 to support the record reading; test the later adul
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Irvine OPR595/1 p.16, James Glasgow baptism, 19 August 1711; parents John Glasgow and Isabell Kelle; SCOT/OPR/BAP/3572963, maintained transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3572963&tab=this)
+
+## Irvine burgess admission, 5 September 1740
+
+A supplied transcription of the Irvine burgess minutes names **Captain James Glasgow**, master of the *Prosperity* of Irvine. He took the oath and was admitted on **5 September 1740**, with his fine remitted at Provost James Cuninghame’s request. [John Glasgow, bailie](/people/glasgow-1077.html#research-findings), was present. The master’s name, vessel and home port match the August shipping notice. The minute omits James’s age and kinship, so the four Irvine candidates remain open. The image has yet to be independently checked. [Irvine burgess record image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ6-CJT1?view=fullText).
+
+## 1766 Irvine shipmaster and the Kyle household comparison
+
+The [1766 heir index](/people/glasgow-1127.html#research-findings) names Isobel Rankine’s uncle James Glasgow, shipmaster in Irvine. A second line supplied from a FamilySearch image names another niece, Mary, daughter of **“Rt. Glasgow,”** probably Robert, a sailor in London. This makes the Kyle household worth testing: the James baptised in 1711 had a brother [Robert, baptised in 1716](/people/glasgow-2474.html), and an Irvine shipmaster record has been attributed to that Robert. Neither passage identifies the *Prosperity* captain as the named uncle, places the Kyle Robert in London, or identifies his daughter as Mary. [Supplied index image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y1BH?view=fullText).

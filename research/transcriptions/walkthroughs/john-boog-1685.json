@@ -1,17 +1,51 @@
 {
   "id": "john-boog-1685",
-  "intro": "This catalogue entry is maintained from the supplied wills-index result; it is distinct from the Quothquan 1685 record and has no linked original or working transcription here.",
-  "evidence_basis": "index",
+  "intro": "Original register images 21–23 identify George Glasgow, second lawful son and executor dative surrogate. The previously supplied wills index is retained as a locator.",
+  "evidence_basis": "original",
   "index_source": "User-supplied ScotlandsPeople wills-index results, exact surname Glasgow, years to 1800",
   "source_supplied_on": "2026-09-10",
-  "people": [],
-  "card_kin_basis": "index",
+  "people": [
+    {
+      "name": "John Glasgow",
+      "role": "The deceased man in Boog of Stevenston",
+      "status": "explicit",
+      "profile_id": "Glasgow-4453",
+      "evidence_step": "boog-kin"
+    },
+    {
+      "name": "George Glasgow",
+      "role": "Second lawful son and executor dative surrogate",
+      "status": "explicit",
+      "evidence_step": "boog-kin"
+    }
+  ],
+  "card_kin_basis": "original",
   "card_kin": {
     "spouse": [],
-    "children": [],
+    "children": [
+      {
+        "name": "George Glasgow",
+        "relationship": "second lawful son",
+        "note": "executor dative surrogate, images 21–22"
+      }
+    ],
     "other_kin": []
   },
-  "steps": [],
+  "steps": [
+    {
+      "id": "boog-kin",
+      "title": "John of Boog and his second lawful son",
+      "page_label": "NRS CC9/7/47, image 21",
+      "image": "/assets/research/testament-crops/john-boog-1685-kin.jpg",
+      "alt": "Opening of John Glasgow’s testament, naming George Glasgow as second lawful son",
+      "original": "… given up be George Glasgow secund Law[fu]ll sone To the defunct Ex[ecuto]r dative surrogat …",
+      "reading": "George Glasgow, the second lawful son of the deceased, gave up the inventory as executor dative surrogate.",
+      "explanation": "Read the sonship clause across the line break after “secund”. Image 22 repeats George’s relationship.",
+      "proves": "The manuscript identifies George as John Glasgow of Boog’s second lawful son.",
+      "does_not_prove": "The elder lawful son is unnamed. George’s identity with a later taxpayer remains open.",
+      "confidence": "The kinship wording is clear. The opening death month is read provisionally as February."
+    }
+  ],
   "index_confirmation": {
     "indexed_name": "John Glasgow",
     "date": "1685-11-06",

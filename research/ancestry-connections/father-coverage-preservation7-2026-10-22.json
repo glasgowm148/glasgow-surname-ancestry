@@ -577,8 +577,8 @@
       "reference_repairs": []
     },
     "Glasgow-2468": {
-      "current_sha256": "2bd542fcf621073a8d0b394dbafc26b60b36e1c2e171a8fc7c3e7bd99ee98348",
-      "proposed_sha256": "9207eaa3696062145c14e5bffa7fc766f10b84476255ae7852ea90e39ad9933b",
+      "current_sha256": "78e19188d1ce34f81dbaa2c6ff74db7797f02e22fe2f30c85800934e0b8eb650",
+      "proposed_sha256": "fd35caad4d8f7dd2cba7a89353ac058aa68816cb677c90ac84b4fbcd100c6aa1",
       "previous_proposed_sha256": "fd65cf4c6df42d127d1d1bad7916bb0decfa81f7bc666dcdf34731654aaba70a",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage7-20261022/previous-proposals/Glasgow-2468.wiki",
       "all_substantive_passages_accounted_for": true,
@@ -588,7 +588,11 @@
       "restored_source_passage_count": 0,
       "reference_repairs": [],
       "reviewed_on": "2026-10-23",
-      "source_review": "research/findmypast-glasgow-audit/birth-scope-records-2026-10-22.json"
+      "source_review": "research/findmypast-glasgow-audit/birth-scope-records-2026-10-22.json",
+      "andrew_parent_identity_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "Preserved the Saltcoats identity note and verified all live citations."
+      }
     },
     "Glasgow-1381": {
       "current_sha256": "6cf74ec977c712213d0613f69fbad9d034842e6e6a923789f3d07412179035fa",
@@ -808,7 +812,7 @@
     },
     "Glasgow-2469": {
       "current_sha256": "a6235c74043b6ef15a525062c1abb4e5431c1cb6fdb7c66191967e45ba57af5b",
-      "proposed_sha256": "e923db3d4f5a258f8200db3be9a92a2efb497d92a136424538bf5a0cfb68260a",
+      "proposed_sha256": "45e0e9293b518cd101924127a2f15fe20b2fe41fd5275bc68906365bec0669c7",
       "previous_proposed_sha256": "a6235c74043b6ef15a525062c1abb4e5431c1cb6fdb7c66191967e45ba57af5b",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage7-20261022/previous-proposals/Glasgow-2469.wiki",
       "all_substantive_passages_accounted_for": true,
@@ -816,7 +820,11 @@
       "private_comparison": false,
       "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
       "restored_source_passage_count": 0,
-      "reference_repairs": []
+      "reference_repairs": [],
+      "byres_cashbook_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "Reconciled the complete draft with the captured profile. The account search and limits were added, and captured source links were preserved."
+      }
     },
     "Glasgow-2848": {
       "current_sha256": "3a9a6ddd50a042b8ec3c509937bcdb7f812ab3c4805d0232567ff60ff75ff786",
@@ -1291,8 +1299,8 @@
       "reference_repairs": []
     },
     "Glasgow-3404": {
-      "current_sha256": "f853a0759ccf6c55a2924089e6837862eadd8c5a24e12870faea95f9eec73f37",
-      "proposed_sha256": "1bc17c546ed2a793b4e3cde1c470e61e43aa3726b21e3bb30fb5709f7fc4c943",
+      "current_sha256": "47669eebfd15aca836a7c82a7aba41c39bf365232da572d2876daca1f25c75cb",
+      "proposed_sha256": "cf1b37d6ec469d5ea8c1b9e35ec362c9ef1483e8d50f83366190f492e2684fe6",
       "previous_proposed_sha256": "f853a0759ccf6c55a2924089e6837862eadd8c5a24e12870faea95f9eec73f37",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage7-20261022/previous-proposals/Glasgow-3404.wiki",
       "all_substantive_passages_accounted_for": true,
@@ -1300,7 +1308,11 @@
       "private_comparison": false,
       "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
       "restored_source_passage_count": 0,
-      "reference_repairs": []
+      "reference_repairs": [],
+      "west_calder_accounts_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the West Calder source with its identity qualification and verified all live citations."
+      }
     },
     "Glasgow-3458": {
       "current_sha256": "921e61ffe27721483f1be3cf37262141c9f40c658bd7768c1cddb2366b06ce89",
@@ -1725,8 +1737,8 @@
       "reference_repairs": []
     },
     "Glasgow-3789": {
-      "current_sha256": "d9694d71a4d11a3e845fbc3b941f14b846a28a6c48136229d3e7eef99aacc9e1",
-      "proposed_sha256": "d4daa04faec4e888ace0a3e17bd42ad73893279b5db78e68e6772a1663971c38",
+      "current_sha256": "e832f4aa2ffbfe84e40f28fe9f1bf3dc57b90e322168b0a63806678c53800c46",
+      "proposed_sha256": "0afc79988c4f238759d7bc988bdc642f4059930b19eb9ff802fa4de11c4e6343",
       "previous_proposed_sha256": "d9694d71a4d11a3e845fbc3b941f14b846a28a6c48136229d3e7eef99aacc9e1",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage7-20261022/previous-proposals/Glasgow-3789.wiki",
       "all_substantive_passages_accounted_for": true,
@@ -1734,7 +1746,11 @@
       "private_comparison": false,
       "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
       "restored_source_passage_count": 0,
-      "reference_repairs": []
+      "reference_repairs": [],
+      "st_vincent_reconciliation": {
+        "reviewed_on": "2026-12-01",
+        "changes": "Retained the new St Vincent records and brought forward existing live citations."
+      }
     },
     "Glasgow-2003": {
       "current_sha256": "8e1df70d1124ef16143a6d24b1265a3c44baa29eee52cd8c5ac103a90738c348",
@@ -1931,8 +1947,8 @@
       "reference_repairs": []
     },
     "Glasgow-2874": {
-      "current_sha256": "3ff90b501c8619fb799edbbc771315220c37508d31937887e692b075dc6b0290",
-      "proposed_sha256": "b37450c586640fe0e8be7ac9b68e7184b94346412afb4b2971fb0a837c6f1837",
+      "current_sha256": "d814a0efdf248fca080af7e99ccb6ba62a4a87b93ba6059066d27006005f5e8d",
+      "proposed_sha256": "c1a76800bba79269eeafb1e742a308153897bfc18737639187def9c89a1a0478",
       "previous_proposed_sha256": "a40355ef59688ea661b9886e602ad0f2d18359fba03f2e85e38630e5e0addc68",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage7-20261022/previous-proposals/Glasgow-2874.wiki",
       "all_substantive_passages_accounted_for": true,
@@ -1940,7 +1956,11 @@
       "private_comparison": false,
       "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
       "restored_source_passage_count": 0,
-      "reference_repairs": []
+      "reference_repairs": [],
+      "correspondence_reconciliation": {
+        "reviewed_on": "2026-11-29",
+        "changes": "Started from the verified live biography, kept the source list, and retained the distinct pending evidence."
+      }
     },
     "Glasgow-161": {
       "current_sha256": "7d920a59e824320186c2045c22d2e16bec70685e57483fab7beabdc399835a95",

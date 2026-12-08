@@ -35,3 +35,9 @@ Next useful test: Inspect Irvine council/headstone or probate evidence connectin
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: Janet Glasgow, 11 Jul 1738, record SCOT/OPR/BAP/3574750](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3574750&tab=this)
+
+## Irvine heirs index — 1806
+
+Janet died before her brother [Robert](/people/glasgow-1132.html) and niece Agnes Glasgow, also called Mudie or Ferguson, were served heirs to her on 28 November 1806. The index names their father [John Glasgow](/people/glasgow-1077.html), an Irvine merchant, in Robert’s entry. Agnes was also served heir to her other aunt [Sarah](/people/glasgow-4122.html). [Printed index, 1800–1809, vol. III, p. 23, monthly nos. 12–13](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9MR-F).
+
+The later services of Hugh and Janet Moodie describe their mother as Agnes Ferguson of Chamberhouses, wife of Captain James Moodie in Irvine. With the Irvine place and the two surnames, this is a strong match for Janet and Sarah’s niece. The 1806 entries give no name for Agnes’s parent. [Printed index, 1810–1819, Moodie entries](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9M5-R).

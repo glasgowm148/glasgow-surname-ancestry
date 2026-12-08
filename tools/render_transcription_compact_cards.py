@@ -17,6 +17,15 @@ def card_labels():
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def testator_profile_link(profile_id):
+    if not isinstance(profile_id, str) or not re.fullmatch(r"[A-Za-z]+-\d+", profile_id):
+        return ""
+    return (
+        f'<p class="tx-profiles"><a href="https://www.wikitree.com/wiki/{escape(profile_id)}">'
+        f'Testator on WikiTree ({escape(profile_id)})</a></p>'
+    )
+
+
 def render_compact_card(item, walkthrough, *, preview="", index_only=False, related=False, status=None):
     ident = str(item["id"])
     labels = card_labels().get(ident, {})
@@ -46,6 +55,7 @@ def render_compact_card(item, walkthrough, *, preview="", index_only=False, rela
         + '<header class="tx-card-heading"><div class="tx-year-block">'
         f'<span>{escape(year)}</span>{location_html}</div><div class="tx-card-title">'
         f'{status_html}<h2><a href="{href}">{escape(name)}</a></h2></div></header>'
+        + testator_profile_link(item.get("testator_profile"))
         + render_kin_card(walkthrough)
         + f'<a class="tx-case-link" href="{href}">{escape(action)} <span aria-hidden="true">&rarr;</span></a></article>'
     )

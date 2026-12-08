@@ -41,3 +41,7 @@
 .lf-recent-summary li {margin-block: 1rem}
 .lf-recent-summary time {font-size: .85rem}
 .lf-recent-summary li p {margin-block: .25rem}
+
+.lf-progress-glance ul { list-style:none; padding:0; max-width:34rem; }
+.lf-progress-glance li { display:grid; grid-template-columns:auto minmax(3rem,1fr) auto; gap:.75rem; align-items:center; }
+.lf-progress-glance meter { width:100%; }

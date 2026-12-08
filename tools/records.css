@@ -110,3 +110,8 @@
 .v3-records .records-table td{padding:0;border:0}.v3-records .records-table .rt-year{grid-row:1/span 5}.v3-records .records-table td:not(.rt-year){grid-column:2;width:auto}
 .v3-records .records-table .badge-row{flex-direction:row;flex-wrap:wrap}.v3-records .records-table .rt-src details[open]>p{width:auto;margin:6px 0 0}}
 .v3-records .records-table .rt-src details{margin:0}.v3-records .records-table .record-person{font-family:inherit}
+
+.unified-search { margin-block: 1.25rem; }
+.unified-search h2 small { font: inherit; color: #46604c; }
+.unified-search ul { padding-inline-start: 1.25rem; }
+.unified-search li { margin-block: .4rem; overflow-wrap: anywhere; }

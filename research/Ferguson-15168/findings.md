@@ -13,3 +13,7 @@ Existing Agnes Ferguson mother in family; derivative Fergusone spelling compatib
 
 Original registers and inscriptions remain uninspected. Companion entries repeat an event rather than independent corroboration. No new person or relationship regrade is proposed. Current vital fields remain unchanged; baptism-only or age-derived fields do not independently prove exact births. [Audit study](/branches/early-scottish-records/#chapter-findmypast-born-before-1800).
 <!-- END FMP-PAGE19-20261024 -->
+
+## Service to Hugh Fergusson of Carletown
+
+A supplied reading of the Services of Heirs index names **Agnes Ferguson or Glasgow**, wife of [John Glasgow](/people/glasgow-1077.html), merchant in Irvine, as **heir general** to her granduncle **Hugh Fergusson of Mains of Carletown**. The supplied date begins **24 December 174…**. The incomplete date and the place spelling need an independent image reading. The entry points to a family connection that can be traced through the original service. It does not name the intervening generation. [FamilySearch index image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y996-V?view=fullText).

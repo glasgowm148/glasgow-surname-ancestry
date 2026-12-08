@@ -5,6 +5,8 @@ Last updated: 2026-09-10
 
 ## Current conclusion
 
+**30 November 2026.** [Agnes’s documented father, George Glasgow of Stevenston](https://www.wikitree.com/wiki/Glasgow-4457), is now linked separately from the Leith child. The baptism names George and Jean Gardiner; the former exact attachment to Glasgow-2714 is superseded.
+
 Current father assessment (22 October 2026): **53% (possible)** for [Glasgow-2714](https://www.wikitree.com/wiki/Glasgow-2714). Possible identification of the Kilwinning adult with the Leith-born George; no held bridge establishes that childhood-to-adult move. The 21/24 September date variation and any Isobell Young household remain separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Agnes’s 1679 Kilwinning baptism names George Glasgow and Jean Gardiner. The selected George-2714, born in 1658 at South Leith, is old enough to be the 1678 husband and 1679 father, unlike the stale biography’s much younger George-1058.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-10-17",
+  "reviewed_on": "2026-11-27",
   "groups": [
     {
       "slug": "rathmalton-1673",
@@ -7502,7 +7502,7 @@
     {
       "slug": "newspapers-early-glasgow",
       "title": "Early Glasgow and Glasco newspaper records",
-      "introduction": "Verified original records, compatible profiles and consolidated evidence drafts. The Dublin address change connects an existing trade cluster; John’s Nottingham identity and William’s Larne identity remain qualified. The chronological review records the search coverage and its limits. Two London John Glascow/Glasco passages are retained separately pending identity review; neither states Irish origin. The 1779 provider date conflicts with the reported event. The 1746 Southwark roster now supplies a separately sourced Nicholas Glasco draft; surname variants and newspaper publication do not establish family connection or Irish origin.",
+      "introduction": "Verified original records, compatible profiles and consolidated evidence drafts. The Dublin address change connects an existing trade cluster; John’s Nottingham identity and William’s Larne identity remain qualified. The chronological review records the search coverage and its limits. Two London John Glascow/Glasco passages are retained separately pending identity review; neither states Irish origin. The 1779 provider date conflicts with the reported event. The 1746 Southwark roster now supplies a separately sourced Nicholas Glasco draft; surname variants and newspaper publication do not establish family connection or Irish origin. The US News Map search through 1840 adds inspected American notices about a Marine in Gosport, a Pennsylvania elector nomination and Rockbridge affairs. A deeper US News Map search also verified Ellen Glasco’s death and marriage identification, John and Rachel Glasco’s estate notices, a related foundry lead and the detention notice for Traverse Glasco.",
       "people": [
         {
           "anchor": "james-glasgow-prosperity",
@@ -13105,6 +13105,162 @@
               "assessment": "Published 24 September 1774. Regiment is not stated in the bounded appointment paragraph. No identity bridge joins this Second Lieutenant appointment to the 1771 First Lieutenant or later Royal Artillery reports; completed service and family remain unproved. A separate reported appointment names George Glasgow, gentleman. Existing chronological comparisons remain weak; regiment and personal identity are unproved. Do not join this lower-rank appointment to the 1771 First Lieutenant solely by surname or assume a demotion."
             }
           ]
+        },
+        {
+          "anchor": "james-glasgow-gosport-1810",
+          "name": "James Glasgow, Marine Corps private at Gosport",
+          "status": "HOLD — identity unresolved",
+          "identity_note": "The printed age suggests birth in about 1788–1789. The North Carolina-born James Glasgow (Glasgow-2492) is a conditional comparison because his catalogue birth estimate of 1776 disagrees substantially. James Glasgow (Glasgow-2439) fits the approximate age but his reported South Carolina birthplace conflicts. The return, service outcome and kin are unknown.",
+          "minimum_fields": "James Glasgow, male, born about 1788–1789 in North Carolina from the notice’s reported age and birthplace. Farmer and U.S. Marine Corps private. Documented at Gosport Navy Yard, Virginia, in February 1810. Parents, spouse, children and death unknown.",
+          "facts": [
+            {
+              "finding_id": "us-news-map-james-gosport-marine-20261127",
+              "finding": "Lieutenant William Anderson’s notice lists James Glasgow as a private who left the Gosport Navy Yard on 17 February 1810. It describes him as a North Carolina-born farmer aged 21.",
+              "qualification": "The printed age suggests birth in about 1788–1789. The North Carolina-born James Glasgow (Glasgow-2492) is a conditional comparison because his catalogue birth estimate of 1776 disagrees substantially. James Glasgow (Glasgow-2439) fits the approximate age but his reported South Carolina birthplace conflicts. The return, service outcome and kin are unknown.",
+              "sources": [
+                {
+                  "title": "Norfolk Gazette and Publick Ledger, 1810-02-23, image 1, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn85025815/1810-02-23/ed-1/?sp=1"
+                }
+              ]
+            }
+          ],
+          "candidates": [
+            {
+              "id": "Glasgow-2492",
+              "reason": "North Carolina birthplace fits; the profile’s birth estimate is approximately twelve years earlier."
+            },
+            {
+              "id": "Glasgow-2439",
+              "reason": "Approximate age fits; reported South Carolina birthplace differs."
+            }
+          ],
+          "duplicate_check": [
+            "Checked the local People catalogue and live WikiTree James Glasgow birth window 1765–1805. No candidate independently connects to Gosport or the Marine Corps in 1810.",
+            "Glasgow-2492 and Glasgow-2439 remain conditional comparisons because the conflicting birth details have not been verified against original birth records."
+          ],
+          "next_test": "Check Marine Corps muster rolls, enlistment papers and deserter returns for age, birthplace and next posting or discharge. Compare those details with North Carolina and South Carolina candidates before profile creation.",
+          "wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nJames Glasgow was described as a farmer born in North Carolina and aged 21. Lieutenant William Anderson listed him as a private of the United States Marine Corps who left the Navy Yard at Gosport, Virginia, on 17 February 1810.<ref>[https://www.loc.gov/resource/sn85025815/1810-02-23/ed-1/?sp=1 Norfolk Gazette and Publick Ledger, 1810-02-23, image 1, Chronicling America], desertion notice signed 19 February 1810.</ref>\n\n== Research Notes ==\nThe reported age suggests birth about 1788–1789. Compare [[Glasgow-2492]] (birthplace fits, age differs) and [[Glasgow-2439]] (age fits, birthplace differs). The notice gives no kin or later fate.\n\n== Sources ==\n<references />\n"
+        },
+        {
+          "anchor": "john-glasco-georgetown-1821",
+          "name": "John Glasco, Georgetown estate subject",
+          "status": "CONSOLIDATED — catalogue dossier on hold",
+          "identity_note": "The July and August 1821 notices identify one Washington County estate subject whose house was near the Georgetown Upper Bridge. Rachel’s role as administratrix is explicit. The separate 1822 foundry address is a possible property connection.",
+          "minimum_fields": "John Glasco. Birth before 1822. Death before 12 July 1821. Parents unknown.",
+          "facts": [
+            {
+              "finding_id": "us-news-map-deep-john-probate-20261127",
+              "finding": "In a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.",
+              "qualification": "This directly establishes Rachel’s legal role and places John’s death before the date of the notice. The notice gives no kinship, marriage, exact death date or death place.",
+              "sources": [
+                {
+                  "title": "Daily National Intelligencer, 1821-07-14, image 3, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3"
+                }
+              ]
+            },
+            {
+              "finding_id": "us-news-map-deep-john-sale-20261127",
+              "finding": "Rachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.",
+              "qualification": "The house and tools offer property and trade leads. The sale notice does not specify John’s occupation or Rachel’s kinship. Its named administrator matches the July notice.",
+              "sources": [
+                {
+                  "title": "Daily National Intelligencer, 1821-08-25, image 3, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3"
+                }
+              ]
+            },
+            {
+              "finding_id": "us-news-map-deep-john-foundry-site-20261127",
+              "finding": "John Robertson and S. McArdel advertised castings at the Rock Creek Bridge, at John Glascoe’s place, on 15 October 1822.",
+              "qualification": "The site is plausibly associated with the John Glasco whose estate sale named the nearby Georgetown Upper Bridge, but the locations and name alone do not prove the identification. The advertisers say they would do the work themselves. The posthumous place-name cannot establish that John was alive in 1822.",
+              "sources": [
+                {
+                  "title": "Daily National Intelligencer, 1822-10-15, image 3, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1822-10-15/ed-1/?sp=3"
+                }
+              ]
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "The local Glasgow/Glasco catalogue and live John Glasco and Glascoe surname queries were compared. No checked WikiTree profile yet fits the Washington County estate. Glasgow-822, the John Glasco usually compared with the Irish rosters, is documented alive in Ohio after 1821 and cannot be this deceased man. Keep the identity on hold while the probate packet is sought."
+          ],
+          "next_test": "Find the original Orphans’ Court administration bond, inventory and estate account to name John’s relatives, heirs and property. Compare land and foundry addresses.",
+          "wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nIn a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.<ref>[https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3 Daily National Intelligencer, 1821-07-14, image 3, Chronicling America].</ref>\n\nRachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.<ref>[https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3 Daily National Intelligencer, 1821-08-25, image 3, Chronicling America].</ref>\n\nJohn Robertson and S. McArdel advertised castings at the Rock Creek Bridge, at John Glascoe’s place, on 15 October 1822.<ref>[https://www.loc.gov/resource/sn83026172/1822-10-15/ed-1/?sp=3 Daily National Intelligencer, 1822-10-15, image 3, Chronicling America].</ref>\n\n== Research Notes ==\nThe July and August 1821 notices identify one Washington County estate subject whose house was near the Georgetown Upper Bridge. Rachel’s role as administratrix is explicit. The separate 1822 foundry address is a possible property connection.\n\nThe local Glasgow/Glasco catalogue and live John Glasco and Glascoe surname queries were compared. No checked WikiTree profile yet fits the Washington County estate. Glasgow-822, the John Glasco usually compared with the Irish rosters, is documented alive in Ohio after 1821 and cannot be this deceased man. Keep the identity on hold while the probate packet is sought.\n\nFind the original Orphans’ Court administration bond, inventory and estate account to name John’s relatives, heirs and property. Compare land and foundry addresses.\n\n== Sources ==\n<references />\n"
+        },
+        {
+          "anchor": "rachel-glasco-georgetown-1821",
+          "name": "Rachel Glasco, Washington County administratrix",
+          "status": "HOLD — catalogue candidate remains unresolved",
+          "identity_note": "Rachel Glasco administered John Glasco’s Washington County estate in 1821. Her birth surname and kinship to him remain unknown. A Washington County marriage index for Rachael Glasco and Daniel Serrin, 16 January 1823, is a follow-up lead.",
+          "minimum_fields": "Rachel Glasco. Birth before 1822. Parents unknown.",
+          "facts": [
+            {
+              "finding_id": "us-news-map-deep-john-probate-20261127",
+              "finding": "In a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.",
+              "qualification": "This directly establishes Rachel’s legal role and places John’s death before the date of the notice. The notice gives no kinship, marriage, exact death date or death place.",
+              "sources": [
+                {
+                  "title": "Daily National Intelligencer, 1821-07-14, image 3, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3"
+                }
+              ]
+            },
+            {
+              "finding_id": "us-news-map-deep-john-sale-20261127",
+              "finding": "Rachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.",
+              "qualification": "The house and tools offer property and trade leads. The sale notice does not specify John’s occupation or Rachel’s kinship. Its named administrator matches the July notice.",
+              "sources": [
+                {
+                  "title": "Daily National Intelligencer, 1821-08-25, image 3, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3"
+                }
+              ]
+            }
+          ],
+          "candidates": [
+            {
+              "id": "Glasgow-3978",
+              "reason": "Adult namesake and reported widow by 1817. No known Washington County or John Glasco connection."
+            }
+          ],
+          "duplicate_check": [
+            "Local catalogue and live WikiTree searches covered Rachel and Rachael Glasco, Glascoe and Glasgow. Rachel Glasgow-529 married Robert Kelley in Pennsylvania in 1817 and Glasscoe-12 was married to Henry Nichols since 1793. The widowed Rachel McCrackin (Glasgow-3978) remains a weak comparison after a reported 1817 spouse death, with no Washington County record or Glasco administration link."
+          ],
+          "next_test": "Check the 1821 administration papers for kinship and the original 1823 marriage register for the bride’s identity, then trace her after the marriage.",
+          "wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nIn a notice dated 12 July 1821, Rachel Glasco (birth surname unknown) reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.<ref>[https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3 Daily National Intelligencer, 1821-07-14, image 3, Chronicling America].</ref>\n\nRachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.<ref>[https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3 Daily National Intelligencer, 1821-08-25, image 3, Chronicling America].</ref>\n\n== Research Notes ==\nRachel Glasco administered John Glasco’s Washington County estate in 1821. Her birth surname and kinship to him remain unknown. A Washington County marriage index for Rachael Glasco and Daniel Serrin, 16 January 1823, is a follow-up lead.\n\nLocal catalogue and live WikiTree searches covered Rachel and Rachael Glasco, Glascoe and Glasgow. Rachel Glasgow-529 married Robert Kelley in Pennsylvania in 1817 and Glasscoe-12 was married to Henry Nichols since 1793. The widowed Rachel McCrackin (Glasgow-3978) remains a weak comparison after a reported 1817 spouse death, with no Washington County record or Glasco administration link.\n\nCheck the 1821 administration papers for kinship and the original 1823 marriage register for the bride’s identity, then trace her after the marriage.\n\n== Sources ==\n<references />\n"
+        },
+        {
+          "anchor": "travise-glasco-washington-1830",
+          "name": "Traverse Glasco, named in the 1830 Washington County jail notice",
+          "status": "CONSOLIDATED — sourced catalogue draft ready to create",
+          "identity_note": "Traverse Glasco is distinctly identified by the 20 April 1830 detention date, age about 24 and reported Charles Tayloe association. The clearer 17 May printing resolves the given name as Traverse.",
+          "minimum_fields": "Traverse Glasco. Birth about 1806 from reported age. Parents and later outcome unknown.",
+          "facts": [
+            {
+              "finding_id": "us-news-map-deep-travise-detention-20261127",
+              "finding": "A Washington County jail notice records Traverse Glasco, aged about 24, detained on 20 April 1830. It reports that he and Michael Thomas said Charles Tayloe of King George County, Virginia, held them in slavery.",
+              "qualification": "The clearer 17 May reprint spells the given name Traverse across a line break. The reported age suggests birth about 1806. The notice records statements about enslavement attributed to the detainees. It supplies no birthplace, family details or later outcome.",
+              "sources": [
+                {
+                  "title": "Daily National Intelligencer, 1830-05-10, image 4, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1830-05-10/ed-1/?sp=4"
+                },
+                {
+                  "title": "Daily National Intelligencer, 17 May 1830, image 4, Chronicling America",
+                  "url": "https://www.loc.gov/resource/sn83026172/1830-05-17/ed-1/?sp=4"
+                }
+              ]
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "Compared the local People catalogue with live WikiTree searches for Traverse, Travis, Travise and Travice with Glasco, Glascoe and Glasgow. No matching profile was found in the compatible birth window."
+          ],
+          "next_test": "Seek the Washington County jail register, marshal records and the Charles Tayloe papers for family, birthplace and what happened after the detention.",
+          "wikitext": "[[Category:Glasgow Name Study]]\n\n== Biography ==\nA Washington County jail notice records Traverse Glasco, aged about 24, detained on 20 April 1830. It reports that he and Michael Thomas said Charles Tayloe of King George County, Virginia, held them in slavery.<ref>[https://www.loc.gov/resource/sn83026172/1830-05-10/ed-1/?sp=4 Daily National Intelligencer, 10 May 1830, image 4], original newspaper notice.</ref><ref>[https://www.loc.gov/resource/sn83026172/1830-05-17/ed-1/?sp=4 Daily National Intelligencer, 17 May 1830, image 4, Chronicling America], clearer printing of the same notice.</ref>\n\n== Research Notes ==\nThe clearer 17 May reprint spells the given name Traverse across a line break. The reported age suggests birth about 1806. The notice records statements about enslavement attributed to the detainees. It supplies no birthplace, family details or later outcome. Seek the Washington County jail register, marshal records and the Charles Tayloe papers for family, birthplace and what happened after the detention.\n\n== Sources ==\n<references />\n"
         }
       ]
     },
@@ -19120,6 +19276,666 @@
               "relationship": "Same original family record"
             }
           ]
+        }
+      ]
+    },
+    {
+      "slug": "east-calder-ritch-1799",
+      "title": "Marion Glasgow and James Ritch in Clifton",
+      "introduction": "The East Calder Associate baptism gives one documented household at Clifton in 1799.",
+      "people": [
+        {
+          "anchor": "marion-glasgow",
+          "name": "Marion Glasgow",
+          "status": "DRAFT — original baptism inspected",
+          "identity_note": "The original supplies the parents, the father’s occupation and the residence. It gives no birth date for Adam, wedding date for his parents or parents for Marion.",
+          "minimum_fields": "Given name Marion; surname Glasgow; wife of James Ritch by July 1799. Birth, parents and death unknown.",
+          "facts": [
+            {
+              "finding_id": "east-calder-ritch-1799",
+              "finding": "On 14 July 1799 the East Calder Associate register records the baptism of Adam, son of James Ritch, weaver in Clifton, and his wife Marion Glasgow.",
+              "qualification": "The original supplies the parents, the father’s occupation and the residence. It gives no birth date for Adam, wedding date for his parents or parents for Marion.",
+              "sources": [
+                {
+                  "title": "East Calder Associate baptism register, CH3/349/2, p. 105",
+                  "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH3-349-2/GAZ00490?image_number=105"
+                }
+              ]
+            }
+          ],
+          "candidates": [
+            {
+              "id": "Glasgow-1121",
+              "reason": "Different recorded locality and a much earlier estimated birth. No linked spouse or Clifton record."
+            }
+          ],
+          "duplicate_check": [
+            "Glasgow-3485, the 1751 Kirknewton baptism candidate, has a recorded 1774 death, before Adam’s baptism.",
+            "Glasgow-1121 of Covington and Thankerton has no held link to Clifton or James Ritch. Her estimated birth around 1740 would make her about 59 at Adam’s baptism, but the register supplies no age for either mother or child."
+          ],
+          "next_test": "Compare the church marriage and any later household records under Ritch, Rich and Ritchie.",
+          "wikitext": "== Biography ==\nMarion Glasgow and her husband James Ritch lived at Clifton in 1799. James was a weaver. Their son Adam was baptised by Mr Primrose on 14 July in the East Calder Associate congregation.<ref>[https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH3-349-2/GAZ00490?image_number=105 East Calder Associate kirk session, baptisms, CH3/349/2, p. 105, National Records of Scotland], 14 July 1799.</ref>\n\n== Sources ==\n<references />",
+          "related_drafts": [
+            {
+              "name": "James Ritch",
+              "url": "/research/subjects/east-calder-ritch-1799/#james-ritch",
+              "relationship": "Same baptism household"
+            },
+            {
+              "name": "Adam Ritch",
+              "url": "/research/subjects/east-calder-ritch-1799/#adam-ritch",
+              "relationship": "Same baptism household"
+            }
+          ]
+        },
+        {
+          "anchor": "james-ritch",
+          "name": "James Ritch",
+          "status": "DRAFT — original baptism inspected",
+          "identity_note": "The original supplies the parents, the father’s occupation and the residence. It gives no birth date for Adam, wedding date for his parents or parents for Marion.",
+          "minimum_fields": "Given name James; surname written Ritch; occupation weaver; residence Clifton; husband of Marion Glasgow by July 1799.",
+          "facts": [
+            {
+              "finding_id": "east-calder-ritch-1799",
+              "finding": "On 14 July 1799 the East Calder Associate register records the baptism of Adam, son of James Ritch, weaver in Clifton, and his wife Marion Glasgow.",
+              "qualification": "The original supplies the parents, the father’s occupation and the residence. It gives no birth date for Adam, wedding date for his parents or parents for Marion.",
+              "sources": [
+                {
+                  "title": "East Calder Associate baptism register, CH3/349/2, p. 105",
+                  "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH3-349-2/GAZ00490?image_number=105"
+                }
+              ]
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "A bounded name search for James Ritch or Ritchie with Marion Glasgow and Clifton yielded no linked existing profile."
+          ],
+          "next_test": "Compare the church marriage and any later household records under Ritch, Rich and Ritchie.",
+          "wikitext": "== Biography ==\nJames Ritch was a weaver at Clifton. He and his wife Marion Glasgow had a son, Adam, baptised by Mr Primrose on 14 July 1799 in the East Calder Associate congregation.<ref>[https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH3-349-2/GAZ00490?image_number=105 East Calder Associate kirk session, baptisms, CH3/349/2, p. 105, National Records of Scotland], 14 July 1799.</ref>\n\n== Sources ==\n<references />",
+          "related_drafts": [
+            {
+              "name": "Marion Glasgow",
+              "url": "/research/subjects/east-calder-ritch-1799/#marion-glasgow",
+              "relationship": "Same baptism household"
+            },
+            {
+              "name": "Adam Ritch",
+              "url": "/research/subjects/east-calder-ritch-1799/#adam-ritch",
+              "relationship": "Same baptism household"
+            }
+          ]
+        },
+        {
+          "anchor": "adam-ritch",
+          "name": "Adam Ritch",
+          "status": "DRAFT — original baptism inspected",
+          "identity_note": "The original supplies the parents, the father’s occupation and the residence. It gives no birth date for Adam, wedding date for his parents or parents for Marion.",
+          "minimum_fields": "Given name Adam; surname inferred from his father; baptised 14 July 1799; birth and death unknown.",
+          "facts": [
+            {
+              "finding_id": "east-calder-ritch-1799",
+              "finding": "On 14 July 1799 the East Calder Associate register records the baptism of Adam, son of James Ritch, weaver in Clifton, and his wife Marion Glasgow.",
+              "qualification": "The original supplies the parents, the father’s occupation and the residence. It gives no birth date for Adam, wedding date for his parents or parents for Marion.",
+              "sources": [
+                {
+                  "title": "East Calder Associate baptism register, CH3/349/2, p. 105",
+                  "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH3-349-2/GAZ00490?image_number=105"
+                }
+              ]
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "A bounded search for Adam with the parents and 1799 East Calder baptism yielded no linked existing profile."
+          ],
+          "next_test": "Compare the church marriage and any later household records under Ritch, Rich and Ritchie.",
+          "wikitext": "== Biography ==\nAdam was baptised by Mr Primrose on 14 July 1799 in the East Calder Associate congregation. His parents were James Ritch, a weaver at Clifton, and Marion Glasgow.<ref>[https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH3-349-2/GAZ00490?image_number=105 East Calder Associate kirk session, baptisms, CH3/349/2, p. 105, National Records of Scotland], 14 July 1799.</ref>\n\n== Sources ==\n<references />",
+          "related_drafts": [
+            {
+              "name": "Marion Glasgow",
+              "url": "/research/subjects/east-calder-ritch-1799/#marion-glasgow",
+              "relationship": "Same baptism household"
+            },
+            {
+              "name": "James Ritch",
+              "url": "/research/subjects/east-calder-ritch-1799/#james-ritch",
+              "relationship": "Same baptism household"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lanark-testament-households-1624-1628",
+      "title": "The Quothquan and Thankerton testament households",
+      "introduction": "Sourced accounts for the people identified in the original Lanark register, including the two spouses and Helen’s son Thomas.",
+      "people": [
+        {
+          "anchor": "margaret-threipland",
+          "name": "Margaret Threipland",
+          "status": "MATCHED — live WikiTree profile",
+          "identity_note": "The two original testaments name Margaret as James Glasgow’s widow and identify her sons John and William.",
+          "minimum_fields": "Estimated birth before 1600 from her son William’s personal court act in 1626. Probably died 15 February 1626 at Quothquan, the estimated death place.",
+          "next_test": "Compare the 1621 Helen Howisone testament and original Kilbucho papers for Margaret’s earlier family. The Menzies title and the Quothquan household remain a geographic comparison.",
+          "related_profiles": [
+            {
+              "id": "Glasgow-3910",
+              "name": "James Glasgow, weaver in Quothquan",
+              "relationship": "Husband"
+            },
+            {
+              "id": "Glasgow-4456",
+              "name": "William Glasgow",
+              "relationship": "Son"
+            }
+          ],
+          "related_drafts": [],
+          "candidates": [
+            {
+              "id": "Threipland-8",
+              "reason": "Record-defined profile created from the 1624 confirmation and her own testament index."
+            }
+          ],
+          "wikitext": "== Biography ==\n\n'''Margaret Threipland''' was married to [[Glasgow-3910|James Glasgow]], a weaver in Quothquan, Libberton parish, Lanarkshire. James died in July 1623. His will named his wife and eldest son as executors, gave his wife the use of his goods for life, and directed their division among his three sons after her death.<ref name=\"James1624\">National Records of Scotland, Lanark Commissary Court, testament of James Glesgow in Quodquen, confirmed 26 July 1624, CC14/5/2, images 737–738. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland's People].</ref>\n\nOn 26 July 1624 the commissary confirmed the testament and named Margaret as James's widow and one of the executors. Margaret's own testament was recorded on 27 October 1626. The index again describes her as the widow of James Glesgow in Quodquen. <ref name=\"James1624\" /><ref>Francis J. Grant, ed., ''The Commissariot Record of Lanark: Register of Testaments, 1595–1800'' (1903), p. 99, Margaret Threipland, 27 October 1626. [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=109 Digital copy].</ref>\n\n=== Margaret’s testament ===\n\nMargaret made her will on 7 February 1626. The opening of her testament records her death at Quothquan later that month, apparently on 15 February. The Lanark Commissary Court confirmed the testament on 27 October 1626.<ref name=\"Margaret1626\">National Records of Scotland, Lanark Commissary Court, testament testamentar and inventory of Margaret Threipland, widow of James Glesgow in Quodquen, CC14/5/2, images 930–931, confirmed 27 October 1626. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland's People].</ref>\n\nHer will names '''John and [[Glasgow-4456|William Glasgow]]''' as her sons and executors, and directs that they share her estate equally.\n\n<blockquote>Item scho makis &amp; constitutis Jo[n] &amp; W[illia]m Glesgowis hir tua sones ex[ecuto]ris</blockquote>\n\nWilliam appeared before the commissary and said he had taken no part in administering his mother's estate. He renounced the executorship and John proceeded as sole executor. Margaret also left four pounds Scots to Thomas Wauche, son of Robert Wauche.<ref name=\"Margaret1626\" />\n\n=== Research Notes ===\n\nBoth wills name John in the same household. This strengthens the comparison with [[Glasgow-3296|John Glasgow of Quothquan]], whose testament was confirmed in 1650. The later testament leaves his father unnamed. William’s later identity and Margaret's parents and birth date remain unknown.\n\n=== The Threipland name and Kilbucho ===\n\nThe surname is documented in Peeblesshire by 1296, when Robert de Threpeland rendered homage at Berwick. A 1374 charter identifies Alice de Threplande as the daughter and heir of Henry de Threpland and places their lands of Threplande in the barony of Kilbucho. The Scots place-name element ''threap'' could refer to disputed land. Other places bore the same name, including one in Fife.<ref>Joseph Bain, ed., ''Calendar of Documents Relating to Scotland'', vol. II (1884), p. 207, homage of 28 August 1296. [https://electricscotland.com/history/records/bain/027BainVolumeTwoCalendarPart03.pdf Digital copy].</ref><ref>''Registrum Honoris de Morton'', vol. II (1853), charter 146, p. 120. [https://archive.org/details/registrumhonoris02bann/page/120/mode/2up Digital copy].</ref><ref>''Dictionaries of the Scots Language'', [https://dsl.ac.uk/entry/dost/threpe_n “Threp, n.”]; University of Glasgow, [https://www.fife-placenames.glasgow.ac.uk/placename/?id=3147 “Threipland” (Fife Place-name Data)].</ref>\n\nThe surname was still recorded at Kilbucho in Margaret’s lifetime. An agreement of 20 May 1608 lists David Threipland for half an oxgang there. His relationship to Margaret is unknown. Her own testament, recorded in 1626, is the closest source for identifying her kin.<ref>National Records of Scotland, Papers of the Earls of Morton, [https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/browseTreeview.aspx?reference=GD150%2F1310 GD150/1310], agreements for infeftment at Kilbocho, 20 May 1608.</ref>\n\nThomas Threipland appears in Quothquan itself. The Lanark index records his wife Helen Howisone’s testament on 26 February 1621, three years before Margaret was named in James’s confirmation. Helen’s original remains an open comparison for Thomas’s family. Margaret’s own will gives her sons’ names and leaves her parents unnamed.<ref>National Records of Scotland, Lanark Commissary Court, CC14/5/2, Helen Howisone, spouse to Thomas Threipland in Quodquen, confirmed 26 February 1621; Francis J. Grant, ed., ''The Commissariot Record of Lanark'', p. 47. [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=57 Digital copy].</ref>\n\nKilbucho also appears in the early Glasgow records. A thirteenth-century grant names [[Space:Gamelin|Gamelin]] as parson of Kilbucho. A separate St Andrews act on 2 February 1259 identifies [[Space:John de Glasgu|John de Glasgu]] as his chaplain. The two records show a connection through Gamelin’s church offices. Margaret’s family and John’s presence at Kilbucho remain undocumented.<ref>Cosmo Innes, ed., ''Registrum Episcopatus Glasguensis'', vol. I (1843), pp. 127–128, Christina’s grant of Ingoliston. [https://books.google.com/books?id=008JAAAAQAAJ&pg=PA127 Digital copy].</ref><ref>''Registrum Prioratus Sancti Andree'' (1841), p. 173, act of 2 February 1259. [https://archive.org/details/libercartarump6900edinuoft Digital copy].</ref>\n\n== Sources ==\n\n<references />\n",
+          "duplicate_check": [
+            "Jean Clerksone (Threepland-1) and Margaret Threipland of Fingask belong to distinct later accounts."
+          ],
+          "facts": [
+            {
+              "finding": "The original register expressly identifies the marriage.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court, CC14/5/2, images 737–738",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+                }
+              ]
+            },
+            {
+              "finding": "In 1374 the Morton charter placed the lands of Threplande in the barony of Kilbucho and named Alice de Threplande as Henry’s daughter and heir.",
+              "sources": [
+                {
+                  "title": "Registrum Honoris de Morton, vol. II, charter 146, p. 120",
+                  "url": "https://archive.org/details/registrumhonoris02bann/page/120/mode/2up"
+                }
+              ]
+            },
+            {
+              "finding": "David Threipland was named in a Kilbucho infeftment agreement in 1608. Helen Howison’s 1621 testament index names Thomas Threipland in Quodquen, where Margaret was documented. Both households merit comparison.",
+              "sources": [
+                {
+                  "title": "Morton papers, GD150/1310",
+                  "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/browseTreeview.aspx?reference=GD150%2F1310"
+                },
+                {
+                  "title": "Grant, Lanark testament index",
+                  "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf"
+                }
+              ]
+            },
+            {
+              "finding": "Gamelin held the parsonage of Kilbucho. John de Glasgu appears separately as his chaplain in 1259. The documents supply a geographic and institutional connection through Gamelin, with no family line to Margaret.",
+              "sources": [
+                {
+                  "title": "Glasgow episcopal register, vol. I, pp. 127–128",
+                  "url": "https://books.google.com/books?id=008JAAAAQAAJ&pg=PA127"
+                },
+                {
+                  "title": "St Andrews register, p. 173",
+                  "url": "https://archive.org/details/libercartarump6900edinuoft"
+                }
+              ]
+            },
+            {
+              "finding": "Margaret explicitly names her sons John and William. William renounced and John was confirmed as sole executor. She left four pounds Scots to Thomas Wauche, son of Robert.",
+              "sources": [
+                {
+                  "title": "Original testament, CC14/5/2 images 930–931",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+                }
+              ]
+            },
+            {
+              "finding": "David Threipland was named again in a 1614 Kilbucho wadset schedule. The relationship to the Quothquan Threiplands remains unknown.",
+              "sources": [
+                {
+                  "title": "NRS Morton papers, GD150/1318",
+                  "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/browseTreeview.aspx?df=&di=y&dt=&k=&ko=a&r=GD150%2F302&reference=GD150%2F3181&ro=s&st=1&tc=y&tl=n&tn=n&tp=n"
+                }
+              ]
+            },
+            {
+              "finding": "The contributed FamilySearch pedigree calls Margaret Menzies the wife of William Brown of Threipland. The competing compiled Broun pedigree gives Andrew Broune of Hartree as her husband and has a separate Margaret Broun, heiress of Threipland. A 1536 precept documents the Browns in Easter Hartree, in Kilbucho, but does not identify Margaret Menzies. Jonat Glasgow’s 1609 Mid Calder baptism record names David Menzeis as the child’s father and supplies no estate or parents for him. No documentary chain joins these households.",
+              "sources": [
+                {
+                  "title": "FamilySearch contributed Broun family",
+                  "url": "https://ancestors.familysearch.org/en/97NL-JTX/james-broun-1548"
+                },
+                {
+                  "title": "Compiled Broun pedigree",
+                  "url": "https://stirnet.co.uk/genie/data/british/bb4fz/brown04.php"
+                },
+                {
+                  "title": "Wigtown charter chest, no. 508, p. 94",
+                  "url": "https://www.seekingmyroots.com/members/files/G002474.pdf"
+                },
+                {
+                  "title": "Mid Calder OPR 694/10/15",
+                  "url": "https://glasgow.phenotype.dev/sources/s-c60f430a60c56b7b/"
+                }
+              ]
+            },
+            {
+              "finding": "Helen Howisone’s 1621 testament records a separate household of Thomas Threipland at Quothquan. His kinship to Margaret is unstated.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court CC14/5/2, images 33–35",
+                  "url": "/research/transcriptions/helen-howisone-quodquen-1621/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "anchor": "peter-broun",
+          "name": "Peter Broun",
+          "status": "Sourced draft",
+          "identity_note": "Helen Glasgow’s 1627 testament identifies Peter as her husband. Peter’s own original testament names John Broun in Biggar and William Bell in Thankertoun as witnesses and names his later wife as sole executrix.",
+          "minimum_fields": "Estimated birth before 1612 from Peter acting as an adult in 1626. Estimated death at Thankerton in 1628, using the recorded residence and year. The manuscript’s January death and February will dates conflict.",
+          "next_test": "Check the executrix’s surname and compare John Broun in Biggar with later Broun households, especially Alexander in the 1673 Quothquan testament.",
+          "related_profiles": [
+            {
+              "id": "Glasgow-3909",
+              "name": "Helen Glasgow in Thankerton",
+              "relationship": "Wife"
+            }
+          ],
+          "related_drafts": [],
+          "candidates": [],
+          "wikitext": "== Biography ==\n\nPeter’s birth is estimated before 1612 from his adult role in 1626. Thankerton is his estimated death place, from the residence in his 1628 testament.\n\n'''Peter Broun''' was married to [[Glasgow-3909|Helen Glasgow in Thankerton]]. Helen Glasgow names Peter Broun as her husband and sole executor. On 8 January 1627 he appeared in Lanark for confirmation and is described as her spouse.<ref>National Records of Scotland, Lanark Commissary Court, testament of Helen Glasgow in Thankerton, confirmed 8 January 1627, CC14/5/2, images 965–967, [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People].</ref>\n\nThe printed index records Peter Broun’s own testament on 11 September 1628.<ref>Francis J. Grant, ed., The Commissariot Record of Lanark: Register of Testaments, 1595–1800 (1903), printed p. 15, confirmation 11 September 1628, [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=27 digital copy].</ref>\n\n=== Research Notes ===\n\nHelen names a son Thomas, whose surname and father remain uncertain; Peter’s birth and parents are unknown.\n\n=== Peter’s testament ===\n\nPeter’s latterwill mentions his children collectively and appoints his wife sole executrix. The court act appears to call her Bessie, with the surname uncertain. The opening names John Broun in Biggar and William Bell in Thankertoun as witnesses. The January death date and February latterwill date read 1628 in the register and conflict.<ref>National Records of Scotland, Lanark Commissary Court, CC14/5/3, images 3–4, confirmed 11 September 1628. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People].</ref>\n\n<blockquote>Johne Broun in Bigger, Williame Bell in Thankertoun</blockquote>\n\n== Sources ==\n\n<references />",
+          "duplicate_check": [
+            "The local Brown profiles reviewed belong to later households. Public searches turned up the probate entries but no compatible profile."
+          ],
+          "facts": [
+            {
+              "finding": "The original register expressly identifies the marriage.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court, CC14/5/2, images 965–967",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+                }
+              ]
+            },
+            {
+              "finding": "Peter’s testament names a Biggar witness and his later wife as sole executrix.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court CC14/5/3, images 3–4",
+                  "url": "/research/transcriptions/peter-broun-thankertoun-1628/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "anchor": "thomas-stevin",
+          "name": "Thomas [Stevin?]",
+          "status": "Sourced draft — identity open",
+          "identity_note": "Helen’s November 1626 testament calls him her son. The surname appears to read Stevin. The 1630 Helisgill Thomas is a separate comparison.",
+          "minimum_fields": "Born by November 1626. Father and later identity unknown.",
+          "candidates": [],
+          "duplicate_check": [
+            "Compared surname variants and the 1630 Lesmahagow record. The surfaced Dunfermline profile has a distinct family trail."
+          ],
+          "next_test": "Read the original testament of Thomas Stevin in Hellisgill (CC14/5/3), confirmed 5 November 1630, for kin and place connections.",
+          "related_profiles": [
+            {
+              "id": "Glasgow-3909",
+              "name": "Helen Glasgow",
+              "relationship": "Mother"
+            }
+          ],
+          "facts": [
+            {
+              "finding": "Helen’s testament uses the words “my sone Thomas” in its bequest.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court, CC14/5/2, image 966",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+                },
+                {
+                  "title": "Grant’s 1630 index entry, printed p. 92",
+                  "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=102"
+                }
+              ]
+            }
+          ],
+          "wikitext": "== Biography ==\n\n'''Thomas [Stevin?]''' was a son of [[Glasgow-3909|Helen Glasgow]]. Helen calls him “my sone Thomas” in her latterwill, made in November 1626. She leaves him a bequest that includes oats and barley. His surname is tentatively read as Stevin. Helen’s testament identifies her husband and executor as Peter Broun. Thomas’s father, birth date and birthplace remain unknown.<ref>National Records of Scotland, Lanark Commissary Court, testament of Helen Glesgow in Thankertoun, CC14/5/2, images 965–967, particularly the latterwill on image 966, confirmed 8 January 1627. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People] and [https://glasgow.phenotype.dev/research/transcriptions/helen-thankertoun-1627/ working transcription].</ref>\n\n=== Research Notes ===\n\nThe Lanark testament index records a separate entry for Thomas Stevin in Hellisgill (printed as Thomas Steven in Helisgill), parish of Lesmahagow, on 5 November 1630. The name and date make him a candidate. The index gives a different locality and does not name Helen or another relative who would connect the two records. The 1630 date applies to the indexed testament and should not be used as this Thomas’s death date. The original Helisgill testament may provide a household or kinship link.<ref>Francis J. Grant, ed., ''The Commissariot Record of Lanark: Register of Testaments, 1595–1800'' (1903), printed p. 92, [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=102 digital copy].</ref>\n\n== Sources ==\n\n<references />\n"
+        },
+        {
+          "anchor": "william-glasgow-1626",
+          "name": "William Glasgow",
+          "status": "MATCHED — live WikiTree profile",
+          "identity_note": "Margaret’s testament names William as her son. He renounced the executorship in 1626. The later Quothquan testament confirmed on 9 April 1673 is attributed to him, supported by his known Quothquan household and the chronology of a married daughter.",
+          "minimum_fields": "Estimated born before 1613, estimated birthplace Quothquan. Died before 9 April 1673 if the preferred attribution is correct, probably at Quothquan. The testament appears to give May, with no secure year.",
+          "candidates": [
+            {
+              "id": "Glasgow-4456",
+              "reason": "Record-defined profile with Margaret Threipland as documented mother. The 1626 testament gives William’s proper name and individual court action."
+            }
+          ],
+          "duplicate_check": [
+            "The 1673 Quothquan testament is attributed to William named in 1626. The former 1648 Glasgow attribution has been withdrawn. The identity of the Biggar weaver in Margaret’s account remains open.",
+            "The 1612 Glasgow baptism names Christian Scot as mother (Glasgow-1556). The 1614 Inveresk William belongs to the James Glasgow household there (Glasgow-3517). William-992 has a documented Glasgow marriage by 1635 and no established Quothquan connection.",
+            "The Mid Calder William (Glasgow-1087) is the son of Jhone in the 1609 record. He has no documented connection to Margaret."
+          ],
+          "next_test": "Look for Alexander Broun’s household in West Town of Biggar and any record naming a wife Glasgow or identifying her parents.",
+          "related_profiles": [
+            {
+              "id": "Threipland-8",
+              "name": "Margaret Threipland",
+              "relationship": "Mother"
+            },
+            {
+              "id": "Glasgow-3910",
+              "name": "James Glasgow of Quothquan",
+              "relationship": "Father on WikiTree"
+            },
+            {
+              "id": "Glasgow-1521",
+              "name": "William Glasgow, indexed in 1648",
+              "relationship": "Former attribution of the 1673 testament"
+            }
+          ],
+          "facts": [
+            {
+              "finding": "Margaret’s will names her two sons. William appeared and renounced the office on 27 October.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court, CC14/5/2, image 931",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+                }
+              ]
+            },
+            {
+              "finding": "The 1673 Quothquan estate has a son-in-law in West Town of Biggar, likely Alexander Broun.",
+              "sources": [
+                {
+                  "title": "Lanark Commissary Court CC14/5/9, images 24–26",
+                  "url": "/research/transcriptions/william-1673/"
+                }
+              ]
+            }
+          ],
+          "wikitext": "{{Estimated Date}}\n{{One Name Study|name=Glasgow}}\n\n== Biography ==\n\n'''William Glasgow''' was a son of [[Threipland-8|Margaret Threipland]] of Quothquan, Libberton parish, Lanarkshire. In her will of 7 February 1626, Margaret named William and his brother John as her two sons and executors and directed that they share her estate equally.<ref name=\"Margaret1626\">National Records of Scotland, Lanark Commissary Court, testament testamentar and inventory of Margaret Threipland, widow of James Glesgow in Quodquen, CC14/5/2, images 930–931, confirmed 27 October 1626. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland's People].</ref>\n\n<blockquote>Item scho makis &amp; constitutis Jo[n] &amp; W[illia]m Glesgowis hir tua sones ex[ecuto]ris</blockquote>\n\nOn 27 October 1626 William appeared in person before the Lanark commissary. He stated that he had taken no part in administering his mother's goods and renounced the executorship. John proceeded alone.<ref name=\"Margaret1626\" />\n\n=== Death and testament ===\n\nWilliam is the best-supported identification for the William Glasgow in Quodquen whose testament was confirmed at Lanark on '''9 April 1673'''. The opening gives May as his month of death. The year is unclear, so the confirmation supplies the latest possible date. Quothquan was his recorded residence and is the likely place of death.<ref name=\"William1673\">National Records of Scotland, Lanark Commissary Court, testament dative and inventory of William Glasgow in Quodquen, CC14/5/9, images 24–26, confirmed 9 April 1673. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland's People].</ref>\n\nThe opening names a son-in-law in West Town of Biggar. The later court pages name Alexander Broun and John Neilson as executors and William Neilson of Biggar as cautioner. The order points to Alexander as the son-in-law, although his surname is cut off in the opening. William’s daughter is unnamed.<ref name=\"William1673\" />\n\n<blockquote>… in west toun of Bigger sone in law to the said defunct …</blockquote>\n\n=== Research Notes ===\n\n'''Estimated birth before 1613.''' William acted in his own name in October 1626, and the court entry names no tutor. If he was at least fourteen, he was born by 27 October 1612. The court gives no age or birthplace. Older Scots law distinguished a boy's pupillarity before fourteen from minority after that age.<ref>John Erskine, ''Principles of the Law of Scotland'', first ed. (1771), book I, title VII, Of Tutors and Curators. [https://jimclifford.ca/britannica-articles-1/a/EB.1/144133902/6800.html Digital text].</ref>\n\n* '''Father.''' Margaret was the widow of [[Glasgow-3910|James Glasgow, the Quothquan weaver]]. James names three sons in his 1623 will. These records make him a plausible father of William. Margaret's testament expressly states her own relationship to William.<ref name=\"Margaret1626\" /><ref>Lanark Commissary Court, testament of James Glesgow in Quodquen, CC14/5/2, images 737–738, confirmed 26 July 1624, Scotland's People.</ref>\n* '''Biggar.''' A separate debt entry in Margaret's testament names William Glasgow, a weaver in Biggar. It gives no relationship for that entry, so the identification with her son remains open.<ref name=\"Margaret1626\" />\n* '''Other candidates.''' The 1609 Mid Calder baptism represented by [[Glasgow-1087]] names a father John. The 1612 Glasgow baptism represented by [[Glasgow-1556]] names mother Christian Scot. [[Glasgow-3517]] represents the 1614 Inveresk baptism. [[Glasgow-992]], husband of Bessie Howie in Glasgow by 1635, has no documented Quothquan connection.\n\n* '''Identification of the testator.''' William was already acting in court in 1626 and his family was at Quothquan. That fits the generation of a man whose daughter had married before 1673. [[Glasgow-1521|William baptised in Glasgow in 1648]], the former attribution, would have been about 24 at confirmation and had no documented connection to Quothquan. The shared residence and chronology favour the older William. The 1673 register does not name his parents.<ref name=\"Margaret1626\" /><ref name=\"William1673\" />\n\n== Sources ==\n\n<references />\n"
+        }
+      ]
+    },
+    {
+      "slug": "kilbirnie-riddet-barclay",
+      "title": "The Riddet and Barclay family in Kilbirnie",
+      "introduction": "The parish indexes and the 1841–1851 censuses identify the parents of Janet Riddet, wife of Robert Glasgow.",
+      "people": [
+        {
+          "anchor": "john-riddet",
+          "name": "John Riddet",
+          "status": "MATCHED — existing WikiTree profile",
+          "identity_note": "The live family and source citations identify this parent of Janet Riddet. Janet is now linked as a confident child.",
+          "minimum_fields": "About 1795, Kilbirnie, Ayrshire, Scotland (census estimate)",
+          "facts": [
+            {
+              "finding": "John Riddet was a tinsmith, born about 1795 in Kilbirnie according to the 1851 census. The Kilbirnie parish index names him with May Barclay on 24 October 1819 and as the father of Janet Riddat in the entry indexed on 2 November 1828. In 1851 he headed the household at 8 Bank Street with his wife Marion and his daughter Janet. A Kilbirnie death indexed in 1876 for John Riddet, 81, mother’s maiden surname Logan, 596/90, is a candidate for him. The original death entry is needed to verify the occupation and parentage.",
+              "sources": [
+                {
+                  "title": "1819 marriage index",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-banns-marriages/opr-marriages"
+                },
+                {
+                  "title": "1828 baptism index",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births"
+                },
+                {
+                  "title": "1851 census",
+                  "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0021290990&tab=this"
+                },
+                {
+                  "title": "Statutory deaths index",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths"
+                }
+              ]
+            }
+          ],
+          "candidates": [
+            {
+              "id": "Riddet-10",
+              "reason": "Matches the documented 1819 marriage and the Kilbirnie census household."
+            }
+          ],
+          "duplicate_check": [
+            "Searched the local catalogue and public genealogy indexes for the name, spouse and Kilbirnie household, including Riddet/Riddat variants. No existing WikiTree profile for this adult was identified.",
+            "The existing married couple was identified in WikiTree’s matching results and the live relationships verified through the public API."
+          ],
+          "next_test": "Check the original statutory entry for both parent names, trade, spouse and informant.",
+          "related_profiles": [
+            {
+              "relationship": "Daughter",
+              "id": "Riddet-8"
+            },
+            {
+              "relationship": "Spouse",
+              "id": "Barclay-5050"
+            }
+          ],
+          "wikitext": "== Biography ==\nJohn Riddet was a tinsmith, born about 1795 in Kilbirnie according to the 1851 census. The Kilbirnie parish index names him with May Barclay on 24 October 1819 and as the father of Janet Riddat in the entry indexed on 2 November 1828. In 1851 he headed the household at 8 Bank Street with his wife Marion and his daughter [[Riddet-8|Janet]]. A Kilbirnie death indexed in 1876 for John Riddet, 81, mother’s maiden surname Logan, 596/90, is a candidate for him. The original death entry is needed to verify the occupation and parentage.<ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-banns-marriages/opr-marriages Kilbirnie parish marriage index, 596/10/308 FR171].</ref><ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births Kilbirnie births and baptisms, 596/20/48].</ref><ref>[https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0021290990&tab=this 1851 census, Kilbirnie ED 7, schedule 205].</ref><ref>[https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths Scotland’s People statutory death index].</ref>\n\n== Sources ==\n<references />\n"
+        },
+        {
+          "anchor": "marion-barclay",
+          "name": "Marion (May) Barclay",
+          "status": "MATCHED — existing WikiTree profile",
+          "identity_note": "The live family and source citations identify this parent of Janet Riddet. Janet is now linked as a confident child.",
+          "minimum_fields": "About 1797, Lochwinnoch, Renfrewshire, Scotland (census estimate)",
+          "facts": [
+            {
+              "finding": "Marion Barclay was born about 1797 in Lochwinnoch according to her 1851 census return. The Kilbirnie parish index gives her as May Barclay in the entry with John Riddet on 24 October 1819 and in the parents’ field when their daughter Janet was indexed on 2 November 1828. In 1851 she was Marion Riddet, wife of John, at 8 Bank Street, Kilbirnie. The same 1868 death in Kilbirnie, age 71, is indexed under both Marion Barclay and Marion Riddet, 596/32. The death index gives the mother’s maiden surname Gibson.",
+              "sources": [
+                {
+                  "title": "1819 marriage index",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-banns-marriages/opr-marriages"
+                },
+                {
+                  "title": "1828 baptism index",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births"
+                },
+                {
+                  "title": "1851 census",
+                  "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0021290990&tab=this"
+                },
+                {
+                  "title": "Statutory deaths index",
+                  "url": "https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths"
+                }
+              ]
+            }
+          ],
+          "candidates": [
+            {
+              "id": "Barclay-5050",
+              "reason": "Matches the documented 1819 marriage and the Kilbirnie census household."
+            }
+          ],
+          "duplicate_check": [
+            "Searched the local catalogue and public genealogy indexes for the name, spouse and Kilbirnie household, including Riddet/Riddat variants. No existing WikiTree profile for this adult was identified.",
+            "The existing married couple was identified in WikiTree’s matching results and the live relationships verified through the public API."
+          ],
+          "next_test": "Check the original statutory entry for both parent names, trade, spouse and informant.",
+          "related_profiles": [
+            {
+              "relationship": "Daughter",
+              "id": "Riddet-8"
+            },
+            {
+              "relationship": "Spouse",
+              "id": "Riddet-10"
+            }
+          ],
+          "wikitext": "== Biography ==\nMarion Barclay was born about 1797 in Lochwinnoch according to her 1851 census return. The Kilbirnie parish index gives her as May Barclay in the entry with John Riddet on 24 October 1819 and in the parents’ field when their daughter [[Riddet-8|Janet]] was indexed on 2 November 1828. In 1851 she was Marion Riddet, wife of John, at 8 Bank Street, Kilbirnie. The same 1868 death in Kilbirnie, age 71, is indexed under both Marion Barclay and Marion Riddet, 596/32. The death index gives the mother’s maiden surname Gibson.<ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-banns-marriages/opr-marriages Kilbirnie parish marriage index, 596/10/308 FR171].</ref><ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births Kilbirnie births and baptisms, 596/20/48].</ref><ref>[https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0021290990&tab=this 1851 census, Kilbirnie ED 7, schedule 205].</ref><ref>[https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths Scotland’s People statutory death index].</ref>\n\n== Sources ==\n<references />\n"
+        }
+      ]
+    },
+    {
+      "slug": "kilbirnie-orr-brown",
+      "title": "James Orr and Janet Brown of Kilbirnie",
+      "introduction": "The parish records, census returns and death registration identify the house overseer who lived near Ann Houston in 1841.",
+      "people": [
+        {
+          "anchor": "james-orr",
+          "name": "James Orr",
+          "status": "Sourced draft",
+          "identity_note": "The 1867 death record names Janet Brown, his wife in the parish records, and gives his occupation as house factor. He is the house overseer in 1851 and 1861 and the flax-mill worker recorded beside Ann Houston in 1841.",
+          "minimum_fields": "Born about 1795, West Indies (uncertain); died 30 January 1867, Kilbirnie, Ayrshire, Scotland. Wife Janet Brown. His father is named James Orr, whose identity remains open.",
+          "facts": [
+            {
+              "finding_id": "kilbirnie-james-orr-death-janet-brown-1867",
+              "finding": "The Kilbirnie death transcription of 30 January 1867 identifies James Orr, the house overseer recorded beside Ann Houston in 1841, as Janet Brown’s widower. It gives his occupation as house factor and names his father as James Orr.",
+              "qualification": "The father’s name supports the possibility that Ann was his stepmother. The record does not identify the father as the Newton shoemaker or say where the younger James was born. The separate 1855 death candidate is transcribed as single.",
+              "sources": [
+                {
+                  "title": "James Orr, 30 January 1867 statutory death transcription",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:XSHQ-LN44"
+                },
+                {
+                  "title": "Separate James Orr, 25 April 1855 statutory death transcription",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:X9GX-351T"
+                }
+              ]
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "No corresponding WikiTree profile surfaced in the search for James Orr of Kilbirnie with wife Janet Brown. The separate 1855 death names Jean Craig and gives the deceased as single.",
+            "The other Kilbirnie James Orr died on 19 January 1867 and the death transcription names Margaret Muir as his spouse."
+          ],
+          "next_test": "Check the original 1851 census for the island and the 1867 death image for the mother’s full name and informant.",
+          "wikitext": "== Biography ==\nJames Orr was born about 1795, probably in the West Indies. The 1861 census gives the West Indies. FreeCEN reads his 1851 birthplace as Antagua, possibly Antigua.<ref>[https://www.findmypast.co.uk/transcript?id=GBC%2F1861%2F0022816031&tab=this 1861 Kilbirnie census], Newton Street, ED 7, schedule 56.</ref><ref>[https://www.freecen.org.uk/search_records/59027ab4e9379091b11bebaa 1851 Kilbirnie census], Dennyholm, 596/8/35, schedule 125, FreeCEN transcription.</ref>\n\nJames and Janet Brown were entered in the Kilbirnie marriage register on 22 January 1821. They appeared before the kirk session on 8 July and were absolved after acknowledging premarital relations.<ref>[https://www.scotlandspeople.gov.uk/search-records/church-banns-marriages/opr-marriages Scotland’s People parish marriage index], Kilbirnie, 596/20/12, James Orr and Janet Brown, 22 January 1821.</ref><ref>[https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-208-3/GAZ00648?image_number=67 Kilbirnie Kirk Session minutes], CH2/208/3, p. 66, scan 67.</ref>\n\nJames was a flax-mill worker in 1841 and a house overseer at Dennyholm in 1851 and Newton Street in 1861. He died on 30 January 1867 in Kilbirnie. The death transcription gives his age as 73, his occupation as house factor and his wife as the late Janet Brown. It names his father as James Orr. The Scotland’s People index gives Orr as his mother’s maiden surname.<ref>[https://www.familysearch.org/ark:/61903/1:1:XSHQ-LN44 Scotland civil registration transcription], James Orr, 30 January 1867, Kilbirnie.</ref><ref>[https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths Scotland’s People statutory deaths index], Kilbirnie, 1867, 596/22.</ref>\n\n== Research Notes ==\nJames was enumerated immediately after [[Houston-4780|Ann Houston]] on Montgomeryston Street in 1841. His father may have been Ann's husband, the shoemaker James Orr, but the records so far give no way to distinguish the father from other men of the same name.\n\n== Sources ==\n<references />\n"
+        }
+      ]
+    },
+    {
+      "slug": "kilbirnie-munro-knox",
+      "title": "Margaret Houston and the Munro–Knox family",
+      "introduction": "Kilbirnie and Tradeston records for Margaret Houston, Agnes Munroe and John Munro’s family.",
+      "people": [
+        {
+          "anchor": "margaret-houston",
+          "name": "Margaret Houston",
+          "status": "Sourced draft",
+          "identity_note": "The parents and age strongly identify the deceased with their daughter recorded in 1774. The granddaughter relationship and the Newton address strongly support identifying her with the Margaret who had a son John by Daniel Munro in 1799. John Munro’s original death entry still needs checking because the transcription names a different father. Ann Houston’s parentage remains open.",
+          "minimum_fields": "Born about 1774 in Kilbirnie, Ayrshire. Died 21 September 1861 at Newton Street, Kilbirnie. Parents James Houston and Marion Burns.",
+          "candidates": [],
+          "duplicate_check": [
+            "The Margaret Houston who married Robert Logan died in 1809. The 1861 entry records a single woman with a different parent pair from the 1764 Logan candidate.",
+            "A contributed FamilySearch profile KCY7-CSB links the 1861 death and 1799 baptism. A WikiTree match for the Newton Street woman remains unverified."
+          ],
+          "next_test": "Check the original 1851 census relationship and John’s original Tradeston death registration.",
+          "facts": [
+            {
+              "finding_id": "kilbirnie-margaret-houston-1861-original-death",
+              "finding": "The original Kilbirnie death entry records Margaret Houston, single, aged 86, dying at Newton Street on 21 September 1861. Her parents were James Houston, agricultural labourer, and Marion Houston, maiden surname Burns, both deceased. Agnes Munroe registered the death and was present when Margaret died. The entry describes Agnes as the granddaughter.",
+              "qualification": "The parents and age strongly identify the deceased with their daughter recorded in 1774. The granddaughter relationship and the Newton address strongly support identifying her with the Margaret who had a son John by Daniel Munro in 1799. John Munro’s original death entry still needs checking because the transcription names a different father. Ann Houston’s parentage remains open.",
+              "sources": [
+                {
+                  "title": "Original Kilbirnie statutory death entry, 1861, 596/129",
+                  "url": "https://www.scotlandspeople.gov.uk/image-viewer/stat_deaths/stat_deaths-8294175_5906386"
+                },
+                {
+                  "title": "FamilySearch statutory death transcription",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:X954-BJ6S"
+                },
+                {
+                  "title": "1851 Kilbirnie census transcription",
+                  "url": "https://www.freecen.org.uk/search_records/59027ab3e9379091b11be96b"
+                }
+              ]
+            }
+          ],
+          "wikitext": "== Biography ==\nMargaret Houston was probably the daughter of James Houston and Marion Burns recorded in Kilbirnie in 1774. She was an unmarried linen-thread winder. In 1841 she was enumerated on Newton Street, Kilbirnie, beside Agnes Munro, and their names recur together in 1851 and 1861.<ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births Kilbirnie parish baptism index], 21 August 1774, 596/10/182 FR104.</ref><ref>[https://www.freecen.org.uk/search_records/5a141faaf4040b9d6e091581 1841 Kilbirnie census], 596/10/3.</ref><ref>[https://www.freecen.org.uk/search_records/59027ab3e9379091b11be96b 1851 Kilbirnie census], 596/8/22.</ref><ref>[https://www.scotlandspeople.gov.uk/search-records/census-returns/census 1861 Kilbirnie census index], 596/7/10.</ref>\n\nThe original Kilbirnie death entry records Margaret Houston, single, aged 86, dying at Newton Street on 21 September 1861. Her parents were James Houston, agricultural labourer, and Marion Houston, maiden surname Burns, both deceased. Agnes Munroe registered the death and was present when Margaret died.<ref>[https://www.scotlandspeople.gov.uk/image-viewer/stat_deaths/stat_deaths-8294175_5906386 National Records of Scotland, Kilbirnie statutory deaths], 1861, 596/129, entry 129.</ref>\n<blockquote>Agnes Munroe, Grand Daughter (Present)</blockquote>\n\n== Research Notes ==\nThe parents and age strongly identify the deceased with their daughter recorded in 1774. The granddaughter relationship and the Newton address strongly support identifying her with the Margaret who had a son John by Daniel Munro in 1799. John Munro’s original death entry still needs checking because the transcription names a different father. Ann Houston’s parentage remains open. The 1851 census transcription calls Agnes her niece. The 1820 parish entry names John Munroe and Mary Knox as Agnes’s parents.<ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births Kilbirnie parish baptism index], Agnes Munroe, 596/10/309 FR172, and John Munro, 596/10/237 FR133.</ref>\n\n== Sources ==\n<references />\n"
+        },
+        {
+          "anchor": "john-munro",
+          "name": "John Munro",
+          "status": "Sourced draft",
+          "identity_note": "The age, 1851 birthplace and mother’s name strongly support the identification with the 1799 child. The father is transcribed as John Munro, whereas the 1799 baptism names Daniel Munro. The original death image and informant are needed to assess that conflict.",
+          "minimum_fields": "Born about 1799, Kilbirnie, Ayrshire. Died 29 September 1861, Tradeston, Lanarkshire. Wife Mary Knox. Mother Margaret Houston. Father unresolved.",
+          "facts": [
+            {
+              "finding_id": "tradeston-john-munro-margaret-houston-1861",
+              "finding": "John Munro’s 1861 Tradeston death transcription names his wife Mary Knox and mother Margaret Houston. His daughter Mary’s 1857 marriage to Samuel Glasgow names John and Mary Knox as her parents and gives the bride’s age as 24.",
+              "qualification": "The age, 1851 birthplace and mother’s name strongly support the identification with the 1799 child. The father is transcribed as John Munro, whereas the 1799 baptism names Daniel Munro. The original death image and informant are needed to assess that conflict.",
+              "sources": [
+                {
+                  "title": "John Munro, 29 September 1861 death transcription",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:XSNN-XPKS"
+                },
+                {
+                  "title": "Mary Munro and Samuel Glasgow, 9 December 1857 marriage transcription",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:X955-BBL9"
+                }
+              ]
+            }
+          ],
+          "related_profiles": [
+            {
+              "relationship": "Daughter",
+              "id": "Munro-7307"
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "No matching WikiTree profile surfaced for John Munro of Kilbirnie and Tradeston with wife Mary Knox."
+          ],
+          "next_test": "Read the original death registration (644/9/747) for the father’s name and informant.",
+          "wikitext": "== Biography ==\nJohn Munro was born about 1799 in Kilbirnie, Ayrshire, as indicated by his age and birthplace in the 1851 census. With his wife Mary Knox, he lived at 67 Nelson Street, Tradeston, where he worked as a power-loom tenter.<ref>[https://www.freecen.org.uk/search_records/5a151369f4040b9d6e1edd58 1851 Tradeston census], 644/24/3, schedule 10.</ref>\n\nJohn died in Tradeston on 29 September 1861. The death transcription gives his age as 62 and names his wife Mary Knox and mother Margaret Houston. His daughter [[Munro-7307|Mary Munro]] married [[Glasgow-3854|Samuel Glasgow]] in Tradeston in 1857.<ref>[https://www.familysearch.org/ark:/61903/1:1:XSNN-XPKS Tradeston statutory death transcription], 644/9/747.</ref><ref>[https://www.familysearch.org/ark:/61903/1:1:X955-BBL9 Tradeston statutory marriage transcription], 644/9/458.</ref>\n\n== Research Notes ==\nJohn is likely the child of Margaret Houston baptised at Kilbirnie in 1799. The parish index names Daniel Munro as father, while the 1861 death transcription gives John Munro. The death image and informant need checking.<ref>[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births Kilbirnie parish baptism index], 596/10/237 FR133.</ref>\n\n== Sources ==\n<references />\n"
+        }
+      ]
+    },
+    {
+      "slug": "kilbirnie-houston-bell",
+      "title": "Ann Houston and Hugh Bell of Kilbirnie",
+      "introduction": "The parish records distinguish Hugh Bell’s wife from other women named Ann Houston in Kilbirnie.",
+      "people": [
+        {
+          "anchor": "ann-houston",
+          "name": "Ann Houston, wife of Hugh Bell",
+          "status": "Sourced draft",
+          "identity_note": "The 1835 death rules her out as the Ann recorded in 1841. The 1832 birth makes either 1760s baptism implausible for Hugh Bell’s wife. The records do not identify the Bell wife’s parents or settle which Ann was James Glasgow’s mother.",
+          "minimum_fields": "Born before 1818, estimated upper bound from her 1832 childbirth. Birthplace uncertain. Died 7 June 1835 in Kilbirnie, Ayrshire. Spouse Hugh Bell.",
+          "facts": [
+            {
+              "finding_id": "kilbirnie-ann-houston-bell-1832-1835",
+              "finding": "Records for Hugh Bell’s wife Ann Houston give their marriage on 2 March 1832, the birth and death of their unnamed son on 14 June 1832 and Ann’s death on 7 June 1835, all in Kilbirnie.",
+              "qualification": "The 1835 death rules her out as the Ann recorded in 1841. The 1832 birth makes either 1760s baptism implausible for Hugh Bell’s wife. The records do not identify the Bell wife’s parents or settle which Ann was James Glasgow’s mother.",
+              "sources": [
+                {
+                  "title": "Kilbirnie marriage index, 2 March 1832",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:XT2Q-P6Y"
+                },
+                {
+                  "title": "Birth and death index for the Bell son, 14 June 1832",
+                  "url": "https://www.familysearch.org/ark:/61903/1:1:XY7V-47Z"
+                },
+                {
+                  "title": "Kilbirnie death transcription, 7 June 1835",
+                  "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBUR%2F0931565"
+                }
+              ]
+            }
+          ],
+          "candidates": [],
+          "duplicate_check": [
+            "Search for Hugh Bell and Ann Houston, Kilbirnie 1832, did not identify a matching WikiTree profile. FamilySearch 9M8V-P1Y shows the Bell household."
+          ],
+          "next_test": "Check the original 1835 burial for age and residence and the 1832 marriage for any occupation or residence.",
+          "wikitext": "== Biography ==\nAnn Houston married Hugh Bell in Kilbirnie, Ayrshire, on 2 March 1832, according to the parish marriage index.<ref>[https://www.familysearch.org/ark:/61903/1:1:XT2Q-P6Y Kilbirnie marriage index], Hugh Bell and Ann Houston, 2 March 1832.</ref> Their unnamed son was born and died in Kilbirnie on 14 June 1832.<ref>[https://www.familysearch.org/ark:/61903/1:1:XY7V-47Z Kilbirnie birth index], unnamed son of Hugh Bell and Ann Houston, 14 June 1832.</ref>\n\nAnn died in Kilbirnie on 7 June 1835. The parish death transcription describes her as Hugh Bell’s spouse.<ref>[https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBUR%2F0931565 Kilbirnie parish death transcription], 7 June 1835, 596/20/291.</ref>\n\n== Research Notes ==\nThis Ann died before the 1841 census of the older [[Houston-4780|Ann Houston]] at Montgomeryston. Her 1832 childbirth makes it unlikely that Hugh Bell’s wife was either of the women baptised in Kilbirnie in 1763 or 1765. Her own baptism has yet to be identified.\n\n== Sources ==\n<references />\n"
         }
       ]
     }

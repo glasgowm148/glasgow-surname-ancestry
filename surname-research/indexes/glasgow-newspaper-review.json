@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-10-06",
+  "reviewed_at": "2026-11-27",
   "title": "Glasgow surname and research-study newspaper records",
   "scope": "Irish pre-1800 priority search completed for the documented accessible result sets: broad surname queries, catalogue-led quoted names and abbreviations, and bounded spelling checks. Supplemental worldwide quoted-name and Glascow audits are recorded. Every confirmed pre-1800 page has an inline clipping. The 1800–1850 Irish extension remains in progress.",
   "conclusion": "Original-verified Glasgow/Glasco/Glascow surname passages are retained with source links, approved excerpts and role-specific profile assessments. Identical readings share a card while every issue remains available. Documentary family statements are distinguished from uncertain existing-profile identities. The recorded pre-1800 priority queries are closed; later coverage is still being completed.",
@@ -12,7 +12,9 @@
     "Approved inline PNGs are faithful bounded source pixels. Faded text and scan/fold damage remain visible and qualified; fuller parallel excerpts and originals remain linked. No full private viewer capture, reconstructed image or private browser state is published.",
     "Profile matches are confirmed, probable, possible or unlikely as individually assessed. Same name/locality, absent fields or a tree-only parent link do not identify a person. Uncertain before dates are upper bounds; estimated dates are not exact exclusions.",
     "An explicit documentary father–son statement does not identify either existing WikiTree profile. Postal addressees may be deceased; vessel William does not supply its master’s forename. Military selection or appointment reports do not prove completed service; allegations and proclamations retain their attribution.",
-    "Core Irish pre-1800 displayed queries and promising original leads are closed. The 1800–1850 quoted-name pass records all 66 catalogue name forms in both Ireland and Northern Ireland (132 name/collection pairs), plus 15 bounded variant pairs. Current available result positions and promising surname passages have been reviewed; all verified retained surname pages have approved inline excerpts. Three provider limitations remain: John’s Ireland query is captured through the complete reported 108-image union of oldest/newest sorts without a physical End control; Ann’s Ireland query shows End after 13 cards against a 16-match header; Ellen’s current two-card run differs from a historic three-card run. A separately saved 1850 Margaret Glasgow marriage notice remains uncounted because Glasgow’s surname or given-name function is unresolved. These are bounded search and reading limits, not proof that every surviving newspaper mention has been found. OCR omissions, variants and unavailable titles remain outside a literal completeness claim; no live WikiTree relationship upgrade is claimed."
+    "Core Irish pre-1800 displayed queries and promising original leads are closed. The 1800–1850 quoted-name pass records all 66 catalogue name forms in both Ireland and Northern Ireland (132 name/collection pairs), plus 15 bounded variant pairs. Current available result positions and promising surname passages have been reviewed; all verified retained surname pages have approved inline excerpts. Three provider limitations remain: John’s Ireland query is captured through the complete reported 108-image union of oldest/newest sorts without a physical End control; Ann’s Ireland query shows End after 13 cards against a 16-match header; Ellen’s current two-card run differs from a historic three-card run. A separately saved 1850 Margaret Glasgow marriage notice remains uncounted because Glasgow’s surname or given-name function is unresolved. These are bounded search and reading limits, not proof that every surviving newspaper mention has been found. OCR omissions, variants and unavailable titles remain outside a literal completeness claim; no live WikiTree relationship upgrade is claimed.",
+    "US News Map, index pages-v20261120-1, searched nationwide through 31 December 1840 on 27 November 2026. The 27 exact-phrase query groups covered 33 given-name entries (32 distinct), eight abbreviations and selected Glasco, Glasgo, Glascow and Glascoe forms. Across 48 place-level result sets, 250 distinct matching pages were retrieved. Multiple printings and false hits are included in that retrieval count. Inspecting selected passages confirmed six notices. Other hits await image-level review.",
+    "Second US News Map pass through 31 December 1840, index pages-v20261120-1. Retrieved all 10,986 pages returned by the exact Glasgow surname search, including 1,914 before 1800, plus 850 pages returned by four spelling variants and 21 by four historical variants. With first-name reversals, initials, titles, proximity and kinship/probate queries, 11,711 distinct pages were retrieved and screened from available OCR snippets. The Massachusetts proximity aggregate reported 10 hits. Splitting the query by given name returned nine distinct pages, including one matched by both the George and Edward terms. OCR highlights up to three passages per query and can miss or misread names. Original pages confirmed six additional notices documented here. Outstanding scans include the Cincinnati notices for James S. Glascoe and the 1840 Missouri Glasgow–Lane marriage notice."
   ],
   "rows": [
     {
@@ -40849,6 +40851,333 @@
         }
       ],
       "profile_match_reviewed_on": "2026-10-17"
+    },
+    {
+      "image_id": "loc-sn84024710-1812-03-26-ed1-p3",
+      "date": "1812-03-26",
+      "paper": "Virginia Argus",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn84024710/1812-03-26/ed-1/?sp=3",
+      "queries": [
+        "\"Hugh Glasgow\""
+      ],
+      "status": "confirmed surname",
+      "reading": "At Lancaster on 7 March 1812, Democratic members of the Pennsylvania legislature recommended Hugh Glasgow as a presidential elector for the Fourth District.",
+      "assessment": "The York County judge and later congressman is the strong match. The notice records a recommendation and does not establish that Hugh was elected or cast an electoral vote.",
+      "profile_ids": [
+        "Glasgow-2873"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Glasgow-2873",
+          "confidence": "strong",
+          "role": "York County judge and later Pennsylvania representative whose political career fits the nomination."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn84024735-1818-12-10-ed1-p3",
+      "date": "1818-12-10",
+      "paper": "Richmond Enquirer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn84024735/1818-12-10/ed-1/?sp=3",
+      "queries": [
+        "\"Arthur Glasgow\""
+      ],
+      "status": "confirmed surname",
+      "reading": "In its account of John Robinson’s deed to the Literary Fund, the Enquirer describes 113 acres on North River above Arthur Glasgow’s land and a separate 500-acre tract adjoining Arthur Glasgow, Benjamin Cambden and David Edmondson.",
+      "assessment": "The name, date and Rockbridge land context strongly fit Arthur Glasgow (Glasgow-649). The acreages describe Robinson’s tracts. The original deed and chain of title could establish Arthur’s own tract boundaries.",
+      "profile_ids": [
+        "Glasgow-649"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Glasgow-649",
+          "confidence": "strong",
+          "role": "Rockbridge landholder named twice as a neighbour to the Robinson tracts."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn84024736-1813-04-13-ed1-p3",
+      "date": "1813-04-13",
+      "paper": "Enquirer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn84024736/1813-04-13/ed-1/?sp=3",
+      "queries": [
+        "\"Joseph Glasgow\""
+      ],
+      "status": "confirmed surname",
+      "reading": "Joseph Glasgow signed a Rockbridge County advertisement seeking the return of George, an enslaved man who had left. The notice names George and Joseph separately.",
+      "assessment": "Joseph Glasgow (Glasgow-648) is a compatible Rockbridge candidate. Joseph Glasgow (Glasgow-653) was born in Rockbridge and later lived in Adams County, Ohio. Joseph Glasgow (Glasgow-1543) is also a Virginia comparison whose later Wythe County records give him a weaker locality fit. The notice supplies no age or relative for the advertiser.",
+      "profile_ids": [
+        "Glasgow-648",
+        "Glasgow-653",
+        "Glasgow-1543"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Glasgow-648",
+          "confidence": "possible",
+          "role": "Rockbridge candidate from the Arthur Glasgow household."
+        },
+        {
+          "profile_id": "Glasgow-653",
+          "confidence": "possible",
+          "role": "Rockbridge-born candidate later documented in Ohio."
+        },
+        {
+          "profile_id": "Glasgow-1543",
+          "confidence": "possible",
+          "role": "Virginia namesake later documented in Wythe County."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn84024735-1828-01-22-ed1-p3",
+      "date": "1828-01-22",
+      "paper": "Richmond Enquirer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn84024735/1828-01-22/ed-1/?sp=3",
+      "queries": [
+        "\"Jos Glasgow\""
+      ],
+      "status": "confirmed surname",
+      "reading": "The Virginia House report names Jos. Glasgow of Rockbridge in connection with a petition for damages sustained in construction of the canal through the Blue Ridge. The House concurred in the Committee of Claims’ resolution that the petition was reasonable.",
+      "assessment": "Joseph Glasgow (Glasgow-648) is the leading checked Rockbridge candidate. The Adams County estate evidence excludes Joseph Glasgow (Glasgow-653) from the 1828 claim, while Joseph Glasgow (Glasgow-1543) remains a weaker Virginia namesake with a later Wythe County connection. The resolution does not establish payment. The 1813 advertiser and 1828 claimant are assessed separately.",
+      "profile_ids": [
+        "Glasgow-648",
+        "Glasgow-1543"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Glasgow-648",
+          "confidence": "probable",
+          "role": "Leading match for the named Rockbridge claimant."
+        },
+        {
+          "profile_id": "Glasgow-1543",
+          "confidence": "possible",
+          "role": "Same name and state, with a weaker county fit."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn84024735-1840-09-01-ed1-p4",
+      "date": "1840-09-01",
+      "paper": "Richmond Enquirer",
+      "page": "4",
+      "source_url": "https://www.loc.gov/resource/sn84024735/1840-09-01/ed-1/?sp=4",
+      "queries": [
+        "\"Robert Glasgow\""
+      ],
+      "status": "confirmed surname",
+      "reading": "The Rockbridge County Democratic meeting named Robert Glasgow among its delegates to the general convention scheduled for 9 September 1840 in Charlottesville.",
+      "assessment": "Robert Arthur Glasgow (Glasgow-902) leads because his adult record trail is in Rockbridge. Robert Barclay Glasgow (Glasgow-8) was born there but had an Ohio and Illinois family trail. Keep him as a weaker comparison until a dated residence settles the question. The report establishes selection, with attendance unverified.",
+      "profile_ids": [
+        "Glasgow-902",
+        "Glasgow-8"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Glasgow-902",
+          "confidence": "probable",
+          "role": "Strongest locality fit for the named delegate."
+        },
+        {
+          "profile_id": "Glasgow-8",
+          "confidence": "possible",
+          "role": "Rockbridge-born namesake whose family trail leads west."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn85025815-1810-02-23-ed1-p1",
+      "date": "1810-02-23",
+      "paper": "Norfolk Gazette and Publick Ledger",
+      "page": "1",
+      "source_url": "https://www.loc.gov/resource/sn85025815/1810-02-23/ed-1/?sp=1",
+      "queries": [
+        "\"James Glasgow\""
+      ],
+      "status": "confirmed surname",
+      "reading": "Lieutenant William Anderson’s notice lists James Glasgow as a private who left the Gosport Navy Yard on 17 February 1810. It describes him as a North Carolina-born farmer aged 21.",
+      "assessment": "The printed age suggests birth in about 1788–1789. The North Carolina-born James Glasgow (Glasgow-2492) is a conditional comparison because his catalogue birth estimate of 1776 disagrees substantially. James Glasgow (Glasgow-2439) fits the approximate age but his reported South Carolina birthplace conflicts. The return, service outcome and kin are unknown.",
+      "profile_ids": [
+        "Glasgow-2492",
+        "Glasgow-2439"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Glasgow-2492",
+          "confidence": "unlikely",
+          "role": "North Carolina birthplace fits; the profile’s birth estimate is approximately twelve years earlier."
+        },
+        {
+          "profile_id": "Glasgow-2439",
+          "confidence": "unlikely",
+          "role": "Approximate age fits; reported South Carolina birthplace differs."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "draft_url": "/research/subjects/newspapers-early-glasgow/#james-glasgow-gosport-1810",
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn83026172-1820-10-28-ed1-p3",
+      "date": "1820-10-28",
+      "paper": "Daily National Intelligencer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn83026172/1820-10-28/ed-1/?sp=3",
+      "queries": [
+        "glasco"
+      ],
+      "status": "confirmed surname",
+      "reading": "The Daily National Intelligencer reported Ellen Glasco among the deaths from fever at Savannah and named Thomas U. P. Charlton, mayor of Savannah, as her husband.",
+      "assessment": "The notice reports fever without specifying a diagnosis. The New Hampshire notice supplies the death date. Both support the spouse identification on the existing WikiTree profiles.",
+      "profile_ids": [
+        "Unknown-471460",
+        "Charlton-1453"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Unknown-471460",
+          "confidence": "strong",
+          "role": "Named deceased woman. Existing profile matches the spouse, death date and death place."
+        },
+        {
+          "profile_id": "Charlton-1453",
+          "confidence": "strong",
+          "role": "Husband named in the notice and identified as Savannah’s mayor."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn83025588-1820-11-07-ed1-p3",
+      "date": "1820-11-07",
+      "paper": "New Hampshire Gazette",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn83025588/1820-11-07/ed-1/?sp=3",
+      "queries": [
+        "glasco"
+      ],
+      "status": "confirmed surname",
+      "reading": "Under Savannah deaths the New Hampshire Gazette records Mrs. Ellen Glasco, wife of Savannah mayor Thomas U. P. Charlton, on the 16th of the previous month, 16 October 1820.",
+      "assessment": "The name, husband, date and locality match the living-era subject of WikiTree Unknown-471460. Glasco is the form printed in both notices. Neither gives an age or a birthplace.",
+      "profile_ids": [
+        "Unknown-471460",
+        "Charlton-1453"
+      ],
+      "profile_matches": [
+        {
+          "profile_id": "Unknown-471460",
+          "confidence": "strong",
+          "role": "Named deceased woman. Existing profile matches the spouse, death date and death place."
+        },
+        {
+          "profile_id": "Charlton-1453",
+          "confidence": "strong",
+          "role": "Husband named in the notice and identified as Savannah’s mayor."
+        }
+      ],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn83026172-1821-07-14-ed1-p3",
+      "date": "1821-07-14",
+      "paper": "Daily National Intelligencer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn83026172/1821-07-14/ed-1/?sp=3",
+      "queries": [
+        "\"John Glasco\""
+      ],
+      "status": "confirmed surname",
+      "reading": "In a notice dated 12 July 1821, Rachel Glasco reported that the Washington County Orphans’ Court had granted her letters of administration on the estate of John Glasco, deceased.",
+      "assessment": "This directly establishes Rachel’s legal role and places John’s death before the date of the notice. The notice gives no kinship, marriage, exact death date or death place.",
+      "profile_ids": [],
+      "profile_matches": [],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "draft_url": "/research/subjects/newspapers-early-glasgow/#john-glasco-georgetown-1821",
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn83026172-1821-08-25-ed1-p3",
+      "date": "1821-08-25",
+      "paper": "Daily National Intelligencer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn83026172/1821-08-25/ed-1/?sp=3",
+      "queries": [
+        "\"John Glasco\""
+      ],
+      "status": "confirmed surname",
+      "reading": "Rachel Glasco announced the sale of John Glasco’s personal estate at his house near the Georgetown Upper Bridge on 28 August 1821. The list includes blacksmith, millwright and carpenter tools.",
+      "assessment": "The house and tools offer property and trade leads. The sale notice does not specify John’s occupation or Rachel’s kinship. Its named administrator matches the July notice.",
+      "profile_ids": [],
+      "profile_matches": [],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "draft_url": "/research/subjects/newspapers-early-glasgow/#john-glasco-georgetown-1821",
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn83026172-1822-10-15-ed1-p3",
+      "date": "1822-10-15",
+      "paper": "Daily National Intelligencer",
+      "page": "3",
+      "source_url": "https://www.loc.gov/resource/sn83026172/1822-10-15/ed-1/?sp=3",
+      "queries": [
+        "glascoe"
+      ],
+      "status": "confirmed surname",
+      "reading": "John Robertson and S. McArdel advertised castings at the Rock Creek Bridge, at John Glascoe’s place, on 15 October 1822.",
+      "assessment": "The site is plausibly associated with the John Glasco whose estate sale named the nearby Georgetown Upper Bridge, but the locations and name alone do not prove the identification. The advertisers say they would do the work themselves. The posthumous place-name cannot establish that John was alive in 1822.",
+      "profile_ids": [],
+      "profile_matches": [],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "draft_url": "/research/subjects/newspapers-early-glasgow/#john-glasco-georgetown-1821",
+      "publication_country": "United States"
+    },
+    {
+      "image_id": "loc-sn83026172-1830-05-10-ed1-p4",
+      "date": "1830-05-10",
+      "paper": "Daily National Intelligencer",
+      "page": "4",
+      "source_url": "https://www.loc.gov/resource/sn83026172/1830-05-10/ed-1/?sp=4",
+      "queries": [
+        "glasco"
+      ],
+      "status": "confirmed surname",
+      "reading": "A Washington County jail notice records Traverse Glasco, aged about 24, detained on 20 April 1830. It reports that he and Michael Thomas said Charles Tayloe of King George County, Virginia, held them in slavery.",
+      "assessment": "The clearer 17 May reprint spells the given name Traverse across a line break. The reported age suggests birth about 1806. The notice records statements about enslavement attributed to the detainees. It supplies no birthplace, family details or later outcome.",
+      "profile_ids": [],
+      "profile_matches": [],
+      "reviewed_on": "2026-11-27",
+      "source_original_checked": true,
+      "draft_url": "/research/subjects/newspapers-early-glasgow/#travise-glasco-washington-1830",
+      "publication_country": "United States"
     }
   ]
 }

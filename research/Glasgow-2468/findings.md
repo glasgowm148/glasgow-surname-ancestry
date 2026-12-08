@@ -14,10 +14,7 @@ The Findmypast transcript distinguishes Andrew Glasgow's birth on 24 October
 [Mary Auld (Auld-1724)](https://www.wikitree.com/wiki/Auld-1724), and gives the
 residence as Town, Kilwinning.
 
-The live profile uses the baptism date, 26 October, as its structured birth
-date. The newly transcribed birth date is a substantive correction. The
-attached parents and Kilwinning location remain supported and should be
-preserved.
+The live profile now gives **24 October 1746** as his birth and retains **26 October** as his baptism in the biography. John Glasgow and Mary Auld remain attached on the named parish evidence.
 
 ## Source findings
 
@@ -27,10 +24,7 @@ preserved.
 
 ## Recommended correction
 
-Use 24 October 1746 as Andrew's structured birth date and retain 26 October as
-his baptism date in the biography. Preserve the existing Kilwinning location,
-both attached parents and the ScotlandsPeople citation. A complete
-replacement-profile draft is in [Glasgow-2468.md](Glasgow-2468.md).
+The 2 December 2026 WikiTree save verified the birth-date correction, both parents and the existing sources. The biography also links the [possible later Saltcoats record](/people/glasgow-4460.html).
 
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-68a770ae7cfe -->
 ## Current conclusion — Findmypast Glasgow surname evidence fmp-glasgow-68a770ae7cfe
@@ -94,3 +88,7 @@ Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: An
 ## Birth and baptism correction — Findmypast review, 23 October 2026
 
 [Findmypast, *Scotland, Parish Births & Baptisms 1564–1929*, Andrew Glasgow, record SCOT/OPR/BAP/3628386](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3628386&tab=this) indexes birth 24 October 1746, baptism 26 October 1746, Kilwinning, Ayrshire, father John Glasgow, mother Mary Auld, residence Town, Kilwinning, OPR 599/2, item 2, p. 83. The transcript also prints a register year range of 1789–1819, inconsistent with those event dates; retain the discrepancy until the original register is inspected. Correct the structured birth date from 26 October 1746 to 24 October 1746, retain the baptism date, attached parents and supported place. Original register image not inspected.
+
+## Saltcoats shipmaster comparison
+
+The [1798–99 assessment](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-E326-15-4/REX01666?image_number=137) lists Andrew Glasgow as a shipmaster at Saltcoats. It supplies no age, relatives or vessel. [The Saltcoats shipmaster](/people/glasgow-4460.html) is a possible match. The 1746 baptism alone establishes the parents of the Kilwinning child.

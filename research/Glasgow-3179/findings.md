@@ -11,9 +11,9 @@ WikiTree parent-status audit, 27 September 2026: the attached mother Margaret Sm
 
 Father assessment: the attached [James Glasgow (Glasgow-3921)](https://www.wikitree.com/wiki/Glasgow-3921) remains **plausible**, not proved. [James Glasgow (Glasgow-1168)](https://www.wikitree.com/wiki/Glasgow-1168) is another Ayrshire comparison, not an established father.
 
-Geillis's 1603 testament identifies James, Isobel and Bessie Wilson in the
+Geillis's 1603 testament identifies James, Isobel and Helen Wilson in the
 executor clause, but the words between James and Isobel remain unresolved in
-the supplied reinspection. The earlier reading of James as `their lawful son`
+the September reading. A 2 December inspection of the executor crop reads Helen at the start of the next line and sees short names or words between James and Isobel. They remain uncertain. The earlier reading of James as `their lawful son`
 is therefore not secure. [James Wilson
 (Wilson-142005)](https://www.wikitree.com/wiki/Wilson-142005) should remain
 attached only as an uncertain possible son while the clause is re-read.
@@ -23,12 +23,11 @@ attached only as an uncertain possible son while the clause is re-read.
 | Source | Finding | Assessment |
 | --- | --- | --- |
 | NRS Glasgow Commissary Court CC9/7/3, Geillis Glasgow's 1603 testament | Geillis belonged to the same Ayrshire cluster and the testament names a James Glasgow in financial dealings, but states no relationship or father. | Indirect locality/network evidence. |
-| [Scotland's People wills and testaments](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills), NRS CC9/7/3, images 113-114, confirmed 11 May 1603 | The original names Geillis as Thomas Wilson's spouse at Chaplehill, Ardrossan parish, and gives her death as January 1603. James, Isobel and Bessie Wilson are identifiable in the executor clause, but intervening words remain unresolved. The debts name James Glasgow in Stevenston. | Direct for spouse, household, death month and named executors; not yet direct for the Wilsons' exact relationships or James Glasgow's kinship. Working transcription reinspection supplied 6 September 2026. |
+| [Scotland's People wills and testaments](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills), NRS CC9/7/3, images 113-114, confirmed 11 May 1603 | The original names Geillis as Thomas Wilson's spouse at Chaplehill, Ardrossan parish, and gives her death as January 1603. James, Isobel and Helen Wilson are identifiable in the executor clause, but intervening words remain unresolved. The debts name James Glasgow in Stevenston. | Direct for spouse, household, death month and named executors; not yet direct for the Wilsons' exact relationships or James Glasgow's kinship. Working transcription reinspection supplied 6 September 2026. |
 
 The debt material also names the lord of Eglinton, Robert Boyd and a Bessie
 whose surname remains unresolved. Robert and that Bessie were servants owed
-wages. The servant Bessie must not be identified with Bessie Wilson from the
-executor clause without further evidence.
+wages. Bessie in the wages list is distinct from the executor entry for Helen.
 
 ## Relationship assessment
 

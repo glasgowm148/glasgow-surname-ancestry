@@ -5,6 +5,8 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+The 9 February 1571 reversion identifies John as a son of James Glasgow elder at **Corsinkell in the barony of Stevenston**. Sanderson’s 1559–60 teind list names the elder and younger James at Corsankell under Stevenston parish. Its Kilwinning parish list records John Glasgow at Burrowland and John Glasgow with Agnes Wilson at Dalgarven. Neither Kilwinning entry names John’s father, and neither identifies him as the man later recorded at Corsinkell. [NRS, GD39/5/59, catalogue abstract](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59) · [Stevenston list, p. 331](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf#page=36) · [Kilwinning list, p. 333](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf#page=38).
+
 
 **Ayrshire family reconstruction, 17 October 2026:** Hugh Glasgow-1603 is now placed as John’s **uncertain working son**, on locality and generational reasoning. The 1571 deed does not name Hugh; grandson, collateral and other local fathers remain possible.
 
@@ -85,3 +87,7 @@ The existing 137-profile pre-1850 working child side is rerouted from James of M
 Sources reused: [NRS GD39/5/59, 9 February 1571: James elder of Corsinkell and sons James and John; accepted archival catalogue abstract, original deed uninspected](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59); [Sanderson, The People of Sixteenth Century Ayrshire (1987), teind lists 1559–60, pp.331 and333: Corsankell and Kilwinning households; maintained source review reused](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf); [Scott, Fasti Ecclesiae Scoticanae vol. 3, p.103: the later Kilbirnie minister’s Ayrshire career; establishes setting, not ancestry](https://electricscotland.com/bible/fastiecclesiaesc03scot.pdf).
 
 [Full family review and alternatives](/branches/research-corsankell-household/#chapter-ayrshire-hugh-preferred-family).
+
+## Review of James of Mid Calder as a possible son — 30 November 2026
+
+The live WikiTree link to [James Glasgow-991](/people/glasgow-991.html) is marked uncertain. The 1571 Corsinkell reversion describes its John and James as sons of James elder, making those two men brothers. The deed gives no child of John. Its James is distinct from the later Mid Calder father if James-991’s estimated chronology is approximately right. A later son called James remains possible. The Mid Calder man’s strongest specific comparison is George of Mureistoun through the 1586 barony court list and 1605 baptism. [Corsinkell reversion, GD39/5/59](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59) · [Murieston record comparison](/research/subjects/murieston-1586-1605/).

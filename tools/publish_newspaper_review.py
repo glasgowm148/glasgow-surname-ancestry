@@ -11,8 +11,19 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "www"
 SOURCE = ROOT / "surname-research/indexes/glasgow-newspaper-review.json"
 START, END = "<!-- early-newspapers:start -->", "<!-- early-newspapers:end -->"
-PUBLIC_ROW_FIELDS = ("image_id", "date", "paper", "page", "source_url", "queries",
+PUBLIC_ROW_FIELDS = ("image_id", "date", "paper", "publication_country", "page", "source_url", "queries",
                      "status", "reading", "assessment", "profile_ids", "profile_matches", "draft_url", "subject_links", "reviewed_on", "source_original_checked")
+
+
+def original_source_label(url: str) -> str | None:
+    if re.fullmatch(r"https://www\.newspapers\.com/image/[0-9]+/", url):
+        return "Newspapers.com image"
+    if re.fullmatch(
+        r"https://www\.loc\.gov/resource/[a-z0-9]+/[0-9]{4}-[0-9]{2}-[0-9]{2}/ed-[0-9]+/\?sp=[1-9][0-9]*",
+        url,
+    ):
+        return "Library of Congress image"
+    return None
 
 
 def profile_links(ids: list[str], matches: list[dict] | None = None) -> str:
@@ -45,9 +56,10 @@ def render(data: dict) -> str:
         issue = f'{row.get("date", "—")} · {row.get("paper", "—")} · p. {row.get("page", "—")}'
         reading = row.get("reading") or "—"
         source = row.get("source_url") or "#"
+        source_label = original_source_label(source) or "Original newspaper page"
         groups[row["status"]].append(
             f'<tr id="newspaper-{escape(str(row.get("image_id", "")))}">'
-            f'<td>{escape(issue)}<br><a href="{escape(str(source), quote=True)}">Newspapers.com image</a></td>'
+            f'<td>{escape(issue)}<br><a href="{escape(str(source), quote=True)}">{source_label}</a></td>'
             f'<td>{escape(reading)}</td><td><strong>{escape(str(row.get("status", "—")))}</strong><br>{escape(str(row.get("assessment", "—")))}</td>'
             f'<td>{"<br>".join(links)}</td></tr>'
         )
@@ -116,7 +128,7 @@ def repair() -> dict[str, int]:
         raise ValueError("every newspaper row needs an allowed reviewed status")
     public = build_public_data(data)
     for row in public["rows"]:
-        if not re.fullmatch(r"https://www\.newspapers\.com/image/\d+/", row.get("source_url", "")):
+        if not original_source_label(row.get("source_url", "")):
             raise ValueError("use stable original image links without browser credentials")
     (WEB / "data").mkdir(parents=True, exist_ok=True)
     (WEB / "data/glasgow-newspaper-review.json").write_text(json.dumps(public, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -877,6 +877,7 @@ def build(create_baseline=False):
 <div class="pd-head"><span class="r-kicker">Glasgow ancestry programme · updated {report["reviewed"]}</span><h2 id="research-progress-title">Research progress</h2><p class="lead">How much of the Glasgow paternal family is joined up, and what the research changed each day.</p><p class="progress-actions"><a href="/onetree/#view=all">Explore the whole tree →</a><a href="/branches/early-scottish-records/">Early Scottish evidence</a><a href="#lf-feed-title">Latest findings below ↓</a></p></div>
 <div class="pd-bar" role="group" aria-label="Dashboard settings"><label>Cohort <select id="progress-cutoff" autocomplete="off">{options}</select></label><label>Links counted <select id="progress-view" autocomplete="off">{view_options}</select></label><span class="pd-bar-links"><a href="#progress-history">Daily changes</a><a href="#explore">Explore</a><a href="#method">Method</a></span></div>
 {reconciliation_note}
+<details class="pd-detail-metrics"><summary>Detailed metrics, daily changes and research priorities</summary>
 <section class="pd-section" id="connectivity" aria-labelledby="connectivity-title"><div class="pd-section-head"><h2 id="connectivity-title">Key measures</h2><p id="kpi-scope" class="pd-sub"></p></div>
 <div id="kpi-grid" class="pd-kpis"><noscript><div class="connectivity-stats">{metrics_html(selected)}</div></noscript></div><p id="link-view-note" class="pd-foot">{escape(LINK_VIEWS['working']['description'])}</p></section>
 <section class="pd-section progress-history" id="progress-history" aria-labelledby="history-title"><div class="pd-section-head"><h2 id="history-title">What changed each day</h2><p id="research-history-scope" class="pd-sub"></p></div>
@@ -888,6 +889,7 @@ def build(create_baseline=False):
 <p id="research-history-exclusions" class="pd-count"></p><p id="research-catalogue-reconciliation" class="pd-count"></p></details>
 </section>
 <section class="pd-section" id="explore" aria-labelledby="explore-title"><div class="pd-section-head"><h2 id="explore-title" class="pd-sr">Explore further</h2></div>{panels}</section>
+</details>
 <noscript><p>Enable JavaScript for the interactive dashboard, or <a href="/data/ancestry-connectivity.json">read the dated measurements</a>.</p></noscript></section>"""
     findings = f'<section class="ancestry-progress pd pd-findings-section" aria-label="Individual father findings">{findings_panel}</section>'
     # The page has <base href="../">: keep in-page anchors on this page.

@@ -1,10 +1,12 @@
+import shutil
+import subprocess
 import unittest
 from pathlib import Path
 
 from tests._generated_data import requires_generated_data
 
 from tools.approved_restorations import approved_document, documentary_renderer, entries, source, usable_tester_panel
-from tools.atlas_whole_tree import MARKER, PATCHES, TREE_JS, whole_tree_renderer
+from tools.atlas_whole_tree import LOCATION_JS, MARKER, PATCHES, TREE_JS, whole_tree_renderer
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -86,6 +88,41 @@ class WholeTreeRendererTest(unittest.TestCase):
 class WholeTreePassThroughTest(unittest.TestCase):
     def test_pages_without_the_canopy_pass_through(self):
         self.assertEqual(whole_tree_renderer('const x=1;'), 'const x=1;')
+
+
+class BranchLocationTest(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('node'), 'requires Node.js')
+    def test_matching_place_selects_whole_component_not_locality_group(self):
+        result = subprocess.run(['node'], input=LOCATION_JS + r'''
+const assert = require('node:assert/strict');
+const norm = value => String(value || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const P = new Map(Object.entries({
+  founder: {birthplace: 'Belfast'}, daughter: {deathplace: 'Ayr, Ayrshire, Scotland'},
+  unrelated: {birthplace: 'Lancashire'},
+  small: {recordPlace: 'Kilbirnie, North Ayrshire'},
+}));
+const components = [{primary: 'founder', ids: ['founder', 'daughter']},
+  {primary: 'unrelated', ids: ['unrelated']}, {primary: 'small', ids: ['small']}];
+locationQuery = 'ayrshire';
+locationResult = matchLocationBranches('  AYRSHÍRE  ', components, P);
+assert.deepEqual([...locationResult.families], ['founder', 'small']);
+assert.deepEqual([...locationResult.matches], ['daughter', 'small']);
+assert.equal(matchLocationBranches('shire', components, P).families.size, 0);
+assert.equal(matchLocationBranches('??', components, P).families.size, 0);
+const state = {early: false, sun: null, maxYear: 2030, colourMode: 'journeys'};
+const atlas = {nodes: components.flatMap(c => c.ids.map(id => ({id, component: c.primary, type: 'person'})))};
+atlas.map = new Map(atlas.nodes.map(n => [n.id, n]));
+const yearShown = () => true;
+const edgePaths = predicate => [{a: 'founder', b: 'daughter'}, {a: 'daughter', b: 'unrelated'}].filter(predicate);
+const view = locationCanopy();
+assert.deepEqual([...view.visible], ['founder', 'daughter', 'small']);
+assert.equal(view.paths.length, 1);
+assert.equal(locationWedge({ids: ['unrelated', 'small']}), true);
+assert.equal(locationWedge({ids: ['unrelated']}), false);
+locationQuery = '';
+assert.equal(locationWedge({ids: ['unrelated']}), true);
+''', text=True, capture_output=True, check=False)
+        self.assertEqual(result.returncode, 0, result.stderr)
 
 
 if __name__ == '__main__':

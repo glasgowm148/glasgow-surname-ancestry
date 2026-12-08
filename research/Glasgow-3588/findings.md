@@ -33,3 +33,7 @@ Mckenzie Glasgow, male, baptised18July1754 at Ayr, father also indexed Mckenzie 
 * [https://www.findmypast.co.uk/transcript?id=R_692918190&tab=this Findmypast R_692918190], inspected derivative transcript; original uninspected.
 
 Next: inspect original entries and test the named adults’ identities. Companion derivatives are not independent corroboration; no parent-confidence, attachment or current vital change is made.
+
+## Ayr burgess admission, 4 June 1761
+
+The published Ayr register records McKenzie Glasgow, **weaver**, admitted as a burgess and guild brother in right of his wife **Margaret Davidson**, daughter of the late **Matthew Davidson**, also a weaver and burgess and guild brother. This independently confirms the names of the Ayr couple in their child’s indexed 1754 baptism and supplies Margaret’s father and both men’s trades. The entry gives no age or birthplace for McKenzie, so identifying him with the child baptised in North Leith in 1734 remains open. An earlier entry admits a Matthew Davidson, weaver, on 23 September 1748 through his late father, another Matthew Davidson, weaver. The shared name and craft make the 1748 burgess a candidate for Margaret’s father. A separate record naming his daughter would help distinguish the two Matthews. [Lindsay and Kennedy, eds., Ayr burgesses, printed p. 162](https://aanhs.org/wp-content/uploads/2020/06/burgessesofayr16471846.pdf#page=177) · [1748 admission, printed p. 143](https://aanhs.org/wp-content/uploads/2020/06/burgessesofayr16471846.pdf#page=158).

@@ -13,6 +13,7 @@ let EVIDENCE={i:'Image',t:'Transcription',r:'Record entry',m:'Matching record fo
 const PERIODS={'before-1800':'Before 1800','1800-1849':'1800–1849','1850-1899':'1850–1899','1900-1949':'1900–1949','1950-onwards':'1950 onwards'};
 const SORTS={date:'Date, earliest first','-date':'Date, latest first',name:'Person named, A–Z','-name':'Person named, Z–A',collection:'Collection, A–Z','-collection':'Collection, Z–A'};
 const form=root.querySelector('.sc-m-search'),facetBox=root.querySelector('.sc-m-facets'),activeBox=root.querySelector('.sc-m-active'),filterBox=root.querySelector('.sc-m-filters'),filterSummary=root.querySelector('.sc-m-filters-summary'),timeline=root.querySelector('.sc-m-timeline'),count=root.querySelector('.sc-m-count'),out=root.querySelector('.sc-m-results'),more=root.querySelector('.sc-m-more');
+const recordSearch=root.querySelector('#source-record-search');
 let notesBox=root.querySelector('.sc-m-notes');if(!notesBox){notesBox=document.createElement('div');notesBox.className='sc-m-notes';notesBox.hidden=true;activeBox.after(notesBox)}
 const KEYS=['q','cat','coll','country','provider','century','decade','year','period','linked','level','ev','id','sort'];
 let rows=[],base=[],cats=[],colls=[],collAt=new Map(),notes=[],reading='',state={},shown=0,filtered=[];
@@ -175,6 +176,16 @@ const HEAD='<thead><tr><th scope="col" class="sc-m-c-date"><button type="button"
 function appendChunk(){const t=out.querySelector('table');if(!t)return;const html=filtered.slice(shown,shown+CHUNK).map((r,j)=>row(r,shown+j)).join('');t.insertAdjacentHTML('beforeend',html);shown=Math.min(filtered.length,shown+CHUNK);more.hidden=shown>=filtered.length;more.textContent=`Show more (${(filtered.length-shown).toLocaleString()} remaining)`}
 function toggle(body,open){const btn=body.querySelector('.sc-m-toggle');btn.setAttribute('aria-expanded',String(open));body.classList.toggle('is-open',open);const det=body.querySelector('.sc-m-detail');if(open&&!det){body.insertAdjacentHTML('beforeend',detail(filtered[Number(body.dataset.i)]));const box=body.querySelector('.sc-m-text');if(box)loadText(box)}else if(det)det.hidden=!open}
 function render(){
+ if(recordSearch){
+   const filters=new URLSearchParams();
+   const context=new URLSearchParams(location.search);
+   for(const key of ['fromPerson','fromName','person','place']){
+     if(context.has(key))filters.set(key,context.get(key));
+   }
+   if(state.q)filters.set('q',state.q);
+   if(/^\d{4}$/.test(state.year)){filters.set('from',state.year);filters.set('to',state.year);}
+   recordSearch.href='/records/'+(filters.size?'?'+filters:'');
+ }
  state.terms=state.q.toLowerCase().trim().split(/\s+/).filter(Boolean);
  filtered=base.filter(r=>hit(r));const key=state.sort.replace('-',''),dir=state.sort.startsWith('-')?-1:1;filtered.sort((a,b)=>{if(key==='date'&&(a.y==null)!==(b.y==null))return a.y==null?1:-1;return dir*sorters[key](a,b)||a.i.localeCompare(b.i)});
  renderFacets();renderTimeline();renderNotes();

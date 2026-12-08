@@ -1,5 +1,7 @@
 import json
 import subprocess
+import tempfile
+from pathlib import Path
 import unittest
 from copy import deepcopy
 
@@ -18,6 +20,51 @@ def assessment(child, father, **extra):
 
 
 class WorkingHypothesisTests(unittest.TestCase):
+    def test_verified_newer_wikitree_attachment_holds_older_hypothesis(self):
+        model = people('Child-1', 'Recorded-1', 'Proposed-1')
+        model[0]['parents'] = [dict(id='Recorded-1', role='father', status='uncertain')]
+        proposal = assessment('Child-1', 'Proposed-1', source_ids=['S-1'],
+                              assessment_date='2026-10-17')
+        with self.assertRaisesRegex(ValueError, 'conflicts with existing father'):
+            apply_working_hypotheses(model, [proposal], captured_fathers={
+                'Child-1': dict(id='Recorded-1', date='2026-10-16')})
+        self.assertEqual(apply_working_hypotheses(model, [proposal], captured_fathers={
+            'Child-1': dict(id='Recorded-1', date='2026-11-30')}), 0)
+        self.assertEqual(model[0]['parents'][0]['id'], 'Recorded-1')
+        self.assertEqual(model[0]['workingFatherHeld']['id'], 'Proposed-1')
+        self.assertEqual(model[0]['workingFatherHeld']['status'], 'uncertain')
+
+    def test_official_merge_retires_duplicate_child_edge_without_reparenting(self):
+        model = people('Survivor-1', 'Proposed-1')
+        proposal = assessment('Duplicate-1', 'Proposed-1')
+        self.assertEqual(apply_working_hypotheses(model, [proposal], {
+            'Duplicate-1': 'Survivor-1'}), 0)
+        self.assertFalse(model[0]['parents'])
+        self.assertEqual(model[0]['retiredWorkingFatherClaims'][0]['child'], 'Duplicate-1')
+
+    def test_proved_detached_claim_is_not_a_working_hypothesis(self):
+        model = people('Child-1', 'Mother-1')
+        a = assessment('Child-1', 'Mother-1', source_ids=['S-1'], people=['Child-1', 'Mother-1'])
+        a.update(status='proved', attachment_status='hypothesis')
+        a['perspectives']['Child-1']['relationship'] = 'mother'
+        self.assertEqual(apply_working_mothers(model, [a]), 0)
+        self.assertFalse(model[0]['parents'])
+
+    def test_same_later_maternal_attachment_keeps_one_tree_edge(self):
+        model = people('Child-1', 'Mother-1')
+        model[0]['parents'] = [dict(id='Mother-1', role='mother', status='uncertain')]
+        a = assessment('Child-1', 'Mother-1', source_ids=['S-1'], people=['Child-1', 'Mother-1'],
+                       assessment_date='2026-10-17')
+        a['perspectives']['Child-1']['relationship'] = 'mother'
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'people').mkdir()
+            (root / 'people' / 'child-1.json').write_text(json.dumps({'id': 'Child-1', 'relationships': {
+                'parents': [dict(id='Mother-1', relationship='mother', assertion_id='A-1')]}}))
+            self.assertEqual(apply_working_mothers(model, [a], root, captured_mothers={
+                'Child-1': dict(id='Mother-1', date='2026-11-30')}), 0)
+        self.assertEqual(model[0]['parents'], [dict(id='Mother-1', role='mother', status='uncertain')])
+
     def local_replacement_case(self):
         model = people('Child-1', 'OldFather-1', 'NewFather-1')
         model[1]['childrenRecorded'] = [{'id': 'Child-1'}, {'id': 'Other-1'}]

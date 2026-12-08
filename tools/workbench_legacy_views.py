@@ -347,6 +347,9 @@ class Views:
                 for person, perspective in perspectives.items():
                     if isinstance(perspective, dict):
                         fresh = dict(perspective)
+                        correction = (_extra(current).get("role_correction") or {}).get(person, {})
+                        if fresh.get("relationship") in correction.get("from", ()) and correction.get("to"):
+                            fresh["relationship"] = correction["to"]
                         fresh["reason"] = current["reasoning"]
                         fresh.pop("status_label", None)
                         fresh_perspectives[person] = fresh

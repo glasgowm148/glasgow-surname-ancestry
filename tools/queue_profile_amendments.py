@@ -22,14 +22,18 @@ def reviewed_amendments(root):
     return entries
 
 
-def merge_amendments(specifications, amendments, captures, report=None):
+def merge_amendments(specifications, amendments, captures, report=None, *, redirects=None):
     """Replace superseded patch instructions while retaining structured actions."""
     reopened = set()
     for ident, amendment in amendments.items():
         if ident not in captures:
+            successor = (redirects or {}).get(ident)
             if report is not None:
+                kind = 'redirected' if successor != ident and successor in captures else 'no_capture'
+                reason = (f'WikiTree now redirects to {successor}; preserve the retired draft without applying it'
+                          if kind == 'redirected' else 'reviewed replacement needs a public capture')
                 report.append({'source': 'reviewed-queue', 'profile_id': ident,
-                               'kind': 'no_capture', 'reason': 'reviewed replacement needs a public capture'})
+                               'kind': kind, 'reason': reason})
             continue
         previous = specifications.get(ident, {})
         # The saved replacement already includes the effective prior draft.

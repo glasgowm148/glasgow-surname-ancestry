@@ -700,7 +700,71 @@ function installPersonFilters() {
 }
 '''
 
+LOCATION_JS = r'''
+/* Filter connected families by recorded places, not founder or country. */
+let locationQuery = '', locationResult = null;
+const placeWords = value => norm(value).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const branchLocationActive = () => !!locationQuery && !state.early && !state.sun;
+function matchLocationBranches(query, components, people) {
+  const term = placeWords(query);
+  const families = new Set(), matches = new Set();
+  if (term) for (const family of components) for (const id of family.ids) {
+    const p = people.get(id);
+    if ([p.birthplace, p.deathplace, p.recordPlace].some(place => (` ${placeWords(place)} `).includes(` ${term} `))) {
+      families.add(family.primary);
+      matches.add(id);
+    }
+  }
+  return {families, matches};
+}
+function locationCanopy() {
+  const cut = state.maxYear;
+  const persons = atlas.nodes.filter(n => n.type === 'person' && locationResult.families.has(n.component) && yearShown(n, cut));
+  const visible = new Set(persons.map(n => n.id));
+  return {cut, visible, persons, collapsed: [], collapsedSet: new Set(), mode: state.colourMode, location: true,
+    paths: edgePaths(e => !e.contextOnly && visible.has(e.a) && visible.has(e.b)), shown: persons.length};
+}
+function locationWedge(w) {
+  return !branchLocationActive() || w.ids.some(id => locationResult.families.has(atlas.map.get(id).component));
+}
+function installBranchLocation() {
+  const tools = $('#canopy-tools');
+  if (!tools || $('#branch-location')) return;
+  const row = document.createElement('div');
+  row.className = 'branch-location-row';
+  row.innerHTML = '<label for="branch-location">Filter by location</label><input type="search" id="branch-location" placeholder="e.g. Ayrshire" maxlength="100" autocomplete="off" aria-describedby="branch-location-status"><button type="button">Clear</button><small id="branch-location-status" role="status"></small>';
+  const style = document.createElement('style');
+  style.textContent = '#canopy-tools .branch-location-row{flex:1 0 100%;display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;min-width:0}#canopy-tools #branch-location{width:9rem;flex:1 1 7rem;min-width:0;padding:4px 7px;border:1px solid #b6c3ad;border-radius:5px;background:#fffef9;color:#344a34;font:inherit;text-transform:none;letter-spacing:normal}#canopy-tools #branch-location-status{flex-basis:100%;line-height:1.3;text-transform:none;letter-spacing:normal}#canopy-tools.location-active #canopy-person-filters{display:none!important}';
+  document.head.append(style);
+  tools.append(row);
+  const input = row.querySelector('input'), clear = row.querySelector('button'), status = row.querySelector('small');
+  const update = () => {
+    const before = !!locationQuery;
+    locationQuery = placeWords(input.value);
+    locationResult = locationQuery ? matchLocationBranches(locationQuery, FAMILY.components, P) : null;
+    const n = locationResult?.families.size || 0, m = locationResult?.matches.size || 0;
+    clear.disabled = !input.value;
+    status.textContent = !locationQuery ? 'Matches birth, death or other recorded places.' : !n ? 'No branches match this location.' : `${fmt(n)} matching ${n === 1 ? 'branch' : 'branches'} · ${fmt(m)} ${m === 1 ? 'person' : 'people'} with a matching place`;
+    tools.classList.toggle('location-active', !!locationQuery);
+    const reset = state.branchFocus || state.selected || before !== !!locationQuery;
+    state.branchFocus = null; hoverWedge = null;
+    if (state.selected) closeDetail();
+    hideTooltip(); uiBoxes = null; canopyDirty();
+    if (reset) { syncUI(); fit(false); }
+  };
+  input.addEventListener('input', update);
+  clear.onclick = () => { input.value = ''; update(); input.focus(); };
+  clear.disabled = true;
+  status.textContent = 'Matches birth, death or other recorded places.';
+}
+'''
+
 PATCHES = [
+    (" const s=atlas;if(!canopyOpen)", " if(branchLocationActive())return (canopyVis=locationCanopy());\n const s=atlas;if(!canopyOpen)"),
+    ("function wedgeAt(a){a=normA(a);return scene.wedges.find(w=>{", LOCATION_JS + "function wedgeAt(a){a=normA(a);return scene.wedges.find(w=>{if(!locationWedge(w))return false;"),
+    ("const s=scene,ui=guard.rects.filter(b=>b.ui);ctx.save();", "const s=branchLocationActive()?{...scene,wedges:scene.wedges.filter(locationWedge)}:scene,ui=guard.rects.filter(b=>b.ui);ctx.save();"),
+    ("if(!canopyVis||canopyVis.mode!==state.colourMode)buildCanopyVis();", "if(!canopyVis||canopyVis.mode!==state.colourMode||!!canopyVis.location!==branchLocationActive())buildCanopyVis();"),
+    ("let oldWidth=W,oldHeight=H;", "installBranchLocation();uiBoxes=null;fit(false);\nlet oldWidth=W,oldHeight=H;"),
     ("if(state.detailTab==='overview'){", "if(state.detailTab==='overview'||state.detailTab==='family')body+=treeParentEvidence(p);if(state.detailTab==='overview'){"),
     ("$('#visible-records').textContent=fw?", "$('#visible-records').textContent=(personFilters.glasgow||personFilters.male)&&!fw&&!MF&&!state.grand&&!state.early?fmt(v.shown)+' of '+fmt(P.size)+' people':fw?"),
     ("function canopyDirty(){canopyVis=null;", "function canopyDirty(){if(atlas)atlas.miniCanvas=null;canopyVis=null;"),

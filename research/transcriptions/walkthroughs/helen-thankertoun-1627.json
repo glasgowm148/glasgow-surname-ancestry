@@ -1,0 +1,50 @@
+{
+  "id": "helen-thankertoun-1627",
+  "intro": "Helen Glesgow, wife of Peter Broun in Thankerton, died in November 1626. Her testament was confirmed on 8 January 1627.",
+  "steps": [
+    {
+      "id": "helen-thankertoun-1627-kin",
+      "title": "Helen appoints Peter Broun as executor",
+      "page_label": "NRS CC14/5/2, image 966",
+      "image": "/assets/research/testament-crops/helen-thankertoun-1627-kin.jpg",
+      "alt": "Helen appoints Peter Broun as executor in the original Lanark register",
+      "original": "I nominat & ordanes […] my onlie ex[ecuto]r",
+      "reading": "Helen names her husband as her sole executor. Her son Thomas appears earlier among the beneficiaries.",
+      "confidence": "The appointment is clear. Square brackets mark expansions or omitted wording.",
+      "explanation": "Her description of Peter as her husband comes immediately before the appointment. The court confirmation repeats the relationship.",
+      "proves": "Peter Broun was Helen’s husband and sole executor.",
+      "does_not_prove": "The appointment gives no parent for Helen or father for her son Thomas."
+    }
+  ],
+  "evidence_basis": "original",
+  "card_kin_basis": "original",
+  "card_kin": {
+    "spouse": [
+      {
+        "name": "Peter Broun",
+        "relationship": "Husband and executor"
+      }
+    ],
+    "children": [
+      {
+        "name": "Thomas [surname uncertain]",
+        "relationship": "son"
+      }
+    ],
+    "other_kin": []
+  },
+  "people": [
+    {
+      "name": "Peter Broun",
+      "role": "Husband and executor",
+      "status": "explicit",
+      "evidence_step": "helen-thankertoun-1627-kin"
+    },
+    {
+      "name": "Thomas [surname uncertain]",
+      "role": "son",
+      "status": "explicit",
+      "evidence_step": "helen-thankertoun-1627-kin"
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import json
+from hashlib import sha256
 from pathlib import Path
 import tempfile
 import unittest
@@ -9,6 +11,56 @@ from tools.build_research_catalog import _profile_diff_html
 
 
 class ProfileUpdateDiffTests(unittest.TestCase):
+    def test_newer_wikitree_revision_withholds_old_draft_without_hiding_the_task(self):
+        from tools import build_research_catalog as catalogue
+        profile_id = "Glasgow-548"
+        remote = "== Biography ==\nNew saved text.\n== Sources ==\n<references />"
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            review = {"current_sha256": sha256(b"prior").hexdigest(),
+                      "proposed_sha256": sha256(b"old proposed draft").hexdigest(),
+                      "all_substantive_passages_accounted_for": True}
+            (root / "audit.json").write_text(json.dumps(
+                {"reviewed_on": "2026-12-05", "profiles": {profile_id: review}}))
+            queue = root / "queue.json"
+            queue.write_text(json.dumps({"entries": {profile_id: {
+                "preservation_review_path": "audit.json",
+                "replacements": [{"old": "text removed from the live profile", "new": "old proposed draft"}],
+            }}}))
+            capture = {"biography_wikitext": remote, "last_updated": "20261206120930"}
+            with patch.object(catalogue, "PROJECT_ROOT", root), \
+                 patch.object(catalogue, "PROFILE_UPDATE_QUEUE", queue):
+                update = catalogue._load_profile_updates({"profiles": {profile_id: capture}})[profile_id]
+                self.assertTrue(update["pending"])
+                self.assertTrue(update["requires_draft_reconciliation"])
+                self.assertNotIn("proposed_wikitext", update)
+                html = catalogue._profile_update_html(update)
+                self.assertIn("draft needs reconciliation", html)
+                self.assertNotIn("textarea", html)
+                capture["last_updated"] = "20261204120930"
+                with self.assertRaisesRegex(ValueError, "Stale WikiTree update replacement"):
+                    catalogue._load_profile_updates({"profiles": {profile_id: capture}})
+
+    def test_verified_redirect_retires_old_destination_but_not_its_draft_file(self):
+        from tools import build_research_catalog as catalogue
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            draft = root / "retained.wiki"
+            draft.write_text("Historical retained draft")
+            queue = root / "queue.json"
+            queue.write_text(json.dumps({"entries": {"Glasgow-548": {"draft_path": draft.name}}}))
+            captures = {"profiles": {"Glasgow-549": {"biography_wikitext": "Current profile"}}}
+            with patch.object(catalogue, "PROJECT_ROOT", root), \
+                 patch.object(catalogue, "PROFILE_UPDATE_QUEUE", queue):
+                report = []
+                self.assertEqual({}, catalogue._load_profile_updates({
+                    **captures, "redirects": {"Glasgow-548": "Glasgow-549"},
+                }, report=report))
+                self.assertEqual("redirected", report[0]["kind"])
+                self.assertEqual("Historical retained draft", draft.read_text())
+                with self.assertRaisesRegex(ValueError, "no captured WikiTree evidence"):
+                    catalogue._load_profile_updates(captures)
+
     def test_preservation_review_cannot_approve_changed_capture_or_replacement(self):
         import hashlib
         from tools.build_research_catalog import _validate_profile_preservation_review

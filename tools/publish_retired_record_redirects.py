@@ -29,6 +29,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLISHED = Path("data/site/retired-record-urls.json")
+VERIFIED_ALIASES = Path("data/site/legacy-published-record-aliases.json")
 SKIP = ("gray-backup", "/backups/", "/before/")
 DRAFT = re.compile(r"BEGIN FMP-GLASGOW-fmp-glasgow-([0-9a-f]{12})")
 PERSON = re.compile(r"[A-Z][A-Za-z'_-]+-\d+")
@@ -104,6 +105,27 @@ def redirect_page(old: str, new: str) -> str:
     )
 
 
+def publish_verified_legacy_routes(root: Path = ROOT) -> int:
+    """Retain verified, previously published redirects that a rebuild removed."""
+    from tools.site_analytics import with_analytics
+
+    manifest = root / VERIFIED_ALIASES
+    if not manifest.is_file():
+        return 0
+    people = root / 'www/people'
+    aliases = json.loads(manifest.read_text(encoding='utf-8'))['aliases']
+    written = 0
+    for old, new in sorted(aliases.items()):
+        if old == new or not all(re.fullmatch(r'[a-z0-9-]+', ident) for ident in (old, new)):
+            raise ValueError('Invalid verified legacy redirect')
+        route = people / f'{old}.html'
+        target = people / f'{new}.html'
+        if not route.exists() and target.is_file():
+            route.write_text(with_analytics(redirect_page(old, new)), encoding='utf-8')
+            written += 1
+    return written
+
+
 def publish(root: Path = ROOT) -> int:
     site = root / "www" / "people"
     people = root / "www" / "data" / "people.json"
@@ -127,7 +149,7 @@ def publish(root: Path = ROOT) -> int:
             if not alias.exists() or alias.read_text(encoding="utf-8") != page:
                 alias.write_text(page, encoding="utf-8")
                 written += 1
-    return written
+    return written + publish_verified_legacy_routes(root)
 
 
 if __name__ == "__main__":

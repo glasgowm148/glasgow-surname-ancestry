@@ -1,0 +1,26 @@
+{
+  "case_id": "Glasgow-4171",
+  "findings": [],
+  "objective": "Identify the George Glasgow recorded with Joan Smith at Stevenston in 1702.",
+  "questions": [
+    {
+      "id": "taxpayer",
+      "question": "Can the 1702 father be matched to either 1694 taxpayer or the 1685 executor?",
+      "answer": "All are same-parish comparisons. Seek a residence or occupational identifier in the original baptism or local land records.",
+      "status": "open"
+    }
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "generation": 0,
+      "id": "Glasgow-4171",
+      "kind": "wikitree",
+      "note": "Public profile, biography, sources and immediate relationships captured through the WikiTree API.",
+      "reason": "Initial subject and immediate family capture.",
+      "status": "complete",
+      "updated_at": "2026-11-30T01:36:06Z"
+    }
+  ],
+  "web_searches": []
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "Glasgow-4463",
+  "findings": [],
+  "objective": "Trace the James Glasgow born at Irvine in 1744 and test whether he can be excluded from the 1799 Nethermiln father comparison.",
+  "questions": [
+    {
+      "answer": "",
+      "id": "identity",
+      "question": "Can a dated adult record identify James of Irvine independently of the other Ayrshire men of this name?",
+      "status": "open"
+    },
+    {
+      "answer": "The indexed 7 November 1744 Irvine baptism names James Glasgow and Helen Nasmith. Both were verified as structured WikiTree parent links.",
+      "id": "parents",
+      "question": "Which original or indexed records identify the parents?",
+      "status": "answered"
+    },
+    {
+      "answer": "",
+      "id": "family",
+      "question": "Does the original 1766 Irvine session case involving Janet Campbell identify this James or the deceased shipmaster in another record?",
+      "status": "open"
+    },
+    {
+      "answer": "",
+      "id": "conflicts",
+      "question": "Which records place this James after 1766 or give a death date before 1799?",
+      "status": "open"
+    }
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "generation": 0,
+      "id": "Glasgow-4463",
+      "kind": "wikitree",
+      "note": "Public profile, biography, sources and immediate relationships captured through the WikiTree API.",
+      "reason": "Initial subject and immediate family capture.",
+      "status": "complete",
+      "updated_at": "2026-12-02T01:59:45Z"
+    }
+  ],
+  "web_searches": []
+}

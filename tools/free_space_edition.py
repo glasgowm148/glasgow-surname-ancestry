@@ -13,6 +13,13 @@ from tools import study_place_links
 ROOT=Path(__file__).resolve().parents[1]
 EDITION=ROOT/'research/free-space-pages/edition.json'
 STATE=ROOT/'research/free-space-pages/sync-state.json'
+PROTOCOL_PRIVACY_RULES = Path(__file__).with_name('protocol_notebook_confidential_lines.json')
+PRIVATE_NOTEBOOK_LINK = re.compile(r'(?:https?://)?(?:www\.)?checkvist\.com/(?:p|checklists)/', re.I)
+PROTOCOL_REDACTION = 'Living-family details are omitted from this public edition.'
+AYRSHIRE_MAP_UPLOADS = {
+    "The_Ayrshire_Crossroads.png": "https://www.wikitree.com/photo.php/c/c9/The_Ayrshire_Crossroads.png",
+    "The_Ayrshire_Crossroads-1.png": "https://www.wikitree.com/photo.php/1/1f/The_Ayrshire_Crossroads-1.png",
+}
 SENSITIVE=re.compile(r'kitId|kit_num|GEDmatch\s*(?:ID|kit)|MitoYDNA\s*ID|\bkit\s*(?:number|#)|[\w.+-]+@[\w.-]+\.[a-z]{2,}|<Private>',re.I)
 PUBLIC_NOTICE='Personal match details, tester identifiers and private information are omitted from this public edition; the historical research and source references are retained.'
 EXTRA_FILES={
@@ -29,6 +36,25 @@ def digest(text): return hashlib.sha256(text.encode()).hexdigest()
 def public_text(text, policy, page_id=''):
     """Withhold complete sensitive passages, never rewrite a private identity into a claim."""
     removed=0
+    if key(page_id)==key('Space:Glasgow Surname Protocol Books'):
+        # Exact reviewed rows are fingerprinted rather than duplicating private text.
+        # Apply the same rule to copies, public comparison text and future refreshes.
+        fingerprints = set(json.loads(PROTOCOL_PRIVACY_RULES.read_text()))
+        safe_lines = []
+        withholding = False
+        for line in text.splitlines(keepends=True):
+            sensitive = (digest(line.strip()) in fingerprints
+                         or PRIVATE_NOTEBOOK_LINK.search(line)
+                         or re.search(r'(?i)\bdue:\s*\d{4}-\d{1,2}-\d{1,2}\b', line))
+            if sensitive:
+                if not withholding:
+                    safe_lines.append('\n'+PROTOCOL_REDACTION+'\n')
+                withholding = True
+                removed += 1
+            else:
+                safe_lines.append(line)
+                withholding = False
+        text = ''.join(safe_lines)
     if key(page_id)==key('Space:Personal genetic exploration'):
         text,n=re.subn(r'(?ms)^==\s*My Matches\s*==.*','\n'+PUBLIC_NOTICE+'\n',text);removed+=n
     code=mw.parse(text)
@@ -173,7 +199,19 @@ class Renderer:
                 if name=='image':
                     caption=str(n.get('caption').value) if n.has('caption') else ''
                     file=str(n.get('file').value).strip() if n.has('file') else ''
-                    out.append('<span class="fsp-illustration">'+self.inline(caption)+(f' <a href="{escape(self.href("Image:"+file),quote=True)}">View source illustration</a>' if file else '')+'</span>')
+                    if file in AYRSHIRE_MAP_UPLOADS:
+                        image_url = AYRSHIRE_MAP_UPLOADS[file]
+                        page_url = "https://www.wikitree.com/photo/png/" + quote(Path(file).stem)
+                        label = str(n.get("label").value).strip() if n.has("label") else "Map of the Glasgows of Ayrshire"
+                        alt = escape(mw.parse(label).strip_code(), quote=True)
+                        figure_caption = f"<figcaption>{self.inline(caption)}</figcaption>" if caption else ""
+                        out.append(
+                            f'<figure class="fsp-illustration fsp-map"><a href="{page_url}">'
+                            f'<img src="{image_url}" alt="{alt}" loading="lazy" decoding="async" '
+                            f'style="display:block;width:100%;height:auto"></a>{figure_caption}</figure>'
+                        )
+                    else:
+                        out.append('<span class="fsp-illustration">'+self.inline(caption)+(f' <a href="{escape(self.href("Image:"+file),quote=True)}">View source illustration</a>' if file else '')+'</span>')
                 else:
                     # Preserve citation-template content as labelled source text.
                     values=[self.inline(p.value) for p in n.params if str(p.name).strip().lower() not in ('style','class','width','size')]
@@ -223,7 +261,10 @@ class Renderer:
             token='EDITIONTABLE'+str(len(tables))+'END';tables.append(n);code.replace(n,'\n\n'+token+'\n\n')
         out=[];paragraph=[];lists=[]
         def flush():
-            if paragraph:out.append('<p>'+self.inline('\n'.join(paragraph))+'</p>');paragraph.clear()
+            if paragraph:
+                rendered=self.inline('\n'.join(paragraph))
+                out.append(rendered if '<figure ' in rendered else '<p>'+rendered+'</p>')
+                paragraph.clear()
         def close_lists():
             while lists:out.append('</li></'+lists.pop()+'>')
         for line in str(code).splitlines():
@@ -399,6 +440,8 @@ def build_site(source,pages,studies,page_ids=None):
             position=f'<aside class="fsp-position"><span class="r-kicker">Current research</span><p><strong>{escape(summary["confidence"])}</strong></p><p>{escape(summary["conclusion"])}</p><p><strong>Next question:</strong> {escape(summary["nextAction"])}</p><a href="{escape(summary["publicSupport"]["url"],quote=True)}">{escape(summary["publicSupport"]["label"])} →</a></aside>'
         status=sync.get('status','Not checked against current WikiTree text')
         remote=sync.get('remotePublicText');diff_html=''
+        if remote is not None:
+            remote,_=public_text(remote,from_sources(),p['wikitreeId'])
         if remote is not None:
             import difflib
             difference='\n'.join(difflib.unified_diff(remote.splitlines(),source_text.splitlines(),fromfile='Current WikiTree',tofile='Local edition',lineterm=''))

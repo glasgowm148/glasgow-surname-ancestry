@@ -1,11 +1,15 @@
 # Findings: [James Glasgow (Glasgow-3921), born about 1540, birthplace unknown](https://www.wikitree.com/wiki/Glasgow-3921)
 
-Last updated: 2026-10-20
+Last updated: 2026-11-30
 
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
+
+The 1559–60 teind list names James Glasgow younger and James Glasgow elder with Katherine Campbell at **Corsankell in Stevenston parish**. The catalogue abstract of the 1571 reversion places the land in the barony of Stevenston and identifies James and John as sons of James elder. This documents the younger James at the holding. His birthplace remains unknown. [Teind list, p. 331](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf#page=36) · [NRS, GD39/5/59](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59).
+
+**30 November 2026.** James Glasgow younger of Corsankell is the selected uncertain father of [James Glasgow, the Quodquen weaver](/people/glasgow-3910.html). The Corsankell teind list and the [1571 reversion](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59) identify the younger James as a distinct adult, in a generation compatible with fathering the weaver. The weaver’s testament gives his death in July 1623 and names his widow and children among the household and estate interests. The evidence supplies neither a link between the two households nor a mother for the weaver. The later Brekpleughe namesake remains a separate identity comparison. [Quodquen testament](/research/transcriptions/james-quothquan-1624/).
 
 **12 November 2026:** Katherine Campbell, called Katie in the historical study, shared a Corsankell holding with James Glasgow elder. Cross identifies her as his wife and describes the younger James as their son. The spouse relationship is strongly supported at 93%; maternity of James younger is probable at 86%, pending the original account’s precise wording. The earlier co-tenant-only conclusion is superseded by this published historical account; original manuscript wording remains uninspected. All existing father assessments remain unchanged.
 

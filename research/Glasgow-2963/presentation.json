@@ -1,0 +1,72 @@
+{
+  "identity_evidence": [
+    {
+      "label": "When was the teacher born?",
+      "status": "uncertain",
+      "status_label": "Birth unidentified",
+      "reason": "The teacher in Beith was aged 60 in 1841 and born outside Ayrshire. With normal census rounding, that puts his birth between June 1776 and June 1781. A Robert Glascow was baptised in Berwickshire in 1776. His later life is unknown.",
+      "sources": [
+        {
+          "label": "1841 Beith census",
+          "url": "https://www.freecen.org.uk/search_records/5a141d37f4040b9d6e06229f"
+        },
+        {
+          "label": "Swinton and Simprim, OPR 755, 10/134, FR137",
+          "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births"
+        }
+      ]
+    },
+    {
+      "label": "Was his father James of Kilbirnie?",
+      "status": "possible",
+      "status_label": "Possible father",
+      "reason": "The teacher could have been a son of the James baptised in 1750. His children’s entries name Robert and Jean McConechie. None identifies Robert’s parents. The West Kilbride entry naming Jean Simpson belongs to the younger Robert, who was three when the teacher’s son James was baptised.",
+      "sources": [
+        {
+          "label": "Son James, 1804",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XTVC-SV3"
+        },
+        {
+          "label": "West Kilbride baptism index",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3794810"
+        },
+        {
+          "label": "James baptised in 1750",
+          "url": "/people/glasgow-1142.html"
+        }
+      ]
+    },
+    {
+      "label": "Why did the family use the name Rachel Dunlop?",
+      "status": "uncertain",
+      "status_label": "Reason unknown",
+      "reason": "Robert and Jean called their daughter Rachel Dunlop Glasgow in 1817. Rachel Dunlop was the wife of Robert Glasgow of Montgreenan. The full name suggests someone in the teacher’s household knew of her. The baptism gives no explanation and names no relative from Montgreenan.",
+      "sources": [
+        {
+          "label": "Rachel’s Kilwinning baptism",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XY2H-XBW"
+        },
+        {
+          "label": "Rachel Dunlop of Montgreenan",
+          "url": "https://www.wikitree.com/wiki/Dunlop-2189"
+        }
+      ]
+    },
+    {
+      "label": "Was he the Robert left £100?",
+      "status": "uncertain",
+      "status_label": "Identity unresolved",
+      "reason": "The trust names a son Robert of the testator’s late brother James. Of the two Robert Glasgows, Crawfurd identified the shipmaster by his marriage. No payment naming the Beith teacher has been found.",
+      "sources": [
+        {
+          "label": "1803 trust summary",
+          "url": "https://www.ucl.ac.uk/lbs/person/view/2146643739"
+        },
+        {
+          "label": "Crawfurd, image 151",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ9-2Y4M"
+        }
+      ]
+    }
+  ]
+}

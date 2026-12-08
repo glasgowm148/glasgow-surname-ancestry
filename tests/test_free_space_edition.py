@@ -21,6 +21,24 @@ class FreeSpaceEditionTests(unittest.TestCase):
         text='== Historical research ==\n[[Glasgow-951|Alexander]] appears in 1851.\n\n== My Matches ==\nA named match with kit_num=SECRET and [[Living-1|Someone]].'
         public,removed=edition.public_text(text,policy,'Space:Personal genetic exploration')
         self.assertIn('1851',public);self.assertNotIn('SECRET',public);self.assertNotIn('Living-1',public);self.assertGreater(removed,0)
+    def test_protocol_notebook_redacts_private_rows_and_shared_copy_urls(self):
+        record = "    - A sensitive undated household row"
+        evidence = "An original 1630 protocol gives the historical holding."
+        text = f"{evidence}\n\n{record}\nhttps://checkvist.com/p/example-guide\n"
+        page = "Space:Glasgow Surname Protocol Books"
+        with tempfile.TemporaryDirectory() as d:
+            rules = Path(d) / "rules.json"
+            rules.write_text(json.dumps([edition.digest(record.strip())]))
+            with patch.object(edition, "PROTOCOL_PRIVACY_RULES", rules):
+                policy = PublicPrivacy({})
+                clean, removed = edition.public_text(text, policy, page)
+                self.assertIn(evidence, clean)
+                self.assertNotIn(record.strip(), clean)
+                self.assertNotIn("checkvist.com", clean)
+                self.assertEqual(2, removed)
+                self.assertEqual((clean, 0), edition.public_text(clean, policy, page))
+                self.assertEqual((text, 0), edition.public_text(text, policy, "Space:Other"))
+
     def test_local_edits_survive_source_refresh_and_repeated_builds(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);source_file=root/'source.wiki';source_file.write_text('Original source')

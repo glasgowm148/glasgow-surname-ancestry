@@ -40,3 +40,7 @@ Inspect the original Irvine OPR595/1 entries for the maternal Macsmith/Nasmith r
 ## Findmypast birth-scope page 4 match — 23 October 2026
 
 The page-4 Findmypast result [SCOT/OPR/BAP/3575202](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3575202&tab=this), Scotland, Parish Births & Baptisms 1564–1929, indexes Allan’s birth on 15 May and baptism on 22 May 1743 at Irvine (OPR 595/1, item 1). It names [James Glasgow-4157](https://www.wikitree.com/wiki/Glasgow-4157) and [Helen Nasmith-37](https://www.wikitree.com/wiki/Nasmith-37). This is the same source and household already assessed above, not an independent second witness. The provider transcript was inspected; the original register image was not.
+
+## Father linked and fourth sibling documented
+
+WikiTree now links Allan to [James Glasgow](/people/glasgow-4157.html) and [Helen Nasmith](/people/nasmith-37.html) confidently, from the previously reviewed 1743 Irvine baptism. A separate index records the same couple in 1744 as the parents of [James](/people/glasgow-4463.html). [Allan's baptism transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3575202&tab=this) · [Ancestry baptism transcript](https://www.ancestry.co.uk/search/collections/60143/records/6552185) · [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=R_685316789&tab=this).

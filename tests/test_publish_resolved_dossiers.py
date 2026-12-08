@@ -12,6 +12,30 @@ spec.loader.exec_module(module)
 
 
 class ResolvedDossierTests(unittest.TestCase):
+    def test_fresh_public_attachment_change_preserves_assessment_only_in_history(self):
+        assertion = dict(assertion_id='shared-1', people=['Child-1', 'Father-2'],
+                         publication_status='approved', assessment_date='2026-10-22',
+                         status='proved', working_selection=True, source_ids=['held-source'],
+                         perspectives={'Child-1': {'relationship': 'father'},
+                                       'Father-2': {'relationship': 'child'}})
+        obs = {'profiles': {'Child-1': {'Father': 3, 'Touched': '20261204131624', 'Privacy': 60},
+                            'Father-2': {'Id': 2, 'Privacy': 60}}}
+        rows = module.observed_attachment_history([assertion], obs)
+        self.assertEqual('historical', rows[0]['display'])
+        self.assertEqual('proved', rows[0]['status'])
+        self.assertNotIn('display', assertion)
+        child = {'id': 'Child-1', 'relationships': {'parents': [
+            {'id': 'Father-3', 'relationship': 'father'},
+        ]}, 'claims': []}
+        resolved = module.resolve(child, [], rows)
+        self.assertEqual(['Father-3'], [x['id'] for x in resolved['relationships']['parents']])
+        self.assertEqual('Father-2', resolved['relationship_history'][0]['id'])
+        for changes in ({'Father': 2}, {'Touched': '20261021131624'}, {'Privacy': 20}):
+            alternative = deepcopy(obs)
+            alternative['profiles']['Child-1'].update(changes)
+            self.assertEqual([assertion], module.observed_attachment_history([assertion], alternative))
+        self.assertEqual([assertion], module.observed_attachment_history([assertion], {}))
+
     def test_export_projection_keeps_only_fields_used_by_downstream_writers(self):
         relationships = {
             'parents': [{'id': 'Father-1', 'name': 'Father', 'relationship': 'father',

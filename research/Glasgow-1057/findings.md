@@ -120,3 +120,8 @@ This is a first numerical review of an existing attachment, not a new father, ne
 Next useful test: Find the underlying evidence for Elaine’s specific brother/parent statement, or an identifying marriage, apprenticeship or inheritance record for Hugh. Rechecking the broken hyperlink alone cannot resolve the historical relationship.
 
 [Shared family review](/branches/early-scottish-records/#chapter-hugh-kilwinning-father-review). Sources: [Elaine family account, held citation; archive not newly accessible](https://archive.is/9OGiC); [William’s Stevenston child citation, index only](https://www.familysearch.org/ark:/61903/1:1:XYZK-3JZ); [George, Kilwinning 1687, held Findmypast transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624876&tab=this). No new source discovery, original inspection, father attachment or confident relationship is claimed.
+
+
+### The distinct John Glasgow of Boog, 1685
+
+The original **NRS CC9/7/47, images 21–23**, records that John Glasgow in Boog of Stevenston apparently died in February 1685. It twice calls George Glasgow his second lawful son. That testator cannot be the John recorded as father with Agnes Spark in the Kilwinning November 1687 baptism. The older profile citation to the 1685 Boog record is an identity comparison rather than evidence of this John’s death. [Boog transcription](/research/transcriptions/john-boog-1685/) · [George’s 1687 baptism](/sources/s-8f3abd5189ab94d4/).

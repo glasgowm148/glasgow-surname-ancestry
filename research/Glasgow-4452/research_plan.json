@@ -1,0 +1,55 @@
+{
+  "case_id": "Glasgow-4452",
+  "findings": [
+    {
+      "claim": "The 1924 birth, the 1942 call-up, the 1944 roll and the 1978 death describe the same Stanley Robert Glasgow.",
+      "confidence": "high",
+      "reasoning": "Distinct name and month/day, Thames residence and mother’s initial connect the records.",
+      "source_urls": [
+        "https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1942/1942%20ISSUE%20086.pdf",
+        "https://www.bdmhistoricalrecords.dia.govt.nz/Search/Search?Path=%2FqueryEntry.m%3Ftype%3Dbirths",
+        "https://www.bdmhistoricalrecords.dia.govt.nz/Search/Search?Path=%2FqueryEntry.m%3Ftype%3Ddeaths"
+      ]
+    }
+  ],
+  "objective": "Reconcile the name spelling and one-year birth discrepancy in Stanley Robert Glasgow’s records.",
+  "questions": [
+    {
+      "answer": "The civil and wartime records identify Stanley Robert and distinguish him from his 1934-born nephew.",
+      "id": "identity",
+      "question": "Which records prove the subject's identity across events?",
+      "status": "answered"
+    },
+    {
+      "answer": "The birth index names William and Clara Emma. Both links are marked Confident on WikiTree.",
+      "id": "parents",
+      "question": "Which original or indexed records identify the parents?",
+      "status": "answered"
+    },
+    {
+      "answer": "",
+      "id": "family",
+      "question": "Which spouses and children are directly supported by records?",
+      "status": "open"
+    },
+    {
+      "answer": "The death index gives the preceding birth year. WikiTree and the catalogue use the date from the birth index.",
+      "id": "conflicts",
+      "question": "What conflicts or same-name conflations must be resolved?",
+      "status": "open"
+    }
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "generation": 0,
+      "id": "Glasgow-4452",
+      "kind": "wikitree",
+      "note": "Public profile, biography, sources and immediate relationships captured through the WikiTree API.",
+      "reason": "Initial subject and immediate family capture.",
+      "status": "complete",
+      "updated_at": "2026-11-29T21:24:46Z"
+    }
+  ],
+  "web_searches": []
+}

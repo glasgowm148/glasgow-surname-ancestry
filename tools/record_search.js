@@ -7,7 +7,7 @@
   if(typeof module!=='undefined'&&module.exports) module.exports={recordMatchesScope};
   if(typeof document==='undefined') return;
   const controls={
-    query:document.querySelector('#record-query'),from:document.querySelector('#record-from'),to:document.querySelector('#record-to'),
+    query:document.querySelector('#record-query'),place:document.querySelector('#record-place'),from:document.querySelector('#record-from'),to:document.querySelector('#record-to'),
     region:document.querySelector('#record-region'),category:document.querySelector('#record-category'),
     quality:document.querySelector('#record-quality'),status:document.querySelector('#record-status,#r-record-citation'),sort:document.querySelector('#record-sort')
   };
@@ -21,7 +21,7 @@
   const esc=value=>String(value==null?'':value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]));
   let params=new URLSearchParams(location.search);
   controls.query.value=params.get('q')||'';
-  ['from','to','region','category','quality','status','sort'].forEach(key=>{if(controls[key])controls[key].value=params.get(key)||controls[key].value||'';});
+  ['place','from','to','region','category','quality','status','sort'].forEach(key=>{if(controls[key])controls[key].value=params.get(key)||controls[key].value||'';});
   const countryRegions={scotland:['Scotland','Scotland / England'],ireland:['Ireland'],america:['United States'],canada:['Canada'],oceania:['Australia','New Zealand'],england:['England','Wales','Scotland / England'],australia:['Australia'],nz:['New Zealand'],'new-zealand':['New Zealand'],newzealand:['New Zealand'],'new zealand':['New Zealand'],wales:['Wales']};
   const selectedCountry=()=>String(params.get('country')||'').trim().toLowerCase();
   const knownRegions=new Set(Object.values(countryRegions).flat());
@@ -35,7 +35,7 @@
     try{
       const ids=context&&['person','branch'].includes(context.kind)?await R.scopeIds(context):null;
       if(serial!==scopeSerial)return;
-      scopeIds=ids;scopeLabel=context?.name||params.get('place')||'';
+      scopeIds=ids;scopeLabel=ids ? context?.name || '' : '';
       const scope=document.querySelector('#records-scope');
       if(scope){scope.hidden=!scopeLabel;scope.textContent=scopeLabel?`Showing records for ${scopeLabel}.`:'';}
     }finally{if(serial===scopeSerial)scopeBusy=false;}
@@ -47,7 +47,65 @@
   function guideAnchor(value,kind){const key=String(value||'unknown');if(kind==='source')return QUALITY_ANCHORS.has(key)?'quality-'+key.replaceAll('_','-'):'';if(kind==='evidence')return LINK_ANCHORS[key.trim().toLowerCase()]||'record-links';return '';}
   function badge(value,kind='evidence'){const status=String(value||'unknown').replaceAll('_','-');const labels={unknown:kind==='evidence'?'Evidence unassessed':'Unclassified',derivative:'Index / transcription',tree_only:'Tree / profile only',candidate:'Possible source match',unresolved:'Citation needed',explicit:'Source cited',maintained_reading:'Maintained reading'};const text=esc(labels[value]||String(value||'unknown').replaceAll('_',' '));const anchor=guideAnchor(value,kind);return `<span class="evidence-badge evidence-${esc(status)}">${anchor?`<a class="ev-label-link" href="/evidence/#${anchor}">${text}</a>`:text}</span>`;}
   function pager(total){const pages=Math.ceil(total/pageSize);return pages<2?'':`<nav class="record-pagination" aria-label="Record result pages"><button type="button" data-record-page="${page-1}" ${page===0?'disabled':''}>Previous</button><span>Page ${page+1} of ${pages}</span><button type="button" data-record-page="${page+1}" ${page>=pages-1?'disabled':''}>Next</button></nav>`;}
-  function updateUrl(){const next=new URLSearchParams();['person','branch','place','scope','country'].forEach(key=>{if(params.has(key))next.set(key,params.get(key));});Object.entries(controls).forEach(([key,control])=>{if(control?.value.trim())next.set(key==='query'?'q':key,control.value.trim());});if(page)next.set('page',page+1);history.replaceState(null,'',`${location.pathname}${next.size?`?${next}`:''}`);}
+  function updateUrl(){const next=new URLSearchParams();['person','branch','scope','country','fromPerson','fromName'].forEach(key=>{if(params.has(key))next.set(key,params.get(key));});Object.entries(controls).forEach(([key,control])=>{if(control?.value.trim())next.set(key==='query'?'q':key,control.value.trim());});if(page)next.set('page',page+1);history.replaceState(null,'',`${location.pathname}${next.size?`?${next}`:''}`);}
+  const sourceCount = document.querySelector('#unified-source-count');
+  const sourceResults = document.querySelector('#unified-source-results');
+  const moreSources = document.querySelector('#more-source-results');
+  let sourceRows, evidenceLabels, sourceError, sourceLimit = 6;
+  let lastSourceFilter = '';
+
+  async function loadReferences() {
+    sourceError = false;
+    sourceCount.textContent = 'Loading references…';
+    try {
+      const response = await fetch('/assets/sources/master-index.json', {signal: AbortSignal.timeout(30000)});
+      if (!response.ok) throw Error('Reference index unavailable');
+      const index = await response.json();
+      evidenceLabels = index.evidence;
+      sourceRows = index.rows.map(row => {
+        const people = (row.p || []).map(([name, href]) => [name, href?.split('/').pop()?.replace(/\.html$/, '') || '']);
+        const places = normalise([...(row.pl || []), ...(row.co || [])].join(' '));
+        const text = normalise([row.t, row.i, row.rf, row.cl, row.rt, row.pv, places,
+          ...(row.n || []).flat(), ...people.flat(), ...(row.x || []).map(x => x[1])].join(' '));
+        const href = row.hr || (row.i.startsWith('c-')
+          ? '/sources/?id=' + encodeURIComponent(row.i) + '#source-list'
+          : '/sources/' + encodeURIComponent(row.i) + '/');
+        return {text, places, ids:people.map(p => canonical(p[1])), title:row.t,
+          years:[row.y, ...(row.ys || [])].filter(Number.isFinite), evidence:row.a || 'c', href};
+      });
+    } catch {
+      sourceError = true;
+    }
+    render();
+  }
+
+  function renderReferences(terms, from, to) {
+    if (!sourceResults) return;
+    if (sourceError) {
+      sourceCount.textContent = 'Reference index unavailable';
+      sourceResults.innerHTML = '<button type="button" id="retry-references">Retry references</button>';
+      sourceResults.firstElementChild.addEventListener('click', loadReferences);
+      moreSources.hidden = true;
+      return;
+    }
+    if (!sourceRows) return;
+    const place = normalise(controls.place.value);
+    const filter = JSON.stringify([terms, from, to, place, scopeSerial]);
+    if (filter !== lastSourceFilter) sourceLimit = 6;
+    lastSourceFilter = filter;
+    const matches = sourceRows.filter(row =>
+      terms.every(term => row.text.includes(term)) && row.places.includes(place) &&
+      (!scopeIds || row.ids.some(id => scopeIds.has(id))) &&
+      ((from === null && to === null) || row.years.some(year =>
+        (from === null || year >= from) && (to === null || year <= to))));
+    sourceCount.textContent = matches.length.toLocaleString();
+    sourceResults.innerHTML = matches.length ? '<ul>' + matches.slice(0, sourceLimit).map(row =>
+      '<li><a href="' + esc(row.href) + '">' + esc(row.title) + '</a> · ' +
+      esc(evidenceLabels[row.evidence] || 'Citation only') + '</li>').join('') + '</ul>'
+      : '<p>No collected reference matches this search.</p>';
+    moreSources.hidden = matches.length <= sourceLimit;
+  }
+  moreSources?.addEventListener('click', () => { sourceLimit += 20; render(); });
   function render(){
     if(!loaded||scopeBusy)return;
     const country=selectedCountry(),regions=countryRegions[country];
@@ -60,7 +118,7 @@
     const terms=normalise(controls.query.value).trim().split(/\s+/).filter(Boolean);
     let from=parseInt(controls.from.value,10),to=parseInt(controls.to.value,10);
     if(!Number.isFinite(from)) from=null;if(!Number.isFinite(to)) to=null;
-    if(from!==null&&to!==null&&from>to){count.textContent='Start year must be before end year.';out.innerHTML='';return;}
+    if(from!==null&&to!==null&&from>to){if(sourceResults){sourceResults.replaceChildren();sourceCount.textContent='Check year range';moreSources.hidden=true;}count.textContent='Start year must be before end year.';out.innerHTML='';return;}
     const found=records.filter(record=>{
       const text=normalise([record.person,record.profile_ids,record.year,record.region,record.record_location,record.record_category,record.association,record.note,record.evidence,record.source_title,record.supporting_source_title].join(' '));
       if(terms.some(term=>!text.includes(term))) return false;
@@ -72,9 +130,10 @@
       if(controls.quality.value&&record.supporting_source_quality!==controls.quality.value) return false;
       if(controls.status.value&&record.supporting_source_status!==controls.status.value) return false;
       if(!recordMatchesScope(record,scopeIds,canonical)) return false;
-      if(params.get('place')&&!normalise(record.record_location).includes(normalise(params.get('place')))&&!decodeURIComponent(record.place_url||'').includes('/places/'+params.get('place')+'.html'))return false;
+      if(controls.place?.value&&!normalise(record.record_location).includes(normalise(controls.place.value))&&!(record.place_url||'').includes('/places/'+controls.place.value+'.html'))return false;
       return true;
     }).sort((a,b)=>{if(controls.sort?.value==='name')return a.person.localeCompare(b.person);const ay=a.filter_year==null?null:Number(a.filter_year),by=b.filter_year==null?null:Number(b.filter_year);if(ay===null||by===null)return ay===by?a.person.localeCompare(b.person):ay===null?1:-1;const date=ay-by;return controls.sort?.value==='date-desc'?-date:date||a.person.localeCompare(b.person);});
+    renderReferences(terms, from, to);
     page=Math.min(page,Math.max(0,Math.ceil(found.length/pageSize)-1));
     const start=found.length?page*pageSize+1:0,end=Math.min((page+1)*pageSize,found.length);
     count.textContent=found.length?`${start.toLocaleString()}–${end.toLocaleString()} of ${found.length.toLocaleString()} record entries`:'No record matches those filters.';
@@ -115,7 +174,8 @@
       if(!response.ok)throw Error(`Record data could not be loaded (${response.status}).`);
       const data=await response.json();
       if(!Array.isArray(data))throw Error('Record data is malformed.');
-      records=data;loaded=true;render();
+      records=data;
+      loaded=true;render();
     }catch(error){
       count.textContent='Record search unavailable';
       out.innerHTML=`<p class="notice">${esc(error.name==='AbortError'?'Record data took too long to load.':error.message)} <button class="record-retry" type="button" id="record-retry">Retry</button></p>`;
@@ -129,5 +189,6 @@
   });
   Object.values(controls).forEach(control=>control?.addEventListener(control.tagName==='SELECT'?'change':'input',()=>{page=0;render();}));
   reset?.addEventListener('click',()=>{Object.values(controls).forEach(control=>{if(control)control.value='';});if(controls.sort)controls.sort.value='date-asc';page=0;render();controls.query.focus();});
+  if (sourceResults) loadReferences();
   load();
 })();

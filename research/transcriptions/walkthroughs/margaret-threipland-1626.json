@@ -1,0 +1,62 @@
+{
+  "id": "margaret-threipland-1626",
+  "intro": "Margaret Threipland was the widow of James Glesgow of Quothquan. Her latterwill is dated 7 February 1626 and her testament was confirmed on 27 October 1626.",
+  "evidence_basis": "original",
+  "card_kin_basis": "original",
+  "card_kin": {
+    "spouse": [
+      {
+        "name": "James Glasgow",
+        "relationship": "deceased husband"
+      }
+    ],
+    "children": [
+      {
+        "name": "John Glasgow",
+        "relationship": "son and sole executor"
+      },
+      {
+        "name": "William Glasgow",
+        "relationship": "son"
+      }
+    ],
+    "other_kin": []
+  },
+  "people": [
+    {
+      "name": "Margaret Threipland",
+      "role": "Testator and widow",
+      "status": "explicit",
+      "profile_id": "Threipland-8",
+      "evidence_step": "margaret-two-sons"
+    },
+    {
+      "name": "John Glasgow",
+      "role": "Son and sole executor; possible Glasgow-3296",
+      "status": "explicit",
+      "evidence_step": "margaret-two-sons"
+    },
+    {
+      "name": "William Glasgow",
+      "role": "Son; renounced executorship",
+      "status": "explicit",
+      "evidence_step": "margaret-two-sons",
+      "profile_id": "Glasgow-4456"
+    }
+  ],
+  "steps": [
+    {
+      "id": "margaret-two-sons",
+      "title": "Margaret names her two sons",
+      "page_label": "CC14/5/2, image 931",
+      "image": "/assets/research/testament-crops/margaret-threipland-1626-sons.jpg",
+      "alt": "Margaret’s testament naming John and William Glasgow as her two sons",
+      "original": "Item scho makis & constitutis Jo[n] & W[illia]m Glesgowis hir tua sones ex[ecuto]ris",
+      "reading": "She appoints John and William Glasgow, her two sons, as executors.",
+      "explanation": "The continuation directs that they divide her estate equally. The subsequent court act records William’s renunciation and John’s sole administration.",
+      "proves": "Margaret was the mother of John and William.",
+      "does_not_prove": "The later identities of either son remain open.",
+      "confidence": "The two names and the mother–son relationship are clear."
+    }
+  ]
+}

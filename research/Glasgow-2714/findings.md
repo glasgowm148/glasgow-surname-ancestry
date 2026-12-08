@@ -4,6 +4,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**30 November 2026.** This profile represents the 1658 Leith child of Archibald Glasgow and Agnes Watson. The adult husband of Jean Gardiner and their children are now documented through [George Glasgow-4457](https://www.wikitree.com/wiki/Glasgow-4457). His possible link to John of Boog is attached there as uncertain. The Leith-to-Stevenston identity remains an unproved comparison.
+
 Reviewed 18 October 2026. **Leith record-defined father Archibald, 98%; already confidently marked. Adult Kilwinning identities remain unresolved.**
 
 The record-defined father of the 1658 child George-2714 is assessed at 98%; the record-defined father George-3120 of Marie-3090 is assessed at 98%. These named record roles do not establish the childhood or migration identity of the 1688 adult. George-2714’s live father is already marked certain; no pending father-certainty upgrade is counted for him. Marie’s attached father is currently unmarked, so her proposed confident mark is separate from George-3120’s new possible father.
@@ -11,16 +13,20 @@ The record-defined father of the 1658 child George-2714 is assessed at 98%; the 
 [Family comparison and sources](/branches/early-scottish-records/#chapter-kilwinning-george-leith).
 
 
-George's existing Jean Gardiner marriage matches the 8 November 1678
+The separate George and Jean Gardiner household matches the 8 November 1678
 Kilwinning index. The additional 5 August 1680 entry names **Isobell Young**,
 which must not silently be substituted for the **Jonet Young** appearing in
 the family's baptism problem. It supplies a new comparison, not proof of a
 second wife or of identity between the Young and Gardiner women. The originals
 must establish whether the same George appears in both entries.
 
+## Original parish registers — 30 November 2026
+
+The original page records two John baptisms on 16 September 1683, one to Gorge Glasgow and Jean Gardiner **in Stevenston**, followed by one to Gorge Glasgow and Jonet Young. The two lines do not conflate the mothers. This gives the first household a direct local comparison with George, the second lawful son and executor in [John Glasgow of Boog’s testament](/people/glasgow-4453.html). It does not identify Gardiner’s husband with the Leith child or demonstrate that he was the executor. [Kilwinning register, 599/10/45 FR57, image 45](https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr-births).
+
 ## Source findings
 
-Live WikiTree confirms [[Glasgow-2714|George Glasgow]] and [[Gardiner-6839|Jean Gardiner]] are attached with 8 November 1678, matching Kilwinning OPR 599/10/312 (row 45). The related 5 August 1680 row naming George and Isobell Young (599/10/313, row 33) is a material additional indexed event, but cannot safely be attached as a second spouse: the live Jean profile already records an unresolved Young/Gardiner identity question. A replacement draft preserves that uncertainty pending the original registers.
+Live WikiTree now links [George Glasgow-4457](https://www.wikitree.com/wiki/Glasgow-4457) and [Jean Gardiner](https://www.wikitree.com/wiki/Gardiner-6839) with 8 November 1678, matching Kilwinning OPR 599/10/312 (row 45). The related 5 August 1680 row naming George and Isobell Young (599/10/313, row 33) is a material additional indexed event, but cannot safely be attached as a second spouse: the live Jean profile already records an unresolved Young/Gardiner identity question. A replacement draft preserves that uncertainty pending the original registers.
 
 Source: [Scotland’s People](https://www.scotlandspeople.gov.uk/), Old Parish Registers, banns and marriages; exact-surname Glasgow search through 1700, all 55 rows supplied 10 September 2026. Original register images not inspected.
 

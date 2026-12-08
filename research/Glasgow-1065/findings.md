@@ -1,17 +1,23 @@
 # Glasgow-1065 research findings
 
-Last updated: 2026-10-16
+Last updated: 2026-12-02
 
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-f26e15d015c1 -->
 
 ## Current conclusion
+
+**2 December 2026.** The Kilwinning register records two boys on 16 September 1683 (OPR 599/10/45, FR57). The first entry calls [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1065) the lawful son of [George Glasgow](https://www.wikitree.com/wiki/Glasgow-4457) and [Jean Gardiner](https://www.wikitree.com/wiki/Gardiner-6839) in Stevenston. On 30 November the profile for this father replaced the previous identification with [George, the South Leith child](https://www.wikitree.com/wiki/Glasgow-2714).
+
+The next line names [Jon Glasgow](https://www.wikitree.com/wiki/Glasgow-4464), lawful son of [Gorge Glasgow](https://www.wikitree.com/wiki/Glasgow-4465) and [Jonet Young](https://www.wikitree.com/wiki/Young-80159), and reads “baptized eodem” (baptised the same day). Only the first entry gives a residence. [Findmypast transcript of the second entry, SCOT/OPR/BAP/3624728](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728).
 
 Reviewed: 2026-10-16
 
 **Selected uncertain Kilwinning family, 16 October 2026:** John Glasgow-2467, husband of Mary Auld, is provisionally placed under John Glasgow-1065 and Jean Wyllie-1044 through possible identity with the 1703 Kilwinning child John Glasgow-2464. Their identity and the exact generation remain uncertain; all existing vital fields are retained. [Evidence and alternatives](/branches/early-scottish-records/#kilwinning-auld-working-family).
 
 <!-- site-audit-2026-10-07:overall-conclusion -->
-John Glasgow was baptised at Kilwinning, Ayrshire, on 16 September 1683; his father's name is indexed as Gorge or Gorg Glasgow. Two index entries share the same date and register locator (OPR 599, 10/45) but name the mother differently, as Jean Gardiner and as Jonet Young, and both are assigned to this profile. The file does not establish whether the two women were the same person or whether there were two children, and the original register entry has not yet been inspected to settle the mother's identity.
+John Glasgow was baptised at Kilwinning, Ayrshire, on 16 September 1683; his father's name is indexed as Gorge or Gorg Glasgow. The original page shows two separate baptism lines. The first names George Glasgow and Jean Gardiner in Stevenston, and the second George Glasgow and Jonet Young. The live record for the first child is [Glasgow-1065](https://www.wikitree.com/wiki/Glasgow-1065); the older Glasgow-2463 ID redirects there. The two baptisms must remain distinct. The identification with the later father of John, Alexander, Margaret and Matthew in Kilwinning remains open. [Kilwinning register 599/10/45 FR57](https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr-births).
+
+WikiTree now gives birth **before 16 September 1683**, using the baptism as the boundary, and an uncertain birthplace of **Ayrshire**, based on the Kilwinning baptism and Stevenston parent residence.
 
 ## Current conclusion — Findmypast Glasgow surname evidence fmp-glasgow-f26e15d015c1
 
@@ -57,7 +63,7 @@ Add the record as supporting evidence while preserving all existing sources and 
 
 Original image not inspected for this batch. The combined collection’s date does not automatically establish a birthday. Names alone do not uniquely identify attached parents or connect a child with a later adult. An omitted parent or indexed gender U remains unspecified in this source.
 
-**Next action:** Inspect the original entry and resolve the existing identity question; no new profile is required.
+**Subsequent original check:** The register contains two separate lines, both dated 16 September. The Gardiner child and the Young child now have separate profiles; see the current conclusion.
 
 <!-- opr-birth-review-row-78 -->
 ## Source findings
@@ -66,11 +72,11 @@ Original image not inspected for this batch. The combined collection’s date do
 
 [Scotland’s People](https://www.scotlandspeople.gov.uk/), **Old Parish Registers, births and baptisms**; exact surname Glasgow through 1700, 127 supplied results. **JON GLASGOW**; indexed date **16/09/1683**; Kilwinning; parish **599**, reference **10 / 45**. Parents/other exactly as indexed: **GORGE GLASGOW/JONET YOUNG FR57 (FR57)**. Indexed gender: **M**.
 
-**Assessment:** Confirms the already documented Jonet Young reading for Jon. Row 43 shares the complete date and locator but names Jean Gardiner. Keep the maternal identity question open pending inspection of the original.
+**Assessment:** Confirms the already documented Jonet Young reading for Jon. Row 43 shares the complete date and locator but names Jean Gardiner. The index review initially left the two mothers unresolved. Subsequent inspection showed that the mothers appear in different entries.
 
 Original image not inspected for this batch. The combined collection’s date does not automatically establish a birthday. Names alone do not uniquely identify attached parents or connect a child with a later adult. An omitted parent or indexed gender U remains unspecified in this source.
 
-**Next action:** Inspect the original entry and resolve the existing identity question; no new profile is required.
+**Subsequent original check:** The register contains two separate lines, both dated 16 September. The Gardiner child and the Young child now have separate profiles; see the current conclusion.
 
 
 ## Selected uncertain family — 16 October 2026

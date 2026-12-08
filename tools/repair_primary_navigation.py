@@ -65,6 +65,7 @@ SECTION_SUBMENU_ITEMS = {
     '/sources/': (
         ('/sources/', 'Source references'),
         ('/records/', 'Records by person'),
+        ('/records/source-copies/', 'Source copies to obtain'),
         ('/research/transcriptions/', 'Wills &amp; transcriptions'),
     ),
     '/research/': (
@@ -451,9 +452,11 @@ def repair_reader_shell() -> Counter:
 def sync_section_submenu_assets() -> Counter:
     """Copy maintained submenu assets for both narrow and full repairs."""
     changed = Counter()
-    for extension in ('js', 'css'):
-        source = WEB.parent / 'tools' / f'section_submenus.{extension}'
-        target = WEB / 'assets/unified' / f'section-submenus.{extension}'
+    sources = {'section_submenus.js': 'section-submenus.js', 'section_submenus.css': 'section-submenus.css',
+               'site_sources/person_journey.js': 'person-journey.js'}
+    for filename, asset in sources.items():
+        source = WEB.parent / 'tools' / filename
+        target = WEB / 'assets/unified' / asset
         content = source.read_text(encoding='utf-8')
         if not target.exists() or target.read_text(encoding='utf-8') != content:
             target.write_text(content, encoding='utf-8')

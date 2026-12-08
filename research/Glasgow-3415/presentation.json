@@ -1,0 +1,80 @@
+{
+  "identity_evidence": [
+    {
+      "label": "Was the harbour master the child born at West Kilbride?",
+      "status": "documented",
+      "status_label": "Strong match",
+      "reason": "At West Kilbride in 1800 the register names James Glasgow and Jean Simpson. The widowed harbour master gave West Kilbride as his birthplace in 1851. His 1855 death transcript names both parents and his wife Margaret Williamson, gives his occupation as harbour master, and agrees with the age of 55 in the death index.",
+      "sources": [
+        {
+          "label": "West Kilbride baptism index",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3794810"
+        },
+        {
+          "label": "1851 census, Bay Street",
+          "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0019136010"
+        },
+        {
+          "label": "Port Glasgow death transcript",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X9GN-9CZJ"
+        }
+      ]
+    },
+    {
+      "label": "Who were the parents named in his records?",
+      "status": "documented",
+      "status_label": "Both named",
+      "reason": "The baptism and death records both name James Glasgow and Jean Simpson as the captain’s parents. Neither record gives James’s date of birth or names his parents.",
+      "sources": [
+        {
+          "label": "West Kilbride baptism index",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3794810"
+        },
+        {
+          "label": "Port Glasgow death transcript",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X9GN-9CZJ"
+        },
+        {
+          "label": "James Glasgow, named father",
+          "url": "https://www.wikitree.com/wiki/Glasgow-4447"
+        }
+      ]
+    },
+    {
+      "label": "Was this James the brother of Montgreenan?",
+      "status": "possible",
+      "status_label": "Possible identification",
+      "reason": "Crawfurd placed this shipmaster, identified by his January 1830 marriage, as a possible son of Montgreenan or his brother James. Only James matches the father’s forename in the West Kilbride and Port Glasgow records. Neither record names a grandparent.",
+      "sources": [
+        {
+          "label": "Crawfurd, image 151",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ9-2Y4M"
+        },
+        {
+          "label": "Port Glasgow death transcript",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X9GN-9CZJ"
+        },
+        {
+          "label": "James baptised in 1750",
+          "url": "/people/glasgow-1142.html"
+        }
+      ]
+    },
+    {
+      "label": "Was the captain the £100 beneficiary?",
+      "status": "possible",
+      "status_label": "Leading candidate",
+      "reason": "The trust names a reputed natural son Robert of the testator’s late brother James. The captain’s parent records and Crawfurd’s account point in the same direction. The trust summary gives no age, residence or occupation for the beneficiary, and the receipt remains untraced.",
+      "sources": [
+        {
+          "label": "1803 trust summary",
+          "url": "https://www.ucl.ac.uk/lbs/person/view/2146643739"
+        },
+        {
+          "label": "Crawfurd, image 151",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ9-2Y4M"
+        }
+      ]
+    }
+  ]
+}

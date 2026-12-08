@@ -50,3 +50,7 @@ Next useful test: Compare the original OPR page with both transcript years.
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: Elizabeth Glasgow, 17 Apr 1691, record SCOT/OPR/BAP/3585699](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585699&tab=this)
+
+## Ayrshire Crossroads evidence review — 2 December 2026
+
+[Paterson](https://www.kilwinningheritage.org.uk/office/resources/documents/history-of-the-counties-of-ayr-and-wigton-vol-3-pt-2-paterson-1863.pdf#page=193) assigns the marriage to shipmaster Robert Morrice to the daughter of the Irvine provost, [Elizabeth baptised in 1727](/people/glasgow-3422.html). This Elizabeth was the provost’s sister. Any Morrice spouse link here requires separate evidence.

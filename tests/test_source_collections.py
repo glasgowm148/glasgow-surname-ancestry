@@ -426,6 +426,7 @@ class SourceCollectionsTests(unittest.TestCase):
             with self.subTest(paper=paper):
                 self.assertEqual(newspaper_country(paper), 'United States')
         self.assertEqual(newspaper_country('An unreviewed Carlisle paper'), 'Unresolved')
+        self.assertEqual(newspaper_country('Daily National Intelligencer', 'United States'), 'United States')
 
     def test_group_keeps_each_assessment_and_uses_selected_clip_metadata(self):
         rows = [

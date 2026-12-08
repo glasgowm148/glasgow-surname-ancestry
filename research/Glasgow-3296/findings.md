@@ -2,7 +2,9 @@
 
 ## Current conclusion
 
-Reviewed: 2026-10-18. **The former selected father route to Easter Newtoun John-3610 remains an unselected uncertain alternative, 28%; James-991 is preferred at 40%. His own uncertain Stephen father, 22%, and proved sister Bessie, 99%, are unchanged.**
+**30 November 2026.** The selected working father for John of Quodquen, who died in April 1650, is [James Glasgow, the Quodquen weaver](/people/glasgow-3910.html), uncertain. James’s confirmation names a Glasgow son whose forename may read [Jo…], and John’s household is documented in the same locality. John’s own testament names his lawful sister Bessie and does not identify their parents. Margaret Threipland’s maternity remains unknown. [Stephen Glasgow](/people/glasgow-1029.html) remains an unselected uncertain alternative; the earlier Stephen-based sibling reconstruction remains conditional. The earlier Mid Calder and Montfoid occurrences are uncertain identity comparisons and do not independently establish this John’s age. [James’s testament](/research/transcriptions/james-quothquan-1624/) · [John’s testament](/research/transcriptions/john-lanark-1650/).
+
+Reviewed: 2026-10-18. **The former selected father route to Easter Newtoun John-3610 remains an unselected uncertain alternative, 28%; James-991 is preferred at 40%. The October assessment kept his Stephen hypothesis at 22% and his proved sister Bessie at 99%.**
 
 Prefer James Glasgow-991 as the possible working father of the Easter Newtoun adult John Glasgow-3610 at 40% subjective confidence, through the adult’s possible identity with John Glasgow-1084, the Mid Calder child of 1616. The 1616 index names James as father. The existing 1616-child account already carries the specific later-family attribution to Annah and the proposed 1642 Porteous marriage and 1643 Edinburgh child. The inspected 1649 and 1652 transcripts now place the named father Johne at Easter Newtoune/Easter Newtoun, supporting one adult household. This makes the existing 1616-family comparison a more economical preferred reconstruction than the 1608 route: the latter requires both the 1608 child’s identification with this adult and the identification of his named Mid Calder father with the Quothquan testator John-3296. Neither route is proved. The inherited Annah attribution is not independent corroboration of the new residence reading.
 
@@ -18,7 +20,7 @@ Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its
 
 ## Earlier research retained
 
-The earlier sections below retain their dated evidence and reasoning. Statements selecting John-3296 or saying the 28% upstream route is unchanged are superseded by the current James-991 selection above. Other family conclusions remain in force.
+The earlier sections below retain their dated evidence and reasoning. The 30 November selection supersedes the former preferred Stephen father and the dependent brotherhood hypothesis. Statements selecting John-3296 or saying the 28% upstream route is unchanged are superseded by the current James-991 selection above. Other family conclusions remain in force.
 
 ### Earlier conclusion retained — superseded where noted
 
@@ -136,7 +138,6 @@ Profile prose and trees remain leads; inspect the cited record before treating a
 ### External source links present
 
 - [p. 196](https://archive.org/details/scottishrecordso07scotuoft/page/196/mode/1up)
-- [digital copy](https://archive.org/details/scottishrecordso07scotuoft/page/426/mode/2up)
 - [p. 426](https://archive.org/details/scottishrecordso07scotuoft/page/n435/mode/1up)
 - [digital copy](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50)
 
@@ -178,7 +179,7 @@ Recorded in `research/Glasgow-3296/Glasgow-3296.md` (2026-09-07); carried into t
 [Working-model reasoning](/branches/early-scottish-records/#selected-working-joins). No new proof or shared mother is claimed; earlier interpretations remain in their recorded context.
 
 
-## Selected uncertain family — 16 October 2026
+## Earlier working family — 16 October 2026
 
 James the Quothquan weaver is selected as an uncertain paternal brother through the already uncertain Stephen parentage. No new father is attached to John, and no full-sibling relationship or migration is established. Select Stephen Glasgow-1029 as the uncertain working father of James Glasgow-3910. James’s weaver occupation and Quothquan locality favour using the 1612 court defender and the 1624 testator as one working adult account. Stephen is documented as an adult in Glasgow in 1575 and with wife Margaret Grahame in 1582; his approximate 1550 birth is an estimate, not a birth record. The existing tree already places John Glasgow-3296, the 1650 Quothquan testator, under Stephen, uncertain. The preferred model treats the two early Quothquan men as paternal brothers rather than making the later John James’s father. A Stephen born around the mid-sixteenth century could have fathered James in the 1570s–1590s and John in a similar generation. This uses a named family already connected to Quothquan, at very low confidence, rather than inventing a missing parent. No record names Stephen as James’s father or James and John as brothers.
 
@@ -238,3 +239,11 @@ Role in this account: Compatible adult father-profile comparison for named Jhone
 The supplied CC14/5/5 image 65 debt passage names the goods of **umquhile Thomas Glasgow in Quodquane**, meaning Thomas was already deceased by the 1650 account. [The consolidated Thomas account](/people/record-thomas-quothquan-1650.html) retains existing identity candidates. The preceding actor/obligation clause is incompletely read: John is not securely identified as Thomas’s heir, administrator or relative. The other Glasgow abbreviation is **W[?]**, not a securely identified William. No source amount or family degree is supplied from unread ink.
 
 This freshly inspected fragment adds an early documentary subject, not a father upgrade or a newly discovered separate testament. John’s selected Stephen hypothesis remains 22%; William’s selected John-3296 father remains 46%. Bessie’s 99%sibling role is unchanged. The full accounts and cautioner remain unfinished. [Source reading](/research/transcriptions/john-lanark-1650/).
+
+## The abbreviated first name in the 1624 confirmation — 30 November 2026
+
+The best expansion of James of Quothquan’s son’s abbreviated first name is John. The shared forename and locality strengthen the comparison with this John, whose testament was confirmed in 1650. The identity and father link remain uncertain. [1624 testament](/research/transcriptions/james-quothquan-1624/).
+
+## Margaret Threipland’s original testament — 30 November 2026
+
+Margaret Threipland names John Glasgow, her son and later sole executor, in the 1626 Quothquan testament. Recurrence in the 1624 and 1626 accounts strengthens this comparison. This John of the 1650 testament could be the same man; the 1650 entry names his lawful sister Bessie but no parent or brother. [Testament, CC14/5/2 images 930–931](/research/transcriptions/margaret-threipland-1626/).

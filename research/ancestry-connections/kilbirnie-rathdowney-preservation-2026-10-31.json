@@ -2,13 +2,17 @@
   "reviewed_on": "2026-10-31",
   "profiles": {
     "Glasgow-3463": {
-      "current_sha256": "171d9d76b36c424d059269d17cdbfaa7b96b144e213ad05cac5d8f877944f2ad",
+      "current_sha256": "c4389fd50d6f841a080e67c8f65c0cde11b3e967ab65037b892a982639c30f27",
       "proposed_sha256": "6f856850f7b4cda7431976e5550dd4fb015967d5d0aa2fcbf094db57a45aba18",
       "all_substantive_passages_accounted_for": true,
       "all_prior_proposal_and_capture_passages_preserved": true,
       "draft_path": "research/Glasgow-3463/kilbirnie-rathdowney-review-2026-10-31.wiki",
       "previous_draft_path": null,
-      "preservation_basis": "Complete effective prior draft and captured sources retained. Add new78%Kilbirnie parental inference or original1774birth distinction; all prior ancestor grades remain unchanged. Dated unread-source text is scoped retrospectively, not erased."
+      "preservation_basis": "Complete effective prior draft and captured sources retained. Add new78%Kilbirnie parental inference or original1774birth distinction; all prior ancestor grades remain unchanged. Dated unread-source text is scoped retrospectively, not erased.",
+      "live_biography_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "The current biography adds a short paragraph on probable parentage and the age and birthplace comparison. The existing reviewed replacement already documents those same facts in its research notes, retains the three cited records, and explains the limits of the adult identification. No change to the proposal or relationship grades."
+      }
     },
     "Glasgow-2963": {
       "current_sha256": "2e9990b0785673fba0fba2416f370fc884bb080ffba573c2f16305dfad950016",
@@ -20,13 +24,17 @@
       "preservation_basis": "Complete effective prior draft and captured sources retained. Add new78%Kilbirnie parental inference or original1774birth distinction; all prior ancestor grades remain unchanged. Dated unread-source text is scoped retrospectively, not erased."
     },
     "McConechie-2": {
-      "current_sha256": "94e802b371050293d231cafe8d31abbd0bc2f0adc26f8beb9910164a69bf86c9",
-      "proposed_sha256": "586abbe4559b1a988b19536ab70f4af3ec03c1d8f2269d1e978cba1c772111fc",
+      "current_sha256": "200ca9ed74e49f4c86993b043cca8663f152bfc22b1f10fe2d1e181a2a270d63",
+      "proposed_sha256": "23e8efba7ca391e0a5948dc08be9e30c5a45430575e580b6ec77e6c0b9e4c2c9",
       "all_substantive_passages_accounted_for": true,
       "all_prior_proposal_and_capture_passages_preserved": true,
       "draft_path": "research/McConechie-2/kilbirnie-rathdowney-review-2026-10-31.wiki",
       "previous_draft_path": null,
-      "preservation_basis": "Complete effective prior draft and captured sources retained. Add new78%Kilbirnie parental inference or original1774birth distinction; all prior ancestor grades remain unchanged. Dated unread-source text is scoped retrospectively, not erased."
+      "preservation_basis": "Complete effective prior draft and captured sources retained. Add new78%Kilbirnie parental inference or original1774birth distinction; all prior ancestor grades remain unchanged. Dated unread-source text is scoped retrospectively, not erased.",
+      "todhills_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "Reconciled the current captured and proposed text. Retained the additive Todhills citation and verified captured source links."
+      }
     },
     "Glasgow-3594": {
       "current_sha256": "9ad1096c8b48dfb731cc81a4eb675b576254fda422ac86898c164abe554c42bd",

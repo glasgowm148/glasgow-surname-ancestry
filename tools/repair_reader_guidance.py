@@ -143,7 +143,7 @@ def home_page(page, health=None):
     example = replace_block(example, r'<div class="r-actions">.*?</div>',
                             '<div class="r-actions"><a class="r-button primary" href="/people/glasgow-951.html">Read Alexander’s research →</a>'
                             '<a class="r-button" href="/onetree/#person=Glasgow-951&amp;view=family">Compare proposed parents in the tree</a>'
-                            '<a class="r-button" href="/sources/?person=Glasgow-951">Find his source records</a></div>')
+                            '<a class="r-button" href="/records/?person=Glasgow-951">Find his source records</a></div>')
     example = example.replace('/people/glasgow-951.html#life-events', '/people/glasgow-951.html#census-household', 1)
     example = example.replace('/people/glasgow-951.html#life-events', '/people/glasgow-951.html#death-assessment', 1)
     example = example.replace('/events/?person=Glasgow-951&amp;mode=mention', '/people/glasgow-951.html#children-adults')

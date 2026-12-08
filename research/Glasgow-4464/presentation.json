@@ -1,0 +1,40 @@
+{
+  "identity_evidence": [
+    {
+      "label": "Father",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "The second baptism on the page names Gorge Glasgow as Jon’s father.",
+      "sources": [
+        {
+          "label": "Kilwinning baptism, 16 September 1683, 599/10/45 FR57",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728"
+        }
+      ]
+    },
+    {
+      "label": "Mother",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "The same entry names Jonet Young. Jean Gardiner is the mother in the preceding entry.",
+      "sources": [
+        {
+          "label": "Kilwinning baptism, 16 September 1683, 599/10/45 FR57",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728"
+        }
+      ]
+    },
+    {
+      "label": "Later life",
+      "status": "uncertain",
+      "status_label": "Unknown",
+      "reason": "The register distinguishes this child from John, son of Jean Gardiner. It supplies no clue to Jon’s adult household.",
+      "sources": [
+        {
+          "label": "Kilwinning baptism, 16 September 1683, 599/10/45 FR57",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728"
+        }
+      ]
+    }
+  ]
+}

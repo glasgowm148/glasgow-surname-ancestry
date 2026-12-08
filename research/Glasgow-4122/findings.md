@@ -37,3 +37,9 @@ Next useful test: Find John/Agnes marriage or probate tying this family to the 1
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast transcript (), Archive reference: OPR 595/1; Baptism date: 03 Jul 1726; Baptism year: 1726; Birth year: 1726; Category: Birth, Marriage, Death & Parish Records; Collections from: Great Britain, Scotland; Country: Scotland; County: A](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3574134&tab=this)
+
+## Irvine heirs index — 1806
+
+Sarah died before 28 November 1806, when her niece Agnes Glasgow, also called Mudie or Ferguson, was served heir to her. Sarah and [Janet](/people/glasgow-3423.html) are each described as Agnes’s aunt and a daughter of [John Glasgow](/people/glasgow-1077.html) in Irvine. [Robert Glasgow](/people/glasgow-1132.html) was served heir to Janet as her brother. [Printed index, 1800–1809, vol. III, p. 23, monthly nos. 12–13](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9MR-F).
+
+The later services of Hugh and Janet Moodie describe their mother as Agnes Ferguson of Chamberhouses, wife of Captain James Moodie in Irvine. With the Irvine place and the two surnames, this is a strong match for Janet and Sarah’s niece. The 1806 entries give no name for Agnes’s parent. [Printed index, 1810–1819, Moodie entries](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y9M5-R).

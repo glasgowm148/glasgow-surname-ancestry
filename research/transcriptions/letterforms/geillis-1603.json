@@ -417,8 +417,8 @@
     },
     {
       "id": "geillis-1603-executor-names",
-      "title": "James, Isobell and Bessie",
-      "nav_label": "James, Isobell and Bessie",
+      "title": "James, Isobell and Hellen",
+      "nav_label": "James, Isobell and Hellen",
       "image": "/assets/research/testament-crops/geillis-1603-executors.jpg",
       "image_width": 2050,
       "image_height": 760,
@@ -428,8 +428,8 @@
         1432,
         163
       ],
-      "reading": "James ... Isobell & Bessie wilson",
-      "expansion": "James, Isobel and Bessie Wilson",
+      "reading": "James ... Isobell & Hellen wilson",
+      "expansion": "James, Isobel and Hellen Wilson",
       "confidence": "Moderate for names; relationship wording unresolved.",
       "context": "The group occurs in the dative-executor appointment across a line break.",
       "review_status": "source-aligned",
@@ -472,8 +472,8 @@
         },
         {
           "id": "geillis-1603-executor-names-word-3",
-          "glyph": "Bessie",
-          "label": "Bessie: whole connected word",
+          "glyph": "Hellen",
+          "label": "Hellen: whole connected word",
           "position": 1,
           "region": [
             269,
@@ -482,7 +482,7 @@
             99
           ],
           "paths": [],
-          "observed": "Return left on the next line for Bessie before the shared surname.",
+          "observed": "Return left on the next line for Hellen before the shared surname.",
           "matches": "Compare the surname's writing without deciding the bearers' relationship.",
           "differs": "The original connects and varies its forms; Joscelyn is a different hand, not a reconstruction.",
           "caution": "The name list continues across the break."
@@ -499,7 +499,7 @@
             101
           ],
           "paths": [],
-          "observed": "The surname after Bessie has a conspicuous longer middle movement.",
+          "observed": "The surname after Hellen has a conspicuous longer middle movement.",
           "matches": "Compare the surname's writing without deciding the bearers' relationship.",
           "differs": "The original connects and varies its forms; Joscelyn is a different hand, not a reconstruction.",
           "caution": "Shared surname does not supply missing kin terms."
@@ -577,7 +577,7 @@
           ]
         },
         {
-          "text": "Bessie",
+          "text": "Hellen",
           "region": [
             269,
             166,
@@ -669,8 +669,8 @@
           ]
         },
         {
-          "title": "Read Bessie",
-          "text": "Return left on the next line for Bessie before the shared surname. The name list continues across the break.",
+          "title": "Read Hellen",
+          "text": "Return left on the next line for Hellen before the shared surname. The name list continues across the break.",
           "region": [
             269,
             166,
@@ -680,7 +680,7 @@
         },
         {
           "title": "Read wilson",
-          "text": "The surname after Bessie has a conspicuous longer middle movement. Shared surname does not supply missing kin terms.",
+          "text": "The surname after Hellen has a conspicuous longer middle movement. Shared surname does not supply missing kin terms.",
           "region": [
             435,
             166,
@@ -898,7 +898,7 @@
     "Thomas Wilson": "geillis-1603-thomas",
     "James Wilson": "geillis-1603-executor-names",
     "Isobel Wilson": "geillis-1603-executor-names",
-    "Bessie Wilson": "geillis-1603-executor-names",
+    "Helen Wilson": "geillis-1603-executor-names",
     "James Glasgow": "geillis-1603-james-debt"
   },
   "walkthrough_mark_updates": [

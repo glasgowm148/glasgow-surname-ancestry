@@ -1,0 +1,69 @@
+{
+  "id": "peter-broun-thankertoun-1628",
+  "title": "Peter Broun of Thankertoun",
+  "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/3, images 3–4",
+  "date": "Confirmed 11 September 1628; conflicting January and February dates in the entry",
+  "reviewed_at": "2026-11-30",
+  "source_files": [
+    "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00003-00003-.pdf"
+  ],
+  "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills",
+  "source_label": "Scotland’s People wills and testaments",
+  "source_access_note": "The complete register images are held locally. The preview is a small excerpt. Crown copyright, National Records of Scotland / Scotland’s People.",
+  "reviewed_pages": [
+    3,
+    4
+  ],
+  "coverage": "Selected passages from the original inventory, latterwill and court act. Brackets and ellipses mark uncertainty and omitted text.",
+  "provenance": {
+    "method": "Direct visual comparison of original register images",
+    "source_sha256": {
+      "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00003-00003-.pdf": "9db13398b2db6b3f9f0f1182da111a13b79804fa655f38c32fb09cdbff892879"
+    }
+  },
+  "transcription": [
+    {
+      "page": "3, opening and witnesses",
+      "lines": [
+        "The testament test[amenta]r and inventar of the guidis, geir, sowmes of money and debtis pertening to umquhile Peter Broun in Thankertoun […]",
+        "quha deceissit upoun the secund day of Januarij in this instant zeir of God 1628 zeir",
+        "faithfullie maid and gevin up be him self upoun the first day of Februarij the zeir of God foirsaid, befoir thir witnessis Johne Broun in Bigger, Williame Bell in Thankertoun […]"
+      ]
+    },
+    {
+      "page": "4, latterwill and confirmation",
+      "lines": [
+        "Upoun the first day of Februarij the zeir of God 1628 zeir […] the said umquhile Peter Broun maid his legacie & latterwill",
+        "Item I leive my bairnis […]",
+        "I leive to Johne Carmichell […]",
+        "I leive [to] my wyiff and I nominat hir my onlie ex[ecut]rix […]",
+        "Sic subscribitur. Thomas Campbell minister in Bigger.",
+        "[Confirmation names Bessie, surname uncertain, as] onlie ex[ecut]rix test[amenta]r nominat be the said umquhile Peter Broun hir spous",
+        "At Lanerk the xj day of Sept[em]ber the zeir of God 1628 zeir […]"
+      ]
+    }
+  ],
+  "plain_english": [
+    "Peter Broun named his wife as sole executrix and referred to his children collectively. His inventory named John Broun in Biggar as a witness."
+  ],
+  "findings": [
+    "John Broun in Biggar is a documented associate of the Thankertoun household. William Bell was another witness.",
+    "The court act appears to give the executrix’s forename as Bessie. The surname is unresolved.",
+    "The opening places Peter’s death on 2 January 1628, while the latterwill twice gives 1 February 1628 as the date he acted."
+  ],
+  "unresolved": [
+    "The executrix’s surname, the apparent conflict between the death and will dates, and the identities of his children.",
+    "Whether John Broun was related to Peter or to Alexander Broun in the 1673 Quothquan testament."
+  ],
+  "profiles": [
+    [
+      "Glasgow-3909",
+      "Helen Glasgow, Peter’s earlier wife"
+    ],
+    [
+      "Glasgow-4456",
+      "William Glasgow, 1673 testator attribution; later Biggar Broun comparison"
+    ]
+  ],
+  "confidence_statement": "Names and roles in the quoted passages are distinguished from the open household identifications."
+}

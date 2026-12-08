@@ -6,6 +6,14 @@ Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-1076]
 
 The current profile identifies Robert of Montgreenan as Anne’s father and Robert Robertson-30564 as her husband. This is the same father–daughter and succession couple in the maintained published account. Her profile can be linked as the intended person; this does not independently verify its maternal assertion, dates or the original trust.
 
+The original St Vincent release of 23 June 1821 names Anne Glasgow or Robertson as the daughter of [Robert Glasgow of Montgreenan](/people/glasgow-1076.html) and wife of [Robert Robertson of Prenderguest](/people/robertson-30564.html). The instrument was entered on 12 December 1821. It independently confirms the adult woman’s relationship to both men. [Registered release, p. 472](https://images.eap.bl.uk/EAP688/EAP688_1_1_69/529.jp2/full/full/0/default.jpg).
+
+## St Vincent baptism, 29 November 2026
+
+In 1846 the House of Lords affirmed the part of the Seafield interlocutor that had been appealed and remitted the cause to the Scottish court. An indexed **19 March 1850** decree of declarator and adjudication names Mrs Anne Glasgow against the trustees of the deceased Robert Glasgow. The parties fit this family, but the index gives no estate name. The [Montgreenan dossier](/people/glasgow-1076.html#research-findings) follows the evidence for that possible connection. [1850 decree](https://www.scottishindexes.com/csdentry.aspx?id=455004021) · [Associated process CS46/1850/4/21](https://www.scottishindexes.com/cspentry.aspx?id=465004021).
+
+The original register records **Anne's baptism on 18 January 1788** at St George's, Kingstown. It calls her the natural daughter of Robert Glasgow, Esq., by Mrs Swan. The father's settlement of 30 April 1802, quoted in the 1846 appeal, identifies Mrs Anne Swan and confirms that the child was [Robert of Montgreenan’s](/people/glasgow-1076.html) daughter. The earlier baptism supersedes the 11 March 1788 birth date from the memorial index. No birth date is given in the baptism entry. Anne was born by 18 January 1788 and her birthplace is unknown. [Original register, EAP1013/1/4 image 24](https://images.eap.bl.uk/EAP1013/EAP1013_1_4/24.jp2/full/full/0/default.jpg) · [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=STVINCENT%2FBAPTISMS%2F0000603) · [1846 judgment quoting the settlement](https://lawcarenigeria.com/david-allan-and-john-smith-v-anne-robertson-glasgow/) · [Memorial index](https://www.findagrave.com/memorial/153319836/anne-robertson).
+
 ## Source findings
 
 [Current WikiTree biography](https://www.wikitree.com/wiki/Glasgow-2874) read anonymously through the public API on 30 September 2026 (Open, non-living). Compared with the maintained [Montgreenan account](/people/glasgow-1076.html) and its UCL archival references. Profile text is an identity comparison, not a newly inspected primary record.
@@ -71,3 +79,11 @@ Next useful test: Check original 1818 entail for maternal and exact succession p
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [“Robert Glasgow late Robertson” (https://www.ucl.ac.uk/lbs/person/view/27300), Legacies of British Slavery, UCL; citing SC6/44/4/1 and an October 1828 registration; consulted 10 September 2026.](https://www.ucl.ac.uk/lbs/person/view/27300)
+
+## Named as a surviving trustee in the St Vincent transfer
+
+In a letter of attorney dated **29 January 1853**, [Robert Robertson Glasgow (1811–1860)](https://www.wikitree.com/wiki/Robertson-Glasgow-11) says he had bought Mount Greenan and half of Sans Souci from the late Robert Glasgow’s trustees. The letter recites their **1 March 1849** authority for Sans Souci and explicitly identifies Anne Glasgow as one of the surviving trustees and the widow of Robert Robertson of Prenderguest, afterward Robert Glasgow of Mount Greenan. The sale ended the trustees’ authority over their half, and the purchaser renewed it for his own interest. The recital gives no conveyance date, price or payments to the legatees. [1853 recital, pp. 39–40](https://images.eap.bl.uk/EAP1013/EAP1013_1_2_13/69.jp2/full/full/0/default.jpg) · [1849 original registration, p. 192](https://images.eap.bl.uk/EAP1013/EAP1013_1_2_12/226.jp2/full/full/0/default.jpg) · [Montgreenan estate dossier](/people/glasgow-1076.html#research-findings).
+
+## Anne and the 1821 release
+
+The 23 June 1821 release names Anne as Robert’s daughter and the wife of Robert Robertson of Prenderguest. Both were appointed trustees for Robert’s interests in Mount Greenan and Sans Souci. The 1842 Court of Session order sustained Anne’s claim to Seafield subject to questions involving trustees and beneficiaries of the June 1821 deed. The House of Lords affirmed the order to the extent appealed in 1846 and remitted the cause. The case concerns the disputed estate and supplies no proof of payment to the two nephews. [1821 release, pp. 472 and 475](https://images.eap.bl.uk/EAP688/EAP688_1_1_69/529.jp2/full/full/0/default.jpg) · [1842 order, p. 522](https://books.google.com/books?id=kvxQAQAAMAAJ&pg=PA522) · [1846 appeal](https://lawcarenigeria.com/david-allan-and-john-smith-v-anne-robertson-glasgow/).

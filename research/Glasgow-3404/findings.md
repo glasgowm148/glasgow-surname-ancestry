@@ -22,3 +22,7 @@ Held source basis: [|-
 | Andrew Glasgow
 | 26 August 1764
 | Indexed record names John Glasgow as father. "Scotland, Births and Baptisms, 1564–1950," database, FamilySearch (https://familysearch.org/ark:/61903/1:1:VQ4T-G45 : accessed 28 July 2026), John Glasgow in entry for Andrew Glasgow, 26 August 1764.](https://familysearch.org/ark:/61903/1:1:VQ4T-G45); ["Scotland, Births and Baptisms, 1564-1950", database, FamilySearch (https://familysearch.org/ark:/61903/1:1:VQ4T-G4P : 12 February 2020), Andrew Glasgow, 1764.](https://familysearch.org/ark:/61903/1:1:VQ4T-G4P)
+
+## The 1801 West Calder mortcloth entry
+
+The West Calder kirk-session cashbook records **7s 6d** under **13 December 1801** for the best mortcloth for Andrew Glasgow. The clerk gives his abbreviated forename and surname, without an age, occupation or relative. The fee dates the entry and gives an approximate burial period. [Original accounts, CH2/366/12, p. 90](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-366-12/GAZ00020?image_number=90). This Andrew would have been about 37 and is a plausible local candidate. [Andrew Glasgow baptised in West Calder in 1747](/people/glasgow-1333.html) also fits, so neither profile receives a definite death date.

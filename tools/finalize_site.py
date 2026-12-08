@@ -11,6 +11,16 @@ ROOT=Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:sys.path.insert(0,str(ROOT))
 
 
+def write_data_versions(site_root: Path) -> None:
+    """Version the public JSON mirrors consumed by the catalogue and atlas."""
+    paths = {path for folder in ('data', 'assets/research', 'assets/v3')
+             for path in (site_root / folder).glob('*.json')}
+    versions = {'/' + p.relative_to(site_root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()[:10]
+                for p in sorted(paths)}
+    (site_root / 'assets/unified/data-versions.js').write_text(
+        'globalThis.GlasgowDataVersions=' + json.dumps(versions, separators=(',', ':')) + ';\n')
+
+
 def finalize(site_root=ROOT/'www'):
     from tools.catalogue_search_index import build as build_search
     from tools.site_payloads import build as build_atlas
@@ -41,6 +51,9 @@ def finalize(site_root=ROOT/'www'):
     from tools.build_source_collections import repair as repair_source_collections, ready as source_collections_ready
     if source_collections_ready(site_root):
         counts.update(repair_source_collections(site_root))
+    from tools.build_source_copy_queue import build as build_source_copy_queue
+    if (site_root / "sources/index.html").is_file():
+        counts.update(build_source_copy_queue(site_root))
     from tools.build_record_details import repair_legacy_lookups
     counts.update(repair_legacy_lookups(site_root))
     health_path=site_root/'health.json'
@@ -61,18 +74,19 @@ def finalize(site_root=ROOT/'www'):
         if not path.exists():continue
         before=path.read_text();after=apply_layout(before)
         if after!=before:path.write_text(after)
-    copies={'people/search.js':'catalogue_search.js','people/profile-update.js':'profile_update.js','records/search.js':'record_search.js','assets/research/branches-directory.js':'branches_directory.js','assets/research/core.js':'site_sources/performance/core.js','assets/unified/site-metrics.js':'site_metrics.js','assets/unified/section-submenus.js':'section_submenus.js'}
+    copies={'people/search.js':'catalogue_search.js','people/profile-update.js':'profile_update.js','records/search.js':'record_search.js','assets/research/branches-directory.js':'branches_directory.js','assets/research/core.js':'site_sources/performance/core.js','assets/unified/site-metrics.js':'site_metrics.js','assets/unified/section-submenus.js':'section_submenus.js','assets/unified/person-journey.js':'site_sources/person_journey.js'}
     for dest,src in copies.items():
         path=site_root/dest;content=(ROOT/'tools'/src).read_text()
         if not path.exists() or path.read_text()!=content:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content)
     from tools.site_search import install_search
     counts.update(install_search(site_root))
     # No raw research or per-person private metadata enters this public hash map.
-    paths=set()
-    for folder in ['data','assets/research','assets/v3']:
-        paths.update((site_root/folder).glob('*.json'))
-    versions={'/'+p.relative_to(site_root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()[:10] for p in sorted(paths)}
-    (site_root/'assets/unified/data-versions.js').write_text('globalThis.GlasgowDataVersions='+json.dumps(versions,separators=(',',':'))+';\n')
+    from tools.public_archive_links import repair_public_archive_links
+    counts['archive_links_sanitized'] = len(repair_public_archive_links(site_root))
+    if Path(site_root).resolve() == (ROOT / 'www').resolve():
+        from tools.repair_atlas_destinations import repair as repair_atlas_destinations
+        counts['atlas_destinations_repaired'] = len(repair_atlas_destinations())
+    write_data_versions(site_root)
     # Work on large maintained dossiers, never recursively on their standalone fallbacks.
     for path in (site_root/'people').glob('*.html'):
         if path.stat().st_size < 100_000:continue
@@ -111,6 +125,10 @@ def finalize(site_root=ROOT/'www'):
     if Path(site_root).resolve()==(ROOT/'www').resolve():
         from tools.repair_primary_navigation import repair_site_identity
         counts.update({'identity_'+str(k):v for k,v in repair_site_identity().items()})
+    # The Atlas and the HTML normalizers above can change the tree counts or
+    # reserialize its navigation. Site checks compare the final visible row.
+    from tools.profile_tree_links import apply as refresh_tree_links
+    counts['final_profile_tree_links'] = refresh_tree_links(site_root)['changed']
     # Dependencies are stamped before their consumers, iterating to a fixed point.
     for _ in range(6):
         _,stale=stamp(site_root,write=True)

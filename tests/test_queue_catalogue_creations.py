@@ -607,6 +607,28 @@ The deed does not give her birth date. No compatible profile survived the docume
         self.assertEqual(path.read_text(), text)
         self.assertFalse((self.root / f'www/people/{self.slug}.html').exists())
 
+    def test_partial_record_link_keeps_the_documentary_account_route(self):
+        other = dict(self.entry['records'][0], source_title='Separate deed',
+                     source_url='https://www.scotlandspeople.gov.uk/record/separate-deed')
+        self.entry['records'].append(other)
+        self.entry['draft_wikitext'] = self.draft.replace(
+            '== Sources ==', f'<ref>[{other["source_url"]} Separate deed].</ref>\n== Sources ==')
+        (self.root / self.entry['draft_path']).write_text(self.entry['draft_wikitext'])
+        self.save()
+        path = self.root / 'www/assets/unified/routes.js'
+        path.parent.mkdir(parents=True)
+        path.write_text('window.GlasgowRoutes=' + json.dumps({self.slug: 'glasgow-1521'}) + ';')
+        links = self.root / 'data/wikitree/catalogue-profile-links.json'
+        links.parent.mkdir(parents=True)
+        links.write_text(json.dumps({'entries': {self.slug: {
+            'record_profiles': {'Deed, 1775': 'Glasgow-1521'},
+            'evidence_note': 'This mapping is limited to the first deed.',
+        }}}))
+        module.apply_creations(self.root)
+        routes, _ = json.JSONDecoder().raw_decode(path.read_text().removeprefix('window.GlasgowRoutes='))
+        self.assertEqual(self.slug, routes[self.slug])
+        self.assertTrue((self.root / f'www/people/{self.slug}.html').is_file())
+
     def test_canonical_findings_override_manifest_and_preserve_hold_candidates(self):
         self.entry.update(creation_status="identity_hold", candidates=[
             {"name": f"Candidate {i}", "profile_id": f"Glasgow-{9000+i}", "status": "HOLD"} for i in range(6)

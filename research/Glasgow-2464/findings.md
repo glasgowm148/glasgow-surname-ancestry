@@ -63,3 +63,7 @@ Next useful test: Seek the Wyllie marriage and original 1703/1683 entries for ho
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Kilwinning John baptism 19 December 1703, John Glasgow/Jean Wylie, Chappell, SCOT/OPR/BAP/3625663; previously validated transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3625663&tab=this)
+
+## Chappell of Eglintoune comparison — 5 December 2026
+
+The 1703 baptism transcript gives Chappell. A [31 May 1698 Cunninghame Bailliary Court deed, RH11/19/8, p. 83](https://www.scotlandspeople.gov.uk/scottish-handwriting/posers/356a) uses the fuller place-name “Chappell of Eglintoune” for John Rankin. This is a contemporary local candidate, not a proved expansion of the parish entry or a family connection to the person named in the deed. Compare the original baptism and adjacent entries before assigning a more specific place. The cited comparison was verified live in WikiTree Research Notes with no structured changes.

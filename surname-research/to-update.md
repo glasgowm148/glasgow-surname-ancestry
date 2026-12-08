@@ -1,5 +1,228 @@
 # WikiTree work queue
 
+## Jean Simpson's West Kilbride baptism comparison — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jean Simpson](https://www.wikitree.com/wiki/Simpson-19200) | DONE | Added and verified the baptism-index citations for the Grier, Greer and Gregor surname forms in the apparent household of Robert Simson and Elizabeth or Betty. The identification of Captain Robert's mother remains open. |
+
+## Strand Lane and the Westminster rates — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the September 1780 Strand Lane voter and the 1784 victualler record as a comparison with the Charing Cross deed and the unassigned 1794 rate-book entry. |
+
+## James at Charing Cross and the Wilson lease — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the Wilmot conveyance’s 1784 Charing Cross address and the qualified Westminster rates comparison. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the Wilsons’ 1787 conveyance of an undivided half of the same 127-acre tract. |
+
+## James and Robert’s St Vincent land — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the 1779 joint grant recital and James’s 1784 sale of Calliaqua lot 19, acknowledged on St Vincent on 11 January 1785. Preserved the identity qualifications. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the 1785 release of Robert’s share of the tract granted to him and James in 1779. |
+
+## Paisley and Stevenston records — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added and verified the survey reference to the Paisley Society of Wrights papers and the catalogue limits for Helen Gibson’s acknowledgment. |
+
+## Maryland Glasgow evidence — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Rev. Patrick Glasgow](https://www.wikitree.com/wiki/Glasgow-635) | DONE | Verified the live ordination and passage-warrant citations, the original probate details and the 15 March 1753 death correction. |
+| [Rev. Patrick Glasgow](https://www.wikitree.com/wiki/Glasgow-635) | DONE | Added and verified the probate index references to liber 33, part 2, fols. 35 and 81, and the 1756 reference at liber 36, fol. 300. The original proceedings remain to be checked. |
+| [Patrick Glasgow of the Treasury warrant](https://www.wikitree.com/wiki/Glasgow-3002) | DONE | Verified the live warrant citation and likely duplicate comparison with the All Hallows rector. |
+| [Patrick Glasgow, later Worcester County estate](new-people/1810_United_States_Worcester_County_Patrick_Glasgow.md) | HOLD | Original probate account names James Glasgow as executor. The transfer of the rector’s former lands and any kinship need the deeds and earlier probate papers. |
+
+## Captain Robert Glasgow — 2 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Added and verified the catalogue citations for the kirk-session minutes covering 1800 (CH2/874/40, closed) and the 1840–1930 heritors’ cash book (HR196/4, search rooms). |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Verified the named links for the Robert Glasgow namesakes and [John Glasgow of Dempster Street](https://www.wikitree.com/wiki/Glasgow-3419) on the saved page. The grandson entry cites the indexed 1884 birth notice and records the gap in the evidence. |
+
+## The Ayrshire Crossroads and the two Robert Glasgows — 2 December 2026
+
+- [[Space:The Ayrshire Crossroads]] — DONE. Saved and checked the full-column civil parish map, Stevenston placement of Corsankell, chronological abbey letter, medieval petition links and nested households. Verified all 19 baptism entries before retiring the separate register list.
+- [[Glasgow-4464]] — CREATED. The second Glasgow baptism of 16 September 1683 names Gorge Glasgow and Jonet Young. Both live parent links verified confident; the preceding entry concerns [[Glasgow-1065]].
+- [[Glasgow-4465]] — CREATED. Father of Jon by Jonet Young in the Kilwinning register. Linked to both; the identification with other George Glasgows remains open.
+- [[Young-80159]] — CREATED. Mother of Jon by Gorge Glasgow. Distinguished from Jean Gardiner and the Isobell Young in the 1680 Kilwinning marriage entry.
+
+- [[Glasgow-2963]] — DONE. Published the teacher’s relationship and identity table, corrected his estimated birth to about 1779 from the 1841 age range, and linked the longer searches on [[Space:The Ayrshire Crossroads]].
+- [[Glasgow-3415]] — DONE. Published the captain’s relationship and identity table, tied his West Kilbride childhood to his Port Glasgow family, and linked Crawfurd’s original wording and the regional comparison.
+- [[Glasgow-1142]] — DONE. Added the six services-of-heirs index checks and identified the 1806 Irvine Robert. No new paternity evidence.
+- [[Glasgow-1132]] — DONE. Added Robert’s 1806 service to his sister Janet.
+- [[Glasgow-3423]] — DONE. Added the services of her brother Robert and niece Agnes.
+- [[Glasgow-4122]] — DONE. Added Agnes’s service to her aunt Sarah.
+- [[Glasgow-1077]] — DONE. Identified the Irvine merchant’s daughters in the services and corrected the link to Sarah.
+
+## Montgreenan beneficiaries and William’s survival — 2 December 2026
+
+- [[Glasgow-1076]] — DONE. Compared the captain and the Beith teacher for the £100, Ann Houston’s son for the £50, and William’s survival after the trust. Verified the saved biography and citations.
+- [[Glasgow-1142]] — DONE. Compared the children and corrected the attribution of the Kilwinning session minute about Jean Connechy at Todhills in Dalry. Verified the live save.
+- [[Glasgow-3415]] — DONE. Explained why Crawfurd’s family account favours the captain over the Beith teacher for the £100 nephew. Verified the live save.
+- [[Glasgow-4461]] — DONE. Distinguished the baptism’s named father from the proposed identity and explained William’s survival to 1819. Verified the live save.
+- [[Simpson-19200]] — DONE. Added the 1851 census and the age test for both the circa-1774 James and the Beith teacher. Verified the live save.
+- [[Glasgow-1573]] — DONE. Explained why Ann Houston’s son is the best local £50 candidate and what would identify him. Verified the live save.
+
+- [[Glasgow-1142]] — DONE. Saved and verified the Stevenston kirk-session account citations for 1798–1804. The checked annual summaries supply no named payment or new identifier.
+- [[Glasgow-1573]] — DONE. Saved and verified the sourced comparison between the 1799 Nethermiln father and the Ardeer father of William. The 1750 identification remains uncertain.
+
+- [[Glasgow-1142]] — DONE. Saved and verified the Craigends microfilm link and its distinction from Crawfurd’s Enquiries and the unlocated Caldwell letter.
+
+- [[Glasgow-1142]] — DONE. Saved and verified the 1815 and 1824 Ardeer appeal bundle references and the 1812 petition with affidavit. The catalogue gives no identifying detail for James Glasgow.
+
+- [[Glasgow-1142]] — DONE. Saved and verified the catalogue references for Creighton’s June 1801 Saltcoats work and Lawson’s January 1802 fire and payment letters. The summaries give no James Glasgow.
+
+## Kilbirnie family evidence — 2 December 2026
+
+- [[Glasgow-1142]] — DONE. Saved and verified Matthew Dickie’s original 1816 Nethermiln entry, the Ardeer appeal and curators’ account, the Brodie and Ladyland correspondence lead, and the Mid Calder account comparison.
+- [[Glasgow-1573]] — DONE. Saved and verified the Nethermiln place evidence and the 1766 Janet Campbell quotation as a qualified comparison for the Irvine candidate.
+- [[Glasgow-1076]] — DONE. Saved and verified the Scottish legacy-duty sources and possible assessment amounts. No receipt or identified beneficiary.
+- [[Glasgow-4461]] — DONE. Saved and verified the Kilwinning maintenance account comparison and sources.
+- [[Houston-4780]] — DONE. Saved and verified the Logan genealogy’s East Mains address and date discrepancies for the other Houston household.
+- [[Glasgow-4463]] — DONE. Verified the existing Janet Campbell research note in the live edit text.
+
+- [[Glasgow-1142]] — DONE. WikiTree save verified at 10:10 GMT on 2 December 2026. Added a sourced family summary for William, Ann Houston’s James, Robert of Beith and Captain Robert. All four links rendered. The change was to the biography only.
+
+- [[Glasgow-1076]] — DONE. Saved and verified the 21 July 1801 Colonarie boundary quotation and original deed link.
+
+## The Edinburgh trustees of Montgreenan — 2 December 2026
+
+- [[Glasgow-1076]] — DONE. Saved and verified the two Signet register citations and the probable identification of Alexander Lambie Robertson alongside his brother-in-law Patrick Wishart. The sources give no recipient or payment for either legacy.
+
+## 2026-12-02
+
+- [[Glasgow-1415]] — DONE. Saved and verified the 1799 Irvine deposition as a possible match, with the age difference and original source.
+
+- [[Glasgow-1076]] — DONE. Saved and verified the original 1792 Loudoun tax and St Vincent subscription citations. The identification with the Army surgeon remains uncertain.
+- [[Glasgow-1142]] — DONE. Saved and verified the 1797–98 Ayrshire clock and watch and dog tax comparisons. They give no identifying detail for the 1799 father.
+
+- [[Glasgow-1076]] — DONE. Saved and verified the original 1788 St Vincent indenture citation, with the 1777 grant and William Alexander’s witness entry.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow, 1744](https://www.wikitree.com/wiki/Glasgow-4463) | DONE | Created the sourced Irvine child and verified both confident parent links. |
+| [Allan Glasgow](https://www.wikitree.com/wiki/Glasgow-4110) | DONE | Linked his named father, set both relationships confident, and cited his brother’s profile. |
+| [James Glasgow, father](https://www.wikitree.com/wiki/Glasgow-4157) | DONE | Verified the sons’ reciprocal links and added the 1744 child to the sourced biography. |
+| [James Glasgow of Byres](https://www.wikitree.com/wiki/Glasgow-2469) | DONE | Added the original Kilwinning accounts and their limits to his research notes. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2963) | DONE | Added the 4 March 1804 Todhills witness reference with its identity limits. |
+| [Jean McConechie](https://www.wikitree.com/wiki/McConechie-2) | DONE | Added the original kirk-session source and cross-link to Robert. |
+
+
+## Andrew Glasgow and parent audit — 2 December 2026
+
+- [[Glasgow-4460]] — DONE. Linked the records for the 1746 Kilwinning and 1733 Irvine comparisons. Parentage remains open because the Saltcoats assessment lacks identifiers beyond name, occupation and residence.
+- [[Glasgow-2468]] — DONE. Verified 24 October 1746 as the structured birth date, both existing parents, and the reciprocal link to the possible shipmaster.
+- Audited the 63 captured profiles Glasgow-4400–4462. The seven profiles with at least one unfilled parent field were checked against their biographies. They contain candidate comparisons or no named parent for the unfilled role.
+
+
+## Named parents linked — 2 December 2026
+
+| Child | Status | Change |
+| --- | --- | --- |
+| [Janet Glasgow](https://www.wikitree.com/wiki/Glasgow-4458) | DONE | Verified structured links to [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4462) (father) and [Elizabeth McQuatt](https://www.wikitree.com/wiki/McQuatt-14) (mother). |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4459) | DONE | Verified structured links to [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1122) (uncertain father match) and [Isabel Porteous](https://www.wikitree.com/wiki/Porteous-1786) (mother). |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4461) | DONE | Verified structured links to [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) (father) and [Helen Gibson](https://www.wikitree.com/wiki/Gibson-38155) (mother). |
+
+## Stevenston assessment and the Saltcoats shipmaster — 1 December 2026
+
+- [[Glasgow-4460]] — DONE. Created and verified Andrew Glasgow, shipmaster at Saltcoats, with original assessment citation and qualified birth fields.
+- [[Glasgow-1142]] — DONE. Added and verified Stevenston assessment citations and the Andrew Glasgow profile link.
+
+## James Glass in West Kilbride — 1 December 2026
+
+- [[Glasgow-1142]] — DONE. Added the indexed James Glass and Margaret Thomson family comparison to the original tax entry. Verified the live save.
+
+## Robert Houston’s St Vincent receipt — 1 December 2026
+
+- [[Glasgow-1142]] — DONE. Added and verified the sale and receipt in the 1802 deed book to document the Robert Houston comparison.
+
+## St Vincent deed comparison — 1 December 2026
+
+- [[Glasgow-1076]] — DONE. Added and verified the original Belmont and Kingstown deeds while tracing the trustees’ accounts and the £50 legacy.
+
+## Two Newtons in the Ayr assessment — 1 December 2026
+
+- [[Glasgow-1142]] — DONE. Added the original 1798–99 assessment citations showing a Newton in each parish and Simpson at West Kilbride Nethermill.
+- [[Glasgow-1573]] — DONE. Added and verified the two Newton entries in the 1799 parentage notes.
+
+## Crawford birth and Ayrshire window tax — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [James Glasgow of Crawford](https://www.wikitree.com/wiki/Glasgow-4459) | DONE | Created and verified the profile for the 12 April 1774 birth to Robert Glasgow and Isabely Porteous. The biography links the two Kilbirnie comparisons and cites the Crawford register index. |
+| [James Glasgow, baptised 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added and verified the West Kilbride and Kilbirnie window-tax citations. |
+| [James Glasgow, born 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Added and verified the reciprocal link to the Crawford candidate in the existing parentage note. |
+
+## St Vincent affidavit and the Crawford Janet — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added and verified the affidavit personally sworn in Glasgow on 15 March 1800 and registered in St Vincent in May 1801. |
+| [Janet Glasgow](https://www.wikitree.com/wiki/Glasgow-4458) | DONE | Created and verified the Crawford profile from the October 1799 baptism and original September kirk minute. William Glasgow and Elizabeth McQuatt are named in the biography. Their exact existing profile matches remain unresolved. |
+
+## Byres birth date — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [James Glasgow of Byres](https://www.wikitree.com/wiki/Glasgow-2469) | DONE | Corrected and verified the structured birth date, 12 August 1750. The existing parish transcript and biography give 19 August as the baptism date. |
+
+## Kilbirnie register comparison — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Corrected the original place spelling to Nethermiln and added the nearby baptism entries and the distinct James Glasgow born at Byres, Kilwinning. Verified the saved text. |
+
+## Crawford kirk records — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Added and verified the Crawford kirk minutes and Leadhills accounts as sources for the Crawford candidate research. The William Glasgow and Elisabeth McQuatt case is separate from James Glasgow and Ann Houston’s case at Kilbirnie. |
+
+## Leadhills mining agreements — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Added and verified the Leadhills bargain book and the mining-journal entries in the Crawford candidate note. The journals record work for Robert Glasgow’s party as early as March 1799. His exact identity remains open. |
+
+## Robert Glasgow’s 1798 St Vincent deeds — 1 December 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added and verified the original June agreement with James Gerald Morgan and the July and December indentures, including the date by which Robert left St Vincent for Britain and the Alexander Houston & Co. payment clause. Also verified the January 1799 McDowall power of attorney and the original 1838 parliamentary return for the Mount Greenan and Sans Souci compensation awards. |
+
+## Kilbirnie census originals and the Riddet comparison — 30 November 2026
+
+All live biographies were verified after saving.
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3309) | DONE | Corrected the 1851 landlady to Margaret Law, linked his likely older brother, and added the original 1861 household citation. |
+| [James Glasgow, born 1825](https://www.wikitree.com/wiki/Glasgow-4394) | DONE | Corrected the landlady’s name and cited the original 1851 return. |
+| [Janet Riddet](https://www.wikitree.com/wiki/Riddet-8) | DONE | Cited the original 1861 household. |
+| [John Riddet](https://www.wikitree.com/wiki/Riddet-10) | DONE | Distinguished the 1845 Nether Mill entry from the father enumerated in 1851. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-4407) | DONE | Cited the original 1861 household and Schoolwynd address. |
+| [Marion Glasgow](https://www.wikitree.com/wiki/Glasgow-4408) | DONE | Cited the original 1861 household and Schoolwynd address. |
+| [John Glasgow, born 1855](https://www.wikitree.com/wiki/Glasgow-4409) | DONE | Added the original 1861 census, his possible namesake and the sourced account of his reported employer. |
+| [James Glasgow, born 1858](https://www.wikitree.com/wiki/Glasgow-4410) | DONE | Cited the original 1861 household and Schoolwynd address. |
+| [Janet Glasgow](https://www.wikitree.com/wiki/Glasgow-4411) | DONE | Cited the original 1861 household and Schoolwynd address. |
+| [James Glasgow, born 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Cited the first-edition Ordnance Survey for streets in the family records. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Cited the first-edition map and distinguished the separate Riddet death on the same register page. |
+
+## Margaret Houston’s 1861 death registration — 30 November 2026
+
+| Subject | Status | Amendment |
+| --- | --- | --- |
+| [Ann Houston (Houston-4780)](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the inspected Kilbirnie death registration, 596/129, for Margaret Houston, daughter of James Houston and Marion Burns. Agnes Munroe registered the death as granddaughter. The link to the 1799 Munro child is strengthened, and Ann’s parents remain open. Verified the live biography after saving. |
+
 ## Crawford and Reid households separated — 11 November 2026
 
 | Subject | Status | Pending work and evidence |
@@ -2458,7 +2681,7 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 
 ## Leith–Kilwinning George — 18 October 2026
 
-| [George Glasgow, Kilwinning father in 1688](https://www.wikitree.com/wiki/Glasgow-3120) | OPEN | New possible father Archibald Glasgow-3078, 43%; retain the two George accounts and all household alternatives. |
+| [George Glasgow, Kilwinning father in 1688](https://www.wikitree.com/wiki/Glasgow-3120) | OPEN | New possible father Archibald Glasgow-3078, 43%; retain the two George accounts and all household alternatives. The Marie baptism citation and Stevenston research cross-links were saved on 30 November 2026. |
 | [Archibald Glasgow of Leith](https://www.wikitree.com/wiki/Glasgow-3078) | OPEN | Possible additional George account, 43%; potentially the same son as George-2714, not a proved second son. |
 | [Marie Glasgow, baptised in 1688](https://www.wikitree.com/wiki/Glasgow-3090) | OPEN | Record-defined father George-3120, 98%; existing live father unmarked. George-2714 remains an identity alternative. |
 
@@ -2832,7 +3055,7 @@ Other matched entries are supporting citations to existing children. No new pare
 | [Wagstaff Kennedy Glasgow](https://www.wikitree.com/wiki/Glasgow-123) | OPEN | Review existing father at 55% (possible); no new father attachment. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-1319) | OPEN | Review existing father at 28% (uncertain); no new father attachment. |
 | [Jon Glasgow](https://www.wikitree.com/wiki/Glasgow-1434) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | OPEN | Review existing father at 63% (probable); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | OPEN | The live biography includes the Kirk Session account. Review the guessed birth-date status against the exact 1 June 1799 baptism-register transcript. The separate father-profile identification remains qualified. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1605) | OPEN | Review existing father at 32% (possible); no new father attachment. |
 | [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-1622) | OPEN | Review existing father at 53% (possible); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1699) | OPEN | Review existing father at 93% (proved); no new father attachment. |
@@ -3595,7 +3818,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Joseph Steele Glasgow](https://www.wikitree.com/wiki/Glasgow-3617) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [Robert L Glasgow](https://www.wikitree.com/wiki/Glasgow-2302) | OPEN | Review existing father at 82% (probable); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3307) | OPEN | Review existing father at 88% (probable); no new father attachment. |
-| [Margaret Sym Glasgow](https://www.wikitree.com/wiki/Glasgow-3417) | OPEN | Review existing father at 85% (probable); no new father attachment. |
+| [Margaret Sym Glasgow](https://www.wikitree.com/wiki/Glasgow-3417) | DONE | Superseded by the verified baptism and death notice update, 1 December 2026. |
 | [Zephenia Glasgow](https://www.wikitree.com/wiki/Glasgow-3826) | OPEN | Review existing father at 85% (probable); no new father attachment. |
 | [Rhoda Montgomery (Glasgow) Fulton](https://www.wikitree.com/wiki/Glasgow-2222) | OPEN | Review existing father at 73% (probable); no new father attachment. |
 | [William James Glasgow](https://www.wikitree.com/wiki/Glasgow-969) | OPEN | Review existing father at 98% (proved); no new father attachment. |
@@ -3622,7 +3845,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Elizabeth (Glasgow) Hurst](https://www.wikitree.com/wiki/Glasgow-2691) | OPEN | Review existing father at 79% (probable); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3030) | OPEN | Review existing father at 88% (probable); no new father attachment. |
 | [Andrew W. Glasgow](https://www.wikitree.com/wiki/Glasgow-2945) | OPEN | Review existing father at 82% (probable); no new father attachment. |
-| [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-3416) | OPEN | Review existing father at 79% (probable); no new father attachment. |
+| [Jane Elder Glasgow](https://www.wikitree.com/wiki/Glasgow-3416) | DONE | Superseded by the verified baptism and newspaper evidence, 1 December 2026. |
 | [Sarah Ann (Glasgow) Sloan](https://www.wikitree.com/wiki/Glasgow-3441) | OPEN | Review existing father at 94% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3467) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [Daniel T Glasgow](https://www.wikitree.com/wiki/Glasgow-3900) | OPEN | Review existing father at 96% (proved); no new father attachment. |
@@ -4681,3 +4904,462 @@ HOLD: [complete sourced draft](new-people/1846_United_States_Ohio_Hamilton_Cinci
 ## 11 November 2026 — Irvine Michael household reconciliation
 
 | [Michael Glasgow, Irvine](https://www.wikitree.com/wiki/Glasgow-1406) | OPEN | Add the indexed 9 June 1703 Kilmarnock marriage to Katharin Baird and the correlated 1710/1715 child indexes; use the complete revised biography. Duplicate documentary fathers are one existing household; retain Robert’s 23% uncertain father assessment. |
+
+## US News Map review — 27 November 2026
+
+- [James Glasgow, Marine Corps private at Gosport](new-people/1810_United_States_Gosport_James_Glasgow.md): **HOLD** — North Carolina-born farmer, aged 21 in the 1810 notice. Service rolls needed to distinguish the surviving namesakes.
+
+## US News Map deeper review — 27 November 2026
+
+| [Ellen (Glasco) Charlton](https://www.wikitree.com/wiki/Unknown-471460) | OPEN | Add two inspected 1820 death notices and review the birth-surname field. The marriage is already attached. |
+- [John Glasco](new-people/1821_United_States_Georgetown_John_Glasco.md): **HOLD** — Find the original Orphans’ Court administration bond, inventory and estate account to name John’s relatives, heirs and property. Compare land and foundry addresses.
+- [Rachel Glasco](new-people/1821_United_States_Washington_County_Rachel_Glasco.md): **HOLD** — Check the 1821 administration papers for kinship and the original 1823 marriage register for the bride’s identity, then trace her after the marriage.
+- [Traverse Glasco](new-people/1830_United_States_Washington_County_Traverse_Glasco.md): **READY TO CREATE** — Seek Washington County jail and marshal records and the Charles Tayloe papers for independent evidence of the given-name spelling and his life after detention.
+
+## 29 November 2026 — Kilbirnie and Montgreenan edits saved and verified
+
+| Profile | Status | Live edit |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4447) | DONE | Changed the birth field to before 1787, an estimated upper bound inferred from fatherhood by 1800, to resolve the parent-age validation. The biography records the basis and the unknown birth date. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Added the parish, death, shipping and household evidence and corrected the death place to Port Glasgow. |
+| [James Glasgow, baptised 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the father-identity evidence from parish, kirk session and civil records, retaining the uncertainty about the exact man. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the 1821 release, the 1842 trustee-funds provision and the 1863 St Vincent title lead. The £50 beneficiary's identity remains open. |
+| [James Glasgow, baptised 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Corrected the death date to 25 October 1862 from the original entry and added the evidence on the father and the £50 legacy. |
+| [Robert Glasgow, Beith schoolteacher](https://www.wikitree.com/wiki/Glasgow-2963) | DONE | Added parish and death evidence distinguishing the schoolteacher from Captain Robert. |
+
+## 29 November 2026 — William Glasgow of Stevenston
+
+| Profile | Status | Amendment |
+| --- | --- | --- |
+| [James Glasgow, baptised 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Saved and checked the Stevenston section, original minute citation and confident inferred connection to William on the live biography. William’s structured WikiTree attachment awaits resolution of the existing identity hold. |
+
+## 29 November 2026 — Beith son and Captain Robert
+
+| Profile | Status | Live edit |
+| --- | --- | --- |
+| [James Glasgow of Beith](https://www.wikitree.com/wiki/Glasgow-4448) | DONE | Created with sourced biography. Verified the new profile and reciprocal child links on Glasgow-2963 and McConechie-2. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Saved and verified the explanation of Crawfurd’s direct-father alternatives, the trust’s nephew James and the independent Ardeer clue. |
+
+## 29 November 2026 — Descendant parent confidence flags verified live
+
+| Profile | Status | Live edit |
+| --- | --- | --- |
+| [Glasgow-3311](https://www.wikitree.com/wiki/Glasgow-3311) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-3427](https://www.wikitree.com/wiki/Glasgow-3427) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4430](https://www.wikitree.com/wiki/Glasgow-4430) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4441](https://www.wikitree.com/wiki/Glasgow-4441) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4442](https://www.wikitree.com/wiki/Glasgow-4442) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4443](https://www.wikitree.com/wiki/Glasgow-4443) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4444](https://www.wikitree.com/wiki/Glasgow-4444) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4433](https://www.wikitree.com/wiki/Glasgow-4433) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4435](https://www.wikitree.com/wiki/Glasgow-4435) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4446](https://www.wikitree.com/wiki/Glasgow-4446) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4439](https://www.wikitree.com/wiki/Glasgow-4439) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4434](https://www.wikitree.com/wiki/Glasgow-4434) | DONE | Father marked Confident after reviewing the records and checking the live save. |
+| [Muir-7658](https://www.wikitree.com/wiki/Muir-7658) | DONE | Father marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-3462](https://www.wikitree.com/wiki/Glasgow-3462) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-3464](https://www.wikitree.com/wiki/Glasgow-3464) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-3466](https://www.wikitree.com/wiki/Glasgow-3466) | DONE | Father marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-3467](https://www.wikitree.com/wiki/Glasgow-3467) | DONE | Father marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-4396](https://www.wikitree.com/wiki/Glasgow-4396) | DONE | Father marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-2963](https://www.wikitree.com/wiki/Glasgow-2963) | DONE | Marked the existing Glasgow-1142 father link Uncertain. The case remains 46% possible. |
+| [Glasgow-4448](https://www.wikitree.com/wiki/Glasgow-4448) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+| [Glasgow-3310](https://www.wikitree.com/wiki/Glasgow-3310) | DONE | Both parents marked Confident after reviewing the records and checking the live save. |
+
+## 29 November 2026 — Irvine Presbytery originals
+
+| Profile | Status | Live edit |
+| --- | --- | --- |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Saved and verified both original Kilwinning stent citations, including the 1 September 1801 valuation and levy. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Saved and verified the original Irvine Presbytery review, pp. 216–229. The specific father remains unresolved. |
+
+## 29 November 2026 — Kilbirnie son and Montgreenan trust papers
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Allan Glasgow](https://www.wikitree.com/wiki/Glasgow-4449) | DONE | Created from the Kilbirnie death index with linked parents James Glasgow and Margaret Anderson. Checked both parent links, marked both Confident, and verified the live save. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the Campbell minute book and letterbook references (TD1696) and the 1850 Court of Session process (CS46/1850/4/21). Verified the saved research notes and citations. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Added Allan to the biography with the civil death citation. Verified the saved biography and the linked children list. |
+
+## 29 November 2026 — Later New Zealand descendants
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Donald Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-4450) | DONE | Created with the 1948 obituary and civil death index. Both parent links set to Confident and verified. |
+| [Christopher James Glasgow](https://www.wikitree.com/wiki/Glasgow-4451) | DONE | Created with the 1948 obituary and civil death index. Both parent links set to Confident and verified. |
+| [Joseph Kerr Glasgow](https://www.wikitree.com/wiki/Glasgow-4444) | DONE | Added civil and cemetery citations distinguishing him from Charlotte Steenson’s husband, Glasgow-1827. Verified the saved note and cross-link. |
+| [Stanley Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4452) | DONE | Created with birth, death and wartime sources. Both parents set to Confident. Birth-year discrepancy retained in the biography. |
+
+## 29 November 2026 — Original Kilbirnie family records
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow, born 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Saved original 1799 and 1823 baptism, marriage and session excerpts. Added the 1841 household table and explained the age discrepancy. |
+| [Margaret Anderson](https://www.wikitree.com/wiki/Anderson-57123) | DONE | Expanded the biography with original marriage, baptism and session excerpts, the 1841 family and the records bounding her death. |
+| [William Glasgow, born 1823](https://www.wikitree.com/wiki/Glasgow-4393) | DONE | Added his baptism excerpt, Donnyholm Street census, marriage and later households, and the 1862 death register naming him as informant. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the 1799 baptism excerpt and the session chronology. Distinguished the Orr household and other Houston records as research leads. |
+| [James Glasgow, baptised in 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the original Nethermils baptism excerpt and cited the limits of the paternal identification. |
+
+## 29 November 2026 — Historical evidence from the Glasgow correspondence
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow, born 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Added the proposed Orr explanation for the recorded ages and named the Anderson–Logan grandparents as a lead. Cited the 1861 household and separate July 1862 death. |
+| [Margaret Anderson](https://www.wikitree.com/wiki/Anderson-57123) | DONE | Named William Anderson and Elizabeth Logan as proposed parents and explained the limits of the census and birth evidence. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4393) | DONE | Identified the Anderson census entries and the proposed maternal grandparents. Clarified the informant wording. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the wording and date of the 1802 session case as evidence for the proposed Orr marriage and qualified the identification. |
+| [James Glasgow, estimated 1774](https://www.wikitree.com/wiki/Glasgow-1572) | DONE | Added the 2018 tree provenance, the unsourced 1817 estimate and the evidence limiting the identification. Updated the 1799 original register citation. |
+| [James Glasgow, baptised 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Recorded the youngest-known-son designation and clarified that Paterson gives no death year. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the limits of the bequest descriptions, the reported original as a research lead, and the distinction between estate litigation and a payment record. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Explained the limits of identifying the captain with the £100 beneficiary and corrected the former profile identifier. |
+| [Jean Simpson](https://www.wikitree.com/wiki/Simpson-19200) | DONE | Recorded the marriage and maternity uncertainties and the evidence for the Stalker comparison. |
+| [Anne Glasgow](https://www.wikitree.com/wiki/Glasgow-2874) | DONE | Added the 1821 deed’s evidence for Anne’s identity and trusteeship and the Seafield rulings. |
+
+## 29 November 2026 — Kilbirnie Houston and Anderson identity research
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Verified the Orr marriage and Houston death indexes, compared the baptism candidates and Orr households, and identified the separate Munro–Houston case. |
+| [James Glasgow, born 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Cited the 10 April 1802 Orr–Houston marriage index and identified the adjacent 1799 baptism and its separate kirk-session case. |
+| [Margaret Anderson](https://www.wikitree.com/wiki/Anderson-57123) | DONE | Added the 1804 baptism candidate, the parents’ 1803 marriage index and the 1841 age discrepancy. |
+| [William Glasgow, born 1823](https://www.wikitree.com/wiki/Glasgow-4393) | DONE | Cited the 1804 evidence and explained its relevance and limits for identifying his maternal grandparents. |
+
+## 29 November 2026 — Follow-up on the Houston and Knox families
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the two indexed Ann and Margarat family comparisons, the Knox children’s parish and death indexes, and the inspected 1806 kirk-session limits. |
+
+## 29 November 2026 — Margaret Houston and Agnes Munro
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the 1841–1861 Margaret and Agness census sequence, Burns death index, and Agnes’s Munroe–Knox records with the unresolved niece relationship. |
+
+## 29 November 2026 — John Munroe and Mary Knox in Kilbirnie and Tradeston
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the original 1819 session extract, the couple’s second Kilbirnie daughter, their Glasgow census trail and the parent-bearing Tradeston death candidates. |
+
+## 29 November 2026 — Rev. John Glasgow’s 1688 ordination and origins
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | DONE | Saved the original call and ordination evidence with a short transcription, and cited the naming and childhood comparisons. The uncertain father assessment is separate. |
+
+## 30 November 2026 — Rev. John Glasgow’s hearth tax and Leith comparison
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | DONE | Added the original 1694 Kilbirnie and Stevenston hearth tax and the 1662 Leith testament comparison. No parentage conclusion was drawn. |
+
+## 30 November 2026 — Rev. John Glasgow and the Kirknewton poll tax
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | DONE | Cited the 1694 Leithhead weaver and the distinct Eastertown household. The links to the 1673 groom and 1649 child remain open. |
+
+## 30 November 2026 — Rev. John Glasgow and the Boog testament
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | DONE | Replaced the index-only note with the original CC9/7/47 evidence naming George as second lawful son. The minister’s father remains unresolved. |
+
+## 30 November 2026 — John of Boog and the Stevenston George comparison
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow of Boog](https://www.wikitree.com/wiki/Glasgow-4453) | DONE | Created and verified from CC9/7/47 with George and the unnamed elder lawful son described in the biography. |
+| [George Glasgow of Stevenston](https://www.wikitree.com/wiki/Glasgow-4171) | DONE | Saved a reciprocal testament comparison. The identification remains open. |
+| [George Glasgow, one hearth](https://www.wikitree.com/wiki/Glasgow-4454) | DONE | Created from E69/2/3, p. 64. Linked to the two-hearth entry and to the possible 1685 and 1702 matches through research notes. |
+| [George Glasgow, two hearths](https://www.wikitree.com/wiki/Glasgow-4455) | DONE | Created from E69/2/3, p. 63. Linked to the one-hearth entry and to the possible 1685 and 1702 matches through research notes. |
+| [George Glasgow, baptised 1627](https://www.wikitree.com/wiki/Glasgow-1090) | DONE | Clarified the apparent baptism witnesses, distinguished the two Simpsons, and cross-linked the Boog and tax-roll comparisons. |
+
+## 30 November 2026 — Live audit of the Ayrshire, Stevenston and Kilbirnie research
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Michael Glasgow of Brakpleuch](https://www.wikitree.com/wiki/Glasgow-3911) | DONE | Saved the William comparison, 1549 witness details, Adam Mure recurrence and CS7/22 teind proceedings. |
+| [William Glasgow of Saltmarket](https://www.wikitree.com/wiki/Glasgow-1098) | DONE | Saved the reciprocal Michael note and the limits of the property records naming John. |
+| [John Glasgow of Corsinkell](https://www.wikitree.com/wiki/Glasgow-3193) | DONE | Saved the reciprocal James comparison. Kept 9 February 1571 as the last documented date in the biography and cleared the death date that caused WikiTree to flag James’s chronology. |
+| [James Glasgow of Mid Calder](https://www.wikitree.com/wiki/Glasgow-991) | DONE | Saved the Corsinkell and Mureistoun evidence, Calder manuscript references and limitation of the 1624 sasine index. Verified the save after resolving the warning. |
+| [John Glasgow of Boog](https://www.wikitree.com/wiki/Glasgow-4453) | DONE | Saved the inventory totals and discrepancy, debts and tenancy evidence, and the Robert Cunningham comparison. |
+| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | DONE | Saved the two Stevenston taxpayers and Alassone lead, and the University of Glasgow theology and room-key evidence. |
+| [George Glasgow, father at Stevenston in 1702](https://www.wikitree.com/wiki/Glasgow-4171) | DONE | Clarified the single known baptism and added the limited session-minute check. |
+| [George Glasgow, two hearths in 1694](https://www.wikitree.com/wiki/Glasgow-4455) | DONE | Saved the position of John Alassone in the roll with comparison to the one-hearth entry. |
+| [George Glasgow, recorded at Glasgow in 1627](https://www.wikitree.com/wiki/Glasgow-1090) | DONE | Replaced the exact birth date with an approximate year and explained all three dates in the held sources. |
+| [George Glasgow, father at Kilwinning in 1688](https://www.wikitree.com/wiki/Glasgow-3120) | DONE | Saved the Kilwinning accounts check and the register references for the alternative 1683 mother readings. Biography save only. |
+| [Barbara Alason](https://www.wikitree.com/wiki/Allison-6866) | DONE | Saved the reciprocal Boog and Alassoun comparisons. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Saved the Munro and Knox directory and census trail, the three death candidates and the 1857 marriage comparison. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Saved the Campbell business archive limits and the 1826–1830 St Vincent deed-index check. |
+| [James Glasgow, baptised in 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Saved the West Calder Gloag and St Vincent deed comparisons and the remaining burial-index lead. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Saved the 1853 resignation report and Port Glasgow church and burial-source findings. |
+
+## 30 November 2026 — Calder court extracts and the Stevenston teind schedule
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow of Mid Calder](https://www.wikitree.com/wiki/Glasgow-991) | DONE | Added the published 1585 court extracts naming other people at Mureistoun and the limits of a tenancy succession inference. |
+| [Michael Glasgow of Brakpleuch](https://www.wikitree.com/wiki/Glasgow-3911) | DONE | Added the Bogend kinship comparison and the scope and access limits of the teind proceedings. |
+
+## 30 November 2026 — Lanark testament originals
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Cited CC14/5/2 images 737–738, corrected the death month to July 1623, and documented his widow Margaret Threipland and the three sons. |
+| [Helen Glasgow of Thankerton](https://www.wikitree.com/wiki/Glasgow-3909) | DONE | Cited CC14/5/2 images 965–967, corrected the death month to November 1626, and documented Peter Broun and their household evidence. |
+
+## 30 November 2026 — Quothquan family links
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Linked James younger of Corsankell, Glasgow-3921, as his uncertain father. Verified both proposed children on his profile. |
+| [John Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3296) | DONE | Replaced the previous Stephen father link with James of Quothquan, marked uncertain, and cited both original testaments in the biography. |
+| [Helen Glasgow of Thankerton](https://www.wikitree.com/wiki/Glasgow-3909) | DONE | Linked James of Quothquan as her uncertain father and verified the saved status. |
+
+## 30 November 2026 — Threipland and the Lanark testament reread
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Threipland](https://www.wikitree.com/wiki/Threipland-8) | DONE | Created the sourced profile, linked her as James’s spouse, and added the documented surname history and Kilbucho and Quothquan comparisons. |
+| [James Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Linked Margaret and transcribed John as the probable expansion of his son’s abbreviated name. |
+| [Helen Glasgow of Thankerton](https://www.wikitree.com/wiki/Glasgow-3909) | DONE | Transcribed Thomas’s bequest and cited the separately indexed 1630 Hellisgill comparison. |
+
+## 30 November 2026 — Margaret Threipland’s original testament
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Threipland](https://www.wikitree.com/wiki/Threipland-8) | DONE | Cited her original testament, added her named sons John and William, and recorded the probable February 1626 death reading. |
+| [James Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Cited Margaret’s original will for the reading of John and her named son William. |
+| [John Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3296) | DONE | Added Margaret’s identification of her son John as corroborating evidence for the uncertain comparison with the 1650 testator. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4456) | DONE | Created the record-defined 1626 profile, documented the estimated birth boundary and linked Margaret as his confident mother. |
+
+## 30 November 2026 — William Glasgow’s Quothquan testament reread
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [William Glasgow, named in 1626](https://www.wikitree.com/wiki/Glasgow-4456) | DONE | Verified James of Quothquan as confident father and cited the later testament’s Biggar son-in-law clause as an identity lead. |
+| [William Glasgow, indexed in 1648](https://www.wikitree.com/wiki/Glasgow-1521) | DONE | Transcribed the clause and explained why it makes the 1648 baptism a weaker match for the 1673 estate. |
+
+## 30 November 2026 — Kilbirnie James Glasgow profiles
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow, husband of Margaret Anderson](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Verified the live biography with the 1862 register details, the 1841 and 1851 household context and the unresolved 1837 candidate. |
+| [James Glasgow, 1837 defendant](https://www.wikitree.com/wiki/Glasgow-3507) | DONE | Verified the separate profile with residence implied only in 1837, the birthplace blank, and the two census households treated as comparisons. Trial file and precognition await access. |
+
+## 30 November 2026 — Original Ayrshire baptisms and Lanark testaments
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow, baptised 1683](https://www.wikitree.com/wiki/Glasgow-1065) | DONE | Cited the original baptism to George Glasgow and Jean Gardiner in Stevenston and distinguished the separate Jonet Young entry. |
+| [George Glasgow, husband of Jean Gardiner](https://www.wikitree.com/wiki/Glasgow-2714) | DONE | Added the original residence and cross-linked the 1685 executor comparison. |
+| [John Glasgow of Boog](https://www.wikitree.com/wiki/Glasgow-4453) | DONE | Added the newly confirmed 1683 Stevenston household and 1702 comparison, with the executor identity open. |
+| [George Glasgow, father in 1702](https://www.wikitree.com/wiki/Glasgow-4171) | DONE | Cited and quoted the original parish entry and its limited residence evidence. |
+| [Jean Glasgow, baptised 1702](https://www.wikitree.com/wiki/Glasgow-4105) | DONE | Added the original register spelling, parent wording and baptism date. |
+| [Helen Glasgow of Thankerton](https://www.wikitree.com/wiki/Glasgow-3909) | DONE | Added Peter Broun’s original testament, the Biggar witness and the later executrix. |
+| [Margaret Threipland of Quothquan](https://www.wikitree.com/wiki/Threipland-8) | DONE | Added the 1621 original documenting Thomas Threipland’s household in the same village. |
+| [John Glasgow of Stevenston](https://www.wikitree.com/wiki/Glasgow-1065) | DONE | Verified birth before his 1683 baptism and estimated birthplace Ayrshire. |
+| [John Glasgow of Boog](https://www.wikitree.com/wiki/Glasgow-4453) | DONE | Verified estimated birth before 1655 and uncertain death place at Boog. |
+| [Margaret Threipland](https://www.wikitree.com/wiki/Threipland-8) | DONE | Verified estimated birth before 1600 and uncertain death place at Quothquan. |
+
+## 30 November 2026 — Quothquan testament reattribution
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [William Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-4456) | DONE | Moved the 1673 testament here as the best-supported attribution and verified the death boundary and estimated Quothquan death place. |
+| [William Glasgow, baptised in 1648](https://www.wikitree.com/wiki/Glasgow-1521) | DONE | Removed the former death date and place, marked deceased with both fields unknown, and linked to the older William’s testament account. |
+
+## 30 November 2026 — Stevenston and South Leith George Glasgow
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [George Glasgow of Stevenston](https://www.wikitree.com/wiki/Glasgow-4457) | DONE | Created the sourced profile for Jean Gardiner’s husband, linked John of Boog as uncertain father, and verified the spouse and two children. |
+| [George Glasgow of Leith](https://www.wikitree.com/wiki/Glasgow-2714) | DONE | Preserved the Leith baptism and both parents. Moved the separately documented Stevenston household to Glasgow-4457. |
+| [John Glasgow of Boog](https://www.wikitree.com/wiki/Glasgow-4453) | DONE | Verified reciprocal son attachment and explained why the 1683 Stevenston parent is the preferred executor candidate. |
+| [Jean Gardiner](https://www.wikitree.com/wiki/Gardiner-6839) | DONE | Verified the marriage link to Glasgow-4457 and distinguished the Jonet Young baptism. |
+| [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-1064) | DONE | Linked George Glasgow-4457 as her confident father on the 1679 baptism evidence. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1065) | DONE | Linked George Glasgow-4457 as his confident father on the original 1683 baptism. |
+
+### Stewart’s Kilbirnie follow-up — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Saved and verified the original 1845 death-register excerpt, the 1841 return and the 1851 birthplace reading for the younger James Orr. Added the 1774 Margarat death index and the two Houston family comparisons without assigning the 1845 death or Houston parents to the 1799 mother. |
+| [James Glasgow, born 1799](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Saved and verified the indexed Crawford birth comparison and the family naming evidence, including Janet’s possible Kilbirnie birth entry. The working father remains uncertain. |
+| [Robert Glasgow, born 1827](https://www.wikitree.com/wiki/Glasgow-3309) | DONE | Saved and verified the 12 September 1851 Kilbirnie marriage citation and links to the five children recorded in 1861. |
+| [Janet Riddet](https://www.wikitree.com/wiki/Riddet-8) | DONE | Saved and verified her marriage and 1861 household, and cited the Kilbirnie birth candidate naming John Riddat and May Barclay. The parents remain unassigned. |
+
+### The younger James Orr in 1861 — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Saved and verified the 1861 West Indies birthplace, the conflicting 1851 readings and the identification of Janet Brown through the 1821 session and three children. |
+
+### Janet Riddet’s parents — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Janet Riddet](https://www.wikitree.com/wiki/Riddet-8) | DONE | Added the 1841 and 1851 census households and the parish and statutory indexes identifying her parents as John Riddet and Marion Barclay, indexed as May in the parish records. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Updated the family naming note to identify Marion Barclay as Janet’s mother, with a source for both recorded names and the remaining namesake question. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3309) | DONE | Added Janet’s parents and her address and occupation in the census before their marriage. |
+
+### Riddet and Barclay family links — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Janet Riddet](https://www.wikitree.com/wiki/Riddet-8) | DONE | Connected both existing parents and verified both links marked confident. |
+| [John Riddet](https://www.wikitree.com/wiki/Riddet-10) | DONE | Verified as Janet’s father and listed with his existing spouse May Barclay. |
+| [May Barclay](https://www.wikitree.com/wiki/Barclay-5050) | DONE | Verified as Janet’s mother and listed with her existing spouse John Riddet. |
+| [Duplicate John entry](https://www.wikitree.com/wiki/Riddet-28) | DONE | Moved Janet’s father link to Riddet-10. The unlinked duplicate points to the established profile. |
+
+### Kilbirnie Orr and Houston death transcriptions — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Saved and verified the 1867 identification of Janet Brown’s widower, the separate 1855 death naming Jean Craig, and the conflicting Margaret Houston death transcriptions. The younger James Orr’s relationship to Ann remains open. |
+
+### Marion Glasgow’s naming note and family links — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Marion Glasgow](https://www.wikitree.com/wiki/Glasgow-4408) | DONE | Added and verified a sourced research note linking her maternal grandmother, Marion Barclay, as a possible namesake. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3309) | DONE | Linked Janet’s parents, John Riddet and Marion Barclay, in the existing biography and verified the saved text. |
+
+### Munro and Knox evidence from Tradeston — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added John Munro’s 1861 death transcription and the conflict with the father in the 1799 baptism. Linked Mary Munro and Samuel Glasgow through their 1857 marriage. |
+| [Mary Munro](https://www.wikitree.com/wiki/Munro-7307) | DONE | Cited the 1857 marriage, named the recorded parents, linked the 1851 household and corrected her estimated birth year to 1833. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-3854) | DONE | Cited the marriage and his occupation and corrected his estimated birth year to 1830. |
+
+### Kilbirnie Munro proceedings and Logan namesake — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Saved and verified the original 24 March 1799 kirk-session evidence about Daniel Munro, the follow-up minutes and the 1809 death of the Logan namesake. |
+
+### Elder Margaret Houston’s burial transcription — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Cited the 18 May 1774 Findmypast transcript identifying Margaret as James Houston’s child and giving her residence. The reported cause awaits the image. |
+
+### Ann Houston, wife of Hugh Bell — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | OPEN | Drafted the comparison with Hugh Bell’s wife, distinguished by the 1832 marriage and childbirth and 1835 death. Awaiting a focus-preserving WikiTree write connection. |
+
+### Margarat Houston’s original death entry — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added and verified a blockquote from the original 18 May 1774 death register confirming death of the pox and identifying James Houston as a collier at Kilbirnie. |
+
+### FamilySearch Irvine burgesses, heirs and shipping ledgers — 30 November 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1077) | DONE | WikiTree confirmed the save of the supplied 1740 burgess reading and the cited index entry for Agnes Ferguson. |
+| [James Glasgow, surgeon](https://www.wikitree.com/wiki/Glasgow-4124) | DONE | Saved and verified the supplied Marion Hall or Bathgate index reading alongside the 1716 will. |
+| [James Glasgow, baptised 1711](https://www.wikitree.com/wiki/Glasgow-4100) | DONE | WikiTree confirmed the save of the 1740 burgess and 1766 heir comparisons, with the identities qualified. |
+| [Agnes Ferguson](https://www.wikitree.com/wiki/Ferguson-15168) | OPEN | Drafted the supplied Carletown service index entry. The focus check stopped the separate profile edit. |
+| [James Glasgow, baptised 1750](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Saved and verified the 1787 Irvine ledger comparison and image link on 2 December. The entry names the vessel Jean. The man’s identity remains uncertain. |
+| [Isobel Glasgow Rankine](https://www.wikitree.com/wiki/Glasgow-1127) | OPEN | Preserved the Mary Glasgow comparison in the local research. The separate live profile is managed by Alexandra Crouch and the additional index wording awaits an independent image check. |
+
+### Jane Elder Glasgow and Captain Robert — 1 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jane Elder Glasgow](https://www.wikitree.com/wiki/Glasgow-3416) | DONE | Saved and verified the sourced biography, middle name Elder, Fraserburgh death place and confident father flag for Captain Robert. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Saved and verified the linked biography paragraph citing Jane’s baptism, census, marriage notice and death notice. |
+
+### Margaret Sym Glasgow’s death notice — 1 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Sym Glasgow](https://www.wikitree.com/wiki/Glasgow-3417) | DONE | Saved and verified the baptism, census and newspaper citations, the Edinburgh death address and confident flags for both parents. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Saved and verified the linked paragraph on his eldest daughter Margaret Sym, with her baptism and indexed death notice. |
+
+### Margaret Williamson Glasgow — 1 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Williamson Glasgow](https://www.wikitree.com/wiki/Williamson-22514) | DONE | Saved and verified the banns, wedding and death notices, the three linked baptism citations, the uncertain birth year of about 1807, and the research note comparing Janet Ritchie with the widow Margaret. |
+
+### Margaret Sym and the Williamson family — 1 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Sym Williamson](https://www.wikitree.com/wiki/Sym-76) | DONE | Created and verified the sourced profile, checked the separate Menzies namesake, and linked her as Archibald’s spouse and Margaret’s mother. Added the probable 1841 Bay Street census match. The 1849 death identification is qualified. |
+| [Margaret Williamson Glasgow](https://www.wikitree.com/wiki/Williamson-22514) | DONE | Verified both parents as confident, added the indexed 19 October 1807 Glasgow entry, and cited the two 1804 marriage entries. |
+| [Rev. Archibald Williamson](https://www.wikitree.com/wiki/Williamson-22515) | DONE | Verified the amended ministry biography, family citations, estimated birth about 1766, and death in February 1810 with both reported days explained. |
+
+### Williamson birth and burial evidence — 1 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Williamson Glasgow](https://www.wikitree.com/wiki/Williamson-22514) | DONE | Saved and verified the indexed birth date of 19 October 1807, the corroborating birth transcript and the age discrepancy in the 1839 death notice. |
+| [Rev. Archibald Williamson](https://www.wikitree.com/wiki/Williamson-22515) | DONE | Saved and verified his burial at Ramshorn & Blackfriars on 19 February 1810, age 46, and the revised birth estimate about 1764. The exact death day remains disputed. |
+
+### Robert Orr from Kilbirnie to Grantsville — 1 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Orr](https://www.wikitree.com/wiki/Orr-1102) | DONE | Added the parish birth and baptism transcript, the 1851 Dregbutts household, the correct Falcon passenger entry, the original 1870 Grantsville census and the 1887 death notice index. Entered 4 August 1802 as an uncertain birth date and retained the family account's 1803 date for comparison. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the linked evidence tracing the Orr household from Kilbirnie to Grantsville. The identity of the 1799 and 1802 mothers named Ann Houston remains open. |
+
+## 2026-12-01
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the original Calder tax evidence and saved the qualified research note. |
+| [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-3406) | DONE | Added the original Calder tax evidence and saved the qualified research note. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the original West Calder account source and saved the qualified research note. |
+| [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-3406) | DONE | Added the original West Calder account source and saved the qualified research note. |
+| [Andrew Glasgow (1764)](https://www.wikitree.com/wiki/Glasgow-3404) | DONE | Added the original West Calder account source and saved the qualified research note. |
+| [Andrew Glasgow (1747)](https://www.wikitree.com/wiki/Glasgow-1333) | DONE | Added the original West Calder account source and saved the qualified research note. |
+| [Ann Crawford or Glasgow](https://www.wikitree.com/wiki/Crawford-32708) | DONE | Added the Kilbirnie poor-relief index as a provisional match. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the published source for his role in the Dunlop marriage contract. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the original Laborde settlement and verified its 1790 acknowledgment citation. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the original Patrick Wilkie burial and qualified the 1790 case. Verified the live save. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2952) | DONE | Added the 1806 Kingstown property and coppersmith and plumber deeds. Verified the saved sources. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Added the original 1816 power of attorney and verified the saved source. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2952) | DONE | Added the original 1816 power of attorney and verified the saved source. |
+| [Amelia Glasgow](https://www.wikitree.com/wiki/Glasgow-3789) | DONE | Added the original 1816 power of attorney and verified the saved source. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2952) | DONE | Added the original 1816 St Vincent will and verified the saved source. |
+| [Amelia Glasgow](https://www.wikitree.com/wiki/Glasgow-3789) | DONE | Added the original 1816 St Vincent will and verified the saved source. |
+| [Amelia Theobalds](https://www.wikitree.com/wiki/Theobalds-120) | DONE | Added the original 1816 St Vincent will and verified the saved source. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2952) | DONE | Cited the 1817 St Vincent deed naming Andrew Wilson as trustee under John’s will and Francis Brown as his attorney. Verified the live save. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Cited the June 1817 purchase with Francis Brown and linked to Brown’s separate October transaction under John’s will. Verified the live save. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the sourced exclusion of William Orr of West Lochridge, the Beith tailor comparison, and both 1860 Kilbirnie death index entries. Verified the saved biography. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added both 1809 Kilbirnie William Orr births, corrected James Orr’s recorded occupation in 1809 to collier, and cited the early burial comparisons. Distinguished the two same-age 1888 Irvine registrations and documented the merchant’s family notices. Verified both live saves. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Cited William Orr and Margaret Crawford’s 1832 marriage, their daughter Jean and the Muir connection, the 1871 surname discrepancy and the 1881 Bridge Street gardener. Verified the live save. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added the original 1809 birth and 1888 death entries, corrected the October record to Janet Orr, and explained the age and father’s given-name discrepancy. Verified the saved biography and both source links. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Checked the 1840 James Orr claim, added the Cockstone memorial and quoted the original 1817 Bridge entry. The death of Ann’s husband remains unverified. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added the 1790 case against Patrick and James Wilkie and cited the St Vincent lease assignments and Haddington family entry. Verified the saved research note. The father link to Glasgow-1573 stays uncertain. |
+
+- [[Glasgow-1076]] — DONE 1 December 2026. Added the July 1802 St George parish entry naming Glasgow and Brown as enslavers. Saved and verified on the live profile. The clerk gives surnames only.
+
+- [[Glasgow-1142]] — DONE 1 December 2026. Added the Edinburgh James Gloag and Leith James Glasgow directory comparisons with exact page citations and verified the live save. The 1789 certificate holder and the Nethermiln father remain unidentified.
+
+- [[Glasgow-1076]] — DONE 1 December 2026. Cited the original McFee deeds for Pennistons and Jambou Vale, corrected the printed thesis page to 79 and added the Campbell letterbook page reference. Verified the live save.
+
+- [[Glasgow-4461]] — Created and verified from the Stevenston baptism, kirk session and household records. Added the likely 1821 death as uncertain and linked William from Glasgow-1142.
+
+- [[Glasgow-1142]] — DONE. Saved the Lochwinnoch Kirk Session comparison and two citations. The Nethermiln identification remains open.
+
+- [[Glasgow-1142]] — DONE. Saved the 1804 sequestration and 1800 Alexander Glasgow index references, with their identity limits.
+
+- [[Houston-4780]] — Saved the Greenock and Paisley sources for the cooper James Orr, with his mother Margaret Love and the distinction from the 1802 Newton shoemaker.
+
+- [[Glasgow-1142]] — DONE. Saved the West Calder and Linlithgow minutes check with original citations. The reported death place remains unverified.
+
+## 2 December 2026 — the Bridge relief and the St Vincent planter
+
+- [[Houston-4780]] — DONE. Added and verified the February 1816 committee minute naming James Orr at Bridge and compared it with the 1817 distributions and death. The Newton shoemaker identification remains open.
+- [[Glasgow-1573]] — DONE. Added and verified the 1804–1816 poor-fund search for the child of Ann Houston.
+- [[Glasgow-1142]] — DONE. Added and verified the 1779 dispatch naming a St Vincent planter as a same-name comparison.

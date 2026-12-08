@@ -113,13 +113,17 @@ def external_relations(items: list[dict], role: str, catalogue_by_id: dict[str, 
 def selects_working_parent(assessment: dict) -> bool:
     # The workbench may mark an existing attachment as selected. Its grade
     # belongs on the recorded relationship, not on a new hypothesis edge.
+    # Later research may establish a former hypothesis without clearing the
+    # legacy selection flag; send it through the reviewed-record path instead.
     return (assessment.get('working_selection') is True
+            and assessment.get('status') not in {'proved', 'confident', 'strongly_supported'}
             and assessment.get('allow_new_relationship') is not False and (
         assessment.get('attachment_status') != 'attached'
         or bool(assessment.get('working_parent_replacement'))))
 
 
-def apply_working_hypotheses(people: list[dict], assessments: list[dict], parent_aliases: dict | None = None) -> int:
+def apply_working_hypotheses(people: list[dict], assessments: list[dict], parent_aliases: dict | None = None,
+                             *, captured_fathers: dict | None = None) -> int:
     """Overlay explicitly selected tentative father links onto the local model."""
     by_id = {person["id"]: person for person in people}
     approved = {a.get('assertion_id'): a for a in assessments if a.get('publication_status') == 'approved'}
@@ -141,6 +145,14 @@ def apply_working_hypotheses(people: list[dict], assessments: list[dict], parent
         if not child or not father or child == father:
             raise ValueError(f"Working hypothesis {assessment.get('assertion_id', '<unknown>')} must define father and child perspectives")
         if child not in by_id or father not in by_id:
+            survivor = parent_aliases.get(child)
+            if child not in by_id and survivor in by_id and father in by_id:
+                # The official merge removed a duplicate child. Leave the
+                # survivor's own assessment and topology untouched.
+                by_id[survivor].setdefault('retiredWorkingFatherClaims', []).append(dict(
+                    child=child, father=father, status=assessment['status'],
+                    assertion_id=assessment['assertion_id']))
+                continue
             raise ValueError(f"Working hypothesis {assessment.get('assertion_id', '<unknown>')} has an endpoint outside the public model")
         existing = [row for row in by_id[child]["parents"] if row.get("role") == "father"]
         resolution = assessment.get('parent_alias_resolution') or {}
@@ -184,6 +196,19 @@ def apply_working_hypotheses(people: list[dict], assessments: list[dict], parent
                 or alternative.get('perspectives', {}).get(child, {}).get('relationship') != 'father'):
             raise ValueError('Working parent replacement requires the captured father or a reviewed local selection, and a retained alternative with its prior grade')
         if existing and not replaces and any(row.get('id') != father and row not in aliases for row in existing):
+            capture = (captured_fathers or {}).get(child, {})
+            # A later, independently captured tree field is an observation,
+            # not proof. Hold the old proposed edge without deleting its claim.
+            if (len(existing) == 1 and not existing[0].get('withheld')
+                    and capture.get('id') == existing[0].get('id')
+                    and capture.get('date', '') > assessment.get('assessment_date', '')
+                    and assessment.get('source_ids') and assessment.get('basis')):
+                by_id[child]['workingFatherHeld'] = dict(
+                    id=father, name=by_id[father]['name'], status=assessment['status'],
+                    assertion_id=assessment['assertion_id'], capturedFather=capture['id'],
+                    recordedUpdate=capture['date'],
+                    reason='The newer WikiTree attachment conflicts with this earlier hypothesis; neither is established by the attachment.')
+                continue
             raise ValueError(f"Working hypothesis {assessment.get('assertion_id', '<unknown>')} conflicts with existing father of {child}")
         if not existing or aliases or replaces:
             if child in selected_children:
@@ -251,7 +276,8 @@ def apply_working_hypotheses(people: list[dict], assessments: list[dict], parent
     return len(selected)
 
 
-def apply_working_mothers(people: list[dict], assessments: list[dict], site_root: Path | None = None) -> int:
+def apply_working_mothers(people: list[dict], assessments: list[dict], site_root: Path | None = None,
+                          *, captured_mothers: dict | None = None) -> int:
     """Carry independently selected maternal claims beside a working father."""
     by_id = {p['id']: p for p in people}
     approved = {a.get('assertion_id'): a for a in assessments if a.get('publication_status') == 'approved'}
@@ -322,7 +348,12 @@ def apply_working_mothers(people: list[dict], assessments: list[dict], site_root
         if existing and not replacement and not projected:
             recorded = {r.get('id') for r in existing if not r.get('withheld') and r.get('id')}
             public = published_mothers(child)
-            if (recorded and recorded <= {r.get('id') for r in public if r.get('tree_relationship') is True}
+            capture = (captured_mothers or {}).get(child, {})
+            same_later_attachment = (len(existing) == 1 and recorded == {mother}
+                                     and capture.get('id') == mother
+                                     and capture.get('date', '') > a.get('assessment_date', ''))
+            if (recorded and (same_later_attachment
+                              or recorded <= {r.get('id') for r in public if r.get('tree_relationship') is True})
                     and any(r.get('id') == mother and r.get('assertion_id') == a['assertion_id'] for r in public)):
                 # A dossier that presents both claims does not authorize
                 # replacing the recorded mother in the Atlas.
@@ -1035,13 +1066,37 @@ def generate_model(catalogue_path: Path, prior: dict) -> dict:
     except FileNotFoundError:
         assessments = []
     aliases_path = ROOT / 'data/wikitree/live-profile-overrides.json'
-    parent_aliases = json.loads(aliases_path.read_text()).get('redirects', {}) if aliases_path.exists() else {}
+    captures = json.loads(aliases_path.read_text()) if aliases_path.exists() else {}
+    parent_aliases = captures.get('redirects', {})
+    captured_parents = {'father': {}, 'mother': {}}
+    for role, observed in captured_parents.items():
+        for child, row in captures.get('profiles', {}).items():
+            parent = next((r.get('id') for r in catalogue_by_id.get(child, {}).get(role, [])
+                           if r.get('id') in public_ids and not r.get('withheld')), None)
+            stamp = str(row.get('Touched') or '')[:8]
+            raw_id = profiles.get(parent, {}).get('Id')
+            field = row.get(role.title())
+            if (row.get('Name') == child and field and raw_id
+                    and str(field) == str(raw_id) and re.fullmatch(r'\d{8}', stamp)):
+                observed[child] = dict(id=parent, date=f'{stamp[:4]}-{stamp[4:6]}-{stamp[6:]}')
     seeded_public = apply_public_families(people, ROOT / 'www', assessments=assessments, add_only=True)
     restored_family_ids = apply_recorded_family_restorations(people, assessments)
     family_aliases = reviewed_family_aliases(assessments, parent_aliases, {p['id'] for p in people})
     from tools.queue_catalogue_creations import native_creation_merges
     native_aliases, _ = native_creation_merges(ROOT)
     model_ids = {p['id'].casefold(): p['id'] for p in people}
+    # Official profile merges can retire a previously overlaid working subject.
+    # Resolve only chains that end at a canonical public person.
+    for old, route_id in parent_aliases.items():
+        seen = {old}
+        while route_id in parent_aliases and route_id not in seen:
+            seen.add(route_id)
+            route_id = parent_aliases[route_id]
+        canonical = model_ids.get(route_id.casefold())
+        if route_id not in seen and canonical and old.casefold() not in model_ids:
+            if family_aliases.get(old, canonical) != canonical:
+                raise ValueError('Conflicting captured family alias: ' + old)
+            family_aliases[old] = canonical
     for old, route_id in native_aliases.items():
         current = model_ids.get(route_id.casefold())
         if current is None:
@@ -1050,8 +1105,8 @@ def generate_model(catalogue_path: Path, prior: dict) -> dict:
             raise ValueError('Conflicting native family alias: ' + old)
         family_aliases[old] = current
     reviewed_parent_ids = apply_reviewed_parent_replacements(people, assessments)
-    hypotheses = apply_working_hypotheses(people, assessments, parent_aliases)
-    maternal_hypotheses = apply_working_mothers(people, assessments, ROOT / 'www')
+    hypotheses = apply_working_hypotheses(people, assessments, parent_aliases, captured_fathers=captured_parents['father'])
+    maternal_hypotheses = apply_working_mothers(people, assessments, ROOT / 'www', captured_mothers=captured_parents['mother'])
     public_family_sync = apply_public_families(people, ROOT / 'www', assessments=assessments)
     public_family_sync['publicFamilyNewIds'] = sorted(set(
         seeded_public['publicFamilyNewIds'] + public_family_sync['publicFamilyNewIds']))

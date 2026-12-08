@@ -72,7 +72,11 @@
     "An existing WikiTree identity for the Saltcoats sailor requires a documentary bridge; do not add the widow or daughters to Glasgow-1030 on name and chronology alone.",
     "No ancestry follows from John Broune's cautioner role."
   ],
-  "profiles": [["Glasgow-1030", "John Glasgow: excluded as the present Saltcoats identity"], ["Glasgow-3539", "Mary Glasgow: not established as this sailor's daughter"]],
+  "profiles": [
+    ["Glasgow-4152", "John Glasgow, sailor and testator named in CC9/7/27"],
+    ["Glasgow-1030", "John Glasgow: excluded as the present Saltcoats identity"],
+    ["Glasgow-3539", "Mary Glasgow: not established as this sailor's daughter"]
+  ],
   "confidence_statement": "All three original PDF pages visually examined, with enlarged opening, children and caution crops. High confidence in the document type, occupation/locality, widow and explicit child clauses. The pale accounts remain only selectively read. Earlier maintained findings were consulted after the fresh image pass. This is not a complete diplomatic transcription; editorial expansions and uncertainties are bracketed.",
   "reviewer": "LLM-assisted fresh visual review, followed by comparison with maintained findings"
 }

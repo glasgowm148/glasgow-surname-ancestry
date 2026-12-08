@@ -630,7 +630,21 @@ def render(branch, group, families, authored, registry, rows, geo, places=None, 
     status = story.get('status') or {'label':'Evidence-led study · connections under review','tone':'unresolved'}
     facts = story.get('facts') or [dict(value=period,label='record span'),dict(value=len(members),label='people in the study'),dict(value=len(rows),label='catalogue records')]
     body = f'<section id="study-hero" class="sp-hero"><a class="sp-back" href="/branches/">← All families &amp; studies</a><p class="sp-kicker">{esc(study_label or story.get("kicker") or study_place_links.FAMILY_STUDY)}</p><h1>{esc(story["title"])}</h1><p class="sp-standfirst">{inline(story.get("standfirst"))}</p><span class="sp-pill sp-{tone(status.get("tone"))}">{esc(status.get("label"))}</span> <a class="sp-evidence-guide" href="{evidence_labels.GUIDE_URL}">{evidence_labels.GUIDE_LABEL}</a><p class="sp-place">{esc(period)} · {esc(place)}</p>'+(f'<p class="sp-reviewed sp-keep">Study last updated <time datetime="{esc(story["reviewed"])}">{esc(long_date(story["reviewed"]))}</time></p>' if long_date(story.get('reviewed')) else '')+'<div class="sp-facts">'+''.join(f'<div><strong>{esc(f.get("value"))}</strong><span>{esc(f.get("label"))}</span></div>' for f in facts)+'</div></section>'
+    clusters = story["clusters"]
+    show_cards = bool(clusters) and not (len(clusters) == 1 and set(clusters[0]["people"]) == set(members))
+    family_links = []
+    for cluster in story['clusters']:
+        anchor = esc(cluster['id'])
+        title = esc(cluster['title'])
+        # Keep the opening short. Each card below lists the full household.
+        members_preview = ', '.join(person(slug, registry) for slug in cluster['people'][:2])
+        members_note = f' · {members_preview}' if members_preview else ''
+        target = f'cluster-{anchor}' if show_cards else 'study-evidence'
+        family_links.append(f'<li><a href="#{target}">{title}</a>{members_note}</li>')
+    family_overview = ('<ul class="sp-place-list">' + ''.join(family_links) + '</ul>'
+                       if family_links else '<p><a href="#study-evidence">Read the records and people covered</a></p>')
     body += '<div class="sp-intro">'+section('question','The question at the heart of this study',f'<blockquote>{inline(story.get("question"))}</blockquote><p>{inline(story.get("answer"))}</p><aside class="sp-boundary"><strong>What this does not show</strong><p>{inline(story.get("boundary"))}</p></aside>')
+    body += section('families','Families covered',family_overview)
     body += locator(sid,rows,geo)+'</div>'+timeline(story,rows)
     chapters = ''
     for i,c in enumerate(story.get('chapters') or []):
@@ -649,7 +663,7 @@ def render(branch, group, families, authored, registry, rows, geo, places=None, 
         if len(people) > 12:
             chips = f'<details><summary>{len(people)} people in this group</summary>{chips}</details>'
         cards += f'<article class="sp-cluster local-family-card sp-{tone(c.get("status"))}" id="cluster-{esc(c["id"])}">{tone_label(tone(c.get("status")), "sp-pill", str(c.get("status_label") or TONES[tone(c.get("status"))]))}<h3>{esc(c.get("title"))}</h3><p class="sp-caption">{esc(" · ".join(filter(None,[str(c.get("place") or ""),str(c.get("period") or "")])))}</p><p class="local-family-basis">{inline(c.get("summary"))}</p>'+chips+f'<p class="local-family-boundary sp-boundary{"" if c.get("boundary") else " sp-keep"}"><strong>Still open:</strong> {inline(c.get("boundary") or "No relationship is inferred from being listed in this group.")}</p></article>'
-    if story['clusters'] and not (len(story['clusters']) == 1 and set(story['clusters'][0]['people']) == set(members)):
+    if show_cards:
         body += section('clusters','Households and possible groups',GROUPS_NOTE+cards+'</div></div>'+connections(story, rows))
     ladder = story.get('ladder') or {}
     if any(ladder.values()): body += section('ladder','How much can we say?',GUIDE+'<div class="sp-ladder">'+''.join(f'<article class="sp-{t}"><h3>{tone_label(t)}</h3><ul>'+''.join(f'<li>{inline(v)}</li>' for v in ladder.get(t) or [])+'</ul>'+('' if ladder.get(t) else '<p class="sp-empty sp-keep">No separate claim assigned at this level.</p>')+'</article>' for t,label in TONES.items())+'</div>')
@@ -681,6 +695,15 @@ def render(branch, group, families, authored, registry, rows, geo, places=None, 
     evidence += f'<p class="sp-caption">{inline(story.get("sources_note") or "Source provenance and individual uncertainties are retained in the linked profiles and dated record entries.")}</p>'
     from bs4 import BeautifulSoup
     page = BeautifulSoup('<main class="sp-page">'+body+section('evidence','Sources & people',evidence)+'</main>', 'html.parser')
+    # Prefer the household card. Some register-based studies have only a list
+    # of people in the evidence section.
+    anchored = set()
+    for selector in ('#study-clusters a[href]', '#study-evidence a[href]'):
+        for anchor in page.select(selector):
+            target = re.fullmatch(r'/people/([a-z0-9_-]+)\.html', anchor['href'])
+            if target and target[1] not in anchored:
+                anchor['id'] = 'study-person-' + target[1]
+                anchored.add(target[1])
     seen = set()
     for paragraph in page.select('p'):
         if 'sp-keep' in (paragraph.get('class') or []): continue

@@ -18,7 +18,7 @@ def records_body(records: list[dict]) -> str:
     quality_names = {'original': 'Original', 'derivative': 'Index / transcription', 'secondary': 'Secondary', 'tree_only': 'Tree / profile only', 'unknown': 'Unclassified'}
     quality_totals = ''.join(f'<li><span>{label}</span><strong>{qualities[key]:,}</strong></li>' for key, label in quality_names.items())
     return f'''<header class="records-hero">
-<div><p class="records-eyebrow">Historical records</p><h1>Research records</h1><p class="records-intro">Each entry connects a person to a record or event. A will naming four relatives can have four entries here. Browse collected references in the <a href="/sources/">Source Library</a>. <a href="/evidence/">How to read the evidence</a> explains the labels on each record.</p></div>
+<div><p class="records-eyebrow">Historical records</p><h1>Search records and references</h1><p class="records-intro">Search records linked to people and other references collected by the project. Each record entry connects a person to an event. A will naming four relatives can have four entries here. Browse collected references in the <a href="/sources/">Source Library</a>. <a href="/evidence/">How to read the evidence</a> explains the labels on each record.</p><p><a href="/records/source-copies/">Source copies to obtain</a></p></div>
 <div class="records-total"><strong>{len(records):,}</strong><span>record entries</span></div>
 </header>
 <div class="records-status-strip" aria-label="Citation coverage">
@@ -31,9 +31,11 @@ def records_body(records: list[dict]) -> str:
 <section class="record-search-panel" aria-labelledby="records-search-heading">
 <h2 id="records-search-heading" class="sr-only">Find records</h2>
 <label class="records-query"><span>Search records</span><input id="record-query" type="search" placeholder="Name, WikiTree ID, place or source…" aria-describedby="records-search-hint"></label>
+
 <p id="records-search-hint" class="records-search-hint">Try Glasgow-951, Lisnagaver or marriage. Filters update results as you type.</p>
 <div class="records-filter-grid">
-<label><span>Region</span><select id="record-region"><option value="">All regions</option>{options(regions)}</select></label>
+<label><span>Place</span><input id="record-place" type="search" placeholder="Parish or townland"></label>
+<label><span>Record region</span><select id="record-region"><option value="">All regions</option>{options(regions)}</select></label>
 <label><span>Record type</span><select id="record-category"><option value="">All record types</option>{options(categories)}</select></label>
 <label><span>From year</span><input id="record-from" type="number" placeholder="Any" aria-label="From year"></label>
 <label><span>To year</span><input id="record-to" type="number" placeholder="Any" aria-label="To year"></label>
@@ -42,6 +44,12 @@ def records_body(records: list[dict]) -> str:
 </div>
 <div class="records-filter-footer"><span>Dates and places refer to the person’s recorded event.</span><button id="record-reset" type="button">Clear filters</button></div>
 </section>
+<section class="unified-search" id="unified-search" aria-labelledby="unified-search-heading">
+<h2 id="unified-search-heading">Other collected references <small id="unified-source-count" aria-live="polite"></small></h2>
+<p>Name, place and year apply to both groups. Record type, region and citation filters apply to the <a href="#person-record-results">records linked to people</a>.</p>
+<div id="unified-source-results"></div><button type="button" id="more-source-results" hidden>Show more references</button>
+</section>
+<h2 id="person-record-results">Records linked to people</h2>
 <div class="records-results-toolbar"><p id="record-count" role="status" aria-live="polite">Loading records…</p><label class="records-sort"><span>Sort by</span><select id="record-sort"><option value="date-asc">Oldest first</option><option value="date-desc">Newest first</option><option value="name">Person name</option></select></label></div>
 <noscript><p class="records-empty">Enable JavaScript to search records, or <a href="/data/records-index.json">download the complete records index</a>.</p></noscript>
 <div id="record-results" class="record-results" aria-label="Record results"></div>

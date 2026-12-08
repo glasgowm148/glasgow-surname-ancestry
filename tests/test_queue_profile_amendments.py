@@ -21,6 +21,40 @@ class ReviewedQueueAmendmentsTests(unittest.TestCase):
                 (root / 'native.wiki').write_text(native + '\n\n```text\nA source quotation.\n```\n\nA further source.')
                 self.assertIn('A further source.', catalogue._extract_profile_draft({'draft_path': 'native.wiki'}))
 
+    def test_source_batch_draft_is_scoped_to_the_exact_catalogue_id(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            native = '== Biography ==\n{}.<ref>Original record.</ref>\n== Sources ==\n<references />'
+            (root / 'batch.wiki').write_text(
+                '<!-- record-first: First person -->\n' + native.format('First person')
+                + '\n\n<!-- record-second: Second person -->\n' + native.format('Second person') + '\n'
+            )
+            with patch.object(catalogue, 'PROJECT_ROOT', root):
+                self.assertEqual(catalogue._extract_profile_draft({
+                    'draft_path': 'batch.wiki', 'catalogue_id': 'record-second'
+                }), native.format('Second person'))
+                self.assertEqual(catalogue._extract_profile_draft({'draft_path': 'batch.wiki'}), '')
+                self.assertEqual(catalogue._extract_profile_draft({
+                    'draft_path': 'batch.wiki', 'catalogue_id': 'record-missing'
+                }), '')
+
+    def test_native_replacement_keeps_archived_commented_biography(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            visible = '== Biography ==\nReviewed account.\n== Sources ==\n<references />'
+            archived = '\n<!--\n== Biography ==\nEarlier material.\n== Sources ==\n-->'
+            (root / 'native.wiki').write_text(visible + archived)
+            with patch.object(catalogue, 'PROJECT_ROOT', root):
+                self.assertEqual(catalogue._extract_profile_draft({'draft_path': 'native.wiki'}), visible + archived)
+
+    def test_retired_reviewed_amendment_has_no_public_replacement(self):
+        specs, report = {}, []
+        self.assertEqual(merge_amendments(specs, {'Glasgow-1': {}}, {'Glasgow-2': {}}, report,
+                                          redirects={'Glasgow-1': 'Glasgow-2'}), set())
+        self.assertEqual(specs, {})
+        self.assertEqual(report[0]['kind'], 'redirected')
+        self.assertIn('Glasgow-2', report[0]['reason'])
+
     def test_queue_cards_keep_filters_on_the_catalogue_route(self):
         with tempfile.TemporaryDirectory() as directory:
             web = Path(directory)

@@ -88,6 +88,34 @@ class RecordDetails(unittest.TestCase):
             self.assertEqual(details.repair_legacy_lookups(web), {})
             self.assertEqual(json.loads(alias.read_text()), notice)
 
+            provider_alias = 'ancestry-999-111'
+            put(root / details.RETIRED_URLS.parent / 'legacy-record-lookups-20261208.json', {
+                'published_on': '2026-12-07', 'bundle_sha256': 'b' * 64,
+                'records': {provider_alias: [current, source, url]},
+            })
+            put(source_json, dict(doc, records=[{'id': current}]))
+            self.assertEqual(details.repair_legacy_lookups(web), {'legacy_record_lookups': 1})
+            restored = json.loads(alias.with_name(provider_alias + '.json').read_text())
+            self.assertEqual(restored['canonical_record_id'], current)
+            self.assertEqual(restored['legacy_lookup_release'], '2026-12-07')
+
+            prior_alias = '2' * 16
+            put(root / details.RETIRED_URLS.parent / 'legacy-record-lookups-20261201.json', {
+                'published_on': '2026-11-30', 'bundle_sha256': 'c' * 64,
+                'records': {prior_alias: [provider_alias, source, url]},
+            })
+            self.assertEqual(details.repair_legacy_lookups(web), {'legacy_record_lookups': 1})
+            self.assertEqual(json.loads(alias.with_name(prior_alias + '.json').read_text())['superseded_by'], current)
+
+            put(root / details.RETIRED_URLS.parent / 'legacy-record-lookups-20261209.json', {
+                'published_on': '2026-12-08', 'bundle_sha256': 'd' * 64,
+                'records': {current: [provider_alias, source, url]},
+            })
+            # Newer archived aliases may point both ways if the original ID
+            # becomes current again. Keep its indexed document authoritative.
+            self.assertEqual(details.repair_legacy_lookups(web), {})
+            self.assertEqual(json.loads(alias.with_name(current + '.json').read_text())['record_id'], current)
+
 
 if __name__ == '__main__':
     unittest.main()

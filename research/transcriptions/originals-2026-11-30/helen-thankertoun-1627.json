@@ -1,0 +1,132 @@
+{
+  "id": "helen-thankertoun-1627",
+  "testator_profile": "Glasgow-3909",
+  "title": "Helen Glesgow, spouse of Peter Broun in Thankerton",
+  "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, register images 965–967",
+  "date": "Died November 1626; confirmed 8 January 1627",
+  "reviewed_at": "2026-11-30",
+  "source_files": [
+    "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00965-.pdf"
+  ],
+  "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills",
+  "source_label": "Scotland’s People wills and testaments",
+  "source_access_note": "The full licensed register images are held in the research archive. Preview: Crown copyright, National Records of Scotland / Scotland’s People.",
+  "reviewed_pages": [
+    965,
+    966,
+    967
+  ],
+  "coverage": "Working transcription of the original register entry, with gaps and tentative readings in the accounts and worn passages.",
+  "provenance": {
+    "method": "Visual review of the relevant original register clauses.",
+    "source_sha256": {
+      "data/private/withheld-public-assets/lanark-testaments-1624-1627/ScotlandsPeople_CC001400005-00002-00965-.pdf": "ce9cfb9d6dc21ff75c02a90ef5e757ad4b0b7430a2ee3715129bff3302899902"
+    }
+  },
+  "plain_english": [
+    "Helen Glesgow, wife of Peter Broun in Thankerton, died in November 1626. Her testament was confirmed on 8 January 1627.",
+    "Helen appoints her husband Peter as sole executor and mentions her son Thomas. In court Peter identifies Helen as his spouse.",
+    "The testament also makes bequests to children of the late William. His surname remains uncertain."
+  ],
+  "findings": [
+    "The testament and confirmation establish Helen’s marriage to Peter Broun and distinguish her son Thomas from the husband’s executor role."
+  ],
+  "changes_from_previous": [
+    "Original register images replace the earlier index-only evidence."
+  ],
+  "unresolved": [
+    "Thomas’s surname and father. The manuscript passages reviewed give no identification of Helen’s own parents.",
+    "The surname looks like Stevin. The 1630 index entry for Thomas Steven at Helisgill in Lesmahagow is a lead; no linked record or WikiTree profile establishes that he was Helen’s son."
+  ],
+  "profiles": [
+    [
+      "Glasgow-3909",
+      "Helen Glesgow"
+    ]
+  ],
+  "confidence_statement": "Family clauses and death months are readable. Brackets mark expanded abbreviations, doubtful words or missing text. Some sums, personal names and exact death days remain unresolved.",
+  "reviewer": "Original register review by the research lead.",
+  "transcription": [
+    {
+      "page": "965, opening and damaged inventory",
+      "lines": [
+        "The testament testamentar & inventar of the guidis, geir, [soumes]",
+        "of money & debtis pertening to umquhile Helene Glesgow, spous to",
+        "Peter Broun in Thankertoun within the parochin of […] the",
+        "tyme of hir deceis, quha deceissit upoun [day uncertain] of",
+        "November the yeir of God 1626 yeiris. Faithfullie maid & gevin up be hir",
+        "at [Thankertoun?] moneth foirsaid, upoun the [date uncertain] day […]",
+        "[…] Befoir thir witnesses […]",
+        "[…] and […] And utheris diverse.",
+        "In the first, the said umquhile Helen Glesgow had the guidis, geir,",
+        "soumes of money & debtis of the availl & pryces efterfollowing",
+        "[…] at the tyme of hir deceis foirsaid, viz. Item aittis in the […]",
+        "estimat to xxx boll […] fodder […]",
+        "Item […] boll beir […] with the fodder […]",
+        "Item thrie [ky?] […] Item [sevin?] hoggis […]",
+        "Item thrie quoyis […] Item ane [auld?] […]",
+        "Item ane horse […] Item ane auld mare […]",
+        "Item ane young mare […]",
+        "& domicellis with the abuilȝementis of hir bodie […].",
+        "[…] mair […] [bottom of entry partly obscured]."
+      ]
+    },
+    {
+      "page": "966, accounts and latterwill",
+      "lines": [
+        "Summa of the inventar […]",
+        "Followis the debtis awin to the deid.",
+        "Item thair wes awin to the said umquhile Helen Glesgow the tyme of hir",
+        "deceis […] Be Thomas [Stevin?] […]",
+        "Be Jonet [Stevin?] hir […] Be James […] Be […]",
+        "[…] Be James Watsoun […] Item be James Hendersone, therof […]",
+        "Summa of the debtis awin to the deid […]",
+        "Summa of the inventar & debtis […]",
+        "Followis the debtis awin be the deid.",
+        "Item thair wes awin be the said umquhile Helen Glesgow & hir spous, the",
+        "tyme of hir deceis foirsaid, to Johne Broun, chalmerlane […].",
+        "Ten pundis […] of the pryce of [a horse?] […]",
+        "[…] malt for the […] last be[natioun?] […]",
+        "Item mair to him thrie boll […] for fodder […]",
+        "Item to James Boill, myllar, and Johne […] at [Cairn?] […].",
+        "[…] [multiple partly legible grain and household debts].",
+        "Summa of the debtis awin be the deid […]",
+        "Restis of frie geir the debtis deductit […]",
+        "To be devydit in tua partis, deidis part […]",
+        "Followis the deidis legacie & latter will.",
+        "Upoun the [xxiiij?] day of November the yeir of God 1626 yeiris, the",
+        "quhilk day the said umquhile Helen Glesgow maid hir legacie & latter will",
+        "as followis, viz. In primis I leavis to the bairnes of umquhile Willia[m]",
+        "[Stevin?] tua ky with ane […] Item sex scheip with ane boll aittis",
+        "and boll beir. Item I leavis to my sone Thomas [Stevin?] ane boll […]",
+        "[…] thrie boll aittis, ane boll of beir. Item I leive to my [dochter?]",
+        "Jonet [Stevin?] ane boll aittis and boll beir. Item I dischairgis […]",
+        "[…] Item I leive to the bairnes of William [Boill?] sex scheip",
+        "[…] And the rest of my […] I",
+        "leive to my housband Peter Broun, and I nominat & ordanes",
+        "him my onlie ex[ecuto]r and intro[metto]r. Sic subs[cribitu]r Thomas Campbell,",
+        "[m[er]cha[n]t?] at Biggar."
+      ]
+    },
+    {
+      "page": "967, confirmation and caution",
+      "lines": [
+        "I Ar[chibal]d Hammiltoun of Halcraig, com[missa]r of Lanerk, speciallie constitute",
+        "[for] confirmatioun of testamentis, be the tenour heirof ratifeis […]",
+        "[…] and committis […] intromissioun […] to the said Peter Broun,",
+        "ex[ecuto]r test[amenta]r nominat be the said umquhile Helen Glesgow, his spous […]",
+        "Quha beand suorne […] hes fundin sufficient cautioun […]",
+        "and act maid thairupoun beiris.",
+        "At Lanerk, the aucht day of Januarij, the yeir of God 1627 yeiris. In",
+        "pres[en]s of Ar[chibal]d Hammiltoun of Halcraig, com[missa]r of Lanerk, sittand in judg-",
+        "ment, compeirit p[er]s[ona]lie Peter Broun in Thankertoun and ga[ve …] in-",
+        "ventar abovewrittin of the guidis, geir & debtis pertening to umquhile Helen",
+        "Glesgow, his spous, […] the tyme of hir deceis, and maid faith […]",
+        "and fand William Boill in Thankertoun cautioner […].",
+        "[…] And the said Peter Broun […]",
+        "[…] releive & keip skaithles […] his said cautioner […]",
+        "[…] sustene heirof, quhairupoun askit actis etc."
+      ]
+    }
+  ]
+}

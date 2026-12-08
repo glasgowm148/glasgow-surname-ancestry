@@ -10,6 +10,10 @@ The held ScotlandsPeople Barony birth-or-baptism citation explicitly names Willi
 
 Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its exact record role and unresolved conflicts; this reuses existing captures and proposes no new person or relationship.
 
+## Stevenston household comparison, 29 November 2026
+
+The existing biography cites the 1819 list without giving the household's adults. The Townhead row groups William Glasgow with Helen Gibson and Mathew Auld, a strong match for the [William baptised at Stevenston in 1801](/people/record-ancestry-glasgow-b6870d83682b.html) to James Glasgow and Helen Gibson. The Barony record names Robert Glasgow and Elizabeth Jack for the William born in 1795. The draft retains the 1819 source in its research notes with this comparison. [1819 Landsborough household list](https://www.threetowners.com/1819-census/) · [Barony parish transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F0396092&tab=this).
+
 ## Father confidence review, eighth batch — 22 October 2026
 
 [Glasgow-1530](https://www.wikitree.com/wiki/Glasgow-1530) remains the selected father, assessed **95% (proved)**. Previous selected-tree status: **unmarked**, without an individual percentage.

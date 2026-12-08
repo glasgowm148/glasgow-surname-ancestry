@@ -11,3 +11,7 @@ Current recorded identity and family fields retain their evidence limits.
 The blank mother neither excludes nor confirms [Unknown (Affleck) Glasgow](https://www.wikitree.com/wiki/Affleck-597). No adult father is identified. The Thomas 1782 and William 1784 baptisms share a parish and father’s name, which does not establish full siblings or one identified father. Existing mothers, sibling links, vital fields and relationship grades are unchanged. The shared Scotland’s People citation is a search-results URL; no underlying death-parent record has been inspected here.
 
 These are reused transcripts captured on 30 October 2026, not new source discoveries or original-register readings. Next: inspect the original parish entries and the record-specific later death entries for identifying details.
+
+## Ayrshire Crossroads evidence review — 2 December 2026
+
+The indexed [St John’s Kirk inscription](/sources/s-ef94c8338387b8ad/) is from Symington, Lanarkshire. James Glasgow of Wiston calls William Glasgow of Broadlees (25 December 1873, aged 89) his father, and Thomas Glasgow (25 July 1866, aged 84) his uncle. The Ayrshire place is Coylton, where James himself died in 1895. William of Broadlees is a close comparison for William Glasgow-2876. The 1865 death on the other William profile needs checking against the statutory record before any merge.

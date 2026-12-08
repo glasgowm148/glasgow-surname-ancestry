@@ -1,0 +1,40 @@
+{
+  "identity_evidence": [
+    {
+      "label": "Partner",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "The register names George and Jonet Young together as the parents of their lawful son.",
+      "sources": [
+        {
+          "label": "Kilwinning baptism, 16 September 1683, 599/10/45 FR57",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728"
+        }
+      ]
+    },
+    {
+      "label": "Son",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "Jon Glasgow appears in the second of two Glasgow baptisms on 16 September 1683.",
+      "sources": [
+        {
+          "label": "Kilwinning baptism, 16 September 1683, 599/10/45 FR57",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728"
+        }
+      ]
+    },
+    {
+      "label": "Other identities",
+      "status": "uncertain",
+      "status_label": "Unknown",
+      "reason": "Neither his parents nor an occupation appear in the baptism. It supplies no way to identify him with the George named with Jannet Willie in 1688.",
+      "sources": [
+        {
+          "label": "Kilwinning baptism, 16 September 1683, 599/10/45 FR57",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624728"
+        }
+      ]
+    }
+  ]
+}

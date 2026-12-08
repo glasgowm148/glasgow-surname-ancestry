@@ -35,3 +35,7 @@ Next useful test: Compare register image if available; prioritize unresolved fam
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929: Jannet Glasgow, 11 Jan 1736, record SCOT/OPR/BAP/3586684](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3586684&tab=this)
+
+## The younger Ladyland family in an 1833 payment action
+
+The [Edinburgh Sheriff Court extract-decree index](https://www.oldscottish.com/sheriff-court-extract-decrees-catherine-ritchie-thomas-sherry.html#:~:text=Janet%20Glasgow%20Cochran), **SC39/8/10**, lists a payment action on **5 June 1833** by James Shedden, feuar in Lochwinnoch, against **Agnes Cochran of 33 York Place, Edinburgh**, and **Janet Glasgow Cochran**. It describes the sisters as the only children of William Cochran of Ladyland. This concerns the younger Ladyland family; the index does not name their grandmother Jannet Glasgow. The underlying decree has not been inspected. The index gives no amount, basis for the claim or link to the [Montgreenan trust](/people/glasgow-1076.html#research-findings).

@@ -48,3 +48,7 @@ Next question: The already-noted source-level test is the original OPR 595/1 p.3
 
 No new person, vital replacement or relationship change follows. Birth, baptism, death and burial dates retain their distinct source roles. An additional derivative index does not raise an existing relationship percentage. [Shared current account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800).
 <!-- END FMP-BIRTH-SCOPE-PAGE8-20261023 -->
+
+## Ayrshire Crossroads evidence review — 2 December 2026
+
+[Paterson, Cuninghame, p. 457](https://www.kilwinningheritage.org.uk/office/resources/documents/history-of-the-counties-of-ayr-and-wigton-vol-3-pt-2-paterson-1863.pdf#page=193) names Elizabeth, daughter of the Irvine provost John Glasgow, as the wife of Robert Morrice, Irvine shipmaster (died 22 May 1796). [GCA D/TC/3/1/87](https://cityarchives.glasgowlife.org.uk/Record.aspx?id=D%2FTC%2F3%2F1%2F87&src=CalmView.catalog), catalogue description of a 23 July 1850 sasine, gives Robert’s daughter Janet Morrice and her daughters Elizabeth Hooks or Urquhart and Agnes Hooks or Buchanan. The sasine supplies the Morrice and Hooks kinship. Paterson supplies Elizabeth's marriage and identity.

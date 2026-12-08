@@ -3,12 +3,16 @@
   "scope": "Irvine: Allan’s missing father, James, 98%",
   "profiles": {
     "Glasgow-4110": {
-      "current_sha256": "5a70c75f2dfab52bbcf0e4e9d6a04dc83caddc92a02c25545d1b08a1b01d9274",
-      "proposed_sha256": "3ba4af37d22879d547ae08f95eb088306087fd7c40cac89cf36972183d36a1b7",
+      "current_sha256": "a3519719e7fba327d8039767f5769c37c666387d8a20b135a99e66bb32d7e349",
+      "proposed_sha256": "8af0cf04bb7a00711b40f93d1e6af53e5bf57a1d533272859da3ef6ea74c9814",
       "draft_path": "research/Glasgow-4110/irvine-household-2026-10-18.wiki",
       "all_substantive_passages_accounted_for": true,
       "all_prior_proposal_and_capture_passages_preserved": true,
-      "preservation_basis": "Complete capture and effective prior draft preserved with additive named-household assessment; shipping identity remains possible, chronology and maternal variant retained."
+      "preservation_basis": "Complete capture and effective prior draft preserved with additive named-household assessment; shipping identity remains possible, chronology and maternal variant retained.",
+      "irvine_1744_reconciliation": {
+        "reviewed_on": "2026-12-02",
+        "changes": "Retained the existing upstream alternatives, added the fourth child, and verified all source links against the new live capture."
+      }
     },
     "Glasgow-4157": {
       "current_sha256": "e4c725a5d7dba9a6d757fba9cbbf8a7ba3b303c6084ca7f709a373e683fc52f7",
