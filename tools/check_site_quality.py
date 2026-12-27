@@ -127,11 +127,19 @@ def check(base, fixture_mode=False):
                     page.screenshot(path=str(screenshot))
             context.close()
         nojs=browser.new_context(java_script_enabled=False)
-        page=nojs.new_page();page.goto(base+'/latest-findings/')
-        require(page.locator('#lf-rows tr').count()==30,'No-JS findings root must contain the 30 newest rows')
-        page.locator('#lf-next').click();require(re.search(r'/latest-findings/page/\d+/$',page.url),'No-JS pagination did not navigate')
-        require(page.locator('#lf-rows tr').count()>0,'No-JS second page is empty')
-        nojs.close();browser.close()
+        try:
+            page=nojs.new_page()
+            page.goto(base+'/latest-findings/')
+            # The native disclosure keeps the 30 newest rows below the progress charts.
+            page.locator('#lf-feed > summary').click()
+            rows=page.locator('#lf-rows tr')
+            require(rows.count()==30 and rows.first.is_visible(),'No-JS findings must reveal the 30 newest rows')
+            page.locator('#lf-next').click()
+            require(re.search(r'/latest-findings/page/\d+/$',page.url),'No-JS pagination did not navigate')
+            require(rows.first.is_visible(),'No-JS second page has no visible findings')
+        finally:
+            nojs.close()
+            browser.close()
     require(not errors,'Browser errors: '+ '; '.join(sorted(set(errors))))
     return {'base':base,'measurements':measurements,'failures':failures}
 
