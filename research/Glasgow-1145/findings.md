@@ -42,3 +42,7 @@ Next useful test: Use John’s estate heirs or a deed involving Absolom to test 
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [WikiTree profile export for Glasgow-1145](https://www.wikitree.com/wiki/Glasgow-1145)
+
+### Hiram’s guardianship account, 13 December 2026
+
+The [Newberry Ordinary’s O.N.D. record, ledger p. 12 (WPA typescript p. 9)](https://archive.org/download/willinventoryboounit_0/page/n20.jpg), sworn 14 January and certified 22 May 1840, names Hiram Glasgow as guardian of John L. Glasgow and Mary E. Glasgow. It credits funds from the estate of “Ab. Glasgow” to John and the same sums to Mary. The record supports their connection to Absalom’s family; it does not explicitly identify their father or Absalom's own father. Typescript inspected from a signed-out reader; original manuscript not inspected. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-1145&diff=259354644&oldid=253013597). No family or vital fields changed.

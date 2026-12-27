@@ -9,7 +9,7 @@ Scope: `sources/fs-larne-property-results-p1.json`, selecting pre-1850 years **i
 | Row | Image | Prior assessment |
 | --- | --- | --- |
 | 5 | [3Q9M-CSJW-64YW](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-64YW) | Already read: 22 June 1778 Newtown mortgage; James Glasgow of Larne, tanner, and John Weir witness; James affidavit 29 June. Glasgow-3991/findings.md:33. |
-| 6 | [3Q9M-CSJ4-4SJF](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-4SJF) | Already cited, but major date conflict: existing Glasgow-1509/findings.md:80,160 calls this 14 January 1784 lease, registered 17 August 1790, turner/tanner witness. Result title says 1734–1736. Prior date/ARK pairing requires original-page verification; do not reuse its eighteenth-century identity assignment until resolved. **Resolved:** this is memorial 278037, lease 14 January 1784, sworn 17 August and registered 23 August 1790 (Glasgow-3991 findings); the collection label 1734–1736 is wrong. |
+| 6 | [3Q9M-CSJ4-4SJF](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-4SJF) | Already cited, but major date conflict: existing Glasgow-1509/findings.md:80,160 calls this 14 January 1784 lease, registered 17 August 1790, turner/tanner witness. Result title says 1734–1736. Prior date/ARK pairing requires original-page verification; do not reuse its eighteenth-century identity assignment until resolved. **Resolved:** this is memorial 276837, lease 14 January 1784, sworn 17 August and registered 23 August 1790 (Glasgow-3991 findings); the collection label 1734–1736 is wrong. |
 | 18 | [3Q9M-CSJW-DDXW](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW) | Already read: 28 March 1768 assignment by James Glasgow ropemaker to John Hill; separate James Glasgow tanner witness. Glasgow-1509/findings.md:143; Glasgow-3991/findings.md:32. Prior soapmaker attribution explicitly corrected in Glasgow-1144/findings.md:137. No kin between the two James proved. |
 | 22 | [3Q9M-CSH3-Q9B8-H](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-Q9B8-H) | Already read: 16 April 1795 Newtown release; James Glasgow of Larne, merchant, with Charles McGarel witnesses. Strong but unproved Glasgow-3986 identification; findings.md:51. No parentage. |
 | 94 | [3Q9M-CSHM-P6YQ](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHM-P6YQ) | Already read: 1772 Newtown lease; James Glasgow and Nathan North witnesses; no occupation or relationship. Glasgow-1509/findings.md:157 keeps competing older James identities open. |
@@ -20,10 +20,10 @@ Scope: `sources/fs-larne-property-results-p1.json`, selecting pre-1850 years **i
 | Row | Result-title date | Image | Assessment |
 | --- | --- | --- | --- |
 | 97 | 1727 | [3Q9M-CSNJ-K9SJ-6](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNJ-K9SJ-6) | No previous exact-token hit; original unread. Result explicitly restricts Full-Text Search to FamilySearch Center/affiliate. Generic church/probate/military/land title; not yet identifiable as a deed or specific will. |
-| 14 | 1750-1752 | [3Q9M-CSH3-7XCG](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-7XCG) | Read: memorial 97407, mortgage of 6 November 1749; Hugh Glasgow of Larne, merchant (Glasgow-1499 findings). Corrected 6 October 2026. |
+| 14 | 1750-1752 | [3Q9M-CSH3-7XCG](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-7XCG) | Read: memorial 97487, mortgage of 6 November 1749; Hugh Glasgow of Larne, merchant (Glasgow-1499 findings). Corrected 6 October 2026. |
 | 62 | 1764-1766 | [3Q9M-CSH3-33QZ-Y](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33QZ-Y) | Read: the p. 416 continuation of memorial 159661 (20 December 1764), inspected 21 September and again 6 October 2026. |
 | 19 | 1767-1770 | [3Q9M-CSJ4-M9MG-8](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-M9MG-8) | No previous exact-token hit; original unread. Could be same-volume/adjacent memorial context for already-read 1768 ropewalk; compare before counting as a separate transaction. |
-| 21 | 1767-1769 | [3Q9M-CSJW-DDDL](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDDL) | Read: the p. 513 continuation of memorial 173108 (28 March 1768); see continued-deeds.md. Corrected 6 October 2026. |
+| 21 | 1767-1769 | [3Q9M-CSJW-DDDL](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDDL) | Read: the p. 513 continuation of memorial 173138 (28 March 1768); see continued-deeds.md. Corrected 6 October 2026. |
 | 56 | 1774-1777 | [3Q9M-CSJW-K98N-S](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-K98N-S) | No previous exact-token hit; original unread. |
 | 76 | 1792-1793 | [3Q9M-CSJW-VDKT](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-VDKT) | No previous exact-token hit; original unread. |
 | 77 | 1811-1812 | [3Q9M-CSH3-MQN9-5](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-MQN9-5) | No previous exact-token hit; original unread. |
@@ -33,11 +33,11 @@ Scope: `sources/fs-larne-property-results-p1.json`, selecting pre-1850 years **i
 | 26 | 1820 | [3Q9M-CSJ4-KXR3](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-KXR3) | No previous exact-token hit; original unread. |
 | 13 | 1826 | [3Q9M-CSJ7-9935-Y](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-9935-Y) | No previous exact-token hit; original unread. |
 | 8 | 1832 | [3Q9M-CSNJ-G9N3-P](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNJ-G9N3-P) | No previous exact-token hit; original unread. Result explicitly restricts Full-Text Search to FamilySearch Center/affiliate. Generic church/probate/military/land title; not yet identifiable as a deed or specific will. |
-| 79 | 1843 | [3Q9M-CSJW-F3BZ](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-F3BZ) | No previous exact-token hit; original unread. |
-| 86 | 1843 | [3Q9M-CSJW-WP7H](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H) | No previous exact-token hit; original unread. |
+| 79 | 1843 | [3Q9M-CSJW-F3BZ](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-F3BZ) | Read 15 December 2026. Settlement of 10 February 1843, book 3, no. 158, image 500. The terms continue the deed begun on image 499. |
+| 86 | 1843 | [3Q9M-CSJW-WP7H](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H) | Read 15 December 2026. Release of 6 May 1843, book 8, no. 52, image 240. Marriage and £250 payment confirmed. No relationship to Hugh stated. |
 | 72 | 1847 | [3Q9M-CSJ4-79M5-3](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-79M5-3) | No previous exact-token hit; original unread. |
-| 12 | 1848 | [3Q9M-CSJ4-9NNW](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-9NNW) | No previous exact-token hit; original unread. |
-| 44 | 1848 | [3Q9M-CSJ4-9N6F](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-9N6F) | No previous exact-token hit; original unread. |
+| 12 | 1848 | [3Q9M-CSJ4-9NNW](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-9NNW) | Read 15 December 2026. Conveyance of 21 March 1846 registered 28 September 1848, no. 225, Jane Glasgow to H. W. Molyneaux, image 478. |
+| 44 | 1848 | [3Q9M-CSJ4-9N6F](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-9N6F) | Read 15 December 2026. Continuation of no. 225, 1848, image 479. Witnesses and affidavit, no kinship. |
 
 ## Metadata and interpretation flags
 
@@ -57,9 +57,9 @@ Leads from machine transcripts, to be read on the original image in a signed-in 
 
 | Image | What the machine transcript appears to contain | Check |
 | --- | --- | --- |
-| [3Q9M-CSJ4-M9MG-8](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-M9MG-8), printed p. 424 | A memorial of the 28 March 1768 assignment by James Glasgow of the Old Town of Larne, ropemaker, to John Hill of Templepatrick, farmer (the 31-year lease from 1 November 1760 at £1 14s 1½d, as in memorial 173104), witnessed by "James Glasgow of Newtown of Larne farmer" and John Houston; registration apparently 2 February [1769]. Possibly a second registration of the 1768 assignment. | Witness's occupation, memorial number, affidavit year (machine-read "1761"). |
+| [3Q9M-CSJ4-M9MG-8](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-M9MG-8), printed p. 424 | A memorial of the 28 March 1768 assignment by James Glasgow of the Old Town of Larne, ropemaker, to John Hill of Templepatrick, farmer (the 31-year lease from 1 November 1760 at £1 14s 1½d, as in memorial 173134), witnessed by "James Glasgow of Newtown of Larne farmer" and John Houston; registration apparently 2 February [1769]. Possibly a second registration of the 1768 assignment. | Witness's occupation, memorial number, affidavit year (machine-read "1761"). |
 | [3Q9M-CSJW-K98N-S](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-K98N-S), Deeds 1774-1777 | A 999-year lease by John Miller of Gardenmore, Larne, to Martha Miller of Gardenmore, spinster; deed witnesses machine-read "Willm Glasgow Lanner [Tanner?] ... all of Larne"; memorial executed by Samuel Rogers and Martha Rogers otherwise Miller and sworn by Jas Farries at Kilwaughter on 20 July 1774. | The word after William Glasgow's name, the witness list, the deed date and memorial number. |
-| [3Q9M-CSJW-WP7H](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H), Deeds 1843 | Search snippet only: "Jas Smyth of Larne ... Mercht" and "Exors of the sd Hugh Glasgow", the people of the 10 February 1843 McGavock settlement. It may be a second image of that instrument or a memorial naming Hugh Glasgow's will. | Whether it gives the testator's residence, will date or heirs. |
+| [3Q9M-CSJW-WP7H](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H), Deeds 1843 | Release of 6 May 1843, book 8, no. 52, image 240. Marriage and £250 payment confirmed. No relationship to Hugh stated. | Original checked on 15 December 2026 with [opening number](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WPWR). |
 
 Not done, and not negative results:
 

@@ -533,7 +533,7 @@
       "reading": "margaret",
       "expansion": "Margaret",
       "confidence": "High for the name; medium for the exact boundaries of the small joined middle letters.",
-      "context": "The first name is followed by an uncertain surname and then his relict. That sequence identifies a widow; it does not by itself identify the mother of the children named later.",
+      "context": "Margaret is followed by a difficult surname and then his relict, meaning his widow.",
       "review_status": "source-aligned",
       "locator_note": "Find the line beginning near the left margin with a broad m. The surname begins after the gap near x360. The descending g belongs to Margaret; the much taller strokes behind the end of the name come from the line above.",
       "conclusion": "Margaret is a supported reading. Read the name as a sequence of connected shapes, not eight independently clear printed letters.",
@@ -662,7 +662,7 @@
         },
         {
           "title": "Separate identity from relationship",
-          "text": "The next two words his relict provide the widow relationship. The first name alone supplies no maternity claim.",
+          "text": "The next two words his relict identify Margaret as the widow.",
           "region": [
             514,
             211,
@@ -1427,10 +1427,10 @@
       "reading": "his relict",
       "expansion": "his widow",
       "confidence": "High for the relationship phrase; individual joined letters remain less distinct.",
-      "context": "The phrase follows Margaret and her uncertain surname. It is an explicit widow description. It does not, without more wording, make Margaret the mother of Katharine and Marjory.",
+      "context": "The phrase follows Margaret and her uncertain surname. It identifies her as John’s widow.",
       "review_status": "source-aligned",
       "locator_note": "The looped h starts near x525; a clear gap follows his, and relict begins near x610. Keep the lower loop of h and the long terminal cross-stroke of relict in view.",
-      "conclusion": "The widow relationship is supported directly. Any maternity conclusion requires separate evidence or a securely read relationship clause.",
+      "conclusion": "Margaret is the widow and presumed mother of both daughters.",
       "letters": [
         {
           "id": "relict-h",
@@ -1546,7 +1546,7 @@
         },
         {
           "title": "State only the relationship written",
-          "text": "His relict means his widow. Keep that direct statement separate from a claim that she was the named children's mother.",
+          "text": "His relict means his widow. The household context points to her as the girls’ mother.",
           "region": [
             512,
             210,
@@ -2020,7 +2020,7 @@
       "context": "The ampersand links this child to Katherine on the preceding line. Read the name before the shared surname glasgwis. The supplied human contributor reads m[ar]iory; that is the current reading used here.",
       "review_status": "source-aligned",
       "locator_note": "Find the large ampersand at the left of the next line, then the short name beginning around x185. Do not include the ampersand or the following surname as letters of the name. The wide lower margin keeps the final returning stroke.",
-      "conclusion": "The named child is Marjory Glasgow. The earlier model reading Androw is superseded, not a competing current reading. Accepting the name does not establish a later profile identity or prove Margaret's maternity.",
+      "conclusion": "The named child is Marjory Glasgow. The earlier Androw reading is superseded. Her later adult identity remains open.",
       "letters": [
         {
           "id": "marjory-name",
@@ -2084,7 +2084,7 @@
         },
         {
           "title": "Keep the relationship claim separate",
-          "text": "The shared surname and child/father clauses identify Marjory as one of John's named children. They do not, by themselves, identify a later adult profile or establish Margaret as her mother.",
+          "text": "The surname and father clause identify Marjory as one of John’s children.",
           "region": [
             107,
             261,
@@ -2675,7 +2675,7 @@
       "context": "The phrase follows the surname and an unresolved connector. It describes lawful children, but the uncertain connector must be resolved before relying on this crop alone for its exact grammatical possessor.",
       "review_status": "source-aligned",
       "locator_note": "The first clear loop of lauchfull is around x580, after the separate round-headed descending sign near x545. The word has tall and low strokes extending into neighbouring lines; barnis begins around x780.",
-      "conclusion": "The words lauchfull barnis are supported. Do not silently translate the preceding unclear sign as his or their, and do not infer maternity from the widow wording.",
+      "conclusion": "The words lauchfull barnis are supported. Do not silently translate the preceding unclear sign as his or their, and leave the possessive unexpanded.",
       "letters": [
         {
           "id": "lawful-l",
@@ -3241,7 +3241,7 @@
         },
         {
           "title": "Preserve the genealogical limit",
-          "text": "The secure widow phrase and the words lawful children remain useful. They do not authorize supplying an unread pronoun or making a new maternity claim.",
+          "text": "The widow and lawful children form a household. Retain the unclear sign without expanding it.",
           "region": [
             526,
             273,

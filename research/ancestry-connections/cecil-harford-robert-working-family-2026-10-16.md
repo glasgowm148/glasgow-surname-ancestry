@@ -1,5 +1,7 @@
 # Robert’s Cecil–Harford family hypothesis
 
+> **Superseded on 26 December 2026.** [William’s will, Robert’s inventory, James’s accounts and the answer for Robert’s children](cecil-harford-originals-2026-12-26.md) displace the proposed parents below. Robert was the eldest son of William on the present evidence. His mother is unknown. The older reasoning is retained for comparison.
+
 Reviewed: 2026-10-16
 
 Glasgow-2868 is selected as the very uncertain working father of Glasgow-395. The preferred model identifies Moores-284’s husband with the Robert Glasgow who acted jointly with Joshua Hartshorn over a Cecil County plantation in 1786, then places him in the local Glasgow-2868–Hartshorne-320 family. The joint Glasgow/Hartshorn association gives a more specific family-network clue than surname and county alone. Robert’s estimated circa 1750 birth also fits James’s circa 1720 generation and the existing Cecil children’s mid-century dates. The Harford family context and Cecil land occurrence concern neighboring Maryland counties. This is a conditional reconstruction, not a father statement in either notice.

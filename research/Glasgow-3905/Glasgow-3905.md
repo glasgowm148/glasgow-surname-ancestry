@@ -1,20 +1,36 @@
+{{Estimated Date}}
 [[Category:Glasgow Name Study]]
 
 == Biography ==
+'''Adam Glasgow''', written '''Adam Glascow''' in 1772, had a farm and a garden at Inishrush in the parish of Tamlaght O’Crilly, County Londonderry. We know where they lay because his neighbours described both properties when they sold their own land on 27 June 1772.<ref name="Huey1772">Registry of Deeds, Ireland, Alexander and Hercules Huey to Henry Ellis, 27 June 1772, registered 29 July 1772, vol. 289, memorial 192358, [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W p. 509, lower right] and [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99NS-5 p. 510, upper left], FamilySearch film 007905685, images 272–273. The continuation recites the lease of 29 March 1734 to Hercules Ellis, John Wilson, James Bay, James McClelland and Alexander Huey.</ref>
 
-'''Unknown Glasgow''' is a research placeholder for the unidentified father of '''Adam Glasgow''' of Inishrush, County Londonderry.
+Alexander Huey and his only son Hercules sold Henry Ellis about nineteen Irish acres and a garden. Adam’s farm lay immediately north of the Hueys’ farm. In the village, the Hueys’ garden lay between the Clady River and the road to the mills. The old forge watercourse ran along its western side and Adam’s garden lay to the east.<ref name="Huey1772" />
 
-This profile does not represent a man identified in any surviving record. No baptism, marriage, will, gravestone, lease, census return, church record or other document found to date names Adam's father or establishes that Adam was a son or brother of any particular Glasgow family.
+The clerk named Adam twice on page 509.
+<blockquote>“on the North by Adam Glascows farm”<br />“a garden belonging to the said Adam Glascow”</blockquote>
+The nineteen acres belonged to the Hueys. The deed gives no acreage for Adam’s farm.<ref name="Huey1772" />
 
-Unknown's given name, birth date, birthplace, residence, wife, religion, occupation and death are unknown.
+=== Was he the father of the later Adam? ===
+[[Glasgow-3902|Adam Glasgow]], husband of Rose, died on 30 June 1844 aged 86. That would make him thirteen or fourteen when the Hueys sold their land.<ref name="AdamGrave" /> The two properties in the name of Adam Glascow suggest an older man of that name in the same village. He may have been the boy’s father. The father–son link is marked '''uncertain''' because the deed gives no age or relationship. A young heir could already have had land in his name.<ref name="Huey1772" />
 
-=== Adam Glasgow of Inishrush ===
+A deed dated 29 December 1831 describes the younger Adam as “Grandson and Heir at Law of John Wilson”. He and [[Glasgow-3927|John Glasgow]] had divided Wilson’s share at Inishrush. Only Adam was called Wilson’s grandson. If the elder Adam married a daughter of Wilson, that would explain how the land came to a Glasgow. The deed names neither parent. It does not say that Wilson’s share included either of the properties described in 1772.<ref name="WilsonShare">Registry of Deeds, Ireland, [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SSN-P Glasgow to Smith, memorial 276], registered 11 December 1844, film 008094471, image 400. Compare [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHS-G9DZ-X the lease of 29 March 1734] and [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHS-G98V-4 continuation], vol. 82, pp. 313–314, memorial 57951.</ref>
+
+== Research Notes ==
+=== Names, dates and family links ===
+The deed gives ''Glascow''. The later family’s gravestone and the deed concerning Wilson’s land use ''Glasgow''. This profile follows that family spelling and records ''Glascow'' as an alternative. No birth record has been found for the man named in 1772.<ref name="Huey1772" /><ref name="AdamGrave" /><ref name="WilsonShare" />
+
+The estimate '''before 1740''' assumes he was at least eighteen when the younger Adam was born about 1758. Inishrush is where his land lay. His birthplace, wife and date of death remain unknown. The earliest date we can associate with his name here is 27 June 1772.
+
+Neither deed identifies [[Glasgow-3959|John Glasgow]] as his father or names any of his children. The links to [[Glasgow-3927|John]], [[Glasgow-3904|Alexander]] and [[Glasgow-1367|Robert]] are also proposals. A lease, rental or will tracing the farm from one generation to the next could distinguish the two Adams. See [[Space:Five Glasgow Families in Ulster - Y-DNA and the Paper Trail|Five Glasgow Families in Ulster]] for the wider family comparison.
+
+=== The younger Adam and his family ===
+The following notes examine the family of [[Glasgow-3902|Adam Glasgow (about 1758–1844)]]. Unless stated otherwise, '''Adam''' in these notes means the younger man. Rose was his wife.
 
 Adam Glasgow was born about 1758, calculated from his gravestone, and lived at Inishrush in the civil parish of Tamlaght O'Crilly, County Londonderry.
 
 The 1831 census recorded '''Adam Glasco''' as head of Inishrush household 91. The household contained three males and five females, all Presbyterian. A separate '''John Glasco''' headed the other Glasgow household recorded at Inishrush. The census gives no ages or relationships between either household.<ref name="Census1831">[https://www.billmacafee.com/1831census/1831derrycensusnames.pdf William Macafee, ''Names of Householders Listed in the 1831 Census Returns for the County of Londonderry''], Tamlaght O'Crilly parish, Inishrush, Adam and John Glasco households (accessed 16 July 2026).</ref>
 
-A transcription of the 1833 Tithe Applotment Book reportedly lists Adam as the only Glasgow occupier in Tamlaght O'Crilly parish. The original page has not yet been checked, so this should be treated as moderate-confidence evidence rather than a proved absence of other Glasgow occupiers.<ref name="Tithe1833">Tamlaght O'Crilly Tithe Applotment Book, 1833, transcription reviewed during the Glasgow-3905 research; original image not yet inspected.</ref>
+A transcription of the 1833 Tithe Applotment Book reportedly lists Adam as the only Glasgow occupier in Tamlaght O'Crilly parish. The original page has not yet been checked, so this should be treated as moderate-confidence evidence rather than a proved absence of other Glasgow occupiers.<ref name="Tithe1833">Tamlaght O'Crilly Tithe Applotment Book, 1833, transcription reviewed during the Inishrush research; original image not yet inspected.</ref>
 
 Adam married '''Rose''', whose maiden surname is unknown. Their gravestone records:
 
@@ -22,7 +38,7 @@ Adam married '''Rose''', whose maiden surname is unknown. Their gravestone recor
 * Adam Glasgow, died 30 June 1844 aged 86;
 * their son James Glasgow, died 11 December 1878 aged 84;
 * their daughter Eliza Glasgow, died aged 26;
-* their grandson William Glasgow, died 21 November 1882 aged 27.<ref name="AdamGrave">[https://www.oneirishrover.com/tamlaght-graveyard/ "Tamlaght O'Crilly Lower Graveyard"], transcription and photograph of the Glasgow gravestone for Adam and Rose Glasgow (accessed 16 July 2026).</ref>
+* their grandson William Glasgow, transcribed as dying 21 November 1882 aged 27.<ref name="AdamGrave">[https://www.oneirishrover.com/tamlaght-graveyard/ "Tamlaght O'Crilly Lower Graveyard"], transcription and photograph of the Glasgow gravestone for Adam and Rose Glasgow (accessed 16 July 2026).</ref>
 
 A marriage notice identifies '''Nancy Glasgow''' as Adam's sixth daughter. On 14 January 1842 she married John Kyle of Tyanee. The notice proves that Adam had at least six daughters but does not identify Nancy's mother or any of her sisters.<ref name="NancyMarriage">[https://cotyrone.com/~inthenews/marriages-notices-1840-42/ "Marriage Notices 1840–42"], notice dated 29 January 1842 reporting the marriage of John Kyle of Tyanee and Nancy, sixth daughter of Adam Glasgow of Inishrush (accessed 16 July 2026).</ref>
 
@@ -56,7 +72,7 @@ A newspaper notice dated 14 April 1772 names a '''Hugh Glasgow''' among inhabita
 
 These records create a coherent local Hugh Glasgow cluster but do not establish that Hugh was the name of Adam's father.
 
-=== Inishrush during Adam's lifetime ===
+=== Inishrush during the younger Adam’s lifetime ===
 
 The Inishrush bleaching works were advertised for letting in 1758. In 1764 the Vintners or Conolly estate offered Inishrush, Inishrush Lile and other lands to solvent tenants from 1 November 1764. The Inishrush mill was offered again in 1792.
 
@@ -66,23 +82,7 @@ Reports concerning the Inishrush Volunteers in 1780 and a four-parish Protestant
 
 A derivative abstract of a 1799 pro-Union declaration includes an '''Adam Glasco''' among County Londonderry subscribers. The abstract does not preserve the original signature order or state his residence. An occurrence of “Innishrush” elsewhere in the multi-column page is not attached to Adam. The entry cannot yet be identified securely as Adam Glasgow of Inishrush.<ref name="Union1799">[https://www.kinsleuth.com/belnews/1790-1800.htm ''Belfast News-Letter'' name and place abstracts, 27 September 1799] (accessed 17 July 2026).</ref>
 
-== Research Notes ==
-
-=== Current Conclusion ===
-
-Adam Glasgow's father has not been identified to a reliable genealogical standard.
-
-The available evidence shows:
-
-* two adult Hugh Glasgow householders in Adam's parish in 1740;
-* a Hugh Glasgow somewhere in the same parish in 1772;
-* Adam at Inishrush by the end of the eighteenth or early nineteenth century;
-* several later Glasgow households in the surrounding district;
-* no record stating a parent-child or sibling relationship between Adam and any of those men.
-
-The earlier Hugh households are the best local lineage clue, but no individual candidate is proved.
-
-=== Candidate Assessment ===
+=== Other possible fathers of the younger Adam ===
 
 ==== Earlier local Hugh Glasgow householders ====
 
@@ -129,7 +129,7 @@ No positive evidence connects younger Hugh to Adam.
 
 The profile's estimated birth about 1737 in County Londonderry and death about 1787 are unsupported. No record found places this Robert at Inishrush or names Adam as his son.
 
-Robert should not be substituted for Unknown Glasgow.
+The evidence does not identify Robert as the younger Adam’s father.
 
 Two documented namesakes must be kept separate:
 
@@ -142,7 +142,7 @@ Two documented namesakes must be kept separate:
 
 John is named in the late family account as a son of Hugh Glasgow and Margaret McCullough. No contemporary record links him to Adam.
 
-An older Adam and Maria remain a naming-pattern hypothesis for John's parents. Applying that hypothesis to Adam of Inishrush depends on the unproved brotherhood; it supplies an alternative to test, not a record-identified parental couple.
+The family Bible suggests the given names Adam and Maria through the order of births. Neither the Bible nor the deeds identify a couple named Adam Glasgow and Maria Wilson.
 
 === John Glasgow, Born 1767 ===
 
@@ -161,27 +161,27 @@ A separate letter from R. Mulhollan supplied Irish news concerning a James Glasg
 
 The Bible, letter, gravestone material, surviving child profiles, newspaper extracts, Reformed Presbyterian history and accessible United States probate indexes do not name John's parents, brother or Irish inheritance. Unavailable Guernsey County loose probate material remains an unresolved research route.
 
-John may have been related to Adam, but no relationship should presently be attached.
+His connection to the younger Adam is best tested against the division of John Wilson’s holding.<ref name="WilsonShare" />
 
 === DNA Evidence ===
 
-The public Glasgow Y-DNA project attributes kit `N18544` to John Glasgow, born 1767.
+The public Glasgow Y-DNA project attributes one paternal line to John Glasgow, born 1767.
 
-Its published 67-marker result has a genetic distance of eight from kit `254947`, attributed by its participant to a Robert Glasgow born about 1710. FamilyTreeDNA's stated genealogical matching limit at 67 markers is seven. John's kit is distance four at 37 markers from a line attributed to James Glasgow, born 1731, which is at the matching limit.<ref name="YDNA">[https://www.familytreedna.com/public/Glasgow?iframe=ydna-results-overview Glasgow Y-DNA project]; [https://help.familytreedna.com/hc/en-us/articles/6019925167631-Understanding-Y-DNA-Genetic-Distance FamilyTreeDNA, “Understanding Y-DNA Genetic Distance”]; [https://www.legacytree.com/wp-content/uploads/T1508095.CLIENTGlasgow1508.report.public.pdf Legacy Tree Genealogists, public Glasgow Y-DNA report, 2016] (accessed 17 July 2026).</ref>
+Its published 67-marker result has a genetic distance of eight from a second line, attributed by its participant to a Robert Glasgow born about 1710. FamilyTreeDNA's stated genealogical matching limit at 67 markers is seven. John's kit is distance four at 37 markers from a line attributed to James Glasgow, born 1731, which is at the matching limit.<ref name="YDNA">[https://www.familytreedna.com/public/Glasgow?iframe=ydna-results-overview Glasgow Y-DNA project]; [https://help.familytreedna.com/hc/en-us/articles/6019925167631-Understanding-Y-DNA-Genetic-Distance FamilyTreeDNA, “Understanding Y-DNA Genetic Distance”]; [https://www.legacytree.com/wp-content/uploads/T1508095.CLIENTGlasgow1508.report.public.pdf Legacy Tree Genealogists, public Glasgow Y-DNA report, 2016] (accessed 17 July 2026).</ref>
 
 The earliest-ancestor labels are participant supplied. Neither comparison represents [[Glasgow-550]] or a proved strict male-line descendant of Adam Glasgow of Inishrush.
 
 The published DNA evidence therefore cannot identify Adam's father.
 
-=== Adam's Proposed and Later Family ===
+=== The younger Adam’s children and possible descendants ===
 
 ==== James Glasgow ====
 
 James is proved as Adam's son by the family gravestone.
 
-James Glasgow of Inishrush, farmer, died in December 1878 aged 84. Henry Glasgow of Inishrush was present at the death. The return establishes Henry as a close household or family associate but does not state their relationship.<ref name="CivilDeaths">[https://www.irishgenealogy.ie/en/ IrishGenealogy.ie], civil death returns for James Glasgow of Inishrush, December 1878, and William Glasgow of Inishrush, 21 November 1882.</ref>
+James Glasgow of Inishrush, farmer, died in December 1878 aged 84. Henry Glasgow of Inishrush was present at the death. The return establishes Henry as a close household or family associate but does not state their relationship.<ref name="CivilDeaths">[https://www.irishgenealogy.ie/en/ IrishGenealogy.ie], civil death returns for James Glasgow of Inishrush, December 1878, and [https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1882/06388/4834124.pdf Bellaghy deaths, p. 570, entry 486], William Glasgow of Inishrush, 27 November 1882.</ref>
 
-William Glasgow of Inishrush, a bachelor farmer aged 27, died on 21 November 1882. Lindsey Glasgow, described as William's brother, was present. William is the grandson named on Adam and Rose's gravestone, but the records inspected so far do not identify William and Lindsey's parents.
+The civil register records that [[Glasgow-4022|William Glasgow]] of Inishrush, a bachelor farmer aged 27, died on 27 November 1882. His brother [[Glasgow-4144|Henry Glasgow]] was present. The published stone transcription gives 21 November and calls William Adam and Rose’s grandson. Neither source names William’s parents.<ref name="CivilDeaths" />
 
 A different James Glasgow who married Sarah Barnett in 1848 was aged 25 and named his father as John Glasgow, farmer. He was born about 1823 and cannot be Adam's son James, born about 1794.
 
@@ -196,7 +196,7 @@ The report does not:
 * establish Rose Anne's maiden surname;
 * prove any additional relationship within Adam's family.
 
-Second Portglenone baptisms survive for 1821–1867 under PRONI `MIC1P/357`, including the relevant 1845–1849 period, but the pages are not publicly available and have not been searched. No negative baptism conclusion can be drawn.
+Second Portglenone baptisms survive for 1821–1867 under PRONI ''MIC1P/357'', including the relevant 1845–1849 period, but the pages are not publicly available and have not been searched. No negative baptism conclusion can be drawn.
 
 ==== Nancy Glasgow ====
 
@@ -238,9 +238,9 @@ A 1950 study of the rundale system reports that Inishrush retained intermixed pa
 
 That lease did not name a Glasgow, but it covered only part of Inishrush. Families could occupy intermixed shares or hold below the head-lease level. It is not a census and does not prove that Adam was absent.<ref name="Rundale">[https://pureadmin.qub.ac.uk/ws/portalfiles/portal/364690144/The_rundale_system_in_Ireland.pdf Desmond McCourt, ''The Rundale System in Ireland'', Queen's University Belfast PhD thesis, 1950], p. 146 and Appendix B.IV no. 7 (accessed 17 July 2026).</ref>
 
-PRONI `T877/216`, dated 1 December 1800, is Thomas Conolly's renewable-for-ever lease to Joseph Courtney of the Inishrush mill and seven plantation acres at £10 5s rent. It is a distinct mill holding, not the 1801 four-family partnership lease. The catalogue description names no Glasgow, although the undigitised deed may contain unnamed lives or witnesses.
+PRONI ''T877/216'', dated 1 December 1800, is Thomas Conolly's renewable-for-ever lease to Joseph Courtney of the Inishrush mill and seven plantation acres at £10 5s rent. It is a distinct mill holding, not the 1801 four-family partnership lease. The catalogue description names no Glasgow, although the undigitised deed may contain unnamed lives or witnesses.
 
-Registry memorial `193/462/128477` is a securely localised unread lead because the townland index records “Innishrushe + mill” and an Ellis-to-Dobbyn transaction. Memorial `215/276/141741` has a conflicting secondary-index citation. Memorial `393/423/260245` has not been localised. None currently identifies Adam or his father.
+Three deeds can now be distinguished from the Wilson holding. The [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-9QB3-G Ellis marriage settlement, 193/462/128477] concerns the Innisrush mill and bleach green. [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-5H2X Memorial 141741, pp. 276–277] names Robert McCullagh and his son John in County Monaghan. In [https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SQ9-C 393/423/260245] Henry Ellis was of Innisrush, but the 26 acres he acquired were at Ballynease.
 
 === Other Local Glasgow Households ===
 
@@ -305,7 +305,7 @@ Possible arrangements include:
 * Robert and the older Alexander as brothers or close relatives;
 * John, Samuel, Alexander and Thomas as brothers.
 
-No arrangement has been proved. John and Samuel should not be attached as children of Robert, Adam, the older Alexander or Unknown Glasgow.
+No arrangement has been proved. John and Samuel should not be attached as children of Robert, Adam, the older Alexander or the Adam named in 1772.
 
 ==== Separate Robert Glasgow of Glenleslie ====
 
@@ -401,15 +401,15 @@ Other newspaper abstracts and public title searches produced no inspectable repo
 
 ==== PRONI T1762 ====
 
-The collection titled “Glasgow family and Presbyterian papers”, `T1762`, is not an Inishrush Glasgow family archive.
+The collection titled “Glasgow family and Presbyterian papers”, ''T1762'', is not an Inishrush Glasgow family archive.
 
-Its six-item hierarchy contains only one surname item: `T1762/5`, a solicitor's copy of the will and codicil of William Glasgow, farmer of Oritor, County Tyrone, concerning Oritor lands. The remaining items concern unrelated Presbyterian or personal papers.
+Its six-item hierarchy contains only one surname item: ''T1762/5'', a solicitor's copy of the will and codicil of William Glasgow, farmer of Oritor, County Tyrone, concerning Oritor lands. The remaining items concern unrelated Presbyterian or personal papers.
 
 No item description names Adam, Inishrush, Tamlaght O'Crilly or a candidate father.<ref name="T1762">[https://apps.proni.gov.uk/eCatNI_IE/ PRONI eCatalogue], T1762 hierarchy and T1762/5 description (accessed 17 July 2026).</ref>
 
 ==== NAI Rebellion Papers ====
 
-National Archives of Ireland packet `620/42/15` concerns “Glasco” bills, accounts and financial material dated 1764–1798.
+National Archives of Ireland packet ''620/42/15'' concerns “Glasco” bills, accounts and financial material dated 1764–1798.
 
 The fuller catalogue context includes Mary Lynch's assignment of Trinity Lane premises to Abraham Taylor, suggesting a Dublin commercial setting. The description supplies no Glasco forename, County Londonderry location, occupation or relationship.
 
@@ -423,38 +423,9 @@ The result metadata does not expose household members, parents or the census yea
 
 These remain collateral leads because a pension search form may identify an applicant's claimed parents or childhood household. They are not evidence that no Glasgow appeared in the surviving forms.<ref name="CensusForms">[https://nationalarchives.ie/collections/search-the-census/census-search-forms-1841-and-1851/ National Archives of Ireland Census Search Forms collection guide], Inishrush search results and associated PRONI coverage review (accessed 17 July 2026).</ref>
 
-=== Relationship Settings ===
+=== Limits of the family reconstruction ===
+The 1772 deed identifies the neighbour. His part in the later family is still open. No evidence yet establishes the following points.
 
-Recommended WikiTree treatment:
-
-* Adam Glasgow — attach only as '''uncertain son''';
-* Unknown spouse — leave blank;
-* birth date — preferably blank; otherwise “before 1758”, marked uncertain;
-* birthplace — leave blank;
-* death date and place — leave blank;
-* religion and occupation — leave blank;
-* earlier Hugh Glasgow householders — do not attach;
-* [[Glasgow-540|younger Hugh Glasgow]] — do not attach;
-* [[Glasgow-550|Robert Glasgow]] — do not attach;
-* [[Glasgow-549|John Glasgow]] — do not attach;
-* Robert Glasgow of Lisnagaver — do not attach;
-* John and Samuel Glasgow of Lisnagaver — do not attach;
-* Margaret Glasgow of Tyanee — do not attach;
-* Daniel Glasgow of Kilrea — do not attach as Adam's son without further evidence.
-
-=== Evidence Limitations ===
-
-This profile represents an unidentified generation rather than a documented person.
-
-No record currently establishes:
-
-* Unknown's given name;
-* his birth or birthplace;
-* his wife;
-* his residence;
-* his religion;
-* his occupation;
-* his death;
 * that either 1740 Hugh Glasgow was Adam's father;
 * that the Hugh named in 1772 was one of the 1740 householders;
 * that Adam and John Glasgow, born 1767, were brothers;
@@ -464,13 +435,11 @@ No record currently establishes:
 * that Daniel Glasgow of Kilrea was Adam's son;
 * that the proposed older Alexander was Adam's son.
 
-The strongest available evidence concerns local Glasgow households and Adam's later descendants, not Unknown himself.
-
 === Interpretive Cautions ===
 
 Do not:
 
-* name Hugh, Robert, John or an inferred Adam and Maria couple as Adam's parents;
+* treat any proposed parent of the younger Adam as proved or infer a wife named Maria from family naming patterns.
 * describe either 1740 Hugh as an Inishrush resident;
 * call younger Hugh conclusively excluded solely because Adam was omitted from his will;
 * use the absence of Glasgow entries from the 1766 census or 1775 petitions as evidence, because the surviving collections do not cover the parish;
@@ -478,7 +447,7 @@ Do not:
 * treat the four surnames on the reported 1801 lease as a complete list of Inishrush residents;
 * treat the 1780 Volunteers notice or 1783 meeting report as a roster;
 * call Adam an Inishrush signatory in 1799;
-* infer Unknown's name from the names of Adam's proposed sons;
+* use the children’s names alone to identify the younger Adam’s father. The name Adam comes from the deed of 1772.
 * create a child of James from the 1847 report;
 * identify Henry Glasgow as that child;
 * assign Rose Anne the Barkly maiden surname;
@@ -496,15 +465,13 @@ Do not:
 
 The most useful remaining research targets are:
 
-* inspect PRONI `D1062/1/16` and `VAL/2/B/5/40C`, the 1858–1859 Inishrush map and field-book targets;
-* inspect surviving Vintners or Conolly estate rentals `D2094/50–51`, `D2094/75–78` and `T2825/C/19/1–13` for tenancy succession between 1775 and 1801;
-* inspect Hercules Ellis's 1750 will, PRONI `T597/3`;
-* inspect the Drimbolg session or discipline book, PRONI `MIC1C/15`, covering 1809–1859;
-* inspect Second Portglenone baptisms for 1845–1849, PRONI `MIC1P/357`, Coleraine reel 179;
+* inspect PRONI ''D1062/1/16'' and ''VAL/2/B/5/40C'', the 1858–1859 Inishrush map and field-book targets;
+* inspect surviving Vintners or Conolly estate rentals ''D2094/50–51'', ''D2094/75–78'' and ''T2825/C/19/1–13'' for tenancy succession between 1775 and 1801;
+* inspect Hercules Ellis's 1750 will, PRONI ''T597/3'';
+* inspect the Drimbolg session or discipline book, PRONI ''MIC1C/15'', covering 1809–1859;
+* inspect Second Portglenone baptisms for 1845–1849, PRONI ''MIC1P/357'', Coleraine reel 179;
 * obtain the original 1833 Tamlaght O'Crilly Tithe Applotment page;
-* inspect Registry memorial `193/462/128477`;
-* verify or discard memorial `215/276/141741`;
-* localise memorial `393/423/260245`;
+* trace the Wilson share through renewals, wills and assignments, checking for a daughter, a guardian or two generations of Adam Glasgow.
 * inspect the unresolved Inishrush census-search forms held by the National Archives and PRONI;
 * search the Philadelphia branch for birth, church, passenger, obituary and family-paper records;
 * obtain the unresolved Guernsey County loose probate material for John Glasgow's family;
@@ -513,9 +480,8 @@ The most useful remaining research targets are:
 * investigate Thomas Glasgow and Daniel Neely Glasgow through Daniel of Kilrea's will;
 * continue cemetery and estate searches in Tamlaght O'Crilly, Kilrea, Rasharkin and nearby Portglenone congregations.
 
-=== Current Larne reconstruction ===
-
-This profile remains an explicitly uncertain placeholder for an unidentified father of [[Glasgow-3902|Adam Glasgow]] of Inishrush; it is not a second, record-identified man. The Larne model makes [[Glasgow-1509|James Glasgow]] a concrete possible older-generation candidate, but does not establish that James fathered Adam. The 1762 marriage to Janet Shutter is later than Adam's estimated 1758 birth, so it supplies no basis for attaching Janet as Adam's mother. Two Hugh Glasgow householders in Tamlaght O'Crilly in 1740 and the later parish Hugh are separate local leads; neither is Adam's documented father. John of Inishrush may be Adam's brother or another collateral relation, but the 1831 list names no relationship. The profile should retain only uncertain relationships until a baptism, estate, deed, church record, or comparable contemporary evidence identifies Adam's parent.<ref name="PlaceholderCurrent">The records cited in the preceding research notes identify relevant households and localities but contain no parental statement for Adam.</ref>
+=== The Larne alternative ===
+[[Glasgow-1509|James Glasgow]] of Larne has also been proposed as the father of the younger Adam. His marriage to Janet Shutter took place in 1762, about four years after Adam’s estimated birth. The marriage alone does not identify either of them as his parent. In Tamlaght O’Crilly, the two Hugh Glasgow householders in 1740 and the Hugh named in 1772 remain separate leads. John of Inishrush may have been the younger Adam’s brother or another relative. The 1831 census gives no relationship.<ref name="Census1831" /><ref name="WilsonShare" />
 
 === Additional source context ===
 
@@ -527,5 +493,4 @@ These contextual and comparison sources supplement the individual record assessm
 
 
 == Sources ==
-
 <references />

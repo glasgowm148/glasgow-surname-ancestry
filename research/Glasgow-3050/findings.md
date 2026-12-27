@@ -5,6 +5,8 @@ Last updated: 2026-09-10
 
 ## Current conclusion
 
+**12 December 2026.** The entry for [Margaret of Glasgow](/people/glasgow-1524.html) cannot date this proposed daughter of [Thomas](/people/glasgow-1103.html) and Agnes. The Inveresk and Musselburgh births and baptisms index names Thomas alone in 1634 (689, 10/251) and Thomas with Agnes in 1637, 1639 and 1642 (10/300, 10/332, 20/23). The Margaret recorded on 16 November 1643 was a daughter of William Glasgow and Bessie Howie in Glasgow (644/1, 30/360). No independent entry for an Inveresk Margaret has been identified. All five locators refer to the [Scotland’s People](https://www.scotlandspeople.gov.uk/) parish indexes.
+
 Current father assessment (22 October 2026): **70% (probable)** for [Glasgow-1103](https://www.wikitree.com/wiki/Glasgow-1103). Probable inherited family placement, not proof from the Glasgow William/Bessie entry. The shared date does not establish a father replacement or a merge with Margaret-1524. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The supplied 16 November 1643 entry belongs to the William Glasgow / Bessie Howie household, represented by [[Glasgow-1524|Margaret Glasgow]]. It does not establish the birth date or the Thomas Glasgow / Agnes Thomsone parentage of Glasgow-3050. The shared date is an unresolved attribution conflict, not sufficient grounds to merge or detach either profile.

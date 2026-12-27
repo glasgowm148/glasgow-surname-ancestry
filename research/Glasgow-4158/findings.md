@@ -1,9 +1,11 @@
 # James Glasgow (Glasgow-4158): parent identity review
 
-Last updated: 2026-10-02
+Last updated: 26 December 2026
 
 
 ## Current conclusion
+
+**26 December 2026.** The [1723 transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573825&tab=this) specifically identifies [Marion Rae](/people/rae-3515.html) as mother of [William](/people/glasgow-4120.html). The earlier Margaret reading does not displace her in that entry.
 
 **11 November 2026 — verified index and family comparison:** Prefer the Irvine James Glasgow-4158 and Margaret Rae-3513 couple for the Greenock marriage of 24 July 1718, at 85% subjective confidence in the combined couple identity. The index gives both full names; their same named couple had James baptised at Irvine on 11 April 1721. The short chronological interval and regional continuity strengthen this comparison over candidates matching only James or the spouse’s given name. The register itself, residence, trade and witnesses remain uninspected. Another same-name couple remains possible; the unsourced tree assigning Margaret Rae to Castle minister James Glasgow-1140 does not independently prove that identification. Margaret and Marion Rae are not equated. James’s current Hugh Glasgow-3109 father hypothesis remains 15% uncertain; Isobel’s John Glasgow-1077 father remains 79% probable. No father-confidence or connectivity gain is claimed.
 
@@ -114,3 +116,7 @@ Prefer the Irvine James Glasgow-4158 and Margaret Rae-3513 couple for the Greeno
 ## Original 1766 service access — 11 November 2026
 
 The underlying service is NRS C22/76, 9 May 1766, monthly 21; FamilySearch film 231321, DGS 8462584,Record of services v. 76 (1765–1766),catalogue 273344. The signed-in catalogue explicitly restricts these images to a FamilySearch Centre or affiliate library. A further home login cannot unlock them. The original service has not been read. [FamilySearch catalogue](https://www.familysearch.org/en/search/catalog/koha:273344).
+
+## The Rae entries in 1721 and 1723 — 26 December 2026
+
+The name on p. 32 of Irvine OPR 595/1 is Marion in the transcript for 3 February 1723. The entry for [James on 11 April 1721](/people/glasgow-4129.html) gives Margaret Rae. The maternal identification for William rises to 96%. Neither a second marriage nor an equivalence of the two names follows. Compare the complete register entries and any witnesses.

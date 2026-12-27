@@ -83,8 +83,13 @@ def publish(*, render_people=True, gate=True, refresh_index=True):
     runpy.run_path(str(ROOT / 'tools/repair_reader_guidance.py'))['repair']()
     runpy.run_path(str(ROOT / 'tools/refresh_comparison_index.py'))['refresh'](ROOT)
     runpy.run_path(str(ROOT / 'tools/build_latest_findings.py'))['repair']()
+    # New findings can move older entries to a different archive page.
+    runpy.run_path(str(ROOT / 'tools/relink_finding_anchors.py'))['relink']()
     runpy.run_path(str(ROOT / 'tools/build_relationship_audit.py'))['build']()
     runpy.run_path(str(ROOT / 'tools/build_research_queue.py'))['build']()
+    # Replacing the Scottish families page drops the review anchors used by
+    # the findings archive and the profile matching audit.
+    runpy.run_path(str(ROOT / 'tools/publish_opr_marriage_review.py'))['repair']()
     runpy.run_path(str(ROOT / 'tools/publish_newspaper_review.py'))['repair']()
     # Rendering old imported dossiers must not overwrite merge redirects.
     runpy.run_path(str(ROOT / 'tools/publish_wikitree_redirect_aliases.py'))['publish']()

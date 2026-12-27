@@ -4,6 +4,10 @@ Record only sourced facts and corrections missing from the current WikiTree
 profile. Keep same-name identities and inferred relationships explicitly
 unproved.
 
+## Family evidence, 12 December 2026
+
+The 1596 burgess admission directly identifies Ninian’s father. CC9/7/9 images 143–144 name John and Marioun as Ninian’s siblings. These are distinct propositions. The estimated dates after February 1580 and before 1592 allow Robert and Marioun to have been alive at the same time. Neither establishes the exact year of an event.
+
 ## Suggested additions
 
 | Fact missing from profile | Source | Confidence |

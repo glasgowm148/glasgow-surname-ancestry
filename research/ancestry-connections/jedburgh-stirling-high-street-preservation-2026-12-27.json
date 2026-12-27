@@ -1,0 +1,33 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Correct the limits of Alan’s lifetime and test the Stirling and Glasgow families against the High Street and civic witnesses.",
+  "profiles": {
+    "Glasgow-3023": {
+      "current_sha256": "86f7e0c59d453ada346de57cdd9d091f1175c8a2f3ac02a631dce9a0bb0975d1",
+      "proposed_sha256": "af6efdda666431bdefa3b042dfa510b94f48904bc7a9e5784d4057eaaf4f19a8",
+      "public_read_sha256": "86f7e0c59d453ada346de57cdd9d091f1175c8a2f3ac02a631dce9a0bb0975d1",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3023/jedburgh-stirling-high-street-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Date the court independently and explain why neither Alan’s age nor the place of his death can be inferred. Distinguish Sir Allan Smith in 1506.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 14
+    },
+    "Glasgow-1095": {
+      "current_sha256": "5b1ac998afff9c8ebbbcc15570b1c376621b8600c49113be2faa937b6f88c67a",
+      "proposed_sha256": "cd80bd99fbd7ae9786af51f99144d42fbac66cba70b6169d4cb584725f958b8b",
+      "public_read_sha256": "5b1ac998afff9c8ebbbcc15570b1c376621b8600c49113be2faa937b6f88c67a",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-1095/jedburgh-stirling-high-street-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Trace the Smyth family through the western title, distinguish the 1506 buyer from the 1513 witness, and compare the Glasgow and Stirling records.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 23
+    }
+  }
+}

@@ -1,18 +1,19 @@
 # Findings: John Glasgow (Glasgow-3960), Gortigillagh/Gortaggle, 1728
 
-Last updated: 2026-10-21
+Last updated: 26 December 2026
 
 ## Current conclusion
 
-Reviewed: 2026-10-21
+**26 December 2026.** The evidence of reused measuring lives qualifies the proposed relationship to [James of Aghadonvane](/people/glasgow-3124.html). The local network supplies no direct father–son statement.
+
+Reviewed: 2026-12-14
 
 **The 1718 McSharry–Rynd court defendant is a possible earlier identity for this John, 35%; the existing very uncertain Tyrone father model is unchanged.**
 
 **Selected very uncertain Leitrim–Tyrone model, 16 October 2026:** John Glasgow-3960 is provisionally placed as a son of the traditional John Glasgow-551, using their existing estimated generations. Identity between the two Johns remains a live alternative. The 1728 witness record names no father; James Glasgow-3124’s existing paternal link remains unproved. [Evidence and alternatives](/branches/research-irish-belfast-donegal/#leitrim-tyrone-working-family).
 
 Registry of Deeds memorial 38,213 records **John Glasgow, gentleman, of
-Gortigillagh, County Leitrim**, as a witness on 30 May 1728. Gortigillagh is
-strongly matched to modern Gortaggle in Annaduff parish. This is a genuine
+Gortigillagh, County Leitrim**, as a witness on 30 May 1728. The early spellings favour Gortaggle in Annaduff parish. The proximity of [Gortnasillagh in Rossinver](https://www.logainm.ie/en/29477) to Robert Johnston’s Aghadunvane makes it another candidate. The parish remains open. This is a genuine
 same-generation Irish candidate for comparison with John-551, but no record
 connects him to the traditional County Tyrone family.
 
@@ -24,8 +25,8 @@ proof that no other John existed.
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| [Registry of Deeds Index Project, memorial 38,213](https://irishdeedsindex.net/mem.php?memorial=38213), vol. 57, p. 235 | Agreement dated 30 May and registered 11 July 1728; John Glasgow, gentleman of Gortigillagh, witnessed a Johnston-network transaction involving Cashellmenon, Aghadunvane and Aghmuldoney, with Bartley McGowan and John Gilhuly. | Derivative abstract of an original deed. Direct for the indexed name, status and residence; no age or kinship. |
-| [Logainm, Gortaggle](https://www.logainm.ie/en/29111/) | Records near-contemporary forms `Gortogill` and `Cortogill` in a 1715 Registry deed. | Strong place-name resolution, not family evidence. |
+| [Registry of Deeds Index Project, memorial 38,213](https://irishdeedsindex.net/mem.php?memorial=38213), vol. 57, p. 235 | Agreement dated 30 May and registered 11 July 1728. The [indexing guide](https://irishdeedsindex.net/how_to/index.php) distinguishes the deed from its memorial. John Glasgow witnessed the deed, Bartley McGowan witnessed both and John Gilhuly witnessed the memorial. The land was at Aghmuldoney in Fermanagh. | The abstract gives John’s residence in Leitrim but no age or kinship. Its image link points to [FamilySearch film 007905895, image 131](https://www.familysearch.org/search/film/007905895?cat=185720&i=130). Locator checked 14 December 2026. The original image was unavailable. |
+| [Logainm, Gortaggle](https://www.logainm.ie/en/29111/) | Records near-contemporary forms `Gortogill` and `Cortogill` in a 1715 Registry deed. | Evidence for a possible spelling match. The parish is uncertain. |
 
 ## Priority research
 
@@ -90,3 +91,13 @@ The next useful test is the original memorial 38213 (volume 57, p.235, agreement
 
 - [National Archives of Ireland, Equity Exchequer Bill Books 1712–1714, volume 18, p.47, image 393](https://search.findmypast.co.uk/record?id=IRE%2FCOURT%2FEXCHEQUER%2F007635140%2F00393&parentid=IRE%2FCOURT%2FEXCHEQUER%2F0001409179)
 - [National Archives of Ireland, Equity Exchequer Bill Books, 24 January 1718, spread ending p.72, image 844](https://search.findmypast.co.uk/record?id=IRE%2FCOURT%2FEXCHEQUER%2F007635158%2F00844&parentid=IRE%2FCOURT%2FEXCHEQUER%2F0001725286)
+
+## The Johnston network tested against a second lease — 26 December 2026
+
+The [lease to James Glasgow dated 15 August 1779](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-39B5-N) used James himself and Robert and William, sons of James Johnston of Kinlough, as lives determining the term. The same landlord, Henry Loftus, Earl of Ely, had already used a matching pair in a lease to another tenant.
+
+* [9 May 1778, registered 26 May, Registry of Deeds 322/278/216026](https://irishdeedsindex.net/mem.php?memorial=216026). William Frederick of Camlin leased Corry and Drumavanty in Fermanagh. The other lives were Robert, about eight, and William, about six, eldest and second sons of James Johnston, indexed at Kinloughlin, Leitrim.
+* In [322/279/216027](https://irishdeedsindex.net/mem.php?memorial=216027) and [322/280/216028](https://irishdeedsindex.net/mem.php?memorial=216028), William Dixon and William Frederick appear in adjacent transactions which use the same two younger sons of Richard Frizell, Henry Loftus and Richard. One cannot infer which party chose the boys.
+* [325/50/212797](https://irishdeedsindex.net/mem.php?memorial=212797) places James Johnston at Aghadonvane and Andrew Johnston at Addugold in 1777. [344/293/231567](https://irishdeedsindex.net/mem.php?memorial=231567) gives James Johnson of Aghadunavan and Andrew Johnson of Addergold in 1780. Robert Lyons appears with them again. The repeated names help locate these men. Their identity with the Kinlough father still needs checking.
+
+These are comparisons of public memorial abstracts with a previously inspected lease. A pattern of reusing pairs of brothers across different tenants weakens an inference of blood relationship from the lives alone. The 1728 [witness entry for John](https://irishdeedsindex.net/mem.php?memorial=38213) provides a separate lead. A deed describing James as his heir, son or successor would be material.

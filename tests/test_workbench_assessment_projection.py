@@ -6,6 +6,73 @@ from tests import test_workbench_migration as fixture_helpers
 
 
 class AssessmentProjectionTests(unittest.TestCase):
+    def test_imported_spouse_review_reuses_pair_and_requires_public_approval(self):
+        from genealogy.store import Research, open_project
+        from tools.workbench_legacy_views import Views
+
+        with open_project(self.fixture.project) as project:
+            research = Research(project.store)
+            subject = research.find_external("wikitree", "Harrow-14")[0]
+            with project.store.write(actor="test", tool="workbench_migrate") as tx:
+                for n, (access, state) in enumerate([
+                    ("public", "approved"), ("private", "approved"), ("public", "unreviewed")
+                ]):
+                    spouse = research.create_person(tx, label=f"Test spouse {n}", access=access)
+                    research.map_external(tx, spouse, "wikitree", f"Spouse-{n + 1}")
+                    research.relationship_claim(tx, id=f"rel-pair-{n}", child_id=subject,
+                        relative_id=spouse, role="spouse", origin="imported", access=access,
+                        publication_status=state)
+
+            for revision, publish in enumerate((False, True)):
+                with project.store.write(actor="test", tool="genealogy proposal apply") as tx:
+                    for n in range(3):
+                        research.assess(tx, f"rel-pair-{n}", expected_revision=revision,
+                            status="strongly_supported", grade="strongly_supported",
+                            estimate_kind="subjective", estimate_percent=96, basis=["marriage"],
+                            reasoning="Both parties named in a marriage entry.", assessed_on="2026-12-13",
+                            extra={"publish_estimate": publish})
+                view = Views(project.store)
+                grades = [r["assertion_id"] for r in view.assessments()
+                          if r["assertion_id"].startswith("rel-pair-")]
+                estimates = [(r["subject_id"], r["relative_id"], r["percent"]) for r in view.estimates()
+                             if r.get("assertion_id", "").startswith("rel-pair-")]
+                self.assertEqual(grades, ["rel-pair-0"] if publish else [])
+                self.assertCountEqual(estimates, [
+                    ("Harrow-14", "Spouse-1", 96), ("Spouse-1", "Harrow-14", 96)
+                ] if publish else [])
+
+    def test_first_estimate_for_previously_unrated_import(self):
+        import json
+        from genealogy.store import Research, open_project
+        from tools.workbench_legacy_views import Views
+
+        with open_project(self.fixture.project) as project:
+            research = Research(project.store)
+            child = research.find_external("wikitree", "Harrow-14")[0]
+            with project.store.write(actor="test", tool="workbench_migrate") as tx:
+                father = research.create_person(tx, label="Test father", access="public")
+                research.map_external(tx, father, "wikitree", "Fable-8")
+                legacy = {"assertion_id": "C-unrated", "people": ["Harrow-14", "Fable-8"]}
+                claim = research.relationship_claim(
+                    tx, child_id=child, relative_id=father, role="father", access="public",
+                    publication_status="approved", extra={"legacy_json": json.dumps(legacy)})
+                research.map_external(tx, claim, "glasgow-assertion", "C-unrated")
+                research.assess(tx, claim, expected_revision=0, status="uncertain", grade="uncertain")
+
+            def ratings():
+                return [(r["subject_id"], r["relationship"], r["percent"])
+                        for r in Views(project.store).estimates() if r.get("assertion_id") == "C-unrated"]
+
+            self.assertEqual(ratings(), [])
+            for revision, publish in [(1, False), (2, True)]:
+                with project.store.write(actor="test", tool="genealogy assess") as tx:
+                    research.assess(tx, claim, expected_revision=revision, status="uncertain", grade="uncertain",
+                                    estimate_percent=35, estimate_kind="subjective", basis=["deed"],
+                                    reasoning="A possible earlier generation in the same village.",
+                                    assessed_on="2026-12-13", extra={"publish_estimate": publish})
+                expected = [("Harrow-14", "father", 35), ("Fable-8", "child", 35)] if publish else []
+                self.assertCountEqual(ratings(), expected)
+
     def test_fresh_mother_estimates_keep_sources_and_scope_in_both_directions(self):
         from genealogy.store import Research, open_project
         from tools.workbench_legacy_views import Views

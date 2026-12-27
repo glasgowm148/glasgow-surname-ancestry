@@ -1,8 +1,10 @@
 # Findings: Glasgow-2908
 
-Last updated: 2026-10-07
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+The [original entry for 17 August 1875](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1875/20616/7233288.pdf), no. 280, gives Samuel’s age as 85 and describes him as a bachelor and weaver at Lisnagaver. Elizabeth Ross was present. In [house 34 on 30 March 1851](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true) he was 60 and his relationship to John is brother. If exact, the two ages place his birth between 31 March and 17 August 1790. Retain about 1790. This is the chief chronological constraint on [his father’s proposed Larne connection](../Glasgow-4090/irish-father-audit-2026-12-12.md#how-short-was-the-interval).
 
 Reviewed 23 October 2026: **95% confident** for father [John Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090). The previous qualitative **probable** assessment is strengthened; no earlier percentage is invented.
 
@@ -156,3 +158,11 @@ Samuel Glasgow, Irish civil death registration 1875 Ballymoney aged 85, volume 1
 - [IRE/BMD/D/617739886](https://www.findmypast.co.uk/transcript?id=IRE%2FBMD%2FD%2F617739886&tab=this) — Matched documentary subject; adult parent identification and relationship grades unchanged.
 
 Next: inspect underlying originals where labels or family names conflict; a companion index does not by itself identify an adult or raise a relationship assessment.
+
+### Original Devon Commission testimony separates the Killycurragh witness
+
+Devon Commission, *Law and Practice in Respect to the Occupation of Land in Ireland: Minutes of Evidence*, part I, HMSO 1845, witness 152, examined 9 April 1844 at Moneymore, [printed p.674 Q1–3 and 8](https://archive.org/details/op1246182-1001/page/n679/mode/1up). Samuel Glasgow answers that he lives in Killycurragh, Tyrone, a farmer holding 27 Irish acres plus grazing on about 50 acres of bog and farming for approximately 30 years. [p.678 Q69](https://archive.org/details/op1246182-1001/page/n683/mode/1up) matches the 1845 newspaper’s Sir Thomas Staples reclamation anecdote. This updates the earlier regional comparisons: Glasgow-1698 is preferred by townland and occupation, not equal to Gortin -2054 or evidence about Lisnagaver weaver -2908. [p.676 Q41–43](https://archive.org/details/op1246182-1001/page/n681/mode/1up) dates a 21-year lease to 1815, not renewed at testimony; a circa 1800 birth for -1698 would put him about 15 and needs checking; neither profile identification nor kinship is proved. Original printed images read, public sources verified, managed study updated and independently reopened. No individual profile or relationships changed.
+
+### Original Lisnagaver 1851 household, 13 December 2026
+
+The National Archives of Ireland, 1851 census, County Antrim, Kilconway, Rasharkin, Lisnagaver, film 007246523: [frame 175](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00175&c19=true) lower half identifies John Glasgow as head of house 34. [Frame 173](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true), rotated half, line 4 reads Samuel Glasgow, brother, 60, linen weaver, born in County Londonderry (ditto). Head John was born in County Antrim. Samuel’s marriage cells contain marks that likewise appear for a child; they cannot be read as an explicit unmarried status. The 1875 death independently calls him a bachelor. Frame 173's opposing cover belongs to the preceding household no. 33; [frame 174](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00174&c19=true) contains John's signed absence/death tables with neither an absentee nor a death returned. This records brotherhood but not parents, an exact birthplace, or whether the men were full brothers. Replaced the legacy live census reference with the exact public cover and table and corrected the status wording. Both exact images inspected signed out; rendered text and unchanged vital and family fields checked on the reopened live profile.

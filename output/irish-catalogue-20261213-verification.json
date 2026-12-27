@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "site": "https://glasgow.phenotype.dev/",
+  "scope": "Targeted release of the early Irish catalogue review and linked evidence. Other working tree changes were excluded.",
+  "review": "research/irish-glasgows-before-1750-2026-12-13.md",
+  "build_id": "90e7a80454b3b225ae84",
+  "dossier_count": 8112,
+  "reviewed_profiles": 93,
+  "documentary_entries": 5,
+  "additional_linked_profiles": [
+    "Glasgow-4500",
+    "Glasgow-4501"
+  ],
+  "queue_before": 4899,
+  "queue_after": 4823,
+  "additional_dated_findings": 18,
+  "files_replaced": 714,
+  "files_added": 187,
+  "files_deleted": 0,
+  "final_path_hash_list_sha256": "82a80b0e6b34baa1bf17d2ecae4755cf5bc4d1b448abd7e14b7333e89d9c788c",
+  "hash_format": "SHA-256 of sorted release paths, each written as lowercase SHA-256, two spaces, relative path and newline.",
+  "rollback": "Verified private compressed backups retained on and off server. Temporary server staging removed.",
+  "checks": [
+    "No missing local page targets in the release.",
+    "Publication boundary checks passed for the payload. The full shared working tree separately reported 3295 analytics tag issues.",
+    "Production dossier digest matched the manifest. The server verified all 901 file hashes and the subsequent Advanced Search script version change.",
+    "Both public search pages load the current script and data. All 51 detail files covering the 98 reviewed entries matched.",
+    "Sampled visible text on six profiles and the queue matched despite CDN markup. Both linked family studies and both retired entry redirects passed.",
+    "Site smoke and catalogue health checks passed."
+  ]
+}

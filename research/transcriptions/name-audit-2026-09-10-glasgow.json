@@ -25,10 +25,10 @@
       "case_id": "geillis-1603",
       "location": "image 113, executor clause",
       "previous": "James, Isobel and Bessie Wilson named; relationships unresolved",
-      "reading": "Thomas acts in name and behalf of James [compressed wording unresolved], Isobell and Bessie Wilson, executors dative",
+      "reading": "Thomas acts for James [compressed writing unresolved], Isobell and Hellen Wilson, executors dative",
       "status": "unresolved",
-      "basis": "Names and office are visible; words after James remain ambiguous even in tight enlargement",
-      "relationship_effect": "No son/daughter relationship should be created from executorship",
+      "basis": "The pale final executor name reads Hellen. Bessie occurs separately with Robert Boyd in the service account.",
+      "relationship_effect": "The Wilson group are probably the couple’s children. The words after James leave the count open.",
       "source_files": [
         "testaments/Glasgow/1603_GIllis/1603_Gillis.pdf"
       ],
@@ -54,7 +54,7 @@
       "reading": "Robert boyd & bessie [surname unresolved], servants, owed for past service",
       "status": "confirmed",
       "basis": "Names followed by servants/servantie wording",
-      "relationship_effect": "Employment network only; do not identify Bessie with Bessie Wilson",
+      "relationship_effect": "Bessie and Robert Boyd are servants. Helen is the Wilson executor.",
       "source_files": [
         "testaments/Glasgow/1603_GIllis/1603_Gillis.pdf"
       ],
@@ -288,7 +288,7 @@
       "reading": "Issobell Gray his relict",
       "status": "confirmed",
       "basis": "Direct widow term in opening",
-      "relationship_effect": "Confirms John's widow; does not state maternity of the children",
+      "relationship_effect": "Isobell Gray is John’s widow and the presumed mother of Katherine and Agnes.",
       "source_files": [
         "testaments/Glasgow/1637_John.pdf"
       ],
@@ -389,7 +389,7 @@
   "unresolved": [
     {
       "case_id": "geillis-1603",
-      "question": "Exact relationship wording for James, Isobel and Bessie Wilson; identity of James Glasgow in Stevenston"
+      "question": "Resolve the compressed words after James and the identity of creditor James Glasgow in Stevenston."
     },
     {
       "case_id": "jonet-melk-1607",
@@ -401,7 +401,7 @@
     },
     {
       "case_id": "saltcoats-1637",
-      "question": "Isobell's maternity; profile identities; faded account parties"
+      "question": "Profile identities and faded account parties."
     },
     {
       "case_id": "william-1646",

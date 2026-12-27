@@ -5,6 +5,8 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**12 December 2026.** On image 143 of Ninian’s testament, CC9/7/9, the legible son clause belongs to Robert. The damage after William’s name does not establish a second son. Compare the [1639 apprenticeship](https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up) and retour 3278 of 1647, which do identify [Archibald](/people/glasgow-3078.html) as the son of the Leith mealmaker. Those records prove the younger generation only.
+
 Reviewed: 2026-10-17
 
 **William–Ninian review:** Ninian remains William’s selected possible father, now assessed individually at **38%**. The estate association, compatible generation and craft network favour him over the named alternatives, but the damaged text and unresolved adult identities do not warrant probable or confident status. No mother or family topology changes. See the combined reasoning and record locators below.

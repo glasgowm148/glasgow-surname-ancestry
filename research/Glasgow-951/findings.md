@@ -1,9 +1,44 @@
 # Findings: Glasgow-951
 
-Last updated: 2026-11-15
+Last updated: 2026-12-15
 
 <!-- glasgow-951-source-audit-2026-10-06 -->
-## Current conclusion — source audit, 6 October 2026
+## Current conclusion
+
+**15 December 2026. A witness at Robert’s wedding.** Alexander’s son [Robert](/people/glasgow-938.html) married Jane Graham on 5 April 1866. The [original return, entry 142](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf) reads **John Black**. One possible witness was a son of [Mary Glasgow](/people/record-mary-glasgow-black.html), sister of Alexander’s neighbour Thomas. A second [married at the same church](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1869/11407/8188808.pdf) and was old enough to attend. Neither the name nor the [farm comparison](/branches/lisnagaver-rasharkin/#chapter-prescott-john-mary-siblings) identifies the witness. The case for Alexander’s father still rests on John’s marriage and Nancy’s probate petition.
+
+**14 December 2026. Which Alexander applied in 1829?** [No. 2324](https://www.newspapers.com/image/390582445/) names Alex. Glasgow of Lisnagaver. [Mary McCaughan’s husband](/people/glasgow-951.html) would have been about 18 by his census age or 25 by his probable death age. [The older Alexander](/people/glasgow-3904.html) remains possible. The notice says nothing about the applicant’s parents.
+
+[10 Geo. IV c. 8, section X and schedule VI](https://www.legislation.gov.uk/ukpga/Geo4/10/8/pdfs/ukpga_18290008_en.pdf#page=13) required a signed oath to be filed. If the claimant succeeded at £10 under a lease, the oath should give its date. Look for the original lessee as well as the date. An inherited lease could predate the claimant’s birth. [PRONI](https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx) lists County Antrim freeholders and leaseholders for 1833–1840 under D2977/22/1–8. Start with /1 and /2 for 1833 and 1834. These are catalogue descriptions. The series was absent from the [online poll-book menu](https://apps.proni.gov.uk/freeholders/PollBookSearch.aspx). No oath for this man has been located.
+
+Reviewed: 2026-12-12
+
+**[John Glasgow, farmer](/people/glasgow-4090.html) is the best-supported father of [Alexander Glasgow](/people/glasgow-951.html). The assessment rose from 90% to 96% on 11 December 2026.** The estate papers identify two brothers. The father’s name comes from the marriage of one of them.
+
+**One generation earlier.** The [1736 lease, registered 1738](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-FXR2) puts Hugh and William Glasgow on the same street in Larne. It names neither the farmer nor his proposed father. The [assessment of Alexander’s paternal grandfather](../Glasgow-4090/irish-father-audit-2026-12-12.md#comparing-the-candidates) is separate. The eight Lisnagaver deeds inspected in December do not identify a previous Glasgow tenant.
+
+Hiram Walworth swore his petition on 14 January 1892. In [§ IV, page 2 of the court scan](https://www.wikitree.com/photo/jpg/Glasgow-951-2), [the first two handwritten groups](https://www.wikitree.com/photo/jpg/Glasgow-951-3) describe [John](/people/glasgow-867.html) as “a brother of deceased” and Alexander as “a brother of the testatrix”, [Nancy Glasgow](/people/glasgow-4070.html). The newspaper condensed this statement. Its list of children and the petition are one account. The petition gives the relationships on information and belief. Section VI covers siblings of either half or whole blood without saying which applied.
+
+**Alexander’s family.** On 4 February [Robert Dysart](https://www.wikitree.com/wiki/Dysart-232) of Crushybracken called Nancy his aunt. His heading for Alexander Glasgow’s children is at the bottom right of scan p. 9. The list continues on the left of p. 8. Read in that order it supplies a fourth child, Robert, omitted in January.
+
+| Child | Address in Dysart’s letter and independent comparison |
+| --- | --- |
+| [James](/people/glasgow-973.html) | Tecumseh, Lenawee County, Michigan. The [1884 Michigan census](https://michigan.access.preservica.com/uncategorized/IO_eb4d3f94-3c2f-4701-b5bb-c3ecee9ef9b9/) puts an Irish-born James, 40, there. His daughter’s [death record](https://michigan.access.preservica.com/uncategorized/IO_3dab599e-1093-473c-be85-eee5e9b49154/) gives County Antrim. The letter connects this man to Alexander’s son born in 1843. |
+| [Robert](/people/glasgow-938.html) | Gallowgate, Glasgow. The number reads 542. His wife’s [death notice](https://www.newspapers.com/image/388125998/) gives 534 in December 1891. The street agrees, the house numbers differ. |
+| [Mary](/people/glasgow-3167.html) | Rasharkin, with a townland spelling consistent with Gortahar. [Mary Elder registered her mother’s death](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1892/06049/4723532.pdf) there that month. |
+| [Ann](/people/glasgow-438.html) | Newcastle “on tine”, England. This supplies an address to check against McCracken records. The letter uses Glasgow for the daughters and does not establish marital status. |
+
+**John’s family.** [James G. Glasgow](/people/glasgow-2406.html) wrote from Lisnagaver on 2 and 8 February. He called his father John a brother of Nancy and named [Ann Bellingham](/people/glasgow-1371.html) and [Lizzie Madden](/people/record-elizabeth-glasgow-madden-lisnagaver.html) with himself. The [1884 marriage, entry 31](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1884/10914/5987073.pdf) identifies Elizabeth Glasgow of Lisnagaver, daughter of John Glasgow, farmer, marrying Robert John Madden. This accounts for all three children in the petition. The West Troy and Cohoes candidates lack this evidence. “Baladonly” was a supposed address in the petition and cannot establish John’s residence. The family letters respond to the estate proceedings but add names and addresses absent from the notice.
+
+**Why 96%.** The [1846 marriage, entry 13](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf) identifies the younger John of Lisnagaver as a son of John Glasgow, farmer. The explicit kinship statements, matching families and shared surname now give strong grounds to infer the same father for Alexander. The alternative of maternal half brothers with different Glasgow fathers has no positive evidence. No record inspected names Alexander’s father directly. The estimate is a research judgement. It does not identify his mother, the 1796 flax grower or an earlier generation.
+
+**Source.** [Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court), Plattsburgh, New York, Nancy Glasgow estate. Court copies inspected 11 December 2026. Petition, scan p. 1 (oath), p. 2 (§ IV), p. 3 (§§ IV–VI). Family letters, pp. 3 and 6–7 (James G. Glasgow), pp. 8–9 and 4–5 (Robert Dysart). The court link identifies the repository. The [docket](https://www.familysearch.org/ark:/61903/3:1:33SQ-GYCZ-X98) is a separate record. The 1894 appraisal remains unread. A baptism or tenancy succession naming Alexander and his father would test the remaining inference.
+
+The [detailed research study](/free-space/alexander-glasgow-of-lisnagaver-evidence-and-research-notes-3274e3/) preserves the source comparisons. The [WikiTree biography](https://www.wikitree.com/wiki/Glasgow-951) now marks the existing father confident.
+
+The dated reviews below preserve the earlier reasoning. The estate findings above supersede earlier requests for the petition and uncertainty over the two sibling groups.
+
+## Earlier assessment — source audit, 6 October 2026
 
 **Result: the informant at the 1888 death reads Mary Glasgow, not Nancy, and the Gortahar death identification is stronger for it. No parent is newly proved.** This audit re-read the maintained records for Alexander and his probable siblings and ran new searches. It makes one correction, adds one new death record and draws two inferences the notes had not drawn. Two smaller records concern Thomas's family and the Anderson household.
 
@@ -86,7 +121,7 @@ On FamilySearch he is [G8WJ-HFW](https://www.familysearch.org/tree/person/detail
 
 No live WikiTree edit, message or purchase was made in this audit.
 
-## Current conclusion and independent tests — 29 September 2026
+## Earlier assessment and independent tests — 29 September 2026
 
 **Result: John Glasgow, farmer (Glasgow-4090), remains Alexander's probable father; no direct parent statement has been recovered.** The record-defined father in John-867's marriage, the proposed Desertoghill occupier and the older Glenleslie John are three separate identities. This review does not upgrade a family link or identify Alexander's mother. The tests below reduce some alternatives without turning omissions or uncertain ages into proof.
 
@@ -203,7 +238,7 @@ The original PRONI MIC/1B/6 marriage and baptism entries and the named lives in 
 
 The proposed intervening son born c.1760–70 is not evidence: much of that range precedes the 1769 marriage and gives the estimated father an age of only 12–25. Test actual identities and generation intervals before inventing another John. The original MIC/1B/6 register is a priority, alongside estate succession, deeds, wills and related households. It is not the only conceivable surviving source. Neither an eighteenth-century Larne connection nor an earlier common origin is proved or excluded.
 
-## Current conclusion — Alexander's probable sibling network
+## Earlier assessment — Alexander's probable sibling network
 
 The combined citation, Nancy's explicit kin terms, Rasharkin baptisms and the James Garvin/Ann child group favour Alexander and John-867 as Nancy's brothers. John-867's 1846 marriage directly names his own father John Glasgow, farmer; extending that father to Alexander depends on a shared paternal relationship. The family's use of the same surname makes that a useful working model, not proof.
 
@@ -219,11 +254,13 @@ The original civil birth return (Dirraw registrar's district, entry 352) records
 Source: [IrishGenealogy civil birth record](https://www.irishgenealogy.ie/view?record_id=f66be225e5-4072024), [original 1887 birth return](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1887/02541/1940589.pdf), entry 352, Dervock/Dirraw registrar's district, Ballymoney union, County Antrim; image inspected 17 September 2026.
 
 
-## Current conclusion — original Canadian deeds, 13 September 2026
+## Earlier assessment — original Canadian deeds, 13 September 2026
 
 The original [30 July 1861 deed, B465](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLG-LWB8-D) now identifies Daniel of Kilrea, watchmaker, and Thomas of Lisnagaver, farmer, with wives Margaret and Mary Anne, as the men selling interests under Robert’s will. Their identity with Daniel-3896 and Thomas-987 is established by the combined places, occupations, wives and earlier brotherhood evidence. The siblings’ parents remain unnamed. [C114](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLG-LQRC-Y) names Alexander Glasco of Rochester, express agent, as James the Prescott carpenter’s son; that is not an identification with Alexander-951. The will does not call James deceased. The evidence table in the family account gives the exact transactions and unresolved fractions.
 
-## Current conclusion
+## Prior review, 15 November 2026
+
+The [Alexander Glasgow companion study](/free-space/alexander-glasgow-3ad147/) now contains the detailed Irish–Canadian collateral evidence and McCaughan/McAughern record audit. The [WikiTree profile](https://www.wikitree.com/wiki/Glasgow-951) retains the principal conclusions and links back to that material. The 10 December 2026 reorganisation changed no identity or parentage assessment.
 
 Reviewed: 2026-11-15
 
@@ -295,9 +332,9 @@ Their children's omission does not exclude brotherhood or establish or disprove
 the older-Alexander/Rosanna tradition for Alexander. The reported
 Thomas-descendant autosomal match is a separate unverified lead. Mary (28 in 1871) and Maryan
 (17 in 1851) remain possible but unproved identities; the age conflict neither
-proves their identity nor justifies an absolute exclusion by itself. Tithe
-Plantation acres cannot be equated directly with valuation statute acres to
-infer inheritance. Candidate scores remain lead rankings, not probabilities.
+proves their identity nor justifies an absolute exclusion by itself. The Rasharkin tithe certificate specifies statute measure for the parish. The
+earlier assumption of Plantation measure is unsupported here; acreage alone
+still cannot establish an inheritance. Candidate scores remain lead rankings, not probabilities.
 
 The expanded synthesis now follows the 1836 field-book problem, maternal McCaughan context, children’s adult identities and the separate Lisnagaver/Kilrea/Prescott proof chains. The full maintained narrative and three sourced illustrations are in `presentation.json` and `figures/`; `profile-evidence-review-2026-09-13.md` is its readable research copy. The Michigan James remains a strong candidate, not a proved emigrant son. Mary’s surname conflict in the Elder grandchildren is preserved without inventing a Glasgow father.
 
@@ -1261,14 +1298,14 @@ the original tithe page is now superseded by the manuscript findings below.
 | PRONI original Rasharkin tithe book `FIN/5/A/236`, folio 17; [saved manuscript image](sources/proni_FIN-5-A-236_rasharkin_tithe_lisnagaver_1834.jpg) and [transcription](sources/proni_FIN-5-A-236_rasharkin_tithe_lisnagaver_1834.txt) | In 1834 `Alexr Glasgow` held 29a 0r 0p at Lisnagaver and paid £22 6s; the next separate entry, `Robt Glasgow`, held 35a 0r 0p and paid £28. The red `4` and `5` are entry numbers, not ages. | Direct occupier and acreage evidence. The book gives no age, residence, lease relationship or kinship. It does **not** prove either entry is `Glasgow-951` or `Glasgow-1367`. |
 | [Rasharkin Presbyterian baptisms](https://genealogy.torrens.org/BannValley/church/RasharkinP/Baptisms_1834.html) | James, child of Alex Glascaw and Mary McAughin, was born at Gortereagh in 1837; an incomplete 1838 Glasgow entry names Alex and Molly McAughern there; another James was born at Lisnagaver in 1843. | Contemporary parent and residence evidence in a named transcription; original register images have not been inspected for these baptism entries. |
 | [1851 census, Lisnagaver house 35](https://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Rasharkin/Lisnagaver/35/) | Alexander, 40, Antrim-born farmer, lived with Mary and children Robert, James, and Ann. | Direct household evidence. |
-| [Robert/Jane marriage, 1866](https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1866/11531/8240963.pdf); [saved copy](sources/robert_glasgow_jane_graham_marriage_1866.pdf) | Son Robert named Alexander Glasgow, farmer, as his father. Robert lived at Lisnagaver and Jane at Gortereghy. | Direct father statement and continuity after 1851. |
+| [Robert/Jane marriage, 1866](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf); [saved copy](sources/robert_glasgow_jane_graham_marriage_1866.pdf) | Son Robert named Alexander Glasgow, farmer, as his father. Robert and Jane both lived at Lisnagaver. | Direct father statement and continuity after 1851. |
 | Daniel's original 1871 will and Daniel Neely Glasgow's 1888 marriage | Daniel and Thomas of the Lisnagaver family were brothers. | High-confidence collateral proof, but it does not name Alexander. |
 | [Griffith's Valuation, Rasharkin](https://www.failteromhat.com/griffiths/antrim/rasharkin.htm) | Alexander and Thomas were listed at Lisnagaver; Daniel and Robert were at adjoining Gortereghy. | Supports one local kin network. Younger Robert `Glasgow-938` is the best Gortereghy Robert candidate, which would make him Daniel's probable nephew if Alexander was Daniel's brother. |
 | [1851 census, Lisnagaver house 37](https://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Rasharkin/Lisnagaver/37/) | Thomas, 35, County Antrim-born farmer, headed a nearby Lisnagaver household. | Direct identity/locality evidence; enumeration proximity alone does not prove siblinghood. |
 | [2007 descendant account](https://www.genesreunited.co.uk/boards/board/general_topics/thread/465937) | Names an older Alexander and Rosanna as Thomas's parents and preserves a confused Kilrea-clockmaker tradition. | Late family testimony supporting uncertain parents; it does not prove Alexander's sibling relationship or Rosanna's surname. |
 | [NARSSA search guidance](https://www.nationalarchives.gov.za/node/737), old complete NAAIRS index and [follow-up audit](sources/naairs_alexander_glasgow_followup_2026-08-13.md) | `Alexander Glasgow` occurs in Cape Supreme Court files: KAB CSC 2/6/1/146 ref. 286 (1893), executors of Cape Town merchant Gerhard Myburgh v Alexander Glasgow; and KAB CSC 2/1/1/350 ref. 123 (1898), Maria Lacey Welch v Alexander Glasgow for recovery of money. Welch's repeated mortgage bonds and both named parties' Cape Town identities place the defendant in a commercial/property orbit. An exact search through 1960 also found `TAB MHG 913/43`, Eliza Glasgow's 1943 estate entry, which says predeceased spouse Alexander; no link between that husband and the Cape defendant is proved. | Stronger localisation, not identity proof. The two cases may concern one man, but file copies are required for age, origin, occupation, address, associates and signature. Eliza's death notice is a separate high-value identity test. |
 | Public Ancestry US census searches, exact Alexander Glasgow and Ireland birthplace, born 1857 +/-10 | No exact match appeared in the 1900, 1910, 1920 or 1930 US federal census collections. Broader-name results were excluded when the Ireland filter was tightened. | Bounded negative; spelling/indexing errors and pre-1900 death remain possible. It makes the Cape files the better current destination lead. |
-| PRONI valuation revision books `VAL/12/B/4/16A` and `16B`; [1863-66 image](sources/proni_VAL-12-B-4-16A_lisnagaver_folio52.jpg), [1865-78 image](sources/proni_VAL-12-B-4-16B_lisnagaver_lot25.jpg) | Lot 25, Lisnagaver, continued in Alexander Glasgow's name beside John on lot 24 and Thomas on lot 26. Thomas's entry changed to his representatives after his 1870 death, while Alexander's did not. | Strong continuity for the Lisnagaver occupier, but valuation entries can lag and do not prove Alexander was alive throughout the volume. |
+| PRONI valuation revision books `VAL/12/B/4/16A` and `16B`; [1863-66 image](sources/proni_VAL-12-B-4-16A_lisnagaver_folio52.jpg), [1865-78 image](sources/proni_VAL-12-B-4-16B_lisnagaver_lot25.jpg) | Lot 25, Lisnagaver, continued in Alexander Glasgow's name beside John on lot 24 and Thomas on lot 26. After Thomas’s 1870 death, the lot 26 entry was changed in 1871 to what reads ‘Margt Anne’ in VAL/12/B/4/16B, pp. 54–55, not to unnamed representatives. The first name was corrected to Mary in [VAL/12/B/4/16C, pp. 74–75](sources/proni_VAL-12-B-4-16C_lisnagaver_lot25.jpg); this fits Thomas’s independently named widow Mary Anne. [VAL/12/B/4/16D, pp. 72–73](sources/proni_VAL-12-B-4-16D_lisnagaver_lot25.jpg) then changes the 32a 3r 15p holding to John Simpson (’91; in fee ’92), also replacing Mary Anne as lessor of John M’Cochrane’s house. These are recorded valuation changes, not legal transfer dates or proof of kinship to Simpson. Alexander’s entry had not changed in 16B. | Strong continuity for the Lisnagaver occupier, but valuation entries can lag and do not prove Alexander was alive throughout the volume. |
 | 1834 tithe compared with `VAL/12/B/4/16A` | The 1834 Alexander and Robert holdings total exactly 64a. The later adjacent Glasgow lots 24-26 (John 21a 2r 25p; Alexander 8a 2r 10p; Thomas 32a 3r 15p) total 63a 0r 10p, only 0a 3r 30p less. John plus Alexander total 30a 0r 35p, close to the earlier Alexander's 29a; Thomas's 32a 3r 15p is close to Robert's 35a. | Superseded arithmetic interpretation: tithe Plantation acres and valuation statute acres cannot be directly equated. The entries establish a local Glasgow landholding context but not parcel identity, biological inheritance or siblinghood. |
 | [Original marriage of John Glasgow and Margaret Garvin, 1846](https://www.irishgenealogy.ie/view/?record_id=cima-3156063) plus the 1851 Lisnagaver census | The John later occupying lot 24 is the married Lisnagaver farmer whose household included brother Samuel; John's marriage names his father as **John Glasgow, farmer**. | This breaks the proposed simple inheritance model in which lots 24-26 were three sons of the 1834 Alexander/Robert pair. At least John belonged to a father-John branch, so acreage continuity shows a Glasgow tenancy block, not one proved sibling division. |
 | [Samuel Glasgow's civil death, 17 August 1875](https://www.irishgenealogy.ie/view/?record_id=cide-7225943) | Samuel died at Lisnagaver aged 85, a bachelor and weaver; Elizabeth Ross (formerly read Rose; corrected 7 October 2026, see below) of Lisnagaver was present at death. | This is the same unmarried linen-weaver whom the 1851 census called John's brother. It identifies `Glasgow-2908` and `Glasgow-3472` as duplicate profiles for one man and strengthens the separate father-John branch. |
@@ -1279,9 +1316,8 @@ the original tithe page is now superseded by the manuscript findings below.
 | [Irish civil death index, 1864-87](https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Alexander&lastname=Glasgow&exact-matches-only=1&yearStart=1864&yearEnd=1887&event-death=1) | No Alexander Glasgow death was registered in Ballymoney district before 1888. The 1888 result was an 84-year-old labourer who died at Gortahar on 16 May, informed by daughter Mary (the forename was read as Nancy until 6 October 2026); [register image](sources/irish_civil_death_alexander_glasgow_gortahar_1888.pdf). | The best-supported located death match is Alexander-951, with a strong indirect family bridge; the age conflict remains, and the informant reads Mary Glasgow. The distinct Glenleslie Alexander-2385 is a weaker alternative, not conclusively excluded. Keep the 1888 date qualified as probable; the reviewed evidence does not justify reassignment. |
 | [Original marriage of Robert Elder and Mary Glasgow, 14 June 1871](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1871/11341/8162804.pdf) | Robert, 40, bachelor and farmer of Gortereghy, named father Nathaniel Elder. Mary, **28**, spinster of Lisnagaver, named father Alexander Glasgow, farmer. Witnesses were William Graham and John Collins. | Direct father statement and land-network evidence. Mary’s age conflicts substantially with Maryan, 17 in 1851. Identity remains possible but unproved, rather than absolutely excluded by age alone; the witnesses do not supply a Glasgow kinship link. |
 | [Original birth of Jane Matilda Elder, 16 September 1878](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1878/02945/2078820.pdf) | Jane Matilda was born at Gortahar to farmer Robert Elder and Mary Elder, whose maiden surname is entered as **Glass**; Robert informed as father. | Direct continuation of Alexander's daughter's family at Gortahar. Exact parents, place and middle initial identify the later Jane M. Elder at high confidence. The recorded surname form is retained rather than silently expanded. |
-| [Original death of Robert Elder, 18 November 1894](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1894/05952/4691448.pdf) | Robert Elder, married farmer, aged 64, died at Gortahar; Mary Elder, widow, of Gortahar was present and registered the death that day. | High-confidence identification as the 1871 husband and direct explanation of Mary's widow status in 1901. The return does not explicitly call the informant his wife. |
+| [Original death of Robert Elder, 18 October 1894](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1894/05952/4691448.pdf) | Robert Elder, married farmer, aged 64, died at Gortahar; Mary Elder, widow, of Gortahar was present and registered the death on 8 November. | High-confidence identification as the 1871 husband and direct explanation of Mary's widow status in 1901. The return does not explicitly call the informant his wife. |
 | [PRONI `VAL/12/B/3/13A-C`, Dromore plot 18b](../Glasgow-973/findings.md#dromore-valuation-candidate-resolved-18-august-2026) | Three original revision books carry James Glasgow in a house and small garden from 1863-79 through 1891-1901. | Corrects the earlier transcription error and strongly distinguishes this continuing local occupier from the possible Tecumseh identity; it gives no relationship to Alexander. |
-| [1901 Gortahar original census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=4575739&c20_year=1901), [1911 Gortahar original census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=490671&c20_year=1911) and [Samuel Elder's original 1908 birth](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1908/01647/1657700.pdf) | In 1901 widowed farmer Mary Elder, 60, headed a household with children Mary, Robert and Jane. The 1911 manuscript itself calls Jane's two-year-old son **Samuel Glasgow**, but his original birth records **Samuel Elder**, born at Gortahar to unmarried Jane Elder, father blank, with Mary Elder as informant. | Strong candidate continuation of the 1871 Elder-Glasgow marriage. Samuel's Elder/Glasgow names conflict between original records: this is real reported alternate-surname usage, but neither record identifies his father or proves a Glasgow relationship. |
 | [WikiTree+ derivative Australian compilation](https://plus.wikitree.com/SpacePages/Others_2.htm) | The 22 May 1852 claim occurs in a conflated reconstruction for an Alexander Glasgow associated with Windsor, New South Wales, a different wife and an Australian child group. | Source-contamination identification. Remove the date from Alexander-951; it is not evidence about the Lisnagaver farmer. |
 | [FamilyTreeDNA Glasgow Project Y-DNA results](https://www.familytreedna.com/public/Glasgow?iframe=ydna-results-overview) and administrator comparison notes supplied 11 August 2026 | The Alexander-descendant Big Y-700 result, reporting Alexander Glasgow born 1811 in Ireland, is R-FT20271. the reported William-1655 line, the James J descendant line, the Robert-associated comparison line and the reported James-c.1700 line have the same terminal SNP. the William Allen son-line and the Samuel Lyle son-line are downstream at R-FTE32242. The supplied the Alexander-descendant result-relative table reports GD 3 to the James J descendant line, 5 to the reported William-1655 line, 6 to the Robert-associated comparison line and the William Allen son-line, and 7 to the reported James-c.1700 line and the Samuel Lyle son-line, all at Y-111. | Direct paternal genetic kinship between the Big Y-tested lines. STR distance is not a cousin degree. Ancestor labels and profile mappings still require documentary proof. |
 | Supplied private Big Y calls and coverage files; [FTDNA matching guide](https://help.familytreedna.com/hc/en-us/articles/4402696079887-Big-Y-Matching-Matches-Guide) | The maintained audit verifies the tested descendant’s FT20271 placement and assesses variant direction. | Raw calls remain private. Individual variants cannot be assigned to Alexander without another documented descendant comparison. |
@@ -1497,6 +1533,8 @@ acreage but no parentage or relationship annotation.
 
 ## Harvey lease list photographed online (1793)
 
+**Land review, 12 December 2026.** The [three farms advertised in 1768](https://www.kinsleuth.com/belnews/1760-1769.htm) covered about 397 statute acres including bog. The tenants named were two McNeills and John Taylor, each with unnamed partners. I checked eight registered memorials for the estate. The [1817 assignment](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-3Q9M-W) names the McAuley tenant under a lease of 1792. No deed identifies a Glasgow successor. The 1834 tithe book still names Charles Taylor among joint occupiers at entry 272. See [the farm comparison and eight register entries](../Glasgow-4090/father-research-2026-12-12.md#before-the-glasgow-farms).
+
 ### Privately sold tenant archive
 
 The [John Nicholson catalogue, lot 218, 19 November 2013](https://www.the-saleroom.com/en-gb/auction-catalogues/john-nicholson/catalogue-id-2893472/lot-20016991)
@@ -1507,7 +1545,7 @@ Killoquin, Moneyleck and Gortereigh. The lot passed.
 The archive was reoffered and sold as [Mullocks lot 238, 18 March 2014](https://www.the-saleroom.com/en-gb/auction-catalogues/mullocks-specialist-auctioneers-and-valuers/catalogue-id-2898702/lot-21299774).
 That description identifies three books listing tenant names, holdings, rents
 and arrears from 1772-74; another tenant rental beginning in 1835; and an 1865
-petition with a full tenant list. The present owner is unknown. Neither auction
+petition with a full tenant list. The photograph shows a letter dated 25 June 1863 addressed to the tenantry. The present owner is unknown. Neither auction
 description transcribes a Glasgow entry, so the books remain an identified
 source to obtain rather than inspected evidence.
 
@@ -1517,8 +1555,8 @@ B Harvey to be signed 22 August 1793`. The visible Lisnagaver entry reads:
 
 > `Lisnegava  6  Charles Taylor  36 1 0`
 
-The columns identify the last figures as acres, roods and perches. Thus Charles
-Taylor received or renewed a 36a 1r 0p Lisnagaver lease in August 1793. The
+The columns identify the last figures as acres, roods and perches. Charles
+Taylor’s proposed 36a 1r 0p Lisnagaver lease went for signature in August 1793. The
 document is [AbeBooks listing 32476377577](https://www.abebooks.it/Long-Harveys-agent-David-Tomb-Belfast/32476377577/bd),
 seller item 104061, and [Jarndyce catalogue 285, item 74, p. 52](https://www.jarndyce.co.uk/catalogues/pdfs/285_Manuscript.pdf).
 
@@ -1531,73 +1569,29 @@ holding in 1834, but the 1834 tithe also contained Taylor occupiers elsewhere in
 Lisnagaver, so direct succession to Robert cannot be inferred without the
 complete lease list, rent roll or parcel map.
 
-## Newly indexed deed and witness leads (5 August 2026)
+## The registered deeds, 1760–1824
 
-The Registry of Deeds Index Project's townland index contains these entries
-under `Lisnagaver` or `Lisnagavor`; none is returned by a Glasgow surname search:
+The original check began with the Registry of Deeds Index Project's townland entries. On 12 December 2026 I inspected all eight registered memorials, including [the 1782 deed to Harvey, pp. 509–510](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-T9WY-Z). The correct reference for the Kingsmill entry is vol. 340, pp. 587–588. The [estate chronology and register links](../Glasgow-4090/father-research-2026-12-12.md#before-the-glasgow-farms) cover each transaction.
 
-| Memorial | Volume:page | Index range | Indexed parties | Assessment |
-| --- | --- | --- | --- | --- |
-| 139828 | 208:568 | 1739-1810 | Earl of Antrim to Bateson | Estate-title chain. |
-| 225410 | 336:400 | 1739-1810 | Bateson to Brice | Includes Lisnagavor; registered 8 November 1780. |
-| 232133 | 340:583 | 1739-1810 | Bateson to Kingsmill | Related Killoquin estate townlands; registered 5-6 June 1782. |
-| 233033 | 344:509 | 1739-1810 | Bateson to Harvey | Estate-title chain preceding the Killoquin rent roll. |
-| 477571 | 696:38 | 1811-1820 | Tempest to Harvey | Later estate conveyance; original still needs inspection. |
-| 490855 | 718:120 | 1811-1820 | McAuley to Gormly | Possible smaller transaction; confirm the denomination in the original. |
-| 506246 | 743:511 | 1811-1820 | Harvey to Collins | Indexed as marriage articles and probably estate-level. |
-| 534671 | 791:136 | 1821-1825 | Harvey to Paine | Later estate conveyance; original still needs inspection. |
+**A lease dated 1 December 1792 survived well beyond 1813.** The [assignment on 21 July 1817, memorial 490855, vol. 718, pp. 120–121](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-3Q9M-W) gives John McAuley’s address as Lisnagaver and Hamilton Gormly’s as Ballymacaldrack. The acreage reads 17 acres and one rood. The first digit matches the clerk’s 1 in 1792. The yearly rent of £10 7s works out at exactly 12s per acre for 17¼ acres. The deed names Mathew McAuley as the original lessee, then calls him Patrick in the following clause. A Mathew McAuley of Lisnagaver witnessed the 1817 deed. The earlier lessee is described as deceased. The register does not say how John acquired the interest or whether he was related to the witness.
 
-No Glasgow, Taylor or McNeill appears among the indexed parties for Lisnagaver.
-This is negative evidence only for the volunteer index, not all Registry
-memorials. The entries supply exact memorial numbers to check alongside
-`D3209/1`. The volunteer volume index places memorial 233033 on FamilySearch
-DGS 008093708 at approximately images 282-283. Anonymous access is blocked by
-FamilySearch; its original text has therefore not yet been read.
+The term ran for three lives or 21 years, whichever lasted longer. In 1817 it still depended on the Prince of Wales and the Duke of York. A tenant who took a lease in 1792 could therefore appear in a much later assignment. A search ending at the nominal 21-year expiry would have missed this one. Neither McAuley nor Gormly is named on the two Glasgow lines in 1834.
 
-The civil marriages reveal a persistent Marks witness network: John Marks
-witnessed Alexander's son Robert in 1866; Jane Marks witnessed Thomas's daughter
-Anne/Nancy in 1879; and Lizzie J. Marks witnessed Thomas's son Daniel Neely in
-1888. The 1834 tithe transcription places Gardiner Marks immediately after
+### The two witness surnames
+
+The witness at [Robert Glasgow’s marriage to Jane Graham](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf) was **John Black**. The previous reading of Marks is withdrawn. Jane Marks witnessed Thomas’s daughter Anne’s wedding in 1879 and Lizzie J. Marks witnessed his son Daniel Neely’s marriage in 1888. The 1834 tithe transcription places Gardiner Marks immediately after
 Alexander and Robert at Lisnagaver. Gardiner Marks junior's 1857 marriage names
-his father Gardiner Marks, farmer. This independently connects Alexander's and
-Thomas's descendant networks, but does not prove that the men were brothers.
+his father Gardiner Marks, farmer. The two later witnesses and Gardiner’s tenancy do not identify a common relative of Alexander and Thomas.
 
-## Relationship conclusion
+## Relationship conclusion after the estate review, 12 December 2026
 
-Use the following working topology:
-
-```text
-older Alexander Glasgow (Glasgow-3904) [UNCERTAIN FATHER]
-+ Rosanna, surname unknown [UNCERTAIN MOTHER]
-|
-+-- Daniel Glasgow (Glasgow-3896) [PROVED brother of Thomas]
-+-- Alexander Glasgow (Glasgow-951) [POSSIBLE brother or cousin]
-+-- Thomas Glasgow (Glasgow-987) [PROVED brother of Daniel]
-```
-
-The older Alexander/Rosanna links remain a descendant-tradition hypothesis, not
-proof. John `Glasgow-1022` has no supporting parent evidence. Adam `Glasgow-3902`
-may be collateral, but Rose is chronologically excluded as mother of the older
-Alexander; keep those further upstream edges detached.
-
-## Cluster placement
-
-The strongest unit is the trans-county Bann Valley locality itself: Kilrea in
-Londonderry and Gortereagh, Moneyleck and Lisnagaver in the Rasharkin/Killoquin
-district of Antrim. Daniel and Thomas must remain together because their sibling
-edge is proved. A standalone cluster is therefore safer than assigning the trio
-to the older Kilwaughter Antrim Founders merely from county and Y-DNA.
-
-John `Glasgow-867` and Samuel `Glasgow-2908` are another proved brother pair at
-Lisnagaver and belong in the same locality cluster, but their exact relationship
-to Alexander, Daniel and Thomas remains unknown.
-
+The [petition in Nancy’s estate, § IV](https://www.wikitree.com/photo/jpg/Glasgow-951-2) puts [Alexander](https://www.wikitree.com/wiki/Glasgow-951) and [John](https://www.wikitree.com/wiki/Glasgow-867) in the same sibling group. The [1851 return](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true) connects John to Samuel. The [1846 marriage](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf) supplies John’s father. Daniel and Thomas are brothers in a second group. The suggestion that the older Alexander and Rosanna were parents of Daniel and Thomas comes from a descendant account. Their relationship to John the farmer remains open. The [current conclusion](#current-conclusion) supersedes the August and September reconstructions below.
 
 ## WikiTree update instructions
 
 ### Exact relationship reconstruction
 
-Revised 21 September 2026. These are evidence assessments, not a fresh read of live attachments.
+Historical plan of 21 September 2026. See the current conclusion for the subsequent verification of Nancy’s petition and the confident father link.
 
 | Role | Profile | Evidence treatment |
 | --- | --- | --- |
@@ -1621,7 +1615,7 @@ Revised 21 September 2026. These are evidence assessments, not a fresh read of l
 
 | Fact missing from profile | Source | Confidence |
 | --- | --- | --- |
-| Son Robert's 1866 marriage described Robert as a Lisnagaver farmer and explicitly named his father Alexander Glasgow, farmer; the bride lived at Gortereghy. | [Original civil marriage](https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1866/11531/8240963.pdf) | High |
+| Son Robert's 1866 marriage described Robert as a Lisnagaver farmer and explicitly named his father Alexander Glasgow, farmer; the bride lived at Gortereghy. | [Original civil marriage](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf) | High |
 | Robert `Glasgow-938` is the best candidate for the Griffith Gortereghy occupier because his marriage independently connects him to both Lisnagaver and Gortereghy. | Same marriage plus [Griffith's Valuation](https://www.failteromhat.com/griffiths/antrim/rasharkin.htm) | Moderate-high; identity inference |
 | A direct male-line descendant's Big Y-700 kit `B580327` is R-FT20271 and has demonstrable paternal genetic cousin lines including the tested Robert 1749-1839 Northern Ireland line, closely matching `Glasgow-12`. | [FamilyTreeDNA public project](https://www.familytreedna.com/public/Glasgow?iframe=ydna-results-overview) | High for paternal genetic kinship; no exact cousin degree or parent identity |
 
@@ -2046,11 +2040,10 @@ A bounded Ballymoney civil-birth sweep also inspected Mary Elder entries for 187
 
 The free civil index was then searched forward from the 1911 household. No matching Ballymoney death or marriage was found for Mary, Robert J. or Jane Elder through 1921, and no Ballymoney marriage for daughter Mary was found from 1901. The only Ballymoney Mary Elder death was aged 19. Two older exact-name deaths elsewhere—[a married woman aged 80 in Londonderry in 1916](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1916/05244/4453191.pdf) and [a married woman aged 83 in Londonderry in 1919](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1919/05144/4417480.pdf)—conflict with the Gortahar Mary's documented widowhood. The post-1921 continuation must be tested in [GRONI](https://www.nidirect.gov.uk/services/go-groni-online); its official service was under scheduled maintenance when checked on 12 September 2026, so the free name-count search remains pending without authorising any paid record view.
 
-The original civil register identifies the child as **Samuel Elder**, born at Gortahar on 4 July 1908 to unmarried **Jane Elder**; no father was recorded, and **Mary Elder** of Gortahar informed the birth.<ref>[https://www.irishgenealogy.ie/files/civil/birth_returns/births_1908/01647/1657700.pdf General Register Office of Ireland, civil birth register], Samuel Elder, 4 July 1908, Gortahar, Ballymoney district.</ref> This matches the household nephew by age, residence and mother. The discrepancy is therefore between two original records, not a derivative transcription error. It establishes reported use of Glasgow in 1911, but cannot identify a Glasgow father or relationship.
 
 The household evidence materially strengthens the identification of the Gortahar Elder household with [[Glasgow-3167|Mary Glasgow]], daughter of Alexander, who married [[Elder-7251|Robert Elder]] in 1871. Combined with Mary Elder reporting her mother Mary Glasgow's death at Gortahar in 1892, the Lisnagaver-to-Gortahar identification remains high confidence rather than merely a geographic possibility. Samuel's alternating surnames are genealogically relevant but unexplained.
 
-The original death return resolves the former index-only candidate. Robert Elder, married farmer, aged 64, died at Gortahar on 18 November 1894 of senile decay; Mary Elder, widow, of Gortahar was present and registered the death that day.<ref>[https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1894/05952/4691448.pdf General Register Office of Ireland, civil death register], Robert Elder, Gortahar, 18 November 1894, entry 12.</ref> Although the return does not explicitly call Mary his wife, the exact household place, compatible age and occupation, her same-day widow description and the continuing widow household identify him as the 1871 husband at high confidence.
+The original death return resolves the former index-only candidate. Robert Elder, married farmer, aged 64, died at Gortahar on 18 October 1894 of chronic cystitis; Mary Elder, widow, of Gortahar was present and registered the death on 8 November.<ref>[https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1894/05952/4691448.pdf General Register Office of Ireland, civil death register], Robert Elder, Gortahar, 18 October 1894, entry 12.</ref> Although the return does not explicitly call Mary his wife, the exact household place, compatible age and occupation, her widow description and the continuing widow household identify him as the 1871 husband at high confidence.
 
 [Superseded 6 October 2026: the informant reads Mary Glasgow.] The Gortahar evidence also changes the assessment of the 1888 informant **Nancy Glasgow**. [[Glasgow-438|Ann Glasgow]] had married Robert McCracken in 1876 and would ordinarily have been recorded under her married surname. Nancy should therefore not presently be identified with Ann without another record. A separate daughter, perhaps born after 1851 or absent from Alexander's census household, is at least equally plausible.
 
@@ -2232,7 +2225,7 @@ The [Kilwaughter chronology](https://web.archive.org/web/20101124184247id_/http:
 
 The age fit is stronger when calculated properly. Robert's 1820 and 1840 brackets, combined with Archibald's under-ten boy in 1800, allow **5 August 1790–7 August 1794**, if all three returns concern him and their age bands are accurate. His 1850 age of sixty requires a modest discrepancy; it favours the older end of the working range. That older end also gives a more comfortable fatherhood age for James J around 1809/10. The woman aged 16–25 in Archibald's 1800 household could have been about sixteen to twenty at an early-1790s birth if near the older end of her range. Her age is a constraint to check, not a general exclusion of the family. [Census dates: 1800](https://www.archives.gov/research/census/1800), [1820](https://www.archives.gov/research/census/1820), [1840](https://www.archives.gov/research/census/1840).
 
-This makes Archibald a worthwhile leading named candidate for **Robert's** father. It does not make Robert the uniquely established father of **James J**. [James Glasgow (2439)](/people/glasgow-2439.html), born about 1787, and Sarah form another age-compatible Newberry household. Its 1831 estate should be compared with Archibald's. Robert's Bradshaw Creek associates and James J's district-six land trail still need joining. The [1848 deed](https://tngenweb.org/giles/deed-noah-hancock-to-james-glasgow/) proves James's residence then; its recital of an 1845 title bond proves the earlier transaction, not necessarily residence in 1845.
+This makes Archibald a worthwhile leading named candidate for **Robert's** father. It does not make Robert the uniquely established father of **James J**. The son named James in [James Glasgow’s](/people/glasgow-2439.html) family was [named in the 1835 bill](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSB3-N) and [under twenty-one at filing](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSBQ-W). [James J was 41 in 1850](https://www.familysearch.org/ark:/61903/3:1:S3HY-XCPS-2K), making him 25 or 26 at filing. This rules against identifying the two men. Robert's Bradshaw Creek associates and James J's district-six land trail still need joining. The [1848 deed](https://tngenweb.org/giles/deed-noah-hancock-to-james-glasgow/) proves James's residence then; its recital of an 1845 title bond proves the earlier transaction, not necessarily residence in 1845.
 
 ### James of Larne fits the missing older generation
 
@@ -2607,7 +2600,7 @@ The National Archives of Ireland's public 1841/1851 census-search-form database 
 
 This is the first newly located McCaughern-variant family in the exact Rasharkin/Gortahar micro-area with both parents named in a government-derived source. It is too young and too late to identify Mary's own parents directly, but it creates a testable family cluster: John McCaughern and Mary Gormley may be a later generation of the same local line represented by the 1834 Gortereghy McCaheran payers, the 1851 Lisnagaver households and the 1893 Ballydonnelly probate family. No record currently proves that descent, or connects this family to Mary Glasgow.
 
-Source: [National Archives census-search-form result](https://censussearchforms.nationalarchives.ie/search/cs/results.jsp?applicantAddress=&applicantFirstname=&applicantSurname=&barony=&censusExtractYear=&city=&county=&fatherFirstname=&fatherSurname=&motherFirstname=&motherSurname=&pageSize=10&pager.offset=56160&parish=&search=Search&sort=residence_parishSort&townland=); [compiled Mary McCaughern profile](https://www.ancestry.co.uk/genealogy/records/mary-mccaughern-24-5ldvs9). The census-search-form entry is evidence of the claimant's stated parentage, not a substitute for the underlying 1851 return or civil/church record.
+Source: National Archives census search forms, Thomas McCaughern or McCaughan, Church Tamlaght, Gortahar, Rasharkin ([current collection access](https://nationalarchives.ie/collections/search-the-census/census-search-forms-1841-and-1851/)); [compiled Mary McCaughern profile](https://www.ancestry.co.uk/genealogy/records/mary-mccaughern-24-5ldvs9). The census-search-form entry is evidence of the claimant's stated parentage, not a substitute for the underlying 1851 return or civil/church record.
 ### Parent-proof audit: complete 1851 local extraction and indexed leads, 14 September 2026
 
 I checked the complete McCaughern/McCaheren/McCaughern-variant hits in the surviving 1851 Rasharkin-derived return, not just the households previously selected. The relevant entries are: the older Archibald household (including daughter Mary, age 22), William's household, Sarah McCaghrin's grandchildren, Mary McCaheren age 70 as Margaret Taylor's mother-in-law, and an 11-year-old John McCaughern recorded as a servant/apprentice in the Montgomery household. None is Mary Glasgow, born about 1811, and none supplies a parent statement for her.
@@ -2618,7 +2611,7 @@ The newly checked RootsChat material adds context but no bridge: the Gortereghy 
 
 **Result:** Mary's parents remain unproved. The strongest current candidate route is still the Gortereghy/Finvoy McCaheran network, now competing with the Drumadarragh John McCaughey/McCahan and Unchenagh Alexr. McCaughan clusters. No responsible proof statement can yet name a father or mother. Decisive targets remain the 1836 marriage/congregational material at First Kilraughts and an original baptism, probate, lease, or family statement that explicitly names Mary's parents.
 
-Sources: [1851 Rasharkin derived return](https://durrushistory.com/wp-content/uploads/2012/10/1851irishcensusreturnscommadelimitedtextfilejul24_072.pdf); [NAI census-search forms](https://censussearchforms.nationalarchives.ie/search/cs/results.jsp?applicantAddress=&applicantFirstname=&applicantSurname=&barony=&censusExtractYear=&city=&county=&fatherFirstname=&fatherSurname=&motherFirstname=&motherSurname=&pageSize=10&pager.offset=56160&parish=&search=Search&sort=residence_parishSort&townland=); [McCaughern/Fee discussion](https://www.rootschat.com/forum/index.php?topic=502783.0).
+Sources: [1851 Rasharkin derived return](https://durrushistory.com/wp-content/uploads/2012/10/1851irishcensusreturnscommadelimitedtextfilejul24_072.pdf); [NAI census-search forms](https://nationalarchives.ie/collections/search-the-census/census-search-forms-1841-and-1851/); [McCaughern/Fee discussion](https://www.rootschat.com/forum/index.php?topic=502783.0).
 ### Authenticated FamilySearch spelling and marriage audit, 14 September 2026
 
 Using the authenticated FamilySearch session, I searched Mary McCaughan, McCaughern, McAughin, McAughern and McCaheren in County Antrim for a birth range of 1808–1814. The exact McCaughan, McAughin, McAughern and McCaheren searches returned no result. The McCaughern search returned a separate Mary McCaughern/McCaughey cluster born about 1840, married to William Marks, with later children including Nancy and William. Its attached Family Tree profile is 96Q1-GH3 and its sources are principally 1860–1878 civil/baptism records. This is not Mary's wife-of-Alexander profile, whose estimated birth is about 1811.
@@ -2832,7 +2825,7 @@ Mary Glasgow’s marriage and household, and compare further Churchtown witness
 occurrences. It does not justify adding older Alexander and Rosanna as
 Alexander’s parents.
 
-Sources: [1866 marriage return](https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1866/11531/8240963.pdf); [Churchtown baptisms](https://genealogy.torrens.org/BannValley/church/TamlaghtP/Baptisms.html); [1831 census transcription](https://genealogy.torrens.org/BannValley/church/Tamlaght/1831census_2.html); [1862 marriage return](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1862/10945/5491449.pdf); [1862 newspaper report](https://www.cotyroneireland.com/surnames/black3.html); [1863 baptisms](https://genealogy.torrens.org/BannValley/church/TamlaghtP/Baptisms2.html).
+Sources: [1866 marriage return](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf); [Churchtown baptisms](https://genealogy.torrens.org/BannValley/church/TamlaghtP/Baptisms.html); [1831 census transcription](https://genealogy.torrens.org/BannValley/church/Tamlaght/1831census_2.html); [1862 marriage return](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1862/09627/5491449.pdf); [1862 newspaper report](https://www.cotyroneireland.com/surnames/black3.html); [1863 baptisms](https://genealogy.torrens.org/BannValley/church/TamlaghtP/Baptisms2.html).
 
 ### Dysart–Glascaw–Lisnagaver connection, 14 September 2026
 
@@ -2868,7 +2861,7 @@ The National Archives of Ireland search-form database gives a precise parent-bea
 
 It is not a solution for Mary Glasgow. Thomas is a later-generation man, and the search form does not give enough information to identify his parents' ages or connect John to Alexander's wife. The chronology also makes John and Mary Gormley poor candidates to be the parents of Mary Glasgow if the latter's circa-1811 birth estimate is correct. This is therefore a **separate local branch and an exclusionary chronology check**, not positive parentage evidence.
 
-Source: [National Archives of Ireland 1841/1851 Census Search Forms](https://censussearchforms.nationalarchives.ie/search/cs/results.jsp?applicantAddress=&applicantFirstname=&applicantSurname=&barony=&censusExtractYear=&city=&county=&fatherFirstname=&fatherSurname=&motherFirstname=&motherSurname=&pageSize=10&pager.offset=56160&parish=&search=Search&sort=residence_parishSort&townland=), accessed 14 September 2026. The indexed row identifies Thomas as “McCaughern or McCaughan,” father John McCaughern, mother Mary Gormley, residence Church Tamlaght, Gortahar.
+Source: [National Archives of Ireland 1841/1851 Census Search Forms](https://nationalarchives.ie/collections/search-the-census/census-search-forms-1841-and-1851/); original index accessed 14 September 2026. The indexed row identifies Thomas as “McCaughern or McCaughan,” father John McCaughern, mother Mary Gormley, residence Church Tamlaght, Gortahar.
 
 ### WikiTree date discrepancy for Mary McCaughan-222
 
@@ -3406,7 +3399,7 @@ Current public profile biographies were checked alongside the maintained histori
 Compare the coroner’s inquest and subsequent reporting for an age, address or family identifier. Do not attach the incident or a property holding as a certain profile fact.
 
 <!-- nir-2026-10-06-ireland-1800-1829+ireland-1830-1839+ireland-1840-1849+ireland-1850-on+ireland-to-1799+us-to-1784 -->
-## Current conclusion — newspaper identity review, 6 October 2026
+## Earlier assessment — newspaper identity review, 6 October 2026
 
 - [Belfast News-Letter, 1829-06-05, p.4](https://www.newspapers.com/image/390582445/): Alex. Glasgow (applicant to register a freehold at Lisnagaver (10 Geo. IV c. 8)) — **possible** match. The place agrees exactly: Lisnagaver, Rasharkin parish, barony of Kilconway. The 1834 Rasharkin tithe book has 'Alexr Glasgow' with 29 acres at Lisnagaver, a holding consistent with an 1829 £10 freehold, but which Alexander held it is unresolved on both profiles. Glasgow-951 was a farmer of Lisnagaver in 1851. His 1851 census age of 40 implies birth c.1811, which would make him about 18 in 1829, too young to register. His 1888 death at 84 implies birth c.1804, about 25 in 1829, so there is no firm age conflict. He was at Gortereghy in 1837-38. Glasgow-3904 is an older Alexander, born before c.1778 and reconstructed from descendant testimony. He is compatible but has no contemporary record of his own. Registering a freehold implies an adult leaseholder, which slightly favours the older man, but neither is excluded. Glasgow-951 is listed first only because it carries the earlier lead; the  Sources: [Rasharkin tithe applotment book 1834, PRONI FIN/5/A/236 f.17 (as cited on Glasgow-3904): Alexr Glasgow 29 acres, Robt Glasgow 35 acres, Lisnagaver](https://apps.proni.gov.uk/eCatNI_IE/BrowseSearchPage.aspx)
 
@@ -3535,3 +3528,21 @@ The [Nancy docket, DGS 005115656, image 34, volume 6, p.6](https://www.familysea
 The official [WebSurrogate portal](https://websurrogates.nycourts.gov/Home/Welcome/) offers Old Index Search and Index Book Pages, with a warning that not every court has historical coverage. It states that ordinary document-image links cover filings from 19 February 2014 onward, while earlier unrestricted documents may be viewed at court public-access computers. Its separate historical-index option should still be checked rather than assuming that date warning proves every old image unavailable. After the owner completed human verification on 15 November 2026, Clinton County **Old Index Search** for surname Glasgow and forename Nancy returned **No Matching Files Were Found**. A broader surname-prefix **Glas**, with no forename, returned two later files only; neither concerns Nancy. The main **Name Search**, Glasgow / Nancy with no death-date restriction, also returned no matching files. **Index Book Pages**, Clinton County with starting letter G, explicitly reported that this court does not have Index Books available online. These are bounded portal results, not evidence that the known 1892 estate or its petition has been lost. The estate file number remains unrecovered.
 
 **Next retrieval:** identify Nancy’s estate file number and request the executor’s petition and attachments, next-of-kin affidavit/schedule, due-diligence and service papers, special guardian’s report, and Cabell McLean’s report filed 28 April 1894, including any separately filed transfer-tax proceeding. The [Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court) is at 137 Margaret Street, Plattsburgh, telephone 518-536-3830; its current contact page was checked. A copying quotation is needed before chargeable work. The missing papers must be read before treating their hoped-for contents as evidence.
+
+
+## 13 December 2026: the Rasharkin tithe’s stated acreage measure
+
+The held original PRONI FIN/5/A/236, Rasharkin parish, County Antrim, fol. 1
+(PDF image 2), tithe composition certificate signed 17 September 1834,
+explicitly calls the parish total of 17,526 acres, 3 roods, 28 perches
+**statute measure**. On fol. 17 (PDF image 19), Lisnagaver entries 254–255
+are Alexr Glasgow at 29 and Robt Glasgow at 35 titheable acres. There is no
+separate unit statement on that spread. Earlier blanket conversions to 47,
+56.7 or 103.7 statute acres above were based on a Plantation assumption
+and should not be used. The 64 titheable acres and circa 63 later valuation
+acres are a reasonable numerical comparison to investigate, but the two
+surveys cover different dates and purposes, the tithe lists no mapped plot
+boundaries, and untitheable land is distinct. The figures cannot identify
+which family members succeeded whom. Do not upgrade any parentage. Original
+held images visually inspected; the live profile and exact public archive
+route still require a separate verification before publication.

@@ -164,6 +164,40 @@ class PublicPrivacyTests(unittest.TestCase):
             self.assertEqual([safe], json.loads((web / 'index.json').read_text()))
             self.assertEqual({'orphan_mirrors': 0, 'orphan_subject_files': 0}, repair_orphaned_subjects(web, self.policy))
 
+    def test_historical_record_requires_its_own_review_even_for_a_namesake(self):
+        from tools.public_privacy import _policy_fingerprint
+        review = dict(record_id='canonical', publish_to_record_index=True, person='Private Example',
+                      year=1830, association='Baptism', source_url='https://example.org/register',
+                      provenance='Parish register, page 23', status='Indexed', reviewed_on='2026-01-01')
+        # An older public ID can survive consolidation of the reviewed evidence.
+        record = dict(record_id='public', catalogue_id='', person=review['person'], year='1830',
+                      association='Baptism', source_type='Reviewed canonical record', evidence='Indexed',
+                      filter_year=1830, provenance=review['provenance'], source_url=review['source_url'],
+                      document_id='source')
+        brief = dict(id='public', person=review['person'], p='', year='1830', y=1830,
+                     association='Baptism', document_id='source')
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            public, source = root / 'www/data/records-index.json', root / 'research/canonical_records.json'
+            public.parent.mkdir(parents=True)
+            source.parent.mkdir()
+            public.write_text(json.dumps([record]))
+            source.write_text(json.dumps([review]))
+            before = _policy_fingerprint(self.policy)
+            self.policy.load_record_reviews(root / 'www')
+            self.assertNotEqual(before, _policy_fingerprint(self.policy))
+            self.assertEqual([record, brief], self.policy.project([record, brief]))
+            for change in (dict(living=True), dict(profile_ids=['Example-200']), dict(provenance='Another page'),
+                           dict(filter_year=1970), dict(source_url='https://example.org/other')):
+                self.assertTrue(self.policy.private_subject({**record, **change}))
+            self.assertTrue(self.policy.private_subject(dict(brief, document_id='other')))
+            for change in (dict(private=True), dict(publish_to_record_index=False), dict(reviewed_on=''),
+                           dict(year=1970)):
+                source.write_text(json.dumps([{**review, **change}]))
+                self.policy.load_record_reviews(root / 'www')
+                self.assertEqual([], self.policy.project([record, brief]))
+                self.assertEqual(before, _policy_fingerprint(self.policy))
+
     def test_positional_search_caches_regenerate_without_private_cells(self):
         with tempfile.TemporaryDirectory() as directory:
             web = Path(directory)
@@ -171,12 +205,15 @@ class PublicPrivacyTests(unittest.TestCase):
             (web / 'assets/v3').mkdir()
             public = {'id': 'Example-100', 'name': 'Private Example', 'url': '/people/example-100.html',
                       'meta': '1800', 'search': 'historical', 'life': '1800', 'place': 'Scotland'}
-            (web / 'assets/research/search-people.json').write_text(json.dumps([public, self.child]))
+            notice = dict(public, id='Example-200', url='Private family details withheld.')
+            (web / 'assets/research/search-people.json').write_text(json.dumps([public, self.child, notice]))
             for relative in ('search-people.json', 'people-quick.json'):
                 (web / 'assets/v3' / relative).write_text(json.dumps([['Private Example', 'broken cells']]))
             self.assertEqual(2, refresh_positional_search_mirrors(web, self.policy)['positional_search_mirrors'])
             self.assertEqual([['Example-100', 'Private Example', '1800', 'Scotland', 'example-100']],
                              json.loads((web / 'assets/v3/people-quick.json').read_text()))
+            self.assertEqual([['Example-100', 'Private Example', public['url'], '1800', 'historical']],
+                             json.loads((web / 'assets/v3/search-people.json').read_text()))
             self.assertEqual(0, refresh_positional_search_mirrors(web, self.policy)['positional_search_mirrors'])
 
     def test_registry_restores_checked_owner_and_rebuilds_packed_rows(self):
@@ -249,6 +286,48 @@ class PublicPrivacyTests(unittest.TestCase):
         projected = policy.project(capture)
         self.assertNotIn("Example-200", json.dumps(projected))
         self.assertNotIn("Private Example", json.dumps(projected))
+
+    def test_withheld_seed_is_counted_without_breaking_historical_catalogue(self):
+        profiles = {
+            "Example-100": {"full_name": "Historic subject", "birth_date": "1800-01-01"},
+            "Example-200": {"full_name": "Private subject", "birth_date": "2001-01-01"},
+        }
+        captures = {"profiles": {"Example-200": {"profile_id": "Example-200", "privacy": 60,
+                    "profile_fields": {"Name": "Example-200", "BirthDate": "2001-01-01", "IsLiving": 0}}}}
+        people = _build_people([], profiles, [], {}, captures, set(profiles))
+        public = [person for person in people if not person["likely_living"]]
+        self.assertEqual(2, len(people))
+        self.assertEqual(["example-100"], [person["catalogue_id"] for person in public])
+        held, = [person for person in people if person.get("withheld")]
+        self.assertEqual("", held["catalogue_id"])
+        self.assertNotIn("Example-200", json.dumps(people))
+        self.assertNotIn("Private subject", json.dumps(people))
+
+    def test_reviewed_withholding_covers_unlinked_sources_and_preserves_other_rows(self):
+        from tools.public_privacy import _policy_fingerprint
+        from tools.repair_public_mirrors import project_html
+
+        policy = PublicPrivacy()
+        cases = {"Example-300": {"status": "withheld"},
+                 "Example-100": {"status": "include", "withheld_references": ["Other record"]}}
+        policy.apply_case_decisions(cases)
+        prior = _policy_fingerprint(policy)
+        cases["Example-300"]["withheld_references"] = "Specific full name"
+        with self.assertRaisesRegex(ValueError, "list"):
+            policy.apply_case_decisions(cases)
+        cases["Example-300"]["withheld_references"] = ["Specific full name", "https://example.org/birth/42"]
+        policy.apply_case_decisions(cases)
+        self.assertNotEqual(prior, _policy_fingerprint(policy))
+        self.assertTrue(policy.contains_private_id("EXAMPLE-300", include_testers=False))
+        self.assertFalse(policy.contains_private_id("Other record"))
+        self.assertFalse(policy.contains_private_id("Someone with the same name"))
+        table = "| Source | Notes |\n| --- | --- |\n| Other record | Kept |\n| SPECIFIC FULL NAME | Removed |"
+        self.assertEqual(table.rsplit("\n", 1)[0], policy.project(table))
+        self.assertEqual({"url": ""}, policy.project({"url": "https://example.org/birth/42"}))
+        page = project_html('<p>Other record</p><p><a href="https://example.org/birth/42">See birth</a></p>', policy)
+        self.assertIn("Other record", page)
+        self.assertNotIn("See birth", page)
+        self.assertFalse(policy.contains_private_id(page))
 
     def test_restricted_capture_cannot_supply_historical_parent(self):
         evidence = {"profiles": {"Example-100": {"profile_id": "Example-100", "privacy": 35,

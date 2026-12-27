@@ -51,11 +51,11 @@ A James Glasgow who lived at Tecumseh, Lenawee County, Michigan, is a strong but
 |-
 | [https://michigan.access.preservica.com/uncategorized/IO_3dab599e-1093-473c-be85-eee5e9b49154/ 1941 death certificate of a daughter]
 | The certificate says her father James Glasgow was born in County Antrim, Ireland.
-| The informant was not James, and the same certificate incorrectly or inconsistently places Mary Baird's birth in County Antrim.
+| Guy E. Belding supplied the details and signed as funeral director. His source is not stated; the certificate gives County Antrim for both parents but no townland.
 |-
 | [https://michigan.access.preservica.com/uncategorized/IO_a1b8c762-bbe3-4d83-a766-ec7548e6d0c5/ 1915 death certificate of Mary B. Glasgow]
-| Mary's own certificate says she was born in England and names her father as Jackson Baird, born in Ireland.
-| The conflict with the daughter's certificate cautions against treating all reported parental birthplaces as exact.
+| Mary’s 1915 certificate records Ireland for her birthplace and gives 27 April 1837 as her birth date. Her father was Jackson Baird, also born in Ireland.
+| The original gives no county for Mary. It does not contradict Antrim, but does not confirm it.
 |-
 | [https://vitalstats.michigan.gov/osr/gendisx/scripts/individual.asp?UniqueID=1896007182 Michigan historical death index]
 | A James Glasgow died on 30 July 1896 and was born in Ireland.

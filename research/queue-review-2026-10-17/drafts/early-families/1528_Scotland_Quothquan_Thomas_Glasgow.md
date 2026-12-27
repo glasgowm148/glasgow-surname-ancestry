@@ -1,16 +1,16 @@
 # Thomas Glasgow of Quothquan, 1527/28
 
-**READY TO CREATE — one consolidated Quothquan tenant account**
+**Created and verified on 14 December 2026 as [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4528).**
 
-Reviewed: 17 October 2026. This is a local draft; no live profile has been created or edited.
+The original draft was reviewed on 17 October 2026. The [current biography](../../../Glasgow-4528/verified-creation.wiki) supersedes the historical text below.
 
 ## Minimum creation fields
 
 - **Name:** Thomas Glasgow; recorded Gleschow/Glaschow
 - **Sex:** Male, from record context
-- **Birth:** Before the February 1528 tenant occurrence; exact year unknown
+- **Birth:** Estimated before 1520 from his responsibility for land and rent in 1528
 - **Birthplace:** Quothquan, Lanarkshire, Scotland (uncertain inference from tenancy, not proved birthplace)
-- **Death:** After 20 May 1528; exact date and place unknown
+- **Death:** Unknown. The last court date gives no evidence of his death.
 - **Residence:** Quothquan, Lanarkshire, Scotland
 - **Family:** No named parents, spouse or children; John of Quothquan is a possible relative of unknown degree
 

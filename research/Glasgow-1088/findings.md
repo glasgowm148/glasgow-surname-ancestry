@@ -5,6 +5,8 @@ Last updated: 2026-09-10
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-a87ffaafd6d6 -->
 ## Current conclusion
 
+**12 December 2026.** The [Duddingston christening](https://www.familysearch.org/ark:/61903/1:1:X1TP-WYX) of 4 April 1639 names Johne Glasgow and Margaret Sluman. A boy baptised on 13 May 1619 in Glasgow could have become a father by then. The index supplies no place of origin for the father and establishes no move from Glasgow.
+
 Current father assessment (22 October 2026): **88% (probable)** for [Glasgow-1030](https://www.wikitree.com/wiki/Glasgow-1030). The record’s paternity is explicit; the particular identification of its adult John with Ninian’s brother remains probable rather than fully proved. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The 13 May 1619 baptism explicitly gives John as the lawful son of John Glasgow and Jonet Mathie. The 1618 marriage and baptism witness Robert, Ninian’s son, support identifying the father with Ninian’s documented brother John, the selected John-1030.

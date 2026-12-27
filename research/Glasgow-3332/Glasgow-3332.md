@@ -1,15 +1,37 @@
-{{Estimated Date}}
 [[Category:Glasgow Name Study]]
+{{Estimated Date}}
 
-'''⚠️ Paleographic Warning:'''
-
-This profile is based on a testament written in 17th-century Secretary Hand. Due to the ornate and inconsistent handwriting style, all names, places, and relationships should be considered '''tentative''' and subject to '''revision''' pending further document comparison or corroboration. Interpretations are paleographically informed but speculative.
 == Biography ==
-James was born in 1634. He is the son of [[Glasgow-1086|John Glasgow]] and [[Unknown-717333|Isobel Unknown]].
+James Glasgow may be the man who stood surety for [[Glasgow-3331|John Glasgow]] in the Lanark Commissary Court on 13 January 1662. John was executor of his late father John Glasgow’s estate at Quothquan. The description after James’s name appears to call him the executor’s brother.<ref name="Lanark1662">National Records of Scotland, Lanark Commissary Court, testament dative of John Glasgow in Quothquan, 13 January 1662, CC14/5/6, images 138–139, opening inventory, confirmation and act of court. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People, wills and testaments].</ref>
 
-James was born in 1630. He is the son of [[Glasgow-1086|John Glasgow]].
+The two proposed birth years, 1630 and 1634, are estimates. Neither is supported by a baptism. If James was the father of [[Glasgow-3093|Johne Glasgoe]] at Mid Calder in 1648, the later estimate would make him only about fourteen.<ref name="Johne1648">FamilySearch, Scotland, Births and Baptisms, 1564–1950, [https://www.familysearch.org/ark:/61903/1:1:X1BL-JXR Jamis Glasgoe in the entry for Johne Glasgoe], Mid Calder, 1648.</ref> The entry names Jamis Glasgoe but gives no link to the Quothquan surety.
 
 == Research Notes ==
+=== Family and identity evidence ===
+{| class="wikitable"
+! scope="col" | Relative
+! scope="col" | Status
+! scope="col" | Evidence
+|-
+! scope="row" | [[Glasgow-3331|John Glasgow]], possible brother
+| style="background-color:#e3effc;color:#202122" | Probable
+| The manuscript appears to call James the executor’s brother. Matching either man to a particular profile is less secure.<ref name="Lanark1662" />
+|-
+! scope="row" | [[Glasgow-1086|John Glasgow]], proposed father
+| style="background-color:#eeeeee;color:#202122" | Unknown
+| If James and the executor shared a father, he had died by 1662. A John who died in 1685 could not be that father.<ref name="Lanark1662" /><ref name="Lanark1685">National Records of Scotland, Lanark Commissary Court, testament dative of John Glasgow in Quodquan, parish of Libertoun, 25 March 1685, CC14/5/12, images 67–68, especially the opening on 67. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People, wills and testaments].</ref>
+|-
+! scope="row" | [[Unknown-717333|Isobel]], proposed mother
+| style="background-color:#eeeeee;color:#202122" | Unknown
+| The court act does not name the brothers’ mother.<ref name="Lanark1662" />
+|-
+! scope="row" | [[Glasgow-3093|Johne Glasgoe]], proposed son
+| style="background-color:#fff0c9;color:#202122" | Possible
+| The father’s name agrees, but the year and change of parish need explaining.<ref name="Johne1648" />
+|}
+
+A James Glasgow whose testament was recorded in 1624 cannot have been the surety in 1662. The weaver at the Back of Lindsaylands whose estate was recorded in 1680 is a possible later match.<ref>Francis J. Grant, ''The Commissariot Record of Lanark, Register of Testaments, 1595–1800'', pp. 38, 99, entries for James Glasgow.</ref> A reference to a brother John or a holding in Quothquan in the weaver’s papers would help test the connection. Biggar remains an estimated birthplace.
+
 === Whitecastle and Quothquan review — 17 October 2026 ===
 
 '''Whitecastle comparison, 17 October 2026:''' the newly checked July 1672 legal occurrence supplies a probable Clydesdale setting for James-1376. He is now a leading possible identity comparison for the later Lindsaylands weaver. The 1680 identity and this profile’s John-1086 father remain uncertain; two James profiles do not prove two sons.
@@ -25,16 +47,6 @@ There are two dependent gaps: Whitecastle James is not proved to be the Lindsayl
 <ref name="Whitecastle2026">[https://archive.org/details/bim_eighteenth-century_the-history-of-the-suffe_wodrow-robert_1721_1/page/n794/mode/2up Robert Wodrow, History of the Sufferings of the Church of Scotland (1721), vol.I, appendix no.XLVII, pp.133–134, decree headed 27 July 1672; printed page images freshly inspected]; [https://archive.org/details/bim_eighteenth-century_the-history-of-the-suffe_wodrow-robert_1721_1/page/n795/mode/2up Wodrow, same decree, printed p.134: James Glasgow in Whitecastle and reported imprisonment; image freshly inspected]; [https://archive.org/details/bim_eighteenth-century_the-history-of-the-state_crookshank-william_1751_1/page/n308/mode/1up William Crookshank, History of the State and Sufferings of the Church of Scotland (1751), vol.I p.285: same group under 24 July 1672; printed page freshly inspected]; [https://journals.socantscot.org/index.php/psas/issue/view/239 J. L. Davidson, “Note on a carved stone found within the fort on West Whitecastle Farm, Libberton, Lanarkshire”, PSAS 108 (1979), p.383: published title checked in search-indexed journal contents; full article not inspected; locality only]; [https://portal.historicenvironment.scot/designation/SM756 Historic Environment Scotland SM756, White Castle fort, Garvald and Bara, East Lothian: alternative place, not the selected location]; [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf Francis J. Grant, Commissariot Record of Lanark (1903), pp.38/99: James Glasgow, weaver at Back of Lindsaylands, 10 November 1680; previously inspected index]; [https://www.findmypast.co.uk/transcript?id=SCOT%2FEDINBURGH%2FAPPRENTICES%2F0005159%2F1&tab=this Edinburgh apprentice entry 7 May 1690, scored out: James son of deceased James Glasgow, Lindsayland weaver; maintained transcript, not a newly inspected original]; [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills John Glasgow of Quothquan, 25 March 1685, NRS CC14/5/12, images67–68; supplied working transcription names widow but no child, reused here].</ref>
 
 [https://glasgow.phenotype.dev/branches/early-scottish-records/#chapter-whitecastle-quothquan-working-family Full comparison and remaining questions].
-
-
-=== Earlier maintained research retained ===
-
-The dated Whitecastle review gives the current conclusion; earlier material remains available below.
-
-<blockquote>
-James Glasgow represents an uncertain Biggar/Quothquan family account. The 1630 and 1634 birth years in the earlier biography are unsupported estimates, not two birth records. His attached parents [[Glasgow-1086|John Glasgow]] and [[Unknown-717333]] remain uncertain; the earlier mother-name reading is not adopted as proved. Neither the 1624 nor the 1680 testament index identifies this modern profile or his parents.
-
-The existing review of [[Glasgow-3093|Johne Glasgow]]’s Mid Calder baptism dated 9 July 1648 reports father Jamis Glasgow. That identifies a father-name account, not necessarily this James. Do not transfer the 1648 child attachment to the man dead by 1624; a literal 1648 birth would conflict with that earlier death, while the index review establishes a baptism rather than a separate birth date.<ref>Existing reviewed FamilySearch index, [https://www.familysearch.org/ark:/61903/1:1:X1BL-JXR Johne Glasgow, Mid Calder, 1648], names father Jamis; the modern adult-profile identification remains uncertain. No new original inspection.</ref>
 
 === Selected uncertain family — 16 October 2026 ===
 
@@ -56,35 +68,5 @@ This adds an uncertain grandson through the existing Johne account. It does not 
 
 James [[Glasgow-3332]] remains a surviving cross-profile identity alternative for the 1624 Quothquan weaver. Its circa-1634 birth is an unsupported estimate and cannot by itself exclude that earlier man. Identification with the distinct weaver indexed at Back of Lindsaylands in 1680 would exclude a death before 1624 if established, but that later identity is itself only possible. Retain [[Glasgow-3910]] as the record-defined 1624 account for the selected uncertain family; do not merge the profiles or transfer [[Glasgow-3332]]’s unproved parent and child attachments. Those existing family fields remain unchanged, and the proposed Stephen placement is an alternative to that account’s current pedigree. [https://glasgow.phenotype.dev/branches/early-scottish-records/#quothquan-working-family Full working-family comparison].
 
-=== Superseded birth-based exclusion ===
-
-The earlier profile assessment read as follows. Its exclusion based solely on an estimated birth year is withdrawn; the later-record identity tests remain open.
-
-<blockquote>
-
-The profile's estimated birth in 1634 means this James cannot be the man whose testament was recorded in 1624. A James Glasgow, weaver at Back of Lindsaylands, had a testament recorded in 1680; this profile is a chronological candidate for that later man, but no reviewed record joins the identities.<ref>Francis J. Grant, ed., ''The Commissariot Record of Lanark: Register of Testaments, 1595–1800'', pp. 38, 99, entries for James Glasgow.</ref>
-</blockquote>
-
-=== Earlier profile biography, retained for comparison ===
-
-The two conflicting birth estimates and parent labels below are historical statements, not the current assessment.
-
-<blockquote>
-James was born in 1634. He is the son of [[Glasgow-1086|John Glasgow]] and [[Unknown-717333|Isobel Unknown]].
-
-James was born in 1630. He is the son of [[Glasgow-1086|John Glasgow]].
-</blockquote>
-
-* Francis J. Grant, ed., The Commissariot Record of Lanark: Register of Testaments, 1595–1800 (1903), pp. 38, 99, [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf digital copy]: James, Quothquan weaver, confirmation 26 July 1624; Margaret Threipland, relict of James, indexed 27 October 1626; James, Back of Lindsaylands weaver, confirmation 10 November 1680. These entries are not proved identities for this profile.
-</blockquote>
-
-
-The profile's estimated birth in 1634 means this James cannot be the man whose testament was recorded in 1624. A James Glasgow, weaver at Back of Lindsaylands, had a testament recorded in 1680; this profile is a chronological candidate for that later man, but no reviewed record joins the identities.<ref>Francis J. Grant, ed., ''The Commissariot Record of Lanark: Register of Testaments, 1595–1800'', pp. 38, 99, entries for James Glasgow.</ref>
-
-The attached parents, child, birth estimate and Biggar birthplace are retained as uncertain pending a fresh reading of the original 1662 estate material. The connected John Glasgow profiles have been conflated, so the existing family links should not be treated as proved.
-
 == Sources ==
 <references />
-
-* Testament and will of [[Glasgow-1086|John Glasgow (abt.1610-abt.1685)]]
-* "Scotland, Births and Baptisms, 1564-1950", database, FamilySearch (https://familysearch.org/ark:/61903/1:1:X1BL-JXR : 12 February 2020), Jamis Glasgoe in entry for Johne Glasgoe, 1648.

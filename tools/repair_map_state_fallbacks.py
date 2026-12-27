@@ -37,9 +37,10 @@ const splitUnitedStatesFallbacks=(broad,records)=>broad.flatMap(point=>{if(point
     if "clusteredFallbackRendering" not in text:
         text = patch(text, "g.broad?'Country summary: '+g.count.toLocaleString()+' associations awaiting local coordinates'", "g.broad?(g.rows[0].stateFallback?'State-level fallback: ':'Country summary: ')+g.count.toLocaleString()+' associations awaiting local coordinates'")
     rendering = (ROOT / "tools/map_cluster_rendering.js").read_text(encoding="utf-8")
-    start = text.find("// clusteredFallbackRendering")
-    if start < 0:
-        start = text.index("function draw(){")
+    text = text.replace("tiles=new Map(),tileFailures=0,", "tiles=new Map(),", 1)
+    # Older releases define drawTiles just before the owned rendering block.
+    start = min(pos for pos in (text.find("// clusteredFallbackRendering"),
+                               text.find("function drawTiles(){"), text.index("function draw(){")) if pos >= 0)
     end = text.index("function resize(){", start)
     text = text[:start] + rendering.rstrip() + "\n" + text[end:]
     tooltip_start = text.index("tooltip.textContent=")

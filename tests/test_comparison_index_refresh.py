@@ -9,6 +9,23 @@ from tools.refresh_comparison_index import _public_dossiers
 
 
 class ComparisonIndexRefreshTests(unittest.TestCase):
+    def test_map_geometry_is_not_a_person_and_unexpected_lists_still_fail(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            people = root / "www/people"
+            people.mkdir(parents=True)
+            (people / "catalogue-atlas.json").write_text('[{"arcs": []}]')
+            row = dict(id="Example-1", catalogue_id="example-1", name="Example",
+                       vitals={"death": {"display_date": "By 1845"}}, imported={"text": "unused"})
+            (people / "example-1.json").write_text(json.dumps(row))
+            actual = _public_dossiers(root)
+            self.assertEqual(["example-1"], list(actual))
+            self.assertEqual(row["vitals"], actual["example-1"]["vitals"])
+            self.assertNotIn("imported", actual["example-1"])
+            (people / "example-2.json").write_text("[]")
+            with self.assertRaisesRegex(ValueError, "example-2"):
+                _public_dossiers(root)
+
     def test_reviewed_candidates_are_added_and_existing_dossiers_preserved(self):
         dossiers = {
             "record-existing": {

@@ -41,3 +41,9 @@ estate group is already complete without him.
 A FamilySearch child list gives Mary and Wilson a son Fleming Bates Glasgow born in 1823, six years after Wilson's death; the list combines more than one family and should not be used.
 
 Recorded in `research/McCracken-3711/profile.md` (profile draft, August 2026); carried into this file on 7 October 2026.
+
+## Estate account independently checked, 13 December 2026
+
+[Newberry Ordinary's returns, ledger p. 232, WPA typescript p. 167 lower half, image n178](https://archive.org/download/willinventoryboounit_0/page/n178_w2000.jpg) names Hiram Glasgow as administrator with will annexed of deceased Mary Glasgow and records his $10 part-payment to Mariah McCrackin on 23 October 1841. Hiram certified the account on 21 February 1842; the Ordinary recorded it on 11 May 1842. This is an image of a typescript, not the original ledger. The names match Wilson's widow's 1837 will and independently exclude her from being the Mary who died in 1844. The 1839 estate index names William Glasgow in estate 1040; without the original appointment(s), retain that as an index report and do not infer which man took office first or why. The original book and loose file remain the next checks.
+
+The live profile showed no manager at 15:40 UTC, and was not edited. Its biography reports William as administrator in 1839 without the later Hiram evidence. It also contains research-note statements that Mariah, Naomi, Matilda and Almina lack matching profiles, although they are already attached in the structured family panel. Do not alter the unowned profile in this run.

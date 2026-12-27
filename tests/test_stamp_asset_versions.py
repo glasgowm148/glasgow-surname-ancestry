@@ -11,6 +11,38 @@ def digest(text):
 
 
 class StampAssetVersionsTests(unittest.TestCase):
+    def test_base_controls_which_file_a_relative_version_describes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'reader').mkdir()
+            (root / 'worker.js').write_text('shared')
+            (root / 'reader/worker.js').write_text('local')
+            for base, target in [('../', 'shared'), ('/', 'shared'), ('./', 'local'),
+                                 ('https://outside.example/', None)]:
+                page = root / 'reader/index.html'
+                body = f'<head><base href="{base}"/></head><script src="worker.js?v=old"></script>'
+                page.write_text(body)
+                stamp(root, True)
+                self.assertEqual(page.read_text(), body.replace('old', digest(target)) if target else body)
+                self.assertEqual(stamp(root, False), (0, 0))
+
+    def test_targeted_build_leaves_other_consumer_untouched(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'index.json').write_text('[]')
+            (root / 'worker.js').write_text('fetch("/index.json?v=old")')
+            html = '<script src="/worker.js?v=old"></script>'
+            for name in ['one.html', 'other.html']:
+                (root / name).write_text(html)
+            paths = ['one.html', 'worker.js']
+            self.assertEqual(stamp(root, True, only=paths), (2, 2))
+            self.assertEqual(stamp(root, False, only=paths), (0, 0))
+            self.assertEqual((root / 'other.html').read_text(), html)
+            self.assertEqual(stamp(root, True, only=[]), (0, 0))
+            with self.assertRaises(ValueError):
+                stamp(root, True, only=['../other.html'])
+
+
     def test_chain_shared_dependency_settles_once_and_preserves_original_count(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

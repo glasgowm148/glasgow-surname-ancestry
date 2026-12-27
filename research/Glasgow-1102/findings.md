@@ -20,7 +20,7 @@ adult Barbara who mothered Catharine Little in 1611.
 | Source | Finding | Assessment |
 | --- | --- | --- |
 | Glasgow High Kirk baptism transcription cited in the [live profile](https://www.wikitree.com/wiki/Glasgow-1102), reference 1/2353, 21 October 1617 | Barbara was the lawful daughter of George Glasgow and Margaret Stewart; witnesses were Michael Broun and Thomas Stewart. | Direct parent evidence and conclusive chronological exclusion from the 1611 adult Barbara. The original image was not independently reviewed in this session. |
-| FamilySearch index VQC9-JYX as quoted on [Glasgow-567](https://www.wikitree.com/wiki/Glasgow-567) | The other profile describes a Barbara of the same parents as baptised 29 June 1617 in Edinburgh. | Conflicts with the more precise Glasgow High Kirk transcription. Do not use the FamilySearch date/place until the original entries are reconciled. |
+| Earlier FamilySearch citation VQC9-JYX, checked 12 December 2026 | The entry records Robert Howison, son of Thomas Howison and Issobell Sharp, baptised in Edinburgh on 25 December 1687. | It supplies no evidence for an Edinburgh baptism of Barbara in June 1617. The Glasgow parish index (OPR 644/1 10/220) confirms the October date and both parents. |
 
 ## Live-profile delta
 

@@ -520,3 +520,5 @@
 /* Homepage copy of the study map: link through to the full directory; keep the list short on phones. */
 .bd-home-more{margin:14px 0 0;font:500 14px/1.5 var(--g-sans)}
 @media(max-width:760px){.bd-home-studymap .bd-priority-item:nth-child(n+4){display:none}}
+.bd-territory.bd-study-county path{fill:#81ad94;stroke:#315c48}
+.bd-territory.bd-study-county .bd-badge{fill:#275a43}

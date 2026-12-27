@@ -103,6 +103,18 @@ class RegionalStudyMapTests(unittest.TestCase):
                 self.assertEqual('study-map', children[1].get('id'), rid)
 
     @requires_generated_data
+    def test_scottish_counties_below_local_studies(self):
+        page = ROOT / 'www/branches/scottish-families/index.html'
+        atlas = BeautifulSoup(page.read_text(), 'html.parser').select_one('#study-map')
+        order = [shape['data-territory'] for shape in atlas.select('a.bd-territory')]
+        for county, local in [('ayrshire', 'north-ayrshire'), ('lanarkshire', 'glasgow-burgh')]:
+            key = 'research-' + county
+            self.assertLess(order.index(key), order.index(local))
+            href = '/branches/' + key + '/'
+            self.assertTrue(atlas.select_one(f'a.bd-territory[href="{href}"] path'))
+            self.assertTrue(atlas.select_one(f'.bd-priority-item a[href="{href}"]'))
+
+    @requires_generated_data
     def test_other_page_excludes_known_core_regions(self):
         metadata = json.loads((ROOT / "www/assets/research/regional-study-maps.json").read_text())
         countries = {area['name'] for area in metadata['other-family-places']['areas']}

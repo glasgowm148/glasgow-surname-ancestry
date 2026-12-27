@@ -1,0 +1,136 @@
+{
+  "id": "research-lanarkshire",
+  "reviewed": "2026-12-27",
+  "standfirst": "In 1626 Margaret Threipland owed £4 Scots to a weaver in Biggar called William Glasgow. She also had a son William Glasgow. Was she borrowing from her own son?",
+  "chapters": [
+    {
+      "place": "Glasgow & Quothquan",
+      "period": "1447–1534",
+      "title": "Two places, several Johns",
+      "body": [
+        "Walkergate was the old name for the Saltmarket in Glasgow. A John de Glasgu witnessed a deed there in 1447. Eighty years later a tenement on that street belonged to a John Glasgow.",
+        "Meanwhile another record puts John Glasgow among the Quothquan tenants who missed court in 1526. Thomas Glasgow missed a hearing in 1528. Lord Somerville had ordered the tenants to seek his permission to farm Newmains and to hold back their rent. No deed yet identifies a tenant as the city owner.",
+        "Every one of the twelve other names beside John in May 1526 appears beside Thomas in February 1528. The last word on p. 64 belongs with the first on p. 65 and gives us John Dunlop. A deed of 1560 identifies the 44 acres of Newmains. We still lack a lease showing one Glasgow taking over from the other."
+      ],
+      "source": "the-tenants-of-quothquan"
+    },
+    {
+      "place": "Quothquan & Biggar",
+      "period": "1623–1673",
+      "title": "A weaver’s widow and her two sons",
+      "body": [
+        "John Leyis witnessed the inventory of James Glasgow’s goods in July 1623. His name appears again in February 1626 when the neighbours listed the belongings of James’s widow Margaret. She still had two old horses, cattle and oats in the barn.",
+        "Margaret left equal shares to John and William. John took charge of the estate. The £4 debt to William in Biggar gives the creditor’s trade and address, but no family relationship.",
+        "In 1673 a William Glasgow of Quothquan had a son-in-law in West Town of Biggar, probably Alexander Broun. Finding the daughter’s name could help us identify her father."
+      ],
+      "source": "weavers-in-quothquan-and-biggar"
+    },
+    {
+      "place": "Quothquan & Lindsaylands",
+      "period": "1650–1690",
+      "title": "Which John was still alive in 1662?",
+      "body": [
+        "In 1650 [Bessie Glasgow](/people/glasgow-4547.html) handled the estate of [her brother John](/people/glasgow-3296.html). His testament calls her his lawful sister. Was he the son who took charge of Margaret Threipland’s estate in 1626? Until that link is established, placing Bessie in [the weaver’s family](/people/glasgow-3910.html) remains conjectural.",
+        "The [1650 debt account](/research/transcriptions/john-lanark-1650/) also mentions goods belonging to the late [Thomas Glasgow of Quothquan](/people/glasgow-4554.html). It gives no relationship to John. The [Thomas who missed court in 1528](/people/glasgow-4528.html) belongs to a much earlier generation.",
+        "In 1662 another John handled his father John’s estate. James Glasgow guaranteed the son’s work and appears to be his brother.",
+        "That living son could be the John who left Jonet a widow in 1685. If so, James may belong beside him as a brother, a generation earlier than the family tree suggests.",
+        "In Edinburgh in 1690 a clerk crossed out an apprenticeship for a younger James. The entry still identifies his late father as James Glasgow, weaver in Lindsayland. That description fits the Biggar weaver whose estate was confirmed in 1680.",
+        "The [Whitecastle prisoner](/people/glasgow-1376.html) was previously taken for the father of [Jean Glasgow](/people/glasgow-3528.html). The [Edinburgh marriage entry of 19 August 1705](/sources/s-02b2ef19adee02d4/) gives her father’s trade and burgess status. Those particulars point to [the Edinburgh weaver](/people/glasgow-2682.html). The Whitecastle identification now stands at 8%. Jean’s marriage cannot be used to connect this family to Edinburgh."
+      ],
+      "source": "three-estates-and-a-living-john"
+    },
+    {
+      "place": "Symington & Wiston",
+      "period": "1866–1873",
+      "title": "A gravestone across the county line",
+      "body": [
+        "James Glasgow of Wiston died at his son’s manse in Coylton, Ayrshire. His family inscription is at St John’s Kirk in Symington, Lanarkshire. The two counties each have a Symington.",
+        "The inscription names Thomas as James’s uncle. His father William of Broadlees died on Christmas Day 1873, aged 89. A second profile gives 1865, a difference to check against the death registers."
+      ],
+      "source": "symington-and-wiston"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-0",
+      "title": "Glasgow & Quothquan",
+      "people": [
+        "glasgow-1095",
+        "glasgow-1093",
+        "glasgow-4531",
+        "glasgow-4528"
+      ],
+      "roles": {
+        "glasgow-1095": "Saltmarket owner, 1527",
+        "glasgow-1093": "Glasgow property, 1534",
+        "glasgow-4531": "Quothquan tenant, 1526",
+        "glasgow-4528": "Quothquan tenant, 1528"
+      }
+    },
+    {
+      "id": "group-1",
+      "title": "Quothquan & Biggar",
+      "people": [
+        "glasgow-3910",
+        "threipland-8",
+        "glasgow-4456"
+      ],
+      "roles": {
+        "glasgow-3910": "Weaver at Quothquan",
+        "threipland-8": "Margaret Threipland, his widow",
+        "glasgow-4456": "Their son William"
+      }
+    },
+    {
+      "id": "group-2",
+      "title": "Quothquan & Lindsaylands",
+      "people": [
+        "glasgow-3296",
+        "glasgow-3331",
+        "glasgow-1086",
+        "glasgow-3332",
+        "glasgow-4131"
+      ],
+      "roles": {
+        "glasgow-3296": "Estate confirmed in 1650",
+        "glasgow-3331": "Possible executor in 1662",
+        "glasgow-1086": "Compared with the 1685 estate",
+        "glasgow-3332": "Possible Lindsaylands weaver",
+        "glasgow-4131": "Apprentice entry, 1690"
+      }
+    },
+    {
+      "id": "group-3",
+      "title": "Symington & Wiston",
+      "people": [
+        "glasgow-3646",
+        "glasgow-2876",
+        "glasgow-3647"
+      ],
+      "roles": {
+        "glasgow-3646": "Uncle of James",
+        "glasgow-2876": "Probable father of James",
+        "glasgow-3647": "Conflicting death date"
+      }
+    }
+  ],
+  "related": [
+    {
+      "label": "Saltmarket succession",
+      "url": "/branches/research-saltmarket-succession/"
+    },
+    {
+      "label": "Early Scottish records",
+      "url": "/branches/early-scottish-records/"
+    },
+    {
+      "label": "The Glasgows of Ayrshire",
+      "url": "/branches/research-ayrshire/"
+    }
+  ],
+  "map": {
+    "source": "Glasgow-4531/Quothquan-and-the-Clyde.png",
+    "alt": "Quothquan, Libberton and Carnwath, with Biggar and the Clyde valley from Glasgow’s Saltmarket",
+    "caption": "The dots mark places in the tenants’ records. Distances are measured in a straight line from Quothquan church."
+  }
+}

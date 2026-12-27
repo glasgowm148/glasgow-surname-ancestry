@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+from html import escape
 import re
 from pathlib import Path
 
@@ -12,9 +13,17 @@ WEB_DIR = ROOT / "www"
 SITE_URL = "https://glasgow.phenotype.dev"
 REDIRECT_MARKER = "data-clean-route-redirect"
 LOCAL_FILE_LINKS = (
-    '<script data-local-file-links>if(location.protocol==="file:")addEventListener("DOMContentLoaded",()=>'
-    'document.querySelectorAll(\'a[href^="/"]\').forEach(a=>{const h=a.getAttribute("href"),m=h.match(/^([^?#]*)(.*)$/),p=m[1];'
-    'a.href=(p==="/"?"index.html":p.endsWith("/")?p.slice(1)+"index.html":/\\.[^/]+$/.test(p)?p.slice(1):p.slice(1)+"/index.html")+m[2]}));</script>'
+    '<script data-local-file-links>addEventListener("DOMContentLoaded",()=>{'
+    'document.querySelectorAll(\'a[href^="#"]\').forEach(a=>{const h=a.getAttribute("href");'
+    'if(h&&h!=="#")a.href=location.href.split("#")[0]+h});if(location.protocol!=="file:")return;'
+    'document.querySelectorAll(\'a[href^="/"]\').forEach(a=>{const h=a.getAttribute("href"),'
+    'm=h.match(/^([^?#]*)(.*)$/),p=m[1];a.href=(p==="/"?"index.html":p.endsWith("/")?'
+    'p.slice(1)+"index.html":/\\.[^/]+$/.test(p)?p.slice(1):p.slice(1)+"/index.html")+m[2]})});</script>'
+)
+
+LOCAL_LINK_SCRIPT_RE = re.compile(
+    r'<script\b[^>]*\bdata-local-file-links(?:\s*=\s*["\'][^"\']*["\'])?[^>]*>.*?</script>',
+    re.I | re.S,
 )
 
 PAGE_ROUTES = {
@@ -53,11 +62,14 @@ def _rewrite_routes(text: str) -> str:
 def _with_base(text: str, clean: str) -> str:
     depth = len([part for part in clean.strip("/").split("/") if part])
     base = f'<base href="{"../" * depth or "./"}">{LOCAL_FILE_LINKS}'
-    if re.search(r"<base\s+href=", text, flags=re.I):
-        text = re.sub(r'<base\s+href="[^"]*"\s*/?>', base, text, count=1, flags=re.I)
-        if "data-local-file-links" in text[text.index(base) + len(base):]:
-            text = re.sub(r'<script\s+data-local-file-links>.*?</script>', "", text, count=1, flags=re.I | re.S)
+    # A base at the site root sends bare fragments to the home page. Install
+    # the same fragment handler as the final repair, even for a targeted build.
+    existing = re.compile(r'<base\b[^>]*\bhref\s*=[^>]*>', re.I)
+    if not existing.search(text) and '<head>' not in text:
         return text
+    text = LOCAL_LINK_SCRIPT_RE.sub('', text)
+    if existing.search(text):
+        return existing.sub(lambda _: base, text, count=1)
     return text.replace("<head>", f"<head>\n  {base}", 1)
 
 
@@ -84,10 +96,20 @@ def _with_canonical(text: str, clean: str) -> str:
     them; the canonical link tells search engines and the sitemap which copy
     is the real one (site audit S1-06).
     """
-    tag = f'<link rel="canonical" href="{SITE_URL}{clean.rstrip("/")}/">'
+    route = clean if clean.endswith('.html') else clean.rstrip('/') + '/'
+    tag = f'<link rel="canonical" href="{SITE_URL}{escape(route, quote=True)}">'
     if CANONICAL.search(text):
         return CANONICAL.sub(lambda _: tag, text, count=1)
     return text.replace("</head>", tag + "</head>", 1)
+
+
+def with_page_metadata(text: str, clean: str, description: str) -> str:
+    """A reused reader shell must not advertise the original page to search engines."""
+    text = _with_canonical(text, clean)
+    tag = f'<meta name="description" content="{escape(description, quote=True)}">'
+    pattern = r"""<meta\b(?=[^>]*\bname=["']description["'])[^>]*>"""
+    text, count = re.subn(pattern, lambda _: tag, text, count=1, flags=re.I)
+    return text if count else text.replace('</head>', tag + '</head>', 1)
 
 
 def _with_compare_shell(source: str, web_dir: Path) -> str:
@@ -142,6 +164,23 @@ def _with_compare_shell(source: str, web_dir: Path) -> str:
     return NAV.sub(lambda _: render_primary_navigation(Path("compare/index.html")), shell)
 
 
+def _with_reader_shell(source: str, web_dir: Path, legacy: str, relative: Path) -> str:
+    """Use the shared navigation even when the input is a standalone export."""
+    template = web_dir / "resources/index.html"
+    if not template.is_file() or 'id="g-navigation"' in source:
+        return source
+    try:
+        from tools.repair_primary_navigation import repair_reader_shell_page, repair_nav_only_page, repair_site_identity_page
+    except ImportError:
+        from repair_primary_navigation import repair_reader_shell_page, repair_nav_only_page, repair_site_identity_page
+    # Resolve portable links relative to the original top-level file before adding the base.
+    shell = repair_reader_shell_page(source, Path(legacy), template.read_text(encoding="utf-8"))
+    if 'id="g-navigation"' not in shell:
+        return source
+    shell = shell.replace(f'data-g-path="/{legacy}"', f'data-g-path="/{relative.as_posix()}"')
+    return repair_site_identity_page(repair_nav_only_page(shell, relative), relative)
+
+
 def publish_clean_urls(web_dir: Path = WEB_DIR) -> None:
     # Standalone research readers inherit a dossier shell, never its redirect.
     for reader in (web_dir / 'people/research-material').glob('*/index.html'):
@@ -159,6 +198,8 @@ def publish_clean_urls(web_dir: Path = WEB_DIR) -> None:
             continue
         if clean == "/compare":
             source_text = _with_compare_shell(source_text, web_dir)
+        elif clean in {"/catalogue", "/status", "/changes", "/feedback"}:
+            source_text = _with_reader_shell(_with_canonical(source_text, clean), web_dir, legacy, target.relative_to(web_dir))
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(
             _with_canonical(_with_index_redirect(_with_base(_rewrite_routes(source_text), clean), clean), clean),

@@ -1,8 +1,66 @@
 # Glasgow-2870 research findings
 
+## Current conclusion
+
+Reviewed 26 December 2026. The 1766 tax discount identifies a married West Nottingham man. It does not identify this profile as the Libberton child or the man whose wife was Sarah. The 1784 credit needs its own explanation. Keep the earlier 99% and 90% parental estimates confined to the Scottish baptism.
+
+## Marriage evidence from West Nottingham
+
+On 25 March 1766 John Glascow of West Nottingham obtained a discount on a freeman assessment after showing that he was married. This tells us the marital status of a local taxpayer on that date. It gives neither his wife’s name nor the date or place of the wedding.
+
+Another West Nottingham entry concerns John Glaskow on 1 April 1784. The two references in the index point to the same day. A direct identification of that taxpayer with a man said to have died in 1769 would require a reason for the later credit. The younger John and other residents must also be considered.
+
+The first entry could fit a man married to Mary or to Sarah, or someone else. The Cecil farmer’s will names Sarah. The baptism in Libberton names the child’s parents but gives no American residence. None of these entries on its own identifies the husband of Mary Cranmer.
+
+The two West Nottingham entries add no named parent to the American family.
+
+### Records checked
+
+- [Chester County Archives, Commissioners’ Minutes name index, PDF p. 148, 1740–1780, p. 126](https://www.chesco.org/DocumentCenter/View/14307/Commissioners-Minutes---Name-Index#page=148)
+- [Chester County Archives, Commissioners’ Minutes name index, PDF p. 148, 1782–1787, p. 71 and 1782–1797, p. 151](https://www.chesco.org/DocumentCenter/View/14307/Commissioners-Minutes---Name-Index#page=148)
+- [Maryland State Archives, S538-53, Prerogative Court, Wills, liber 37 WD 2, pp. 290–292, images 290–292](https://guide.msa.maryland.gov/pages/item.aspx?ID=S538-53)
+- [Libberton, Lanarkshire, 23 September 1722, OPR 650/1, p. 17, entry 3, Findmypast transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4033399&tab=this)
+
+See [the linked households and sources](../ancestry-connections/cecil-harford-originals-2026-12-26.md).
+
+## Previous assessment and research history
+
+The current review takes precedence where the records change the conclusion.
+
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-58900a6995c0 -->
 
-## Current conclusion
+## The 1769 will of the Cecil County farmer
+
+Reviewed 26 December 2026. A Cecil County farmer of the same name made his will on 21 May 1769. It was proved on 21 June. He named wife Sarah and sons Samuel and William, both under twenty-one. John Anderson and William Glasgow junior were to act as executors. A debt schedule repeats their names. The distribution recorded on 19 December 1780 names widow Sarah and sons John and William.
+
+## Maryland originals, 26 December 2026
+
+The executors and widow connect the records despite the conflicting name of one son. The account cannot safely be combined with the will to give three sons. The John reported born in 1738 would already have been at least thirty in May 1769. The wife’s name and age conditions make this a poor match for the family of Mary Cranmer. The estate papers should remain separate until deeds, guardianship accounts or the original will resolve the conflict.
+
+A John Glasgow was in possession of Inverness in West Nottingham in 1789. The 53½ acres bordered Prospect and Andalusia. The November endorsement on the 1787 survey records a witness’s affirmation, and Maryland granted the tract on 24 November 1789. That holder can be distinguished from the farmer whose will was proved twenty years before. Either a later transfer or a family record is needed to identify him. The earlier Baker and Ewing transactions are indexed under the same name.
+
+The county clerk also copied the names as Samuel and William. These are two copies of one will. The farmer’s inventory lists James and William Glasgow as kin and John Ash and Jonathan Hartshorn as creditors. The return of 4 May 1770 and the first account agree on £313 4s 11d. The first account does not allocate the shares by name.
+
+The provincial debt list clarifies the date of the executors’ oath as 19 June 1771. The court had recorded the return by 1772. James Glasgow senior, Samuel Glasgow and William Glasgow junior appear as debtors. An entry for money due does not by itself identify either kinsman or a son.
+
+### Sources and limits
+
+- [Maryland State Archives, S538-53, Prerogative Court, Wills, liber 37 WD 2, pp. 290–292, images 290–292](https://guide.msa.maryland.gov/pages/item.aspx?ID=S538-53)
+- [Maryland State Archives, Cecil County Register of Wills, Inventories, CM335-8, vol. 6, pp. 281–283, images 144–145, first and last leaves](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM335-8)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-4, vol. 4, Orphans Court, February term, no. 33, pp. 112–113, images 60–61. Entry recorded 19 December 1780](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-4)
+- [Maryland State Archives, Land Office, Patent Record, SE23-135, IC D, pp. 552–553, image 299, Inverness](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000135/pdf/mdsa_se23_135.pdf#page=299)
+- [Maryland State Archives, Land Office, Patent Record, SE23-136, IC E, pp. 188–189, image 115, Inverness](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000136/pdf/mdsa_se23_136.pdf#page=115)
+- [Maryland State Archives, CE239-1, Cecil County Circuit Court, original land index, images 113 and 142, book 9, ff. 273 and 276](https://guide.msa.maryland.gov/pages/item.aspx?ID=CE239-1)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-2, BB 2, pp. 317–318, images 169–170, index G on image 238](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-2)
+- [Maryland State Archives, Prerogative Court, Inventories, SM11-105, liber 104, pp. 82–84, SR 4365-3, PDF images 42–43](https://msa.maryland.gov/megafile/msa/stagserm/sm1/sm11/000100/000105/pdf/mdsa_sm11_105.pdf#page=43)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-4, vol. 4, no. 78, pp. 92–94, images 50–51](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-4)
+- [Maryland State Archives, Prerogative Court, Inventories, SM11-109, liber 108, pp. 197–199, SR 4367-1, PDF images 118–119](https://msa.maryland.gov/megafile/msa/stagserm/sm1/sm11/000100/000109/pdf/mdsa_sm11_109.pdf#page=118)
+- [Maryland State Archives, TE1-82, Prerogative Court, Testamentary Proceedings, liber 44, pp. 115 and 138, images 1029 and 1041](https://guide.msa.maryland.gov/pages/item.aspx?ID=TE1-82)
+- [Maryland State Archives, TE1-83, Prerogative Court, Testamentary Proceedings, liber 44, pp. 238, 294, 369, 446–447, 570 and 642, images 8, 36, 73, 112, 172 and 209](https://guide.msa.maryland.gov/pages/item.aspx?ID=TE1-83)
+
+## Previous assessment and research history
+
+Keep the earlier evidence for comparison. The review above supersedes conflicting dates, selections and readings.
 
 **24 October 2026:** John’s Scottish 1722 Libberton baptism still explicitly names Robert Glasgow and Katherin Wilson; identification with the later Nottingham man remains unproved and no upstream grade changes. The Bible narrative gives wife Mary and son John’s burial history but no inspected literal Samuel parent entry. John is now retained only as Samuel-2872’s **unselected uncertain father alternative, 25%**, formerly selected at 72%. Samuel’s West Fallowfield estate identity is assessed at 98%; the specific Irish brother configuration favours James-1025 as a **67% probable replacement father**. That inference does not prove the Irish family’s inherited dates or alter John’s Scottish parents, Bible, burials, spouse or life dates. Samuel’s retained 1761 Pennsylvania birth and John attribution remain competing claims requiring the actual Bible and birth evidence. [Chester source comparison](/people/glasgow-2872.html#research-findings).
 

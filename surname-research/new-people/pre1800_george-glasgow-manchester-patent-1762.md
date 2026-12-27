@@ -1,7 +1,23 @@
 # George Glasgow, Manchester cloth patent, 1762
 
+## Revised identification, 26 December 2026
+
+**Keep the proposed profile on hold.** The evidence now favours the manager over the three other occupational comparisons. Keep [the merchant of Nethermains](../../research/Glasgow-3312/findings.md) as the leading Scottish candidate. The date 27 June 1768 belongs to his wife’s testament. The earlier notes below predate that correction.
+
+The merchants and the tailors each described George Glasgow’s work in a dispute over the sale of stays. On 3 March 1773 the merchants called him a former manager of the Inkle Factory. They distinguished the woven cloth from the finished garment. On 8 March the tailors called him a partner. They said his partners seized his cloth, looms and materials for debt and agreed to finish and sell goods on his account. The parties differed over his business, but both associated him with the factory and the same product.
+
+The Patent Office abstracts distinguish two inventions. No. 772, granted to George Glasgow alone on 21 May 1762, concerned cloth that imitated stitched stays. No. 786, dated 9 March 1763, was a joint patent of Robert Elsden and George Glasgow for weaving and quilting. The first fits the court dispute.
+
+The matching product and the account of the looms strongly support identifying the Manchester patentee with the Inkle manager. Alexander Speirs and the Inkle partners later appeared in the Nethermains proceedings. That gives a reason to investigate the landholder as the manager, but the court papers on the stays give no family or title to those lands. Continued sales would have been possible under the agreement described by the tailors. They give no reliable date of death.
+
+- [University of Virginia, Scottish Court of Session Papers, Grieve and Others v. Incorporation of Tailors, 3 March 1773, p. 2](https://uvallsc.s3.amazonaws.com/scos/SCOS_b03_17730303_Condescendence_Grieve.pdf#page=2)
+- [University of Virginia, Scottish Court of Session Papers, Grieve and Others v. Incorporation of Tailors, 8 March 1773, p. 3](https://uvallsc.s3.amazonaws.com/scos/SCOS_b03_17730308_Answers_Grieve.pdf#page=3)
+- [Patent Office, Abridgments of Specifications relating to Weaving, part I, pp. 8–9, no. 772](https://archive.org/details/patentsforinvent11grea/page/n54/mode/1up)
+- [Patent Office, Abridgments of Specifications relating to Weaving, part I, pp. 8–9, no. 786](https://archive.org/details/patentsforinvent11grea/page/n55/mode/1up)
+- [Society of Writers to His Majesty’s Signet, Session Papers, 165, no. 14, L–Z image 333 and subject index images 485, 551 and 567](https://archive.org/details/WSSocietySessionPapersIndexLtoZ/page/n333/mode/1up)
+
 <!-- identity-review-2026-10-17 -->
-## Current identity disposition — 17 October 2026
+## Earlier identity review, 17 October 2026
 
 **George Glasgow, Manchester cloth patent, 1762: Compatible existing profile(s): [[Glasgow-1070]], [[Glasgow-4165]], [[Glasgow-1058]], [[Glasgow-3312]].** [Current evidence and complete draft](/research/subjects/newspapers-early-glasgow/#george-glasgow-manchester-patent-1762). Retain Glasgow-1070, Glasgow-4165, Glasgow-3312 and older Glasgow-1058 as explicitly weak compatible alternatives after checking their actual Scottish parish/family evidence. None is excluded merely because Manchester or a patent is missing. No arbitrary single patentee identification, occupation transfer or separate new person is justified while these survive.
 
@@ -24,7 +40,7 @@ The patent term is reported; no patent grant day, manufacture or later residence
 [[Glasgow-1070]]: Estimated c. 1719 Kilwinning birth permits these eighteenth-century appearances; no occupation, Manchester or individual bridge.
 [[Glasgow-4165]]: Uncertain birth before 1722 and Irvine family context permit an older adult; no patent, mercantile or army-service identity bridge.
 [[Glasgow-1058]]: Uncertain birth before 20 November 1687 at Kilwinning permits an older man in 1762/1768, but age makes this a weak comparison; no occupational or personal bridge.
-[[Glasgow-3312]]: Exact 19 July 1729 Kilwinning birth and recorded 27 June 1768 death fit early 1762/1767/1768 appearances by chronology/locality. Later property reprints can be posthumous; no individual identifier joins this profile to the advertiser.
+[[Glasgow-3312]] was born on 19 July 1729. The 27 June 1768 entry is for Margaret Buchanan. The later court papers on the business and the Nethermains petition support further comparison. No single record yet identifies the holder of the land as the inventor.
 
 Inspect original patent enrolment/specification and Manchester trade, parish and residence records for the inventor’s identifiers; compare candidate source records.
 

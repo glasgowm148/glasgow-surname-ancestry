@@ -1,0 +1,46 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Test the connection between the two estates confirmed on 9 May 1605, compare the Ardrossan surety with the Irvine accounts, and separate Agnes’s death year from the date of registration.",
+  "profiles": {
+    "Glasgow-1495": {
+      "current_sha256": "061b8c6479f462fc75a6ebf53555cc2c91ae762418c416233f8c5ee541807d21",
+      "proposed_sha256": "f55a81cd62749a8f573a85b69fee9eaf8ebe09e789f23514fc1ec12b03d7d3c3",
+      "public_read_sha256": "061b8c6479f462fc75a6ebf53555cc2c91ae762418c416233f8c5ee541807d21",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-1495/stevenston-glen-and-the-logans-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Compare the guarantees at the end of two consecutive estates and distinguish Glen from the proposed Lochend reading.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 7
+    },
+    "Glasgow-3178": {
+      "current_sha256": "11339315a779893e2b6cb1d6f5db4bacaf2f26e7d22b09e5301b434ea9419bb2",
+      "proposed_sha256": "c2da8a4032d52670106809cb5faf0506c7e1418b52332b790355166ccdfe0032",
+      "public_read_sha256": "11339315a779893e2b6cb1d6f5db4bacaf2f26e7d22b09e5301b434ea9419bb2",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3178/stevenston-glen-and-the-logans-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Verify CC9/7/22 from the supplied index and distinguish the reported death in 1627 from registration on 4 March 1628. Test the year of the elder list.",
+      "capture_sources": 2,
+      "checked_public_sources": 2,
+      "proposed_sources": 14
+    },
+    "Glasgow-3179": {
+      "current_sha256": "5ffc0d18138a5e4ddcc0ce1fa85ba65597edec60d33d3bebd873c69a67122edc",
+      "proposed_sha256": "4afeb094605238e11e5db25dac6f1046260ad07130022a78d23680a9a7aa8d66",
+      "public_read_sha256": "6ea952a8e45f45cb8b29540599c0bdba3943f5257713cb55434c04d053280808",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3179/stevenston-glen-and-the-logans-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Separate the Stevenston debt from the Irvine guarantee and compare the name in the burgh accounts.",
+      "capture_sources": 3,
+      "checked_public_sources": 3,
+      "proposed_sources": 6
+    }
+  }
+}

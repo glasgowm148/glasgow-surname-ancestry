@@ -5,6 +5,18 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**27 December 2026.** The treasurer’s account dates the opening of the court at Jedword to 25 February. Pitcairn places the remission on its second day, 26 February 1495 in modern year numbering. James Pilmure in Ednem produced a remission that included the killing of Alan Glasgw. Ralph Ker stood surety. Ednem describes Pilmure. Jedburgh locates the hearing. Neither place can be assigned to Alan from this entry. The court entry requires Alan to have died before the hearing. It gives no age, residence, birthplace, date of death, place of death or relative. The local dates now express the same upper limit for birth and death. They give no measure of his lifespan. Sir Allan was alive in 1506 and cannot be the Alan Glasgw already dead in 1495. The charter abstract gives no relationship to his co-buyer John de Glasgow alias Smith.
+
+[Accounts of the Lord High Treasurer of Scotland I, p. 214, compositions at Jedword](https://archive.org/details/accountsoflordhi0001thom/page/214/mode/1up) · [Robert Pitcairn, Criminal Trials I, part I, p. *19, second day at Jedburgh](https://archive.org/details/criminaltrialsin01pitc/page/n66/mode/1up) · [Hector MacQueen, 1985 thesis, p. 86 n. 231, Jedburgh dates and folios](https://www.pure.ed.ac.uk/ws/portalfiles/portal/23072144/MacQueen_Thesis_1985.pdf#page=87) · [University of Glasgow, Blackhouse Charters catalogue, BL204, GUA16403, 28 April 1506](https://www.gla.ac.uk/media/Media_223124_smxx.pdf#page=17)
+
+John de Glasgu appears among Glasgow witnesses in 1447 and 1455. An intervening indenture of 18 December 1454 names Johne Red and Wylly Jaksone from the first list and bailie Johne Macmulan and sergeant Rob of Fausyde from the second. John himself is absent from the 1454 deed. The overlap strengthens the case for a continuing Glasgow circle. It supplies no matching official at Stirling and names no child of John. The Stirling witness remains a tentative father only.
+
+[Liber Collegii Nostre Domine, no. 26, pp. 167–168, witnesses on p. 168](https://archive.org/details/libercollegiino00annegoog/page/n277/mode/1up) · [Liber Collegii Nostre Domine, no. 32, pp. 176–178, witnesses on p. 178](https://archive.org/details/libercollegiino00annegoog/page/n293/mode/1up) · [Liber Collegii Nostre Domine, appendix XXV, p. 252, Cadyoche rents](https://archive.org/details/libercollegiino00annegoog/page/n367/mode/1up) · [Charters and Other Documents Relating to the Royal Burgh of Stirling, appendix I, no. 5, p. 185](https://archive.org/details/chartersotherdoc00stir/page/185/mode/1up)
+
+[Full comparison](../ancestry-connections/jedburgh-stirling-high-street-2026-12-27.md) · [Biography draft](jedburgh-stirling-high-street-2026-12-27.wiki)
+
+**12 December 2026.** The [printed sequence on pp. *19–20](https://archive.org/details/criminaltrialsin01pitc/page/n66/mode/2up) dates the Jedburgh hearing to **26 February 1495**. Pitcairn prints 1594–5 on the second day of the court. The next entry labels 28 February a Saturday. In the Julian calendar that date was a Friday in both 1494 and 1595, and a Saturday in 1495. The continuation on p. *20 prints 1494–5. The court venue supplies no death place. WikiTree’s two years of 1500 carry no age evidence.
+
 **Chronology review, 17 October 2026:** the selected Stirling father remains **uncertain, 15%**. Alan’s unknown age cannot distinguish son from brother or nephew. Identifying the proposed father with the burgess already active in 1447 changes the possible age range, not the evidence for Alan’s parentage. See the qualified chronology below.
 
 **Earlier ancestor identity selected, 15 October 2026:** the proposed Stirling father is now provisionally identified with the Glasgow burgess recorded in 1447–1455. This is an uncertain identity choice, not another father generation or a certainty upgrade. [Reasons and alternatives](/branches/early-scottish-records/#glasgow-stirling-identity).
@@ -14,7 +26,7 @@ Do not treat an unsourced tree or naming pattern as proof.
 Alan is a late-fifteenth-century bearer, not a sixteenth-century Jedburgh man.
 Pitcairn's heading `1594-5` is a typographical error: the entry belongs to the
 Jedburgh justice ayre of 26 February **1495**, within court book NRS JC1/1
-(1493-1504). The live structured dates `1500` are still inaccurate estimates.
+(1493-1504). Both 1500 dates are placeholders pending an editor with pre-1500 access.
 
 Live recheck on 27 September 2026: the public profile renders those estimates
 as birth and death at about age zero and places the death at Jedburgh, although
@@ -31,7 +43,7 @@ Father assessment: **John Glasgw of Stirling selected as an uncertain, low-confi
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| Robert Pitcairn, ed., *Criminal Trials in Scotland*, vol. I, part I, [p. 19](https://archive.org/details/criminaltrialsin01pitc/page/n71/mode/2up), Jedburgh justice ayre, 26 February 1495 | James Pilmure in Ednem produced a remission including “the Slaughter of Alan Glasgw”; Ralph Ker became surety to satisfy the parties. | Direct evidence that Alan was dead by the ayre; no residence or relative is named. |
+| Robert Pitcairn, ed., *Criminal Trials in Scotland*, vol. I, part I, [p. 19](https://archive.org/details/criminaltrialsin01pitc/page/n66/mode/2up), Jedburgh justice ayre, 26 February 1495 | James Pilmure in Ednem produced a remission including “the Slaughter of Alan Glasgw”; Ralph Ker became surety to satisfy the parties. | Direct evidence that Alan was dead by the ayre; no residence or relative is named. |
 | NRS JC1/1, court book, old series, South Circuit and Edinburgh, 7 November 1493-13 August 1504 | Underlying manuscript series for the printed proceeding. | Confirms the fifteenth-century chronological context; manuscript image not inspected online. |
 
 ## Relationship assessment
@@ -44,17 +56,17 @@ Father assessment: **John Glasgw of Stirling selected as an uncertain, low-confi
 <!-- findmypast-studies-sweep-2026-10-07 pre1600-pass2 -->
 ## Second pre-1610 pass (2026-10-07)
 
-- Pitcairn, *Criminal Trials* I pt 1 p.*19, prints "Feb. 26, 1494-5" under the running head "6 Jac. IV". Regnal year 6 ends in June 1494, so the year (1494 or 1495) should be checked against JC1/1.
+- The October note misquoted the heading. Page *19 actually prints “1594-5”. The next dated entry and p. *20 identify the intended year. Collation with JC1/1 remains outstanding.
 
 ## Selected Stirling working family — 15 October 2026
 
 Select son, at low confidence, from the existing son/brother/nephew comparison with John Glasgw of Stirling. John’s adult activity in 1475–1480 is compatible with fathering a man killed before the 1494/95 proceeding. The rare surname in the same late-fifteenth-century record horizon makes this named household a useful provisional placement; no invented intermediary is needed. The father choice supplies a revisable one-generation model, rather than claiming that the court record names John.
 
-**Limits and alternatives:** No age, home, occupation or relative is named for Alan. Brother, nephew or another early family remain viable, and the father choice is weaker than the Saltmarket hypothesis. Jedburgh is the court venue, not Alan’s residence or death place; Pilmure’s Ednem association and Ker’s surety do not supply Alan’s kin. The printed 1494/95 year and regnal-year discrepancy await manuscript collation. No mother, wife, child, exact birth or exact death is inferred.
+**Limits and alternatives:** No age, home, occupation or relative is named for Alan. Brother, nephew or another early family remain viable, and the father choice is weaker than the Saltmarket hypothesis. Jedburgh is the court venue, not Alan’s residence or death place; Pilmure’s Ednem association and Ker’s surety do not supply Alan’s kin. The regnal heading remains to be compared with JC1/1. No mother, wife, child, exact birth or exact death is inferred.
 
 Prior local assessment: no selected father. The predecessor or son/brother/nephew comparison is retained as the earlier assessment. This is unknown/unselected → selected uncertain, not a certainty upgrade. No mother is assigned and no live WikiTree relationship is changed. See the [complete family comparison](/branches/early-scottish-records/#stirling-working-family).
 
-Sources already maintained: [Stirling charter abstracts, 11 April 1475 and 2 March 1479/80](https://archive.org/details/chartersotherdoc00stir); [NRS B66/25/43, 8 August 1475](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=B66%2F25%2F43); [Pitcairn, Criminal Trials I, part I, p.19](https://archive.org/details/criminaltrialsin01pitc/page/n71/mode/2up), with JC1/1 still to collate. No new original inspection is claimed.
+Sources already maintained: [Stirling charter abstracts, 11 April 1475 and 2 March 1479/80](https://archive.org/details/chartersotherdoc00stir); [NRS B66/25/43, 8 August 1475](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=B66%2F25%2F43); [Pitcairn, Criminal Trials I, part I, p.19](https://archive.org/details/criminaltrialsin01pitc/page/n66/mode/2up), with JC1/1 still to collate. No new original inspection is claimed.
 
 ## Glasgow–Stirling identity selection — 15 October 2026
 

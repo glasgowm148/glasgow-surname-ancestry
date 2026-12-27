@@ -1,0 +1,5 @@
+# Laurence and Catherine Glascoe: two St Andrew's baptisms
+
+St Andrew’s Roman Catholic parish, Dublin, NLI digital register vtls000633472, [image 042](https://registers.nli.ie/static/high/000633472/vtls000633472_042.jpg), right page sixth row, 9 June 1778: Philip Glascoe, child of Laurence and Catherine; sponsors Thomas Glascoe and Anna Riely. IrishGenealogy DU-RC-BA-143564, book 5 p. 93 no. 3114. Thomas is a sponsor, not the father.
+
+Same register [image 060](https://registers.nli.ie/static/high/000633472/vtls000633472_060.jpg), left page first entry under June, 5 June 1780: Eleonora, child of Laurence and Catherine, sponsors Thomas Carey and Anna Kent. IrishGenealogy DU-RC-BA-145527, book 5 p. 128 no. 4263, indexes Glascae. Both original images inspected signed out by the reviewer. Same uncommon parent pair and parish strongly support siblings. Neither entry states address, occupation, Catherine’s maiden name, or a relationship linking Laurence or Thomas to the watchmakers. No safe exact WikiTree match or live edit.

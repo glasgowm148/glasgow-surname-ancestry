@@ -65,6 +65,59 @@ class PublicationCheckTest(unittest.TestCase):
     def codes(self, checker, subject=None):
         return {i.code for i in checker.items if subject is None or i.subject == subject}
 
+    def test_an_independent_site_uses_the_original_research_and_queue(self):
+        tree = self.tree
+        tree.findings('Glasgow-1', CONCLUSION)
+        tree.page_data('Glasgow-1', ['Current conclusion'])
+        tree.finish()
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / 'data').mkdir()
+            (site / 'data/people-index.json').write_text(json.dumps(tree.people))
+            (site / 'people').mkdir()
+            (site / 'people/glasgow-1.html').write_text('<html></html>')
+            (site / 'people/glasgow-1.json').write_text('{}')
+            checker = check.run(tree.root, ['Glasgow-1'], site=site, wikitree_evidence={'profiles': {}})
+            self.assertIn('PAGE_NOT_RESYNCED', self.codes(checker))
+            self.assertNotIn('PAGE_NOT_RESYNCED', self.codes(self.run_check()))
+
+    def test_merged_findings_need_an_active_receipt_and_a_visible_archive(self):
+        from tools.public_privacy import PublicPrivacy
+        from tools.publish_retired_record_redirects import publish_merged_findings
+        tree = self.tree
+        old, current = 'record-weaver', 'glasgow-1'
+        tree.write('genealogy.toml', '')
+        tree.people.append({'id': 'Glasgow-1', 'catalogue_id': current})
+        tree.findings(old, CONCLUSION, page=False)
+        tree.findings('FamilySearch-WEAVER', '## Source findings\n\nAdditional register.\n', page=False)
+        tree.cases['FamilySearch-WEAVER'] = {'status': 'include_record', 'profile_id': old}
+        tree.finish()
+        original = ('<main>Current account<details id="archive-tools"><summary>Archive</summary>'
+                    '<div class="archive-body">Original text</div></details></main>')
+        page = tree.write('www/people/glasgow-1.html', original)
+        tree.write('www/people/record-weaver.html', '<a href="glasgow-1.html">Current profile</a>')
+        receipt = {'id': old, 'native_merge_redirect': current, 'redirect_to': '/people/glasgow-1.json',
+                   'superseded_documentary_account': {'evidence': ['original']}}
+        metadata = tree.write('www/people/record-weaver.json', json.dumps(receipt))
+        policy = PublicPrivacy({})
+        with (check.builder_paths(tree.root),
+              patch('tools.queue_catalogue_creations.native_creation_merges', return_value=({old: 'Glasgow-1'}, {})) as merges):
+            self.assertEqual(publish_merged_findings(tree.root, policy=policy), 2)
+            self.assertEqual(publish_merged_findings(tree.root, policy=policy), 0)
+            rendered = page.read_text()
+            self.assertIn('Conclusion at the time', rendered)
+            self.assertIn('Additional register.', rendered)
+            self.assertIn('Current account', rendered)
+            self.assertEqual(json.loads(metadata.read_text())['superseded_documentary_account'],
+                             receipt['superseded_documentary_account'])
+            self.assertNotIn('PAGE_NOT_RESYNCED', self.codes(self.run_check()))
+            page.write_text(original)
+            self.assertIn('PAGE_NOT_RESYNCED', self.codes(self.run_check()))
+            page.write_text(rendered)
+            merges.return_value = ({old: 'Glasgow-2'}, {})
+            self.assertEqual(publish_merged_findings(tree.root, policy=policy), 1)
+            self.assertEqual(page.read_text(), original)
+
     def test_a_clean_file_reports_nothing_that_fails(self):
         self.tree.findings("Glasgow-1", CONCLUSION + "\n## Source findings\n\n- [Register](https://example.org/r1)\n")
         self.tree.page_data("Glasgow-1", ["Current conclusion", "Source findings"])

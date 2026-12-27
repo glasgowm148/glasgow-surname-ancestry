@@ -1,10 +1,26 @@
 # Findings: [James J Glasgow (Glasgow-2738)](https://www.wikitree.com/wiki/Glasgow-2738)
 
-Last updated: 2026-10-07
+Last updated: 2026-12-13
 
 ## Current conclusion
 
-Current father assessment (22 October 2026): **64% (probable)** for [Glasgow-2769](https://www.wikitree.com/wiki/Glasgow-2769). Probable 64%; household and locality inference, with no literal parent clause and no DNA data used. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
+**Father reassessed on 13 December 2026.** [Robert](/people/glasgow-2769.html) remains the leading candidate at **64% (probable)**. The [family chart](https://ahgp.org/tn/giles/charts/glasgow.htm) names James J, but [John](/people/glasgow-2770.html) could also fit the only boy aged 10–15 in [1820](https://archive.org/details/populationsc18200124unit/page/n21/mode/1up). Fleming’s conflicting birthplaces leave the family’s time in Alabama unresolved. The link between James and [Fleming](/people/glasgow-2739.html) is now stronger than either earlier generation.
+
+**13 December 2026.** In [1850 in Giles County](https://archive.org/details/populationschedu0879unix/page/n199/mode/1up) the clerk wrote Tennessee for Mary and repeated it for the younger people, including Flemin, 11. In the [original return for Palmetto, Pontotoc County, Mississippi, 10 July 1860, p. 565, lines 8–16](https://archive.org/details/populationschedu590unit/page/n83/mode/1up), Jas. J. Glasgow, 50, and Mary J., 47, lived with [Fleming N.](/people/glasgow-2739.html), 21, recorded as born in **Alabama**. The two entries either side of Fleming say Tennessee. Alabama about 1839 is a possible point of contact with [Robert’s 1840 household](https://archive.org/details/populationsc18400007unit/page/n245/mode/1up), but neither return gives a county of birth. [John’s neighbours](/people/glasgow-2770.html) also make the boy in Robert’s 1820 household harder to identify.
+
+A separate [1860 personal assessment, p. 26](https://da.mdah.ms.gov/series/osa/s1202/pontotoc/1860-personal/detail/362494) lists Jas. J. and F. N. Glasgow on successive lines. [Wm. H. Glasgow](/research/subjects/glasgow-pontotoc/#william-h-glasgow) occurs farther down the page and a [Wm. H. Glasco appears in 1859](https://da.mdah.ms.gov/series/osa/s1202/pontotoc/1859-personal/detail/361844). The names are grouped by surname initial. These entries support the identification of the men in Mississippi. They do not establish the family relationships.
+
+The [1850 schedule](https://archive.org/details/populationschedu0879unix/page/n199/mode/1up) appears to show $700 in real estate, although James had sold [100 acres to John Tornerlin for $400 on 6 April](https://tngenweb.org/giles/deed-james-j-glasgow-to-john-tornerlin-1850/). The figure needs checking against other deeds and assessments. The [1860 census](https://archive.org/details/populationschedu590unit/page/n83/mode/1up) has $300 under personal property and a blank real estate column.
+
+On [20 August 1870](https://archive.org/details/populationschedu1529unit/page/n204/mode/1up) Mary Glascow, 57, was back in District 6, Giles County. James R., Eliza, Taylor, Emma C., Joseph P. and Edward appear with her. The grouping closely resembles the Palmetto family. James R. was 25 and may be the Jas. K. P. who was 15 in 1860. The elder James was absent, but this census did not record widowhood. The next question is whether James J died in Mississippi, returned to Tennessee or lived apart.
+
+The 1860 household includes [Eliza A.](/people/glasgow-2740.html), [Jas. K. P.](/people/glasgow-2741.html), [Tho. T.](/people/glasgow-2742.html), [Emma C.](/people/glasgow-2743.html), [Joseph P.](/people/glasgow-2744.html) and a child written Edwin B. The last is a possible match for [Edward Buchanan](/people/glasgow-2736.html). The census supplies no relationship column. The clerk gave [Mary’s](/people/thompson-109946.html) middle initial as J. and gave no maiden surname.
+
+**12 December 2026.** The [Giles County chart](https://ahgp.org/tn/giles/charts/glasgow.htm) explicitly puts James J under Robert and Nancy. It also gives Thomas as Robert’s father. The chart cites no kinship record and dates Robert too early for his census ages. It could preserve a real association while combining people from different generations. James J’s [1850 age of 41](https://www.familysearch.org/ark:/61903/3:1:S3HY-XCPS-2K) fits the [1820 boy aged ten to fifteen](https://archive.org/details/populationsc18200124unit/page/n21/mode/1up). He was recorded in a separate household in 1850. The comparison with Lisnagaver and the reported Kilwaughter lines is in [Five Glasgow families in Ulster](/free-space/five-glasgow-families-in-ulster-y-dna-and-the-paper-trail-7f035d/).
+
+### Earlier assessments
+
+The 22 October 2026 assessment was **64% (probable)** for [Glasgow-2769](https://www.wikitree.com/wiki/Glasgow-2769). Probable 64%; household and locality inference, with no literal parent clause and no DNA data used. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 **Catalogue-wide reassessment, 13 September:** Robert-2769 is proposed only as
 James J's father. His South Carolina birth, compatible son-age slot in 1820
@@ -16,11 +32,11 @@ Alexander of Lisnagaver would connect through an earlier Irish collateral
 branch, not through Robert as his father. The earlier combined-father
 objection is withdrawn. [Full sourced reconstruction](/people/glasgow-951.html#larne-reconstruction).
 
-Robert is not the only chronologically suitable father for James J.
-[James-2439](/people/glasgow-2439.html), born about 1787, and Sarah form another
-Newberry comparison household. Inspect its 1831 estate 1643 alongside
-Archibald's adult-heir receipts in estate 647. These are specific alternatives,
-not evidence that the anonymous census boys have already been identified.
+**12 December 2026 · Two men named James.** In the Newberry District equity case Wright and others v. Glasgow and others, [case 36, filed 25 February 1835](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSBS-K), [the heirs clause, image 124](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSB3-N) names Archibald C., Robert, James and Spencer Glasgow as children of [Robert Glasgow’s](/people/glasgow-1983.html) deceased son [James](/people/glasgow-2439.html). The [opening lines of image 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSBQ-W) describe all four and their Thompson cousins as under twenty-one and ask for guardians. If accurate, the grandson James was born after 25 February 1814.
+
+The [1850 Giles County, Tennessee census, District 6, family 79, lines 19–29](https://www.familysearch.org/ark:/61903/3:1:S3HY-XCPS-2K) gives James J Glasgow, South Carolina born farmer, age **41**. He would have been 25 or 26 when the bill was filed. The Newberry minor could have been at most 36 at the census. Mary, Fleming, Eliza and Emma help identify the family again on the [1860 Pontotoc, Mississippi return, p. 81, lines 8–16](https://www.familysearch.org/ark:/61903/3:1:33S7-9BSC-D25). The 1860 age is less clear. The two Jameses should be kept separate unless evidence overturns the age conflict.
+
+The 1820 Giles household contains an unnamed boy of the right age. If Robert was also Archibald’s boy under ten in 1800, his estimated age at James J’s birth narrows the plausible dates towards 1790. Look for an adult receipt identifying Robert of Tennessee in Archibald’s Newberry estate 647, box 27, package 57. The [Y-DNA comparison](/ydna/) cannot identify either unnamed boy.
 
 ### Master reassessment, 5 September 2026
 
@@ -52,8 +68,7 @@ is demonstrably conflated because it also calls Fleming Bates Glasgow, born in
 
 James remains a plausible but unproved son of [[Glasgow-2769|Robert Glasgow]].
 Robert's 1820 Giles County household had one boy aged 10–15, compatible with a
-James born about 1809/10, and James was later established in Giles County. No
-record yet names Robert as his father. The tested Y-DNA line reaches James and
+James born about 1809/10, and James was later established in Giles County. The family chart names Robert, but no contemporary source yet does so. The tested Y-DNA line reaches James and
 places his paternal line under R-FT20271, but it cannot identify his father
 without a documented comparison line.
 
@@ -140,3 +155,12 @@ Next useful test: Read Robert’s later property or probate for James by name.
 This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [1820 United States census, Giles County, Tennessee, Robert Glasgow household; NARA microfilm publication M33, roll 124; original schedule, scan 21 (https://archive.org/details/populationsc18200124 unit/page/n21/mode/1up).](https://archive.org/details/populationsc18200124unit/page/n21/mode/1up)
+
+
+## Giles County household test, 13 December 2026
+
+The original [1840 Giles County census, folio 108, line 24](https://archive.org/download/populationsch1840524unit/page/n220_w2200.jpg) and [facing sheet](https://archive.org/download/populationsch1840524unit/page/n221_w2200.jpg) give John Glassgo a household of six: only one boy under 5, two girls 5–9, two adult men (20–29 and 30–39) and a woman 30–39. There is no boy 5–9. The original microfilm title card is NARA M704, roll 523, despite the Internet Archive identifier ending in 524.
+
+In the [original 1850 census, district 6, 23 November, folio 406, family 79](https://archive.org/download/populationschedu0879unix/page/n199_w2400.jpg), the ages of William, John and Flemin imply three boys already born by 1840, including William aged 5–9. The older census does not fit the entire later family in John's household. It cannot identify the extra adult man, rule out temporarily separate households, or say whether John was related to James. The adult woman in James's 1850 household is Mary, not Sarah; she is not explicitly called his wife by the census.
+
+In the same census district, [21 November, folio 404, family 44, lines 4–5](https://archive.org/download/populationschedu0879unix/page/n195_w2400.jpg) places 16-year-old Martha J. with Henry W. Searls. Family 79 lists 17-year-old Martha under Glasgow 2 days later. This could be a double count or 2 different women. Neither entry gives a maiden name or relationship. Do not attach a spouse or parents from this comparison alone.

@@ -137,7 +137,7 @@ def build_reader_sitemap(site_root, entries):
             '<a href="/catalogue/">The research catalogue</a> brings together people, evidence, relationships and proposed WikiTree updates.</p></header>'
             '<p class="sitemap-work"><a href="/catalogue/?needsUpdate=1#catalogue-filters">WikiTree updates</a> · '
             '<a href="/catalogue/?missingProfile=1#catalogue-filters">No WikiTree link</a> · '
-            '<a href="/catalogue/#research-queue">Held and pending research</a></p>'
+            '<a href="/research/queue/">Held and pending research</a></p>'
             f'<div class="sitemap-directories">{"".join(cards)}</div>'
             '<p>Individual people, places and source references are listed in the complete directories above. '
             'The sections below link to the site’s guides, studies and tools.</p>'
@@ -150,6 +150,7 @@ def build_reader_sitemap(site_root, entries):
             '<a href="/feedback/">Report a missing page or broken link</a></p></main>')
     page = ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1"><title>Site map · Glasgow Surname Project</title>'
+            '<meta name="description" content="Find family studies, records and research tools in the Glasgow Surname Project.">'
             f'<link rel="canonical" href="{SITE_URL}/sitemap/">'
             f'<link rel="stylesheet" href="{assets["css"]}"></head><body>{body}'
             f'<script src="{assets["js"]}" defer></script></body></html>')
@@ -264,7 +265,7 @@ def read_index(site_root, path):
 def eligible(row):
     """Public indexes already exclude withheld people; fail closed on flags."""
     if any(row.get(key) in (True, 1, "1", "true", "True")
-           for key in ("living", "isLiving", "is_living", "withheld", "private", "restricted")):
+           for key in ("living", "isLiving", "IsLiving", "is_living", "likely_living", "withheld", "private", "restricted")):
         return False
     privacy = row.get("privacy", row.get("Privacy"))
     return privacy is None or str(privacy) == "60"
@@ -320,9 +321,13 @@ def sitemap_entries(site_root=ROOT / "www"):
     return entries
 
 
-def build_sitemap(site_root=ROOT / "www") -> dict[str, int]:
+def build_sitemap(site_root=ROOT / "www", *, refresh_metadata=False) -> dict[str, int]:
     site_root = Path(site_root)
     entries = sitemap_entries(site_root)
+    counts = {}
+    if refresh_metadata:
+        from tools.reader_metadata import refresh_readers
+        counts["reader_metadata"] = refresh_readers(site_root, (route for route in entries if route != "/sitemap/"))
     reader_count = build_reader_sitemap(site_root, entries)
     entries["/sitemap/"] = None
     ET.register_namespace("", NAMESPACE)
@@ -337,7 +342,7 @@ def build_sitemap(site_root=ROOT / "www") -> dict[str, int]:
     path = site_root / "sitemap.xml"
     if not path.exists() or path.read_text() != content:
         path.write_text(content)
-    return {"sitemap_urls": len(entries), "sitemap_reader_pages": reader_count}
+    return {**counts, "sitemap_urls": len(entries), "sitemap_reader_pages": reader_count}
 
 
 if __name__ == "__main__":

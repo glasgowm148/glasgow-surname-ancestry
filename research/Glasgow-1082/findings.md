@@ -1,9 +1,10 @@
 # Glasgow-1082 research findings
 
-Last updated: 2026-10-15
-
+Last updated: 26 December 2026
 
 ## Current conclusion
+
+Reviewed: 2026-12-26. The 17 February 1605 entry names **James Glasgow as father** and **George Glasgow as witness**. John Smyt and probably William Smyt follow. A fourth surname remains unclear. The entry gives no mother or birth date.
 
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-991](https://www.wikitree.com/wiki/Glasgow-991). Confident for the recorded child; this does not settle James’s proposed father or every other James in Scotland. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -48,7 +49,7 @@ Recorded in `research/Glasgow-1082/Glasgow-1082.md` (undated legacy draft); carr
 <!-- repo-integration-audit-2026-10-07:L03c-002 -->
 ## Source findings — original baptism entry reread, 10 September 2026
 
-The original register image of NRS Old Parish Registers, Mid Calder 694/10, page 7 ([Scotland's People](https://www.scotlandspeople.gov.uk/)), was read on 10 September 2026. Under 17 February 1605 it reads: `James glasgow in muirestoun[?] ane bairne baptizit namit george . W. Georg glasgow Johne smyth Wm[?] [illegible]`. **James Glasgow** is the parent in the baptism formula. **George Glasgow** and **John Smith** are witnesses; the third witness is unread. Seen as original image (LLM-assisted visual review of the supplied image).
+The original register image of NRS Old Parish Registers, Mid Calder 694/10, page 7 ([Scotland's People](https://www.scotlandspeople.gov.uk/)), was read on 10 September 2026. Under 17 February 1605 it reads: `James glasgow in muirestoun[?] ane bairne baptizit namit george . W. Georg glasgow Johne smyth Wm[?] [illegible]`. **James Glasgow** is the parent in the baptism formula. **George Glasgow** and **John Smith** are witnesses; the third witness was then unread. See the December comparison below for the proposed reading William Smyt. Seen as original image (LLM-assisted visual review of the supplied image).
 
 This confirms the indexed father and the baptism date from the original. The entry gives no birth date and no mother, and states no relationship between the witness George Glasgow and the child; the witness must not be treated as a grandfather. The residence `Muirestoun` is a provisional reading (moderate confidence) and is not identified with a modern place. The image had been filed among testaments, but it is a baptism, not a 1605 testament.
 
@@ -84,3 +85,11 @@ Role in this account: Existing George child, exact 17 February 1605 Mid Calder b
 
 [Current shared record account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800). These are reused September transcripts, not new provider captures. Source-defined child identities, adult-profile comparisons and unresolved birth-surname scope remain separate. Original register images were not inspected in this batch; existing relationship grades and family attachments are retained.
 <!-- END FMP-CACHED65-20261023 -->
+
+## Where the witness list continues — 26 December 2026
+
+Under 17 February on [the original Mid Calder register page](/research/transcriptions/george-1605/), [James Glasgow](/people/glasgow-991.html) appears at the start as father of [George](/people/glasgow-1082.html). After the child’s name the isolated witness mark introduces **Georg**, whose surname **glasgow** begins the next line. I read the rest provisionally as `Jhone smyt Wᵐ smyt W[ᵐ?] g[…]`. The two surnames repeat the long initial *s*, low *my* and rising final stroke. The raised *m* supports William. Compare the same abbreviation on the page under 3 February. One stroke crossing the first W descends from the place above. The darker final surname resembles Glasgow at the start, but the rest is less clear than either complete Glasgow on these lines.
+
+[Maidment’s Calder roll](https://archive.org/details/analectascotica00maidgoog/page/n419/mode/1up), *Analecta Scotica* I, article CXVI, p. 399 (PDF p. 420), prints **George Glasgw in Mureistoun** and **William Smyth in Harwod**. The Harwod description occurs twice on that page. Count it once unless a second man can be distinguished. The roll records a muster obligation in 1586. The paired names make it worth checking the Harwod and Mureistoun entries together in [the Calder court book](https://manuscripts.nls.uk/repositories/2/archival_objects/37880), MS.3724, pp. 1–15 and 23–189, and its transcript, MS.3725.
+
+The baptism gives no residence or relationship for either witness. Nineteen years separate the records. A common name such as William Smith carries little weight alone. The [Glasgow merchant’s father William](/people/glasgow-3522.html) was already dead in 1586. [The Mid Calder William baptised in 1609](/people/glasgow-1087.html) was recorded four years after this baptism. Neither provides a sound identification for the last name. [William Glasgow of the burgh family](/people/glasgow-3075.html) has only an estimated birth around 1590 and no demonstrated part in this household. Look for repeated joint witnessing with a stated holding before assigning a fourth witness.

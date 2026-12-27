@@ -1,0 +1,3 @@
+# Gilders Creek boundary evidence from Lowry court papers
+
+14 December 2026. [Published abstracts of Newberry Common Pleas records](https://www.genealogytrails.com/scar/newberry/common_pleas.htm), Johnston Lowry and Rosannah Lowry v. Alexander Lowry, administrator of William Lowry and Robert Lowry (1816), Box 2 Folder A-47, checked signed out. The Lowry brothers’ 289 acres on Gilders Creek were described as bounded by Robert Glasgow and Richard Finney. The acreage is the Lowry property, not Glasgow’s; the abstract does not identify Robert’s father, wife, or how he acquired his land. Test the chain using the full complaint, sale return and a Glasgow deed rather than conflating this boundary with James’s original land. No manuscript inspected and no live edit.

@@ -5,6 +5,7 @@ from collections import Counter
 from html import unescape
 import json
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 import re
 try:
     from tools.site_identity import SITE_NAME, page_title
@@ -63,6 +64,9 @@ def search_routes():
 
 
 def render_search(source: str) -> str:
+    if "/* SHARED_SEARCH_INDEX */" in source:
+        engine = (ROOT / "tools/site_sources/performance/search-index.js").read_text()
+        source = source.replace("/* SHARED_SEARCH_INDEX */", engine)
     if source.count(MARKER) != 1:
         raise ValueError("Search template must contain exactly one route marker")
     return source.replace(MARKER, json.dumps(search_routes(), ensure_ascii=False, separators=(",", ":")))
@@ -236,6 +240,24 @@ def place_rows(site_root=ROOT / "www") -> list[list[str]]:
     return rows
 
 
+def pack_sections(rows):
+    """Store each finding anchor once and share repeated page paths and dates."""
+    sections, findings, pages, dates = [], [], {}, {}
+    for row in rows:
+        ident, name, url, sub, search, kind = row
+        page, _, fragment = url.partition("#")
+        label, _, details = sub.partition(" · ")
+        date, _, names = details.partition(" · ")
+        if (kind != "Latest finding" or label != kind or not date
+                or not ident.startswith("finding-") or fragment != ident):
+            sections.append(row)
+            continue
+        findings.append([ident.removeprefix("finding-"), name, pages.setdefault(page, len(pages)),
+                         dates.setdefault(date, len(dates)), names, search])
+    return {"schema_version": 2, "fields": SECTION_FIELDS, "rows": sections,
+            "findings": findings, "pages": list(pages), "dates": list(dates)}
+
+
 def _write_json(path: Path, payload) -> bool:
     content = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
     if path.exists() and path.read_text(encoding="utf-8") == content:
@@ -245,23 +267,168 @@ def _write_json(path: Path, payload) -> bool:
     return True
 
 
+def _published_result(root: Path, row) -> bool:
+    # Privacy projection can leave a notice in place of a URL, or shift cells
+    # in a legacy tuple. Never guess a link from a name or a withheld ID.
+    if not isinstance(row, list) or len(row) < 3 or not row[0] or not row[1]:
+        return False
+    url = row[2]
+    if not isinstance(url, str) or not url.startswith("/") or url.startswith("//"):
+        return False
+    path = unquote(urlsplit(url).path)
+    if path.startswith("//") or "\\" in path or "\x00" in path or ".." in Path(path).parts:
+        return False
+    target = root / path.lstrip("/")
+    if path.endswith("/"):
+        target /= "index.html"
+    return target.is_file() and target.resolve().is_relative_to(root)
+
+
+def clean_result_links(site_root: Path) -> int:
+    """Keep only usable destinations in the two generated quick-search mirrors."""
+    root = site_root.resolve()
+    removed = 0
+    for kind, directory in (("people", "people"), ("records", "sources")):
+        path = root / f"assets/v3/search-{kind}.json"
+        # A standalone script refresh may not include the destination pages.
+        if not path.is_file() or not (root / directory / "index.html").is_file():
+            continue
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        linked = [row for row in rows if _published_result(root, row)]
+        if len(linked) < len(rows):
+            _write_json(path, linked)
+            removed += len(rows) - len(linked)
+    return removed
+
+
+def _result_date(vital, previous):
+    if previous and not (vital.get("provenance") or {}).get("assessment_id"):
+        return previous
+    date = str(vital.get("display_date") or vital.get("date") or "Not recorded")
+    if re.fullmatch(r"\d{4}(?:-\d{2}){0,2}", date):
+        qualifier = {"uncertain": "Uncertain", "probable": "Probably", "estimated": "c.",
+                     "before": "Before", "after": "After"}.get(vital.get("status"))
+        if qualifier:
+            return f"{date} (uncertain)" if qualifier == "Uncertain" else f"{qualifier} {date}"
+    return date
+
+
+def _person_result(person, dossier, previous):
+    """Carry over search aliases, using the public account for reviewed dates."""
+    old = previous or {}
+    ident, name = person["id"], person["name"]
+    dates = (old.get("life") or "").split(" – ")
+    vitals = dossier.get("vitals") or {}
+    life = " – ".join(_result_date(vitals.get(kind) or {}, dates[pos] if len(dates) == 2 else None)
+                      for pos, kind in enumerate(("birth", "death")))
+    place = person.get("birth_place") or person.get("death_place") or old.get("place", "")
+    # A family name or an editorial label can follow the lifespan and place.
+    labels = (old.get("meta") or "").split(" · ")
+    if old.get("life") and labels[0] == old["life"]:
+        labels[0] = life
+        if len(labels) > 2 and labels[1] == old.get("place"):
+            labels[1] = place
+        meta = " · ".join(labels)
+    else:
+        meta = " · ".join(filter(None, (life, place, ident)))
+    search = old.get("search") or " ".join(filter(None, (
+        name, ident, person.get("birth_place"), person.get("death_place"), *(person.get("alternate_ids") or []))))
+    return {**old, "id": ident, "name": name, "url": person["html_url"], "kind": "person",
+            "icon": "person", "life": life, "place": place, "meta": meta, "search": search}
+
+
+def refresh_people_results(root: Path) -> dict[str, int]:
+    """Fill published catalogue gaps and update approved reviews in shared search."""
+    root = root.resolve()
+    index = root / "data/people-index.json"
+    base = root / "assets/research"
+    source = base / "search-people.json"
+    if not index.is_file() or not source.is_file():
+        return {}
+    rows = json.loads(source.read_text())
+    known = {r["url"]: r for r in rows if r.get("url") and not r.get("withheld")}
+    reviews = base / "assessments.json"
+    assessments = json.loads(reviews.read_text()).get("assessments", []) if reviews.is_file() else []
+    approved = {r["subject"].casefold() for r in assessments
+                if r.get("subject") and r.get("status") == "approved" and
+                (r.get("catalogue_projection") or r.get("project_tree_display") or r.get("project_tree_vitals"))}
+    updates = {}
+    added = 0
+    for person in json.loads(index.read_text()):
+        slug, url = person.get("catalogue_id"), person.get("html_url")
+        if (person.get("withheld") or not person.get("name") or not person.get("id")
+                or not re.fullmatch(r"[a-z0-9_-]+", slug or "") or url != f"/people/{slug}.html"):
+            continue
+        old = known.get(url)
+        if old and (slug not in approved or old.get("id") != person["id"]):
+            continue
+        path = root / "people" / (slug + ".json")
+        if not path.is_file() or not _published_result(root, [person["id"], person["name"], url]):
+            continue
+        dossier = json.loads(path.read_text())
+        if (dossier.get("withheld") or dossier.get("catalogue_id") != slug
+                or dossier.get("id") != person["id"]):
+            continue
+        result = _person_result(person, dossier, old)
+        if result == old:
+            continue
+        if old:
+            old.update(result)
+        else:
+            rows.append(result)
+            added += 1
+        updates[(person["id"], url)] = result
+    if not updates:
+        return {}
+    _write_json(source, rows)
+    combined = base / "search-index.json"
+    if combined.is_file():
+        mixed = json.loads(combined.read_text())
+        pending = updates.copy()
+        for row in mixed:
+            key = row.get("id"), row.get("url")
+            if row.get("kind") == "person" and key in updates:
+                row.update(updates[key])
+                pending.pop(key, None)
+        _write_json(combined, [*mixed, *pending.values()])
+    # Update both positional readers without rebuilding any withheld or unrelated rows.
+    for filename, fields in (("search-people", ("id", "name", "url", "meta", "search")),
+                             ("people-quick", ("id", "name", "life", "place", "slug"))):
+        path = root / f"assets/v3/{filename}.json"
+        if not path.is_file():
+            continue
+        packed = json.loads(path.read_text())
+        pending = {}
+        for key, result in updates.items():
+            values = {**result, "slug": Path(result["url"]).stem}
+            pending[key] = [values[f] for f in fields]
+        for n, row in enumerate(packed):
+            if not isinstance(row, list) or len(row) != 5:
+                continue
+            key = row[0], row[2] if filename == "search-people" else f"/people/{row[4]}.html"
+            if key in pending:
+                packed[n] = pending.pop(key)
+        _write_json(path, [*packed, *pending.values()])
+    return {"search_people_added": added, "search_people_updated": len(updates) - added}
+
+
 def build_search_indexes(site_root=ROOT / "www", findings_path: Path | None = None) -> dict[str, int]:
-    """Write the section index and refresh the place index from built data.
+    """Refresh shared people, section and place results from built data.
 
     Only files that already exist in ``site_root`` are read; an empty site
     produces no index files. Returns counts of rows and files written.
     """
     site_root = Path(site_root)
-    counts = Counter()
+    counts = Counter(refresh_people_results(site_root))
     sections = section_rows(site_root, findings_path)
     if sections:
         counts["search_section_rows"] = len(sections)
-        if _write_json(site_root / SECTION_INDEX, {"schema_version": 1, "fields": SECTION_FIELDS, "rows": sections}):
+        if _write_json(site_root / SECTION_INDEX, pack_sections(sections)):
             counts["search_indexes"] += 1
     places = place_rows(site_root)
     if places:
         counts["search_place_rows"] = len(places)
-        # The worker reads compact rows; the no-worker fallback in site.js reads objects.
+        # Keep the existing object index for older readers during a release.
         unified = [dict(name=name, url=url, meta=sub, search=f"{name} {search}".strip()) for _id, name, url, sub, search in places]
         for relative, payload in zip(PLACE_INDEXES, (places, unified)):
             if _write_json(site_root / relative, payload):
@@ -272,7 +439,17 @@ def build_search_indexes(site_root=ROOT / "www", findings_path: Path | None = No
 def install_search(site_root=ROOT / "www") -> dict[str, int]:
     """Write the worker, shared UI and search indexes; the release finalizer stamps versions."""
     counts = Counter(build_search_indexes(site_root))
+    removed = clean_result_links(Path(site_root))
+    if removed:
+        counts["unlinked_results_removed"] = removed
+    counts.update(install_search_scripts(site_root))
     counts.pop("search_section_rows", None); counts.pop("search_place_rows", None)
+    return dict(counts)
+
+
+def install_search_scripts(site_root=ROOT / "www") -> dict[str, int]:
+    """Rebuild the two search consumers independently of catalogue data refreshes."""
+    counts = Counter()
     for filename, destination in (("search-worker.js", "assets/research/search-worker.js"),
                                   ("site.js", "assets/unified/site.js")):
         content = render_search((ROOT / "tools/site_sources/performance" / filename).read_text())

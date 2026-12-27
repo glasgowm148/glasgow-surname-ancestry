@@ -2,6 +2,7 @@
 """Offline checks for the generated crawlable research catalogue."""
 
 import csv
+from hashlib import sha256
 from collections import Counter
 import json
 from html import unescape
@@ -788,6 +789,13 @@ Corrected assessment.
         )
         self.assertLessEqual(old.keys(), revised.keys())
 
+    def test_source_replacement_requires_exact_key_in_validated_review(self):
+        key = "url:records.example.org/retired-search"
+        review = {"replaced_source_keys_sha256": [sha256(key.encode()).hexdigest()]}
+        self.assertTrue(catalog._is_reviewed_source_replacement(key, review))
+        self.assertFalse(catalog._is_reviewed_source_replacement(key + "?other", review))
+        self.assertFalse(catalog._is_reviewed_source_replacement(key, None))
+
     def test_bounded_birth_and_local_child_window_keep_william_as_parent_lead(self):
         dossier = json.loads((WEB / "people" / "glasgow-3526.json").read_text(encoding="utf-8"))
         fathers = {
@@ -994,16 +1002,16 @@ Corrected assessment.
         self.assertIn("catalogue-has-suffix", catalogue_html)
         self.assertIn("catalogue-search-panel", catalogue_html)
         self.assertNotIn("Explore the detail", catalogue_html)
-        self.assertIn(f'Search {len(people):,} historical people connected with the Glasgow surname.', catalogue_html)
+        self.assertNotIn('catalogue-total', catalogue_html)
+        self.assertIn('Search historical people connected with the Glasgow surname.', catalogue_html)
         self.assertNotIn("across documentary records and WikiTree", catalogue_html)
         statistics_start = re.search(r'<section\b[^>]*\bid="statistics"', catalogue_html).start()
         search_start = re.search(r'<section\b[^>]*\bid="catalogue-search-panel"', catalogue_html).start()
-        # Browsing comes first; complete counts follow in a compact disclosure.
         self.assertLess(search_start, catalogue_html.index('id="catalogue-results"'))
-        self.assertGreater(statistics_start, catalogue_html.index('id="catalogue-results"'))
+        self.assertLess(statistics_start, search_start)
         statistics_summary = catalogue_html[statistics_start:catalogue_html.index('</section>', statistics_start)]
         self.assertIn('catalogue-statistics-compact', statistics_summary)
-        self.assertIn('<details', statistics_summary)
+        self.assertNotIn('<details', statistics_summary)
         self.assertNotIn('id="statistics-detail"', catalogue_html)
         self.assertIn('href="/statistics/"', statistics_summary)
         self.assertIn('<p class="catalogue-refresh">Updated ', statistics_summary)
@@ -1076,10 +1084,9 @@ Corrected assessment.
             self.assertIn(text, catalogue_html)
         for title in ("Most frequent given names", "Surnames joined by marriage to Glasgow", "Largest exported family branches"):
             self.assertIn(title, statistics_html)
-        self.assertLess(
-            catalogue_html.index("Profiles with strong candidate matches"),
-            catalogue_html.index("Explore the research"),
-        )
+        self.assertIsNone(catalogue_soup.select_one('.wikitree-update-preview, .strong-match-preview, #wikitree-new-profiles'))
+        self.assertEqual(len(catalogue_soup.select('#statistics')), 1)
+        self.assertIsNotNone(catalogue_soup.select_one('#statistics + #catalogue-search-panel'))
         search_js = (WEB / "people" / "search.js").read_text(encoding="utf-8")
         self.assertIn("catalogue-search-fast.json", search_js)
         self.assertIn("catalogue-worker.js", search_js)
@@ -1103,9 +1110,7 @@ Corrected assessment.
         self.assertIn("catalogue-result-table", search_js)
         self.assertNotIn('class="catalogue-result-cards"', search_js)
         self.assertIn("catalogue-wikitree-id", search_js)
-        self.assertIn("catalogue-group-locations", search_js)
-        self.assertIn("catalogue-group-families", search_js)
-        self.assertIn("catalogue-group-tree", search_js)
+        self.assertIn("catalogue-group-by", search_js)
         self.assertIn("function locationBuckets(source)", search_js)
         self.assertIn("groupLocation", search_js)
         self.assertIn("groupFamily", search_js)
@@ -1216,10 +1221,7 @@ Corrected assessment.
         self.assertTrue(all(updates_by_profile[profile_id]["record_count"] >= 1 for profile_id in findmypast_updates))
         self.assertIn("needsUpdate:'needsUpdate'", search_js)
         self.assertIn("'significance:desc','Update significance'", search_js)
-        update_count = len(queued_updates) + len(creation_ids)
-        self.assertIn(f"{update_count:,} entries await WikiTree review", catalogue_html)
-        # finalize's catalogue_search_markup words the generated "ranked by significance" this way.
-        self.assertIn(f"{update_count:,} profiles ranked by update priority", catalogue_html)
+        self.assertIn('href="/research/queue/"', catalogue_html)
         # Glasgow-2769's detached-father correction has been applied on WikiTree and
         # left the queue; every still-queued draft is checked for shape below.
         self.assertTrue((WEB / "people" / "profile-update.js").exists())
@@ -2502,8 +2504,7 @@ Corrected assessment.
         ):
             self.assertIn(marker, (WEB / page).read_text(encoding="utf-8"))
         catalogue = (WEB / "catalogue.html").read_text(encoding="utf-8")
-        self.assertIn("Profiles with strong candidate matches", catalogue)
-        self.assertIsNotNone(BeautifulSoup(catalogue, "html.parser").select_one('a[href="/candidate-matches.html"]'))
+        self.assertNotIn("Profiles with strong candidate matches", catalogue)
         candidate_worklist = (WEB / "candidate-matches.html").read_text(encoding="utf-8")
         self.assertIn("Potential parentage", candidate_worklist)
         self.assertIn("Possible duplicates", candidate_worklist)

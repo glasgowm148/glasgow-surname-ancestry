@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**Birth date.** The [Lancashire parish transcription](https://lan-opc.org.uk/Manchester/Manchester/cathedral/baptisms_1836i.html#4199), 1836, p. 525, entry 4193, gives Mary Maria’s birth on 5 March 1836 and her baptism on 31 August. Her parents were Robert Glasgow, millwright, and Mary. Compare [the six children in 1841](../Glasgow-2603/findings.md).
+
 
 Current father assessment (completed 2026-11-05): **94% (confident)** for [Glasgow-2603](https://www.wikitree.com/wiki/Glasgow-2603).
 

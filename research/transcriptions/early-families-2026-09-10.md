@@ -24,7 +24,7 @@ explicit relationship and a proposed WikiTree identity.
 
 John1577's genuine continuation is image277. It repeats the children/executors
 and calls the deceased their father. The accepted human reading m[ar]iory,
-modernized as Marjory, replaces the superseded Androw reading. The third view
+modernized as Marjory, replaces the superseded Androw reading. Margaret is John’s widow and the presumed mother of Katherine and Marjory. The third view
 is an associated fragment identifying Andro Hutchesoun's distinct estate; its
 archival and possible family-network connection remains unresolved, and it is
 not inserted into John's main transcription. Margaret's surname and the exact
@@ -42,7 +42,7 @@ Margaret1580's son remains Cuthbert Kaddell/Keddell. John Edstoun is her former
 husband, not thereby the named father of Cuthbert. Michael Mertyn and Roland
 Dundas are clearer account associates; neither is made kin.
 
-Geillis1603's executors are James, Isobell and Bessie Wilson. A provisional
+Geillis’s 1603 executors include James, Isobell and Hellen Wilson. Bessie appears in the wages. A provisional
 reading of words after James as son was withdrawn on tighter inspection.
 Preserve the uncertainty. James Glasgow in Stevenston is a creditor of the
 estate. He supplies a useful local contact, not an automatic father or brother.
@@ -58,7 +58,7 @@ Hutchesoun remain secure. The possible William support clause is physically
 damaged. Missing ink cannot be recovered by repeating the expected phrase
 his son. Jonet Hutchesoun's maternity of Robert is not established.
 
-Saltcoats1637 names widow Isobell Gray and daughters Katherine and Agnes.
+Isobell Gray is John’s widow and the presumed mother of Katherine and Agnes.
 The earlier Mary reading is rejected. John Broune is a sailor and cautioner.
 Do not attach this household to Glasgow-1030 merely through his occupation.
 
@@ -68,10 +68,10 @@ John1650 supplies a genuine sibling pair: Bessie Glasgow in Quothquan and her
 deceased brother John. The supplied nested PDF contains both register images 65 and 66, including the opening and inventory.
 
 Archibald1662's own family clauses name spouse Agnes Watson and lawful sons
-Archibald, George and William. Thomas Glasgow the Edinburgh weaver and William
+Archibald, George and William. Thomas Glasgow, described as wryt in Edinburgh, and William
 Glasgow the Leith weaver have administrative/financial roles, not explicit
 brotherhood. The full Lanark/Leith audit preserves the revised1673 executor
-names, Thomas's unresolved1662 descriptor and Jonet's qualified1685 surname.
+names, Alexander Broun as likely son-in-law in 1673 and Jonet’s tentative surname in 1685.
 
 ## What can be reconstructed
 
@@ -158,7 +158,7 @@ does not identify its Robert as Andrew's son. Keep separate candidates.
 In Lanark, preserve the separate1650,1662 and1685 John histories. The first
 gives Bessie as a sister; the last gives widow Jonet but no newly established
 children. Executors, procurators fiscal and cautioners are not default sons.
-The individual audits are authoritative for the current personal-name readings.
+John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased. The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates.
 
 ## What original families means at this stage
 

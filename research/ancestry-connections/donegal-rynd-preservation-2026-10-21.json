@@ -3,10 +3,15 @@
   "profiles": {
     "Glasgow-3556": {
       "current_sha256": "0f0fa70183d724c591a447934fdf2181b1ed3dc0ddecf77faba1c8039cf500f0",
-      "proposed_sha256": "51d441558b77e029ec2d77b8b32d1cef3eb3c7f356fa23f9e6fdbe3b5b69dc69",
+      "proposed_sha256": "21a4e99946c93cca89c2271ee64c85635d8a8bf67a6de73b66aed239287c68ca",
       "draft_path": "research/Glasgow-3556/Glasgow-3556.md",
       "all_substantive_passages_accounted_for": true,
-      "preservation_basis": "Complete previous sourced proposal retained. Added a dated original-image court network and qualified identity comparison. Corrected only the superseded David Lloyd reading to David Rynd where present. Existing vital, family and source claims preserved; no live edit."
+      "preservation_basis": "Complete previous sourced proposal retained. Added a dated original-image court network and qualified identity comparison. Corrected only the superseded David Lloyd reading to David Rynd where present. Existing vital, family and source claims preserved; no live edit.",
+      "graduation_review": {
+        "reviewed": "2026-12-12",
+        "prior_proposed_sha256": "51d441558b77e029ec2d77b8b32d1cef3eb3c7f356fa23f9e6fdbe3b5b69dc69",
+        "basis": "The complete effective replacement differs only in the year of the Edinburgh comparison, verified in the University of Edinburgh Catalogue of Graduates, Class 83, pp. 100–101. No identification, source or other passage changed."
+      }
     },
     "Glasgow-3960": {
       "current_sha256": "beb847b2a3002fa4715a1cd59a59d620f6d0fafa95b44d79c875825f8ffc43fa",

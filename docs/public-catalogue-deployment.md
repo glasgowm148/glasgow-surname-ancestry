@@ -76,7 +76,7 @@ Research commits: `d3139667de` and `b6c415929b`; generated public release: `6bc5
 
 Verification: 32 focused deployment, analytics and site-identity tests passed. Full research publication has zero new failures; release totals, tree destinations, publication boundaries and asset-version gates pass. Both tree models agree with the reviewed parent selections, with no unrelated parent changes. The internal link check has zero new broken pairs (seven references in four existing baseline pairs); 63 pre-existing missing person anchors remain non-gated warnings. The local approved research index refreshed with zero withheld files or unfinished steps.
 
-Production smoke passes. All 124 checked live pages, model/data files and assets return HTTP 200: 51 match local SHA-256 exactly and 73 HTML pages match after precisely undoing the host's email-protection rewrite. The browser verifies the live confidence filters and the single new/replaced confident-father result, Sarah of Currituck → William Glasgow (`Glasgow-428`), 99%. The live Whole tree shows John Glasgow-159 with Thomas Glasgow-1023 and Janet Mill-357 as possible parents at 42%, with no browser console errors. The final post-upload rsync preview has no remaining changes. Five reviewed removals concern the publication-policy-withheld Jeffers-931 profile and its associated files; the private backup retains the previous release. Proof logs and manifests are retained in `tmp/publish-current-2026-10-17/`.
+Private family details withheld.
 
 Private pre-upload backup: `/var/backups/glasgow/20261017-142529-pre-ancestry-release/site-before.tar.gz`, 270,954,529 bytes, SHA-256 `755171824ccc512918d764fdad8a198cf841e4eda6bdb68ceb39acc3615838ad`; gzip integrity passed. Final portable bundle: `dist/glasgow-site-20261017-163203.tar.gz`, **314,742,855 bytes (314.742855 decimal MB)**, SHA-256 `8a96af8677f8a1b952681883506d896e96f3c62057bed395bc71772d2e24607c`. All 82,479 payload files match the embedded manifest and current local site; archive file modes are 644. No Git push was performed.
 
@@ -407,7 +407,6 @@ All eleven pending WikiTree biographies were checked against fresh anonymous pub
 
 New upload bundle: `www/glasgow-site-20261001-000224.tar.gz`, 144,115,274 bytes (144.12 decimal MB), SHA-256 `4c7da9be4d1eebf2a4fa69e03ae97911035844a78bacb7478169421f19ba39a9`. Release totals, Atlas destinations, publication boundary, content-hash asset versions, complete gzip stream and 26 selected manifest/local-file hashes pass. Supersedes the 23:30 package. Audit: `research/profile-preservation-audit-2026-09-30/audit.md`; verification: `output/profile-preservation-verification-20260930.json`.
 
-
 ## Performance release — 1 October 2026
 
 Upload bundle: `www/glasgow-site-20261001-111836.tar.gz`, 149,273,265 bytes (149.27 decimal MB), SHA-256 `821b186d65e26e30e5024c0902e24c5344294a99628de6d458f238a7dcbbfb04`. This supersedes all earlier bundles. All 79,443 archived files match the internal manifest; 16 critical page/asset/data hashes also match current local files. Gzip integrity, release totals, Atlas destinations and publication boundaries pass. Browser gates pass at 320/390/1440 px; 35 focused tests and 80 search parity cases pass. See `docs/site-experience-checks.md` for budgets, retained source data and existing full-suite limitations.
@@ -484,8 +483,10 @@ details/source fragments, and sends `no-store` for errors. A hash query does
 not make HTML immutable. Conditional 304 responses retain their cache policy.
 
 Nginx replaces inherited `add_header` directives when a child block defines
-its own. Preserve all current security headers and apply the cache include
-at the effective serving level; an asset location with its own headers will
+its own. The include sets X-Content-Type-Options, Referrer-Policy and
+X-Frame-Options on every response. Remove duplicate definitions and preserve
+any stricter local policy and other headers. Apply the include at the effective
+serving level. An asset location with its own headers will
 otherwise bypass a server-level include. Disable conflicting `expires` or
 duplicate `Cache-Control` directives at that same level. This follows the
 [Nginx header](https://nginx.org/en/docs/http/ngx_http_headers_module.html)
@@ -600,7 +601,6 @@ The original 6 January 1892 death notice names Jane Graham as Robert Glasgow's w
 The release check blocked a completed profile comparison containing a withheld identifier. The comparison builder now applies the existing public privacy policy before rendering; historical paragraphs and private originals are preserved. Older generated mirrors were repaired. Synchronization checks now inspect complete public lazy fragments and report no stale or missing cases for Graham-21720/Glasgow-938. Nine findings tests, fourteen study tests and fifteen comparison/privacy/fragment checks pass.
 
 Verified upload archive: `www/glasgow-site-20261004-043907.tar.gz`, **151,272,769 bytes (151.272769 decimal MB)**. SHA-256: `ac003cfa5fbd8c754ea1630618a9e63f9c39fb9e9b09fb54b6bf18e7c8a1bc9b`. All 79,498 public files match the embedded manifest and current local hashes; 79,499 rootless members. Gzip integrity, release totals, destinations, publication boundaries (zero failures) and asset versions pass. Verification: `artifacts/newspapers-pre1900-20261004/site-followup-bundle-verification.json`. Desktop/mobile study reading checked. Private originals: `artifacts/newspapers-pre1900-20261004-followup.zip`, **20,239,107 bytes (20.239107 decimal MB)**, 298 capture/metadata/derived files, CRC and all manifest hashes verified. This package supersedes the 03:32 newspaper package. **Local package only; no live WikiTree save, production upload or Git push.**
-
 
 ## Unpublished local bundle — Glenleslie working family, 23 October 2026
 

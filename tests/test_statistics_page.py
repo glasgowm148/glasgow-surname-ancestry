@@ -31,6 +31,16 @@ def _read_markup(catalogue, artifact=None):
 
 
 class StatisticsPageTests(unittest.TestCase):
+    def test_catalogue_keeps_one_expanded_summary_before_search(self):
+        from tools.catalogue_search_markup import compact_statistics
+        search = '<section id="catalogue-search-panel"></section>'
+        summary = compact_statistics(_source())
+        page = compact_statistics('<main>' + summary + search + _source() + '</main>')
+        self.assertEqual(page.count('id="statistics"'), 1)
+        self.assertNotIn('<details', page)
+        self.assertIn(summary + search, page)
+        self.assertEqual(compact_statistics(page), page)
+
     def test_statistics_markup_reads_new_artifact_first(self):
         self.assertEqual(_read_markup('old catalogue', artifact=_source('99')), _source('99'))
 
@@ -82,6 +92,59 @@ class FirstNameCohortTests(unittest.TestCase):
 
 
 class PanelChartDataTests(unittest.TestCase):
+    def test_country_components_precede_local_names_and_keep_qualifiers(self):
+        from tools.catalogue_location_regions import vital_region
+        for location, region in {
+            'Sydney, New South Wales, Australia': 'Australia',
+            'Sydney, New South Wales': 'Australia',
+            'Londonderry, Guernsey County, Ohio, United States': 'United States',
+            'Fife, Washington, U.S.A.': 'United States',
+            'Upper Canada': 'Canada', 'Edinburgh, Scotland (estimated)': 'Scotland',
+            'County Tyrone, Ireland, United Kingdom': 'Ireland',
+            'Swansea, Wales': 'Wales', 'County Antrim': 'Ireland',
+            'Scotland, Ireland': '', 'Scotland or Ireland': '',
+            'New England': '', 'Down Street, London': '', 'England, USA': '',
+        }.items():
+            with self.subTest(location=location):
+                self.assertEqual(vital_region(location), region)
+
+    def test_rebuild_corrects_old_summary_static_bars_and_interactive_comparison(self):
+        from bs4 import BeautifulSoup
+        people = [
+            {'birth_location': 'Sydney, New South Wales', 'death_location': 'Melbourne, Australia', 'birth': '1800'},
+            {'birth_location': 'Wales', 'death_location': 'Sydney, New South Wales, Australia', 'birth': '1899'},
+            {'birth_location': 'Ireland', 'death_location': 'London, England', 'birth': '1900', 'likely_living': True},
+            {'birth_location': '', 'death_location': 'Scotland', 'birth': ''},
+        ]
+        markup = ('<section class="statistics-panel"><h3>Most common recorded migrations</h3>'
+                  '<ol class="statistics-bars"><li>Stale pair</li></ol></section>'
+                  '<section class="statistics-panel"><h3>Birth centuries</h3></section>')
+        with TemporaryDirectory() as temporary, patch.object(statistics, 'WEB', Path(temporary)):
+            artifact = statistics.WEB / 'data/catalogue-statistics.json'
+            artifact.parent.mkdir()
+            artifact.write_text(json.dumps({'html': markup, 'generated': 'preserve'}))
+            statistics.refresh_vital_panels(people)
+            saved = json.loads(artifact.read_text())
+            self.assertEqual(saved['generated'], 'preserve')
+            self.assertIn('Birth years by period', saved['html'])
+            self.assertIn('Birth and death regions', saved['html'])
+            self.assertNotIn('Stale pair', saved['html'])
+            statistics.refresh_vital_panels(people)
+            self.assertEqual(json.loads(artifact.read_text()), saved)
+        panels = statistics.enrich_panels(markup, people, [])
+        panel = BeautifulSoup(panels, 'html.parser')
+        self.assertNotIn('Stale pair', panel.text)
+        self.assertEqual(panel.select_one('#migration li').get_text(), 'Wales → Australia1')
+        self.assertEqual(json.loads(panel.select_one('.statistics-migration-data').string), [['Wales', 'Australia', 1]])
+        self.assertEqual(panel.select_one('#birth-centuries li').get_text(), '1800s2')
+        self.assertEqual(statistics._birth_century_label(1900), '1900s')
+        summary = '<div class="statistics-summary"><div><strong>3</strong><span>Cross-region life courses</span></div></div>'
+        with patch.object(statistics, 'first_names_panel', return_value=''):
+            soup = BeautifulSoup(statistics.chart_views(panels, summary, people, []), 'html.parser')
+        self.assertEqual(soup.select_one('.statistics-atlas-metrics strong').text, '1')
+        self.assertIn('different regions', soup.select_one('.statistics-atlas-metrics span').text)
+        self.assertNotIn('recorded journeys', soup.get_text().lower())
+
     def test_complete_denominators_and_migration_endpoints(self):
         from bs4 import BeautifulSoup
         with TemporaryDirectory() as temporary:

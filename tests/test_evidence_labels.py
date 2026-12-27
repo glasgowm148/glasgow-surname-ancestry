@@ -86,6 +86,22 @@ class VocabularyTests(unittest.TestCase):
 
 
 class EvidencePageTests(unittest.TestCase):
+    def test_guide_supplies_its_own_metadata_for_reused_templates(self):
+        from tools.build_evidence_page import render, DESCRIPTION
+        for inherited in ['', '<link rel="canonical" href="/about/"><meta content="About" name="description"/>']:
+            page = BeautifulSoup(render('<head>' + inherited + '</head><main>Old</main>'), 'html.parser')
+            self.assertEqual([t['content'] for t in page.select('meta[name=description]')], [DESCRIPTION])
+            self.assertEqual([t['href'] for t in page.select('link[rel=canonical]')], ['https://glasgow.phenotype.dev/evidence/'])
+
+    def test_guide_distinguishes_claims_and_identifies_the_source_of_a_rating(self):
+        from tools.build_evidence_page import main_html
+        guide = BeautifulSoup(main_html(), 'html.parser')
+        self.assertNotIn('Every relationship', guide.select_one('.ev-intro').text)
+        self.assertIn('which John Glasgow', guide.text)
+        self.assertIn('project or a WikiTree contributor', guide.text)
+        self.assertIn('blank rating does not mean 0%', guide.text)
+        self.assertEqual(guide.select_one('#corrections a[href="/feedback/"]').text, 'report a correction')
+
     @requires_generated_data
     def test_page_generation_is_idempotent_and_keeps_the_rail(self):
         from tools import build_evidence_page as builder

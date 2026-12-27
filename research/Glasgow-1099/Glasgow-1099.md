@@ -1,8 +1,9 @@
 {{Estimated Date}}
 [[Category:Glasgow Name Study]]
+{{One Name Study|name=Glasgow}}
 
 == Biography ==
-'''Murieston comparison, 17 October 2026:''' This merchant remains a '''possible identity''' for the George now preferred as [[Glasgow-991|James Glasgow]]’s probable father. The merchant’s own documented parents stay confident. His minor status in 1586 and James’s unsupported circa-1575 date are an explicit constraint; no dates or identity are changed to force the match.<ref name="MuriestonFatherReview" />
+
 '''George Glasgow''' was a merchant, burgess and guild brother of Glasgow. He was probably born about 1569, and was a son of '''[[Glasgow-3522|William Glasgow]]''' and '''[[Herbison-439|Margaret Herbesoun]]'''.
 
 His exact birth date has not been found. Records from 1586 show that he had passed the age of pupillarity but remained a minor acting with curators. Under the historical Scots-law age divisions, this places his birth after 1 September 1565 and no later than 1 September 1572. About 1569 is used as an uncertain midpoint estimate.<ref name="LegalCapacity">Scottish Law Commission, [https://www.scotlawcom.gov.uk/files/2313/1419/8956/cm65_1.pdf ''Consultative Memorandum No. 65: Legal Capacity and Responsibility''], para. 2.1 and note 2.</ref>
@@ -11,7 +12,7 @@ His exact birth date has not been found. Records from 1586 show that he had pass
 
 On 15 July 1586 George took sasine as heir of his deceased father, William Glasgow, in a back waste on the west side of the street leading from Glasgow Cathedral to the market cross. Stephen Glasgow was among the witnesses.<ref name="Protocol2903">Robert Renwick, ed., [https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/2up ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 9] (Glasgow, 1899), protocol 2903, printed p. 103, 15 July 1586.</ref>
 
-On 1 September 1586 George, described as William's son and heir, sold the property to John Angus, merchant, and Helen Darrocht, spouses. The sale was made with the consent of George's mother, Margaret Herbesoun, and his curators, Sir William Herbesoun and Stephen Glasgow.<ref name="Protocol2916">Robert Renwick, ed., [https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/2up ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 9] (Glasgow, 1899), protocol 2916, printed p. 107, 1 September 1586.</ref>
+On 1 September 1586 George, described as son and heir with his late father’s given name left blank, sold the property to John Angus, merchant, and Helen Darrocht, spouses. The sale was made with the consent of George's mother, Margaret Herbesoun, and his curators, Sir William Herbesoun and Stephen Glasgow.<ref name="Protocol2916">Robert Renwick, ed., [https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/2up ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 9] (Glasgow, 1899), protocol 2916, printed p. 107, 1 September 1586.</ref>
 
 These records directly identify William Glasgow and Margaret Herbesoun as George's parents.
 
@@ -39,7 +40,7 @@ This directly establishes Jonet as George's daughter. The entry does not identif
 
 Margaret Glasgow was baptised at Glasgow High Kirk on 6 May 1610 as a lawful daughter of George Glasgow and Margaret Stewart.<ref name="MargaretBaptism">Glasgow High Kirk baptism register, baptism of Margaret Glasgow, 6 May 1610, lawful daughter of George Glasgow and Margaret Stewart, ScotlandsPeople reference 644/1, volume 1/233.</ref>
 
-She married [[Stewart-62608|James Stewart]] at Glasgow on 4 July 1632.<ref name="MargaretMarriage">“Scotland Marriages, 1561–1910,” database, ''FamilySearch'', [https://familysearch.org/ark:/61903/1:1:XTKJ-LWL James Stewart and Margaret Glasgow, 4 July 1632], citing Glasgow parish register 644/1 230/109.</ref>
+She married [[Stewart-62608|James Stewart]] at Glasgow on 4 July 1632.<ref name="MargaretMarriage">“Scotland Marriages, 1561–1910,” database, ''FamilySearch'', [https://www.familysearch.org/ark:/61903/1:1:XTBC-H9J James Stewart and Margaret Glasgow, 4 July 1632], citing Glasgow parish register 644/1 230/109.</ref>
 
 On 18 July 1633 James Stewart, merchant, was admitted as a burgess and guild brother of Glasgow by marriage to Margaret, who was explicitly described as a lawful daughter of George Glasgow, merchant, burgess and guild brother.<ref name="MargaretBurgess">James R. Anderson, ed., [https://archive.org/details/scottishrecordso43scotuoft/page/n100/mode/2up ''Burgesses & Guild Brethren of Glasgow, 1573–1750''] (Scottish Record Society, 1925), printed p. 86, 18 July 1633.</ref>
 
@@ -59,37 +60,33 @@ Claims that George served as a town councillor or was involved in a 1613 petitio
 
 === Death ===
 
-George's date and place of death have not been identified.
+George’s death about 1640 is an estimate. No record cited here gives a date or place of death.
 
 He was alive on 21 October 1617 when his daughter Barbara was baptised.<ref name="BarbaraBaptism" />
 
 The 1624 and 1633 burgess records identify him as the father of Jonet and Margaret but do not conclusively establish that he was still living on those dates. The omission of a description such as “deceased” may support later survival, but it is not sufficient proof by itself.
 
 == Research Notes ==
+=== The Patersoune and Schelis boundaries on Briggate ===
+George’s 1598 provision for Margaret Steward probably included the holding that [[Glasgow-1093|John]] had conveyed to [[Glasgow-3522|William]] in 1565. The July 1586 protocol names William as George’s father.<ref>Robert Renwick, ed., ''Abstracts of Protocols of the Town Clerks of Glasgow'', III, nos. 655 and 847, VII, no. 2241, IX, nos. 2903 and 2916, XI, [https://archive.org/details/abstractsprotoc04renwgoog/page/n103/mode/1up no. 3492] and no. 3700.</ref>
+
+In [https://archive.org/details/abstractsprotoc06scogoog/page/n85/mode/1up 1565, no. 847], Patrick Patersoune was east of the plot and David Lyndesay north. Patrick also used the surname Schelis, confirmed with his wife Agnes Bargille in [https://archive.org/details/abstractsprotoc06scogoog/page/n24/mode/1up no. 655] and [https://archive.org/details/abstractsprotoc00robegoog/page/n145/mode/1up no. 2241]. In [https://archive.org/details/abstractsprotoc04renwgoog/page/n102/mode/1up 1598, no. 3492], late Patrick Schelis and late David Lindsaye lie in the corresponding directions. In [https://archive.org/details/abstractsprotoc04renwgoog/page/n192/mode/1up 1600, no. 3700], late William Glasgu is the western neighbour of Patrick’s heir. Compare [[Glasgow-3522|the land conveyed to William]].
+
+[https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/1up No. 2903, 15 July 1586] identifies George’s late father William. The [https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/1up September sale, no. 2916] leaves the given name blank. That back waste lay on the cathedral to market cross route. The sale cannot be used to disprove the later Briggate holding.
+
 === Murieston family review — 17 October 2026 ===
 
 Prefer the named George of Mureistoun as [[Glasgow-991|James Glasgow]]’s probable father. George is recorded at Mureistoun in the 1586 Calder obligation; the accepted 1605 original-register reading places James’s household in probable Muirestoun and names an adult George Glasgow as witness to the baptism of James’s son George. The earlier review already assessed the two adult George occurrences as probably one man. The same uncommon surname, the probable same holding across nineteen years, and the older name-bearer’s personal participation in the younger household favour lineal family continuity. Father is the preferred degree: an older established man followed by James’s child-bearing household is a normal two-generation sequence, and the child’s George name is compatible with that reconstruction. This is a combined locality/household inference, not three independent proofs or a compulsory naming rule.
 
 The 1605 witness’s residence and age are unstated, and Muirestoun remains a probable reading/location. Shared holding names do not prove a legal title transfer. Father, uncle, older brother, cousin and neighbour remain genuine alternatives. The 1586 obligation does not establish muster attendance, and neither record states that George was James’s father. The George name and witness role are supporting context, not direct kinship. [[Glasgow-3163|Andrew Glasgow]] remains an unselected uncertain father alternative; his 1597/8 testament names Robert, Marion, Jonet and Isobel, not James. The George comparison supplies a closer holding-and-witness association than the broader Andrew/Calder model, without proving that Andrew could not be James’s father.
 
-For the working tree only, select [[Glasgow-3522|William Glasgow]] as George of Mureistoun’s uncertain father through the surviving possible identification with the Glasgow merchant [[Glasgow-1099|George Glasgow]]. Protocol 2903 explicitly names that merchant’s deceased father William; protocol 2916 gives his mother and curator. The same rare full name and compatible 1586 generation make the merchant an existing-profile comparison for the Mureistoun man. The father proof belongs to the merchant: transferring it to the Mureistoun account depends entirely on the unproved identity. This is a testable named upstream route, not direct evidence of a Calder-to-Glasgow movement or a newly proved son of William.
+A tentative identification would place [[Glasgow-3522|William Glasgow]] as George of Mureistoun’s uncertain father through the surviving possible identification with the Glasgow merchant [[Glasgow-1099|George Glasgow]]. Protocol 2903 explicitly names that merchant’s deceased father William; protocol 2916 gives his mother and curator. The same rare full name and compatible 1586 generation make the merchant an existing-profile comparison for the Mureistoun man. The father proof belongs to the merchant: transferring it to the Mureistoun account depends entirely on the unproved identity. This is a testable named upstream route, not direct evidence of a Calder-to-Glasgow movement or a newly proved son of William.
 
 The merchant was a minor in 1586, with the accepted approximate birth range 1565–1572. If James’s conventional circa-1575 birth were established, that would conflict with his being the merchant’s son. James’s birth is unrecorded: a later birth in the 1580s can fit the 1605 fatherhood and, toward the earlier end of George’s range, ordinary fatherhood in the previous generation. Those are compatibility examples, not new birth estimates. The 1598 marriage-contract comparison does not prove a first marriage or identify James’s mother. No date is altered to make this route fit. George-1099 stays a compatible candidate; there is no merge, no second distinct George son claimed for William, and no automatic transfer of Margaret Herbesoun or a wife as mother. If the two Georges are different men, William’s upstream placement must be reconsidered. The retained George Glascoe-36 and George-3171 comparisons remain open on their actual source limits.
 
 James’s former selected Andrew father becomes an uncertain alternative; George of Mureistoun becomes the preferred probable father. A separately uncertain William upstream link keeps the family model inspectable. The record-only George uses the existing complete sourced public subject account and is not a new WikiTree profile or an independently counted extra surname person. The 216-profile pre-1850 child side below James retains all its downstream uncertainty and possible duplicates. The working cohort’s connected components and connected pairs do not improve merely because this named intermediary is displayed. No live WikiTree save, new original inspection, mother, birth/death change or certainty upgrade is claimed.
 
-<ref name="MuriestonFatherReview">[https://archive.org/details/analectascotica00maidgoog Maidment, Analecta Scotica I (1834), art.CXVI pp.395–396,399: Calder act 19 April1586, George Glasgw in Mureistoun; printed pages visually checked15October2026, court manuscript unread]; [https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms Mid Calder OPR694/10 p.7, 17February1605: George child of James in probable Muirestoun; adult witnesses George Glasgow and John Smith; owner-held original page reread16October2026]; [https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/2up Renwick, Glasgow Protocols vol.9, protocol2903, printed p.103, 15July1586: George heir of deceased father William; accepted earlier reading]; [https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/2up Renwick, vol.9, protocol2916, printed p.107, 1September1586: George’s mother Margaret Herbesoun and curator Stephen; accepted earlier reading].</ref>
-
-[https://glasgow.phenotype.dev/branches/research-calder-inveresk-james/#chapter-murieston-preferred-father Family review and separate identity grades].
-
-
-=== Earlier maintained research retained ===
-
-The dated family review supersedes earlier confidence wording only. Other evidence and source limits are retained.
-
-<blockquote>
-'''Donegal family review, 17 October 2026:''' George is now assessed as the '''probable father''' of the Donegal cleric Archibald, through the preferred match to George and [[Stewart-65226|Margaret Steuart]]’s child baptised in 1614. George’s own recorded parentage keeps its existing grade.<ref name="DonegalFamilyReview" />
-'''George Glasgow''' was a merchant, burgess and guild brother of Glasgow. He was probably born about 1569, and was a son of '''[[Glasgow-3522|William Glasgow]]''' and '''[[Herbison-439|Margaret Herbesoun]]'''.
+<ref name="MuriestonFatherReview">[https://archive.org/details/analectascotica00maidgoog Maidment, Analecta Scotica I (1834), art.CXVI pp.395–396,399: Calder act 19 April 1586, George Glasgw in Mureistoun; printed pages visually checked15 October2026, court manuscript unread]; [https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms Mid Calder OPR694/10 p.7, 17 February 1605: George child of James in probable Muirestoun; adult witnesses George Glasgow and John Smith; owner-held original page reread16 October2026]; [https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/2up Renwick, Glasgow Protocols vol.9, protocol2903, printed p.103, 15 July 1586: George heir of deceased father William; accepted earlier reading]; [https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/2up Renwick, vol.9, protocol2916, printed p.107, 1 September 1586: George’s mother Margaret Herbesoun and curator Stephen; accepted earlier reading].</ref>
 
 === Scottish–Donegal family review — 17 October 2026 ===
 
@@ -105,47 +102,7 @@ Betham’s inspected pre-destruction abstract explicitly identifies Elizabeth as
 
 The abstract is not the complete will; April 1673 is the will date and 1677 the separate probate index date. It does not establish a wedding date, Elizabeth’s birth or parents, or her maternity of every named child. Her existing profile name and estimates are preserved.
 
-Four existing assessments change: two probable Scottish parent links for Archibald, a probable Archibald–Thomas father link, and a documented Archibald–Elizabeth marriage. This is a confidence review of existing attachments, not four new relatives. No live WikiTree save, identity merge, new mother for Thomas or new manuscript inspection is claimed. The Irish male line has four pre-1850 profile accounts including its current descendants; those descendants’ own uncertain links are not upgraded wholesale.
-
-<ref name="DonegalFamilyReview">[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms Glasgow High Kirk baptism, Archibald, 19 June 1614; OPR 644/1 10/133; supplied index and maintained reading naming George Glasgow and Margaret Steuart]; [https://universitystory.gla.ac.uk/people?search=&surname=Glas&forename= University of Glasgow, University Story: Archibaldus Glasgua, M.A. 1635; existing graduate citation]; [https://catalogue.nli.ie/Record/vtls000540633 William Betham, Old Series vol.3, NLI GO MS225, handwritten p.90, viewer image97; April1673 Archibald Glasgow will abstract, inspected30September2026]; [https://glasgow.phenotype.dev/people/glasgow-3556.html#sources Thomas’s maintained source table: 1684 Raphoe court association, 1689 Lifford occurrence and 1692–1695 Creighton/Shannon estate records].; [https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up Leith Archibald comparison: Grant, Edinburgh Apprentices p.71, 23 October 1639; compare the 1647 shoemaker retour in Glasgow-3078’s maintained source table].</ref>
-
-[https://glasgow.phenotype.dev/branches/research-irish-belfast-donegal/#chapter-donegal-family-confidence Family review and separate identity grades].
-
-=== Earlier maintained research retained ===
-
-The dated family review supersedes earlier confidence wording only. Other evidence and source limits are retained.
-
-<blockquote>
-# WikiTree update notes: [https://www.wikitree.com/wiki/Glasgow-1099 George Glasgow (Glasgow-1099), estimated born about 1569, Glasgow, Lanarkshire, Scotland]
-
-Record only sourced facts and corrections missing from the current WikiTree
-profile. Keep same-name identities and inferred relationships explicitly
-unproved.
-
-## Suggested additions
-
-| Fact missing from profile | Source | Confidence |
-| --- | --- | --- |
-| George was heir of his deceased father William by 15 July 1586; Stephen Glasgow witnessed. | Renwick, *Abstracts of Protocols*, protocol 2903, p. 103. | Direct. |
-| George acted with his mother Margaret Herbesoun and curators Sir William Herbesoun and Stephen Glasgow on 1 September 1586. | Renwick, protocol 2916, p. 107. | Direct. |
-| Jonet Glasgow (Glasgow-3061), wife of mason John Stewart, was George's lawful daughter. | Anderson, *Burgesses & Guild Brethren of Glasgow*, p. 61, [https://archive.org/details/scottishrecordso43scotuoft/page/n75/mode/2up 25 November 1624]. | Direct; the spouse household and George's matching occupation/status resolve the identities. |
-
-## Suggested corrections
-
-- Change the uncertain birth from 1575 to '''about 1569'''. His status as a male
-  minor acting with curators places birth after 1 September 1565 and by 1
-  September 1572.
-- Correct the cited protocol numbers from 2921 and 2932 to '''2903''' and '''2916'''.
-- Replace the speculative "Potential Daughter" wording for Jonet-3061 with the
-  direct 1624 burgess-register proof. The record names George but not Jonet's
-  mother.
-
-## Do not add as fact
-
-- Do not state 1569 as exact; it is the midpoint of the record-supported range.
-</blockquote>
-</blockquote>
-
+<ref name="DonegalFamilyReview">[https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms Glasgow High Kirk baptism, Archibald, 19 June 1614; OPR 644/1 10/133; supplied index and maintained reading naming George Glasgow and Margaret Steuart]; [https://universitystory.gla.ac.uk/people?search=&surname=Glas&forename= University of Glasgow, University Story: Archibaldus Glasgua, M.A. 1635; existing graduate citation]; [https://catalogue.nli.ie/Record/vtls000540633 William Betham, Old Series vol.3, NLI GO MS225, handwritten p.90, viewer image97; April 1673 Archibald Glasgow will abstract, inspected30 September2026]; [https://glasgow.phenotype.dev/people/glasgow-3556.html#sources Thomas’s maintained source table: 1684 Raphoe court association, 1689 Lifford occurrence and 1692–1695 Creighton/Shannon estate records].; [https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up Leith Archibald comparison: Grant, Edinburgh Apprentices p.71, 23 October 1639; compare the 1647 shoemaker retour in Glasgow-3078’s maintained source table].</ref>
 
 === Birth estimate ===
 
@@ -178,6 +135,22 @@ The relationships are not based on naming patterns or unsourced family trees.
 
 The identities and relationships of George's curators, Sir William Herbesoun and Stephen Glasgow, have not been fully established.
 
+=== George Glasgw in the burgh protocols ===
+
+A deed of 15 October 1599 places land of George Glasgw on the west boundary of a tenement on the east side of the road from the market cross to the South Nether Port. The deed names an adjoining owner. It does not say how he acquired the land.<ref>Robert Renwick, ed., ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 11 (Glasgow, 1900), protocol 3586, [https://archive.org/details/abstractsprotoc04renwgoog/page/n142/mode/1up p. 126], 15 October 1599.</ref>
+
+On 16 January 1600 a citizen named George Glasgw witnessed John Lennox taking possession as heir of his late uncle David. Among six items was a yearly payment of sixteen merks from property held by William and John Pady. In 1598 David had granted shares in that property to the two couples, [[Glasgow-3917|Jonet Glasgow]] and William Pady, and Jonet Bar and John Pady, each for eight merks a year.<ref name="Lennox1600">Robert Renwick, ed., ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 11 (Glasgow, 1900), protocol 3620, [https://archive.org/details/abstractsprotoc04renwgoog/page/n154/mode/2up pp. 138–139], 16 January 1600, Henry Gibsone, vol. III, fol. 64, item 4 and witness list.</ref><ref name="Pady1598">Robert Renwick, ed., ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 11 (Glasgow, 1900), protocol 3459, [https://archive.org/details/abstractsprotoc04renwgoog/page/n90/mode/2up pp. 74–75], 20 June 1598.</ref>
+
+Archibald Herbertsone and the notary Robert Herbertsone witnessed both George’s 1598 marriage settlement and the 1600 succession.<ref name="Protocol3492" /><ref name="Lennox1600" /> The same pair also witnessed a Murheid conveyance on 29 November 1600. Their names alone carry little weight in identifying George.<ref>Robert Renwick, ed., ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 11, [https://archive.org/details/abstractsprotoc04renwgoog/page/n201/mode/2up no. 3718, p. 175], 29 November 1600.</ref>
+
+The witness list also includes Andrew Huchesone. A six-merk payment on his kiln appears immediately before the Pady rent in the succession. In November a deed places Andrew Huchesoun’s kiln property beside John Lennox’s land. George may have been the merchant, but the deed concerned the Lennox estate as a whole and gives no relationship to Jonet. See [[Space:Glasgow Branches in 15th and 16th Century Scotland|the comparison of the Pady and Lennox witnesses]].<ref name="Lennox1600" /><ref>Robert Renwick, ed., ''Abstracts of Protocols of the Town Clerks of Glasgow'', vol. 11, [https://archive.org/details/abstractsprotoc04renwgoog/page/n198/mode/2up no. 3710, p. 172], 12 November 1600.</ref>
+
+=== George of Mureistoun ===
+
+The Calder court’s order of 19 April 1586 names a George Glasgw in Mureistoun. An adult George Glasgow witnessed the baptism of [[Glasgow-991|James Glasgow]]’s son [[Glasgow-1082|George]] at Mid Calder on 17 February 1605. The residence in the baptism appears to be Muirestoun and belongs to the father. The witness’s residence is unstated.<ref>James Maidment, ed., [https://archive.org/details/analectascotica00maidgoog ''Analecta Scotica''], vol. I (1834), pp. 395–396, 399, Calder court, 19 April 1586. National Records of Scotland, Mid Calder OPR 694/10, p. 7, 17 February 1605.</ref>
+
+The merchant’s age in 1586 would make him less than ten years old at James’s estimated birth about 1575. James’s birth year is conjectural. Identifying the merchant with the Mureistoun man and making him James’s father would require a substantially later birth for James. Neither record states that relationship.<ref name="Protocol2916" />
+
 === Jonet Glasgow ===
 
 Jonet Glasgow is a record-confirmed daughter, not merely a possible daughter inferred from baptismal witnesses.
@@ -207,12 +180,7 @@ Records for an Archibald Glasgow in County Donegal should not be attached to thi
 
 === Thomas Glasgow ===
 
-George's son Thomas should be distinguished from other contemporary men of that name, including:
-
-* [[Glasgow-3187|Thomas Glasgow]], who married Catherine Weir; and
-* [[Glasgow-1103|Thomas Glasgow]], associated with Agnes Thomsone.
-
-The Linlithgow records for children of Thomas Glasgow and Helen Bryse may relate to George's son, but further evidence is required.
+The 1612 baptism identifies [[Glasgow-1103|Thomas]] as George’s son.<ref name="ThomasBaptism" /> His identification with the adult linked to Agnes Thomsone or the Linlithgow father recorded with Helen Bryse is a separate question. [[Glasgow-3187|Thomas Glasgow, husband of Catherine Weir]], is another man to distinguish in that comparison.
 
 === Further research ===
 
@@ -230,3 +198,5 @@ Useful remaining records include:
 
 == Sources ==
 <references />
+
+* [https://familysearch.org/ark:/61903/1:1:XTKJ-LWL Further FamilySearch citation for the 1632 Stewart marriage]. Compare the register with the index before treating variant extracts as separate events.

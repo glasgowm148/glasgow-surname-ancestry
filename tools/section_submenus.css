@@ -61,3 +61,7 @@ body[data-g-path="/feedback.html"] #feedback-template{
 #family-question { padding:1rem 1.25rem; margin:1rem 0; border-inline-start:3px solid #738b70; background:#f4f6f0; color:#27382d; }
 #family-question h2 { margin:0 0 .5rem; font-size:1.15rem; }
 #family-question p { margin:.5rem 0; max-width:78ch; }
+
+#g-result-pages{align-items:center;justify-content:space-between;border-top:1px solid var(--g-line);font-size:.78rem;font-variant-numeric:tabular-nums}
+#g-result-pages button{min-height:36px;font-weight:600}
+#g-result-pages button:disabled{color:#73796f;background:transparent;cursor:default;font-weight:400}

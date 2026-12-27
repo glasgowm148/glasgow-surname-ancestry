@@ -1,8 +1,10 @@
 # Findings: [Jean Wyllie / Wylie](https://www.wikitree.com/wiki/Wyllie-1044)
 
-Last updated: 2026-10-16
+Last updated: 26 December 2026
 
 ## Current conclusion
+
+**26 December 2026.** The fuller baptism entries explicitly name Jean as mother of [Alexander](/people/glasgow-2712.html) (95%) and [Matthew](/people/glasgow-2466.html) (98%). Alexander’s existing confident WikiTree mark is unchanged.
 
 Reviewed: 2026-10-16
 
@@ -29,3 +31,7 @@ One uncertain father and one uncertain mother are selected through one possible 
 - [Findmypast, Kilwinning John,16 September 1683, SCOT/OPR/BAP/3624727; existing transcript, mother-name conflict retained](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624727&tab=this)
 - [FamilySearch, Margaret Glasgow,1712, Jean Wyllie household; retained sibling-household citation](https://www.familysearch.org/ark:/61903/1:1:XY2H-785)
 - [Stevenston Margaret,1717, James Glasgow/Mary Auld; distinct household comparison, not proof of identity](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F0369031&tab=this)
+
+## The Oldhall and Laigh Fergushill households — 26 December 2026
+
+At Kilwinning the same couple appears with [John at Chappell in 1703](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3625663&tab=this), [Alexander at Oldhall in 1710](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3625950&tab=this), [Margaret at Laigh Fergushill in 1712](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3626052&tab=this) and [Matthew there in 1715](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3626246&tab=this). The first two give Wylie. The last gives Wyllie and distinguishes 29 October (birth) from 5 November (baptism). The additional 2 November index date needs the register. None of these entries resolves [the father’s own baptism](/people/glasgow-1065.html).

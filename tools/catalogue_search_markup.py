@@ -40,11 +40,10 @@ SOURCE_QUALITY_OPTIONS = (
 )
 
 
-def hero_html(total: int) -> str:
+def hero_html() -> str:
     return (
         '<section class="catalogue-hero catalogue-hero-compact"><div><h1>Find a person</h1>\n'
-        f'<p class="lede">Search {total:,} historical people connected with the Glasgow surname. Open a name for family details, sources and research notes.</p></div>'
-        f'<p class="catalogue-total"><strong id="catalogue-total">{total:,}</strong> people in catalogue</p></section>'
+        '<p class="lede">Search historical people connected with the Glasgow surname. Open a name for family details, sources and research notes.</p></div></section>'
     )
 
 
@@ -210,17 +209,20 @@ def _statistics_section(page: str):
 
 
 def place_statistics_above_search(page: str) -> str:
-    """Compatibility entry point: put statistics after the browsing content."""
+    """Place the summary immediately before the catalogue search controls."""
     stats = _statistics_section(page)
-    if not stats or '</main>' not in page:
+    if not stats:
         return page
-    block = stats.group(0)
+    panel = re.search(r'<section\b[^>]*\bid="catalogue-search-panel"[^>]*>', page)
+    if not panel or (stats.end() <= panel.start() and not page[stats.end():panel.start()].strip()):
+        return page
+    block = stats[0]
     page = page[:stats.start()] + page[stats.end():]
-    return page.replace('</main>', block + '\n</main>', 1)
+    return page.replace(panel[0], block + '\n' + panel[0], 1)
 
 
 def compact_statistics(page: str) -> str:
-    """Keep the summary available without delaying the search controls."""
+    """Show the totals above search and link to the full statistics page."""
     block = _statistics_section(page)
     if not block:
         return page
@@ -233,9 +235,13 @@ def compact_statistics(page: str) -> str:
         '<div class="catalogue-statistics-heading"><div><h2 id="catalogue-statistics-title">Catalogue statistics</h2>'
         + (refreshed[0] if refreshed else '') + '</div>'
         '<a class="catalogue-statistics-link" href="/statistics/">View all statistics →</a></div>'
-        + '<details class="catalogue-statistics-fold"><summary>Show catalogue statistics</summary>' + summary[0] + '</details></section>'
+        + summary[0] + '</section>'
     )
-    return page[:block.start()] + compact + page[block.end():]
+    # Older builds can retain a second summary below the browse section.
+    tail = page[block.end():]
+    while duplicate := _statistics_section(tail):
+        tail = tail[:duplicate.start()] + tail[duplicate.end():]
+    return place_statistics_above_search(page[:block.start()] + compact + tail)
 
 
 def apply_layout(page: str) -> str:
@@ -247,11 +253,9 @@ def apply_layout(page: str) -> str:
         raise ValueError("catalogue hero not found")
     panel = page[panel_start:panel_end]
     options = {key: _select_options(panel, key) for key in ("catalogue-cluster", "catalogue-record-type", "catalogue-region")}
-    total = int(re.search(r'Search ([\d,]+) historical people', hero.group(0)).group(1).replace(",", ""))
     new_panel = search_panel_html(options["catalogue-cluster"], options["catalogue-record-type"], options["catalogue-region"])
     page = page[:panel_start] + new_panel + page[panel_end:]
-    page = page.replace(hero.group(0), hero_html(total), 1)
-    page = place_statistics_above_search(page)
+    page = page.replace(hero.group(0), hero_html(), 1)
     page = compact_statistics(page)
     page = page.replace('Open significance-ranked table', 'Open priority-ranked table')
     page = page.replace('profiles ranked by significance, with', 'profiles ranked by update priority, with')
@@ -261,14 +265,9 @@ def apply_layout(page: str) -> str:
     except ModuleNotFoundError:
         from tools.build_research_catalog import _catalogue_legend_html
     page = re.sub(r'<section class="catalogue-legend">.*?</section>', lambda _: _catalogue_legend_html(), page, count=1, flags=re.S)
-    # Start downloading the search index with the page, not after the script runs.
+    # The worker owns this fetch. A document preload made a second request
+    # for the same multi-megabyte index in a cold browser.
     page = re.sub(r'<link\b(?=[^>]*rel="preload")(?=[^>]*href="[^"]*catalogue-search-(?:index|fast)\.json[^"]*")[^>]*>', '', page)
-    preloads = (
-        '<link rel="preload" href="/data/catalogue-search-fast.json?v=1" as="fetch" crossorigin="anonymous">',
-    )
-    missing_preloads = ''.join(preload for preload in preloads if preload.split(' href="', 1)[1].split('"', 1)[0] not in page)
-    if missing_preloads:
-        page = page.replace("</head>", missing_preloads + "</head>", 1)
     # New markup needs the matching script and stylesheet, not a cached copy.
     return re.sub(r'(people/(?:search\.js|catalogue\.css)\?v=)[^"\'\s<>]+', lambda m: m[1] + CATALOGUE_ASSET_VERSION, page)
 

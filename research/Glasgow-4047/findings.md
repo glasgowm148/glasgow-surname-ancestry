@@ -24,7 +24,7 @@ not named.
 | Bride | Eliza Glasgow, 21, spinster, Liminary |
 | Bride's father | Hugh Glasgow, labourer and weaver |
 | Date and place | 21 August 1854, registrar's office, Ballymena |
-| Witnesses | George McMullan and Jane Caldwell |
+| Witnesses | George Mann (his mark) and Jane Andrews |
 
 ## Source findings
 - [General Register Office of Ireland marriage register, entry 70](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1854/09463/5428881.pdf).

@@ -76,14 +76,18 @@ class OwnerAndCorrectionTests(unittest.TestCase):
             who = site_identity.who_runs_this_html()
             self.assertIn("Who runs this site", who)
             self.assertIn("not yet published", who)
-            self.assertIn("being set up", who)
+            self.assertIn('href="/feedback/">How to report a correction', who)
             self.assertIn('href="/feedback/"', site_identity.contact_link_html())
             body = about_pages.render_feedback_body()
             self.assertNotIn('href="#"', body)
             self.assertIn("Report a correction", body)
             self.assertIn('id="feedback-template"', body)
             self.assertIn('<a id="feedback-wikitree" class="button" hidden>', body)
-            self.assertIn("being set up", body)
+            self.assertIn(site_identity.WIKITREE_STUDY_URL, body)
+            self.assertIn(site_identity.DISCUSSION_GROUP_URL, body)
+            self.assertIn("updated separately", body)
+            self.assertIn("people who may still be living", body)
+            self.assertNotIn("being set up", body)
 
     def test_set_owner_and_contact_publish_the_route(self):
         with mock.patch.object(site_identity, "OWNER_NAME", "A. Researcher"), \
@@ -153,7 +157,7 @@ class NavigationTests(unittest.TestCase):
     def test_breadcrumb_levels(self):
         self.assertEqual(nav.render_breadcrumbs(Path("index.html"), "Home"), '<div class="g-crumbs"><strong>Home</strong></div>')
         self.assertNotIn("g-crumb-section", nav.render_breadcrumbs(Path("research/index.html"), "Research questions"))
-        self.assertIn('href="/about/">About</a>', nav.render_breadcrumbs(Path("statistics/index.html"), "Statistics"))
+        self.assertIn('href="/catalogue/">People</a>', nav.render_breadcrumbs(Path("statistics/index.html"), "Statistics"))
         self.assertIn('href="/branches/">Families &amp; places</a>', nav.render_breadcrumbs(Path("places/kilwaughter.html"), "Kilwaughter"))
 
     def test_redirect_stubs_are_left_alone(self):
@@ -185,12 +189,13 @@ class TotalsTests(unittest.TestCase):
         self.assertNotIn("provenance", body.lower())
         self.assertIn('href="/changes/"', body)
         self.assertIn("3,675 still need their source added", body)
+        self.assertIn("a profile can appear in more than one entry", body)
 
     def test_about_and_coverage_use_the_same_totals(self):
         about = '<table><tr><td>Research catalogue</td><td>4,797 people · 4,877 record associations · 1,264 places</td></tr></table>'
         intro = '<header class="g-editorial-hero"><h1>x</h1></header><div class="g-section-heading">'
         about = repair_reader_guidance.about_page('<title>x</title>' + intro + about, HEALTH)
-        self.assertIn("<td>4,800 people · 4,877 record entries linked to people · 1,264 places</td>", about)
+        self.assertIn("<td>4,800 people · 4,877 record entries · 1,264 places</td>", about)
         coverage = ('<span class="r-kicker">Coverage &amp; method</span><h1>What is here.<br>And what it means.</h1>'
                     '<div class="r-grid2 r-section"><div><strong class="r-coverage-number">4,564</strong><p>Catalogue entries</p></div>'
                     '<div><strong class="r-coverage-number">4,430</strong><p>Public atlas profiles</p></div>'
@@ -202,6 +207,8 @@ class TotalsTests(unittest.TestCase):
         once = repair_reader_guidance.coverage_totals(coverage, HEALTH)
         self.assertNotIn("4,564", once)
         self.assertIn("4,800</strong><p>People in the index", once)
+        self.assertIn("4,800 entries</strong>", once)
+        self.assertIn("number of distinct people may differ", once)
         self.assertIn("4,430</strong><p>Family-tree profiles (counted 8 September 2026)", once)
         self.assertIn("of which <strong>4,428</strong> matched", once)
         self.assertIn("<h1>About the data</h1>", once)

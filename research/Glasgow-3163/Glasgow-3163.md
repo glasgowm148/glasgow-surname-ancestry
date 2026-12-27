@@ -39,17 +39,18 @@ Jonet, Isobell.”<ref name="Andrew1598" />
 ! style="background-color:#E1F0B4;" | Relationship
 ! style="background-color:#E1F0B4;" | What the record proves
 |-
-| Elizat Stevinsoun || Wife || Appointed with Robert to administer the movable estate; explicitly called Andrew's spouse and wife.
+| [[Stevinsoun-2|Elizat Stevinsoun]] || Wife || Appointed with Robert to administer the movable estate; explicitly called Andrew's spouse and wife.
 |-
-| Robert Glasgow || Son || Explicitly Andrew's son by Elizat; he had not yet reached the age fixed for taking the land.
+| [[Glasgow-4006|Robert Glasgow]] || Son || Explicitly Andrew's son by Elizat; he had not yet reached the age fixed for taking the land.
 |-
-| Marion Glasgow || Daughter || Named in the operative inheritance clause as one of Andrew's daughters.
+| [[Glasgow-4095|Marion Glasgow]] || Daughter || Named in the operative inheritance clause as one of Andrew's daughters.
 |-
-| Janet Glasgow || Daughter || Named in the same inheritance clause.
+| [[Glasgow-3183|Jonet Glasgow]] || Daughter || Named in the same inheritance clause.
 |-
-| Isobel Glasgow || Daughter || Named in the same inheritance clause.
+| [[Glasgow-3336|Isobel Glasgow]] || Daughter || Named in the same inheritance clause.
 |-
 | Unnamed possible child || Conditional only || Provided for only if Elizat was pregnant; the will does not prove a later birth.
+
 |}
 
 Andrew appointed Elizat and Robert to take charge of his goods, movable
@@ -202,6 +203,8 @@ bridges the two men, so this profile is not the present match for that child.
 
 
 === Calendar and locality ===
+
+The birth boundary before 1540 is an estimate. The testament gives no age for Andrew. The provision for Robert to take possession of the land when he reached the required age concerns Robert alone.<ref name="Andrew1598" />
 
 The manuscript year is 1597 in the Scottish record, while the confirmation was
 in July 1598. Andrew's death should therefore be recorded as 7 February

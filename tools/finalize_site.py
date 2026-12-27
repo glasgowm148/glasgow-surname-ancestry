@@ -21,10 +21,56 @@ def write_data_versions(site_root: Path) -> None:
         'globalThis.GlasgowDataVersions=' + json.dumps(versions, separators=(',', ':')) + ';\n')
 
 
+def install_reader_scripts(site_root: Path) -> dict[str, int]:
+    """Refresh shared reader assets without rebuilding research or catalogue pages."""
+    from tools.site_search import install_search
+    from tools.site_routes import compact_routes
+    compact_routes(site_root)
+    copies = {
+        'people/search.js': 'catalogue_search.js',
+        'people/profile-update.js': 'profile_update.js',
+        'records/search.js': 'record_search.js',
+        'assets/research/branches-directory.js': 'branches_directory.js',
+        'assets/research/core.js': 'site_sources/performance/core.js',
+        'assets/unified/site-metrics.js': 'site_metrics.js',
+        'assets/unified/section-submenus.js': 'section_submenus.js',
+        'assets/unified/section-submenus.css': 'section_submenus.css',
+        'assets/unified/person-journey.js': 'site_sources/person_journey.js',
+        'assets/repair/statistics-layout.js': 'statistics_layout.js',
+    }
+    for destination, source in copies.items():
+        path = site_root / destination
+        content = (ROOT / 'tools' / source).read_text()
+        if not path.exists() or path.read_text() != content:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content)
+    return install_search(site_root)
+
+
+def optimize_dossiers(site_root: Path, *, slugs=None) -> Counter:
+    """Split large collapsed sections on selected dossiers, leaving other pages untouched."""
+    from tools.page_fragments import optimize_page
+
+    selected = None if slugs is None else set(slugs)
+    counts = Counter()
+    # Standalone evidence readers live below people/ and must never be split again.
+    for path in (site_root / "people").glob("*.html"):
+        if selected is not None and path.stem not in selected:
+            continue
+        if path.stat().st_size < 100_000:
+            continue
+        before = path.read_text(encoding="utf-8")
+        after, stats = optimize_page(before, path.relative_to(site_root), site_root)
+        if after != before:
+            path.write_text(after, encoding="utf-8")
+            counts["fragment_pages"] += 1
+        counts["fragments"] += stats["extracted"]
+    return counts
+
+
 def finalize(site_root=ROOT/'www'):
     from tools.catalogue_search_index import build as build_search
     from tools.site_payloads import build as build_atlas
-    from tools.page_fragments import optimize_page
     from tools.site_assets import deduplicate_assets
     from tools.stamp_asset_versions import stamp
     from tools.catalogue_search_markup import apply_layout, PAGES
@@ -42,11 +88,6 @@ def finalize(site_root=ROOT/'www'):
     # an alternate export tree into its sibling production directory.
     if site_root.name == 'www':
         counts.update({'canonical_' + key: value for key, value in publish_reviewed(site_root.parent).items()})
-        # The reviewed records just joined records-index.json: rebuild the manifest counts and
-        # data chunks from it, before the layout and data-version hashes below.
-        from tools.publish_research_access import WEB as access_root, repair as publish_research_access
-        if Path(site_root).resolve() == access_root.resolve():
-            counts.update(publish_research_access())
     counts.update(publish_collections(site_root))
     from tools.build_source_collections import repair as repair_source_collections, ready as source_collections_ready
     if source_collections_ready(site_root):
@@ -54,8 +95,17 @@ def finalize(site_root=ROOT/'www'):
     from tools.build_source_copy_queue import build as build_source_copy_queue
     if (site_root / "sources/index.html").is_file():
         counts.update(build_source_copy_queue(site_root))
-    from tools.build_record_details import repair_legacy_lookups
+    from tools.build_record_details import publish as publish_records, repair_legacy_lookups
+    if (site_root / 'data/records-index.json').is_file():
+        counts.update(publish_records(site_root))
     counts.update(repair_legacy_lookups(site_root))
+    # The download manifest fingerprints the exact public dossier and export bytes.
+    from tools.public_archive_links import repair_public_archive_links
+    counts['archive_links_sanitized'] = len(repair_public_archive_links(site_root))
+    if site_root.name == 'www':
+        from tools.publish_research_access import WEB as access_root, repair as publish_research_access
+        if Path(site_root).resolve() == access_root.resolve():
+            counts.update(publish_research_access())
     health_path=site_root/'health.json'
     generated=date.fromisoformat(json.loads(health_path.read_text())['generated']) if health_path.exists() else None
     built=datetime.now().replace(second=0,microsecond=0)  # one stamp for every page in this build
@@ -74,25 +124,12 @@ def finalize(site_root=ROOT/'www'):
         if not path.exists():continue
         before=path.read_text();after=apply_layout(before)
         if after!=before:path.write_text(after)
-    copies={'people/search.js':'catalogue_search.js','people/profile-update.js':'profile_update.js','records/search.js':'record_search.js','assets/research/branches-directory.js':'branches_directory.js','assets/research/core.js':'site_sources/performance/core.js','assets/unified/site-metrics.js':'site_metrics.js','assets/unified/section-submenus.js':'section_submenus.js','assets/unified/person-journey.js':'site_sources/person_journey.js'}
-    for dest,src in copies.items():
-        path=site_root/dest;content=(ROOT/'tools'/src).read_text()
-        if not path.exists() or path.read_text()!=content:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content)
-    from tools.site_search import install_search
-    counts.update(install_search(site_root))
-    # No raw research or per-person private metadata enters this public hash map.
-    from tools.public_archive_links import repair_public_archive_links
-    counts['archive_links_sanitized'] = len(repair_public_archive_links(site_root))
+    counts.update(install_reader_scripts(site_root))
     if Path(site_root).resolve() == (ROOT / 'www').resolve():
         from tools.repair_atlas_destinations import repair as repair_atlas_destinations
         counts['atlas_destinations_repaired'] = len(repair_atlas_destinations())
     write_data_versions(site_root)
-    # Work on large maintained dossiers, never recursively on their standalone fallbacks.
-    for path in (site_root/'people').glob('*.html'):
-        if path.stat().st_size < 100_000:continue
-        before=path.read_text();after,stats=optimize_page(before,path.relative_to(site_root),site_root)
-        if after!=before:path.write_text(after);counts['fragment_pages']+=1
-        counts['fragments']+=stats['extracted']
+    counts.update(optimize_dossiers(site_root))
     for path in site_root.rglob('*.html'):
         before=path.read_text()
         if not re.search(r'<head(?:\s|>)',before,re.I):continue
@@ -136,7 +173,7 @@ def finalize(site_root=ROOT/'www'):
     if stamp(site_root,write=False)[1]:raise ValueError('Asset versions did not settle')
     write_cache_rules(site_root)
     from tools.site_sitemap import build_sitemap
-    counts.update(build_sitemap(site_root))
+    counts.update(build_sitemap(site_root, refresh_metadata=True))
     return dict(counts)
 
 
@@ -152,12 +189,8 @@ def write_cache_rules(site_root):
   </FilesMatch>
 </IfModule>
 ''')
-    base_headers=(ROOT/'tools/site_sources/performance/headers.txt').read_text().replace('/*\n','/*\n  Cache-Control: public, max-age=0, must-revalidate\n',1)
-    (site_root/'_headers').write_text(base_headers+'''/data/catalogue-details/*
-  Cache-Control: public, max-age=31536000, immutable
-/assets/research/fragments/*
-  Cache-Control: public, max-age=31536000, immutable
-''')
+    # Static-host path globs cannot distinguish hashed and mutable fragments.
+    (site_root / '_headers').write_text((ROOT / 'tools/site_sources/performance/headers.txt').read_text())
 
 
 if __name__=='__main__':print(finalize())

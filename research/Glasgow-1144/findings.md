@@ -1,11 +1,17 @@
 # Findings: [James Glasgow (Glasgow-1144), born 1731-05-24, Kilwaughter, Larne, County Antrim, Ireland](https://www.wikitree.com/wiki/Glasgow-1144)
 
-Last updated: 2026-10-07
+Last updated: 2026-12-12
 
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
+
+**12 December 2026.** In a [letter dated 16 November 1900](https://www.seekingmyroots.com/members/files/G004302.pdf#page=308), [Dr Spencer Glasgow Welch](https://www.wikitree.com/wiki/Welch-15214) identified his maternal great-grandparents as Irish and his grandmother as a Spence. The [printed family chart](https://www.seekingmyroots.com/members/files/G004302.pdf#page=306) puts James and Mary in the great-grandparent generation. The letter names neither of them and specifies no county in Ireland. The [1764 lease](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33QZ-Y) and [equity papers](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3MK-T) carry considerably more weight in placing the family at Kilwaughter.
+
+**12 December 2026.** [Anne Finley’s will, Newberry Book C, p. 365](https://www.familysearch.org/ark:/61903/3:1:939L-JF2D-8) calls Mary Glasgow her sister. Her nephews Robert, John, Archibald and Wilson Crosier Glasgow and nieces Margaret Kinnard and Rachel McCrackin match the six children in [James Glasgow’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-99G1-X97J-L). Anne appointed Robert sole executor. The date on [p. 366](https://www.familysearch.org/ark:/61903/3:1:939L-JF27-B) is 6 May 1797, recorded 4 October 1802. The [1798 release](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33CP-K) distinguishes Robert Crozier’s own interest in Archibald Wilson’s property from a claim through his wife. In the [1799 conveyance](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-C9MH-D) Stafford Crozier conveyed a sixth. This supports Crozier as Mary’s likely birth surname, alongside the name Wilson Crozar Glasgow in the 1794 [witness list and proof](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK4-89KS-1). Robert may have been a brother of Mary and Anne. Neither woman is named in those Irish deeds. See the [Irish deeds and Newberry wills](../Glasgow-4090/innisrush-bay-1831.md#how-the-newberry-sixth-can-be-identified-in-ireland).
+
+**Wilson inheritance case, 12 December 2026.** The son’s response confirms that Mary, widow of James, was a daughter of a sister of Archibald Wilson. The two claims in the lawsuit represent different lines of descent. Robert claimed through his paternal grandmother Rachel. Mary received a personal share through her own mother. Washington District, South Carolina, John Glasgow and others v. Robert Glasgow, Newberry equity records, 1819 no. 14, film 008300091. See the [complaint](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3MP-6), [first answer](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3M2-M), [continuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3MK-T) and [supplemental answer](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3M2-C). See the [Innisrush title study](../Glasgow-4090/innisrush-bay-1831.md) for the comparison with John Wilson’s family.
 
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 
@@ -13,8 +19,8 @@ James's 1775 will names his wife Mary and six children: Robert, John, Archibald,
 Wilson, Margaret and Rachel. The 1817 equity complaint repeats the children,
 identifies Margaret as wife of John Kinard and Rachel as wife of Robert
 McCrackin, and identifies James as a son of Rachel Wilson. Robert Glasgow-1983's
-sworn answer independently calls James his father, Mary his mother and Rachel
-his paternal grandmother. The amended answer makes Archibald Wilson Rachel's
+first answer calls James his father and Mary his mother. The amended answer
+names Rachel as his paternal grandmother and makes Archibald Wilson Rachel's
 brother, so it also identifies James's maternal uncle and Robert's paternal
 great-uncle.
 
@@ -36,8 +42,7 @@ section below. That inspection does not verify the images of the other records.
 The equity pleadings say James's wife Mary was a daughter of one of Rachel
 Wilson's five sisters. On the pleaded relationships James and Mary were first
 cousins. Neither the pleadings nor James's will gives Mary the surname
-Crozier/Crosier or identifies which sister was her mother. The structured
-`Crosier-512` identity therefore exceeds the documentary evidence.
+Crozier/Crosier or identifies which sister was her mother. The independent evidence above supports Crozier as a likely surname. The spelling and the identity of her parents are open questions.
 
 Public Y-DNA kit B835762, submitted with James William Glasgow (1731-1775) as
 earliest paternal ancestor, is closest to marker-only Henry-root kit 325862 at
@@ -51,16 +56,16 @@ parentage above.
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| [James Glasgow's will, dated 17 October 1775](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_JGlasgowWill.html), Will Book A, p. 194 | Calls Mary his wife; calls Robert and John sons; names all six children; proved 13 July 1793. | Direct derivative transcription of an original will. |
+| [James Glasgow’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-99G1-X97J-L), 17 October 1775 | Names Mary, six children and witnesses James Finley, Thomas Dugan and Ann Finley. | Recorded copy certified 26 November 1793. |
 | [Archived Kilwaughter chronology](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html), derived from PRONI `MIC/1B/6` | James born 24 May 1731 to Robert and Rachel Glasgow. | Direct parentage in a derivative register transcription. |
-| [1817 equity complaint](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Complaint.html) | Identifies James as Rachel's son, Mary as his widow, and the six children and two daughters' husbands. | Direct derivative transcription of an original pleading. |
-| [Robert Glasgow's sworn answer, 2 June 1817](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Reply.html) | Calls James his father, Mary his mother, Rachel his paternal grandmother, and Robert the oldest son; admits his sisters' marriages. | Direct sworn relationship evidence in derivative transcription. |
+| [1817 equity complaint](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Complaint.html) | Identifies James as Rachel's son, Mary as his widow, and the six children and two daughters' husbands. | Transcription checked against the court images linked above. |
+| [Robert Glasgow's sworn answer, 2 June 1817](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Reply.html) | Calls James his father, Mary his mother, and Robert the oldest son; admits his sisters' marriages. | Transcription checked against the court images linked above. |
 | [FamilyTreeDNA Glasgow project](https://www.familytreedna.com/public/Glasgow?iframe=ydna-results-overview), public results and GroupingApp exports reviewed 12 August 2026 | Kit B835762, attributed to James William Glasgow 1731-1775, is one allele step from marker-only Henry-root kit 325862 at Y-37; both fall in Group 3 / Related Subgroup 1 / Tight Subgroup 1. | Provisional FT25406-side pairing lead, not SNP confirmation or proof of the participant-supplied ancestor label. Both kits need terminal SNP testing. |
-| [Robert's amended answer, 18 June 1818](https://web.archive.org/web/20101104165918id_/http://lifesweaving.com/Glasgow/Paper_Answer.html) | Calls Rachel his paternal grandmother and says she was one of Archibald Wilson's six sisters. | Direct grandparent statement and direct evidence that Archibald Wilson was James's maternal uncle. |
-| [Irish administrator's letter, 1 October 1817](https://web.archive.org/web/20101124215951id_/http://lifesweaving.com/Glasgow/Paper_Admin.html) | Discusses Robert's brother and sisters, the six Wilson sisters, and Robert's inheritance as eldest son in Rachel's line. | Contemporary collateral-family statement in derivative transcription. |
+| [Robert's amended answer, 18 June 1818](https://web.archive.org/web/20101104165918id_/http://lifesweaving.com/Glasgow/Paper_Answer.html) | Calls Rachel his paternal grandmother and says she was one of Archibald Wilson's six sisters. | Transcription checked against the court images linked above. |
+| [Letter from Knockboy](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS35-8951-T) and [continuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS35-89PW-S), 1 October 1817 | Six freehold shares and thirteen personal shares. | Certified court copy. |
 | Equity complaint and amended answer | Say Mary, wife of James, was a daughter of another of Archibald Wilson's sisters. | Direct derivative evidence that Mary belonged to the Wilson collateral network and was James's first cousin; no birth surname or exact mother is given. |
 | [Mary Glasgow's declaration, 17 February 1819](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Disclaimer.html) | Calls Robert “my son” and refers to her other children and grandchildren. | Direct derivative transcription. |
-| [Archived source notes for Ann Finley's 1802 will](https://web.archive.org/web/20101101160236id_/http://lifesweaving.com/Glasgow/Kilwaughter/sources.html) | Reports that Ann named James, Mary, all six Glasgow children, both sons-in-law, John Houston Jr. and Samuel Houston. | Strong collateral-network lead, but the notes do not state the precise Finley-Glasgow relationship; inspect the original Newberry will before asserting kinship. |
+| [Anne Finley’s will, Newberry Book C, p. 365](https://www.familysearch.org/ark:/61903/3:1:939L-JF2D-8) and [p. 366](https://www.familysearch.org/ark:/61903/3:1:939L-JF27-B) | Names Mary as sister and her six children as nephews and nieces. | Registered copy. John Huston and Samuel Houston signed as witnesses. |
 
 ## McCrackin probate and descendant update — 13 August 2026
 
@@ -244,7 +249,7 @@ Neither Kilwaughter kit has an SNP result: the one reported for James 1731-1775 
 
 The archived Kilwaughter source notes that report Ann Finley's 1802 will also say that James Glasgow's will was executed in 1793 by **James Finley** and witnessed by **Ann Finley**, and that the 1795 will of **James Finlay** (wife Ann; brothers Robert and Hugh; sisters Margaret, Eleanor and Mary) was executed on the oath of **Robert Glasgow** and witnessed by **John Glasgow** and **Archibald Glasgow**. No will book, page or county is given for the 1795 will.
 
-Seen as: a later researcher's abstract copied into the owner's notes; the originals have not been read. That these Robert, John and Archibald are James's sons is an inference from the names and setting, not a statement in the abstract. With the 1802 will, this strengthens the Finley–Glasgow association but states no kinship. Next record: the Newberry County will books for 1793 and 1795.
+Update, 12 December 2026. [James Finley’s will](https://www.familysearch.org/ark:/61903/3:1:939L-JF5T-J) shows Robert, John and Archibald Glasgow as witnesses. The reciprocal witnesses support the identification of the families. The express kinship appears in [Anne Finley’s will, Newberry Book C, p. 365](https://www.familysearch.org/ark:/61903/3:1:939L-JF2D-8).
 
 Recorded in `archive/dump/TheGlasgows.md` (owner's checklist export of 10 March 2025); carried into this file on 7 October 2026.
 
@@ -292,3 +297,12 @@ This may concern [Glasgow-1144](https://www.wikitree.com/wiki/Glasgow-1144). Adu
 [John Glasgow of Cross and Bannside](https://www.wikitree.com/wiki/Glasgow-1657) remains a separate unproved identification with the son John in the Newberry family papers. His proposed James-1144 father is reduced from 18% to 8% uncertain after reading the 1817 complaint and answer and Mary’s 1822 will. That will gives her son John property-management and financial-provision duties; it does not expressly state his residence. The Newberry John’s circa-1756 memorial age conflicts with Robert’s oldest-son statement, so the 1826/1836 death accounts are not treated as a conclusive exclusion. No father assessment within this established Newberry family changes. [Full comparison](/people/glasgow-1657.html#research-findings).
 
 The 1817 complaint expressly says James died in America in **1775**, and Robert’s answer accepts that he died as stated. This contradicts the earlier note that no death year was recorded. It is reported death-year evidence in copied pleadings from one case, not two independent death records. The current circa-1793 field is an estimate and may reflect the probate date; the underlying death year remains open pending the original pleading and estate packet. The already proposed probate upper bound remains compatible with either interpretation.
+
+### 2026-12-13 17:00 UTC: Corrected Ballykeel source description
+The 20 December 1764 lease memorial, Registry of Deeds Dublin TB01.239 pp. 415–416 no. 159661, FamilySearch DGS 007905849 images 542–543, names James as Robert's son and a measuring life. Hugh Shannon, already in possession, was the recipient of the lease for about 31½ acres of Lower Ballykeel. Registration in April 1766, probably 18 April from neighbouring entries; the exact day is not visible in the held crop. Held registered copy read, not the executed lease; direct links returned 403 signed out. Replaced them with full textual reference and verified the rendered live profile. No change to relationship or vital fields.
+
+### 14 December 2026: original court heading corrects the probate day
+
+Two independent readings of the [Newberry County Will Book A p. 194 register scan](https://www.familysearch.org/ark:/61903/3:1:3QS7-99G1-X97J-L), image 123, right page, read **30 July 1793** (“Thirtieth day of July”). James Finley swore proof in open court. The clerk certified the copy **26 November 1793**, which is a separate event. The will itself is dated **17 October 1775** and names six children: Robert, John, Archabald, Wilson, Margaret and Rachael. The older derivative transcription's 13 July is superseded; chronological arguments here that use that day refer historically to that derivative source. The original confirms Wilson as the fourth child but does not expand his name to Wilson Crosier; Anne Finley's will supplies that fuller form independently.
+
+Corrected the probate wording throughout the Mark-managed live profile Glasgow-1144; retained the prior transcript as a discrepant derivative source. Reopened the page to confirm the 30 July proof, 26 November certification, original source link and unchanged uncertain 1775 death, other dates and family connections. No relationship change.

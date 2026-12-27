@@ -1,0 +1,31 @@
+# Martha L. “Mattie” Glasgow Smith (Glasgow-4504)
+
+## Current conclusion
+
+Mattie Glasgow of Newberry was the wife of Wade Smith. Census entries and a family notice support her identification as the sister of [Corrie Glasgow Willard](/people/glasgow-4503.html). The evidence for her reported death at Kinards on 28 May 1926 is an obituary abstract. The original notice and civil death entry still need checking.
+
+## Source findings — the Glasgow and Smith households
+
+The 1860 census, dwelling 502, [page 63](https://archive.org/download/populationschedu1224unix/page/n65_w1500.jpg) and [page 64](https://archive.org/download/populationschedu1224unix/page/n66_w1500.jpg), records Martha L., aged three, with A. C. and Caroline Glasgow. The [1870 Newberry census](https://archive.org/download/populationschedu1504unit/page/n795_w2400.jpg), Reeder’s Township, family 447, includes Mattie, aged 12, and Carrie in Caroline’s household. The returns do not specify relationships. A birth in November 1857 fits the later return but would make Martha two at the 1860 census.
+
+The [1900 Spartanburg census](https://archive.org/download/12thcensusofpopu1542unit/page/n395_w2900.jpg), Ward 7, district 106, sheet 5B, shows Wade and Mattie Smith with two children. It gives November 1857 for Mattie’s birth. [Wade’s obituary](https://news.google.com/newspapers?id=2DcsAAAAIBAJ&sjid=WsoEAAAAIBAJ&pg=544%2C88256), Spartanburg Herald, 2 January 1926, p. 5, names Mattie Glasgow of Newberry and their children. His reported age conflicts with his census birth date.
+
+The [1910 census](https://archive.org/download/13thcensus1910po1474unit/page/n410_w3600.jpg), Ward 5, district 102, sheet 5A, records three births and two living children for Mattie. The third child remains unidentified. Thomas J. Glasgow lived next door. His name fits the brother in [Mattie’s Newberry Observer obituary abstract](https://genealogytrails.com/scar/newberry/observer/1926s.htm), 1 June 1926, p. 5. The census does not state a relationship between households.
+
+## Identity — another Martha Glasgow
+
+The [1915 wedding notice for Martha Amelia Glasgow](https://historicnewspapers.sc.edu/lccn/sn86063758/1915-12-21/ed-1/seq-8/pdf) identifies her father as George C. Glasgow and her husband as James Montgomery Smith. Those details distinguish her from Wade’s wife.
+
+## WikiTree editing and research log
+
+### 13 December 2026, 17:55 UTC — Verified live profile
+
+Original 1900 U.S. census, Spartanburg Ward 7, ED 106, NARA T623 roll 1542, [sheet 5B lines 85–88](https://archive.org/download/12thcensusofpopu1542unit/page/n395_w2900.jpg), 197 S. Liberty: Wade Smith 37, born March 1863; wife Mattie 42, born November 1857; 13 years married, Mattie reported two children born and two living; daughter Currie and son Thomas. Original reviewed signed out. Wade’s [original Spartanburg Herald obituary, 2 January 1926, p. 5 col. 2](https://news.google.com/newspapers?id=2DcsAAAAIBAJ&sjid=WsoEAAAAIBAJ&pg=544%2C88256) confirms wife Mattie Glasgow of Newberry, son Thomas and married daughter Carrie M. Smith of Kinards. His reported age 53 conflicts with his 1900 birth entry; no precise age conclusion. Mattie’s [Newberry Observer obituary abstract, 1 June 1926 p. 5](https://genealogytrails.com/scar/newberry/observer/1926s.htm) reports death at her daughter’s home in Kinards on 28 May 1926, identifies Wade, their children and Mrs C. R. Willard as sister. Original notice and civil return not inspected; date and place marked uncertain and no county asserted.
+
+Original [1860 schedule, dwelling 502, p. 63 lines 36–40](https://archive.org/download/populationschedu1224unix/page/n65_w1500.jpg) and [p. 64 lines 1–4](https://archive.org/download/populationschedu1224unix/page/n66_w1500.jpg) lists Martha L. aged 3 in the A. C. and Caroline Glasgow household. Original [1870 Newberry County Reeder’s Township, p. 700 family 447](https://archive.org/download/populationschedu1504unit/page/n795_w2400.jpg) lists Mattie aged 12 in Caroline’s household with Carrie. No relationship columns. November 1857 is good for 1870 but would make her 2 in 1860. Probable family and sister noted in biography, no structured parent, spouse, or child links assigned. Death certificate search lead SCDAH DC 165–166 only, exact number not known.
+
+Native WikiTree first-name/maiden and married surname searches and built-in 74 candidate results checked. Excluded [Elder-6705](https://www.wikitree.com/wiki/Elder-6705), James Seay Smith’s wife, census in his Reidville household and maiden Elder on daughter's death; Martin, Hollingsworth, Pennsylvania Glasgow and other date/place conflicts not suitable. [Martha Amelia Glasgow’s original 1915 wedding](https://historicnewspapers.sc.edu/lccn/sn86063758/1915-12-21/ed-1/seq-8/pdf) gives husband James Montgomery Smith and father George C. Glasgow, not Wade and Archibald. No positive candidate. Created sole Mark-managed [Glasgow-4504](https://www.wikitree.com/wiki/Glasgow-4504). Reopened and verified names, fields, uncertainties (both dates display as about in summary), correct manager, sourced biography, unchanged absence of structured family links, and rendered references. All temporary tabs closed.
+
+### 13 December 2026, 18:05 UTC: Thomas J. in the adjacent 1910 household
+
+Signed-out original [1910 census, Spartanburg Ward 5, ED 102, T624 roll 1474, sheet 5A, stamped p. 203, lines 25–29](https://archive.org/download/13thcensus1910po1474unit/page/n410_w3600.jpg), enumerated 18 April: family 95 Wade Smith 47, insurance agent, wife Mattie L. 50, 23 years married, 3 births/2 living, Carrie A. 17 and Thomas G. 15. Family 96 next is Thomas J. Glasgow 49, loom fixer in a cotton mill, apparently widowed (years crossed out). His name fits the brother explicitly reported in the 1926 obituary abstract, but no cross-household relationship was recorded. 3 births/2 living conflicts with 1900 2/2; a third child is not identified. 1910 city directory p. 383 also puts Wade and T. J. on Bon Air Avenue, but street numbers in the 2 sources differ; do not conflate. Added a concise source and note to Mattie’s live biography after manager check. Changes Saved and reopened, date, place, family statuses and sources verified. No new relationships or Thomas profile.

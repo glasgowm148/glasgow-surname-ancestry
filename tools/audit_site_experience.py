@@ -12,7 +12,7 @@ COMMUNITY = (
 )
 # Destinations folded out of the primary rail, mapped to the rail section whose
 # submenu now offers them.
-SUBMENU_DESTINATIONS = {'/statistics/': '/about/', '/resources/': '/about/',
+SUBMENU_DESTINATIONS = {'/statistics/': '/catalogue/', '/resources/': '/about/',
                         '/evidence/': '/about/', '/privacy/': '/about/'}
 SITE_NAME = 'Glasgow Surname Project'
 # Earlier names of the whole site (site audit S3-03).  "Source library" stays
@@ -112,9 +112,7 @@ def audit(web=WEB):
     for relative in ('catalogue/index.html', 'status/index.html', 'data/index.html'):
         document = page(relative)
         require(any(link.exposed() for link in document.links('/changes/')), f'{relative}: missing accessible Change log link')
-        # Statistics and Resources are folded into the Research and About
-        # section submenus (tools/section_submenus.js); the primary rail must
-        # keep their owning sections and load the submenu script.
+        # The primary rail keeps the owning sections and loads their submenu script.
         # Compact utility pages deliberately omit the full navigation rail.
         # Their direct Change log link above is the functional discovery route.
         has_primary_nav = any(node.has_class('g-nav-link') for node in document.nodes)

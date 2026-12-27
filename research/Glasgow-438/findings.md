@@ -1,6 +1,6 @@
 # Findings: [Ann (Glasgow) McCracken (Glasgow-438)](https://www.wikitree.com/wiki/Glasgow-438)
 
-Last updated: 2026-10-06
+Last updated: 2026-12-11
 
 ## New identity and relationship lead involving Ann Glasgow, 14 February 1867
 
@@ -20,6 +20,12 @@ Source: [IrishGenealogy civil birth record](https://www.irishgenealogy.ie/view?r
 entry 214, Ballymoney union, County Antrim, accessed 17 September 2026.
 
 ## Current conclusion
+
+**11 December 2026.** Robert Dysart places Alexander’s daughter Ann at Newcastle “on tine”, England (letters pp. 9 then 8). Test this against McCracken households in Newcastle upon Tyne. The address alone does not settle her later Scottish death.
+
+[Nancy Glasgow estate, Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court), petition § IV and family correspondence, February 1892, scans inspected 11 December 2026. [Evidence and citations](/people/glasgow-951.html#nancy-probate-connection).
+
+## Earlier evidence and assessments
 
 Ann is strongly identified as the four-year-old daughter of Alexander and Mary
 Glasgow in Lisnagaver in 1851. On 13 October 1876 she married Robert McCracken

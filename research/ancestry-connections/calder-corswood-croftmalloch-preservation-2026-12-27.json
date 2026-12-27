@@ -1,0 +1,59 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Identify the Corswood holding, separate the Edinburgh confirmation, and test three readings of the name of Margaret’s son against the Cowhill and Whitburn records.",
+  "profiles": {
+    "Glasgow-3915": {
+      "current_sha256": "c43500afcef3b2f6cf4dc3aa7b28e4c6c32a0109c851ffbece6fc99132cb00df",
+      "proposed_sha256": "31238e51327d10c6edbad82892f19159c1e44a480e5183f75fde47fada3e1ad4",
+      "public_read_sha256": "55547011a9008f9f7e8f184b8c655ccca018e4e7f15264b1a5cffeabdddfaaa6",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3915/calder-corswood-croftmalloch-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Correct the page for Elizabeth’s occupation and compare the two names of Easter Corswood with the precept to James Stensoun.",
+      "capture_sources": 4,
+      "checked_public_sources": 4,
+      "proposed_sources": 12
+    },
+    "Glasgow-3181": {
+      "current_sha256": "894fb6ec052d7c1cce96b7c4feb97e98318ab02e100117227bee4da90a2aee7c",
+      "proposed_sha256": "fecfe30ea29a7f0246120d63d39b53f8110056d28810f5921eb07d38768ab044",
+      "public_read_sha256": "894fb6ec052d7c1cce96b7c4feb97e98318ab02e100117227bee4da90a2aee7c",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "data/private/pre1600-20261227/Glasgow-3181.wiki",
+      "private_comparison": true,
+      "retained": "Retained the existing biography, sources and qualifications. Distinguish the separate Huchesoun confirmation and compare the landlord with two Calder deeds.",
+      "capture_sources": 5,
+      "checked_public_sources": 5,
+      "proposed_sources": 14
+    },
+    "Glasgow-3613": {
+      "current_sha256": "c834d562c735d21fa87f084ad879e7c1aa867c5ffdf24a075bb778195d585d7b",
+      "proposed_sha256": "2e7d8449a1e588104cffac68dfda84d9bd6d0dda0199d1ebb20927887f193427",
+      "public_read_sha256": "c834d562c735d21fa87f084ad879e7c1aa867c5ffdf24a075bb778195d585d7b",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3613/calder-corswood-croftmalloch-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Trace the £8 debt to Wester Whitburn and explain how the estimate for Margaret’s birth depends on her son’s age.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 8
+    },
+    "Edstoun-4": {
+      "current_sha256": "180571d19ff031a4c8e243d4dfeb8744f52c62b0b7c0f94543805f235691e327",
+      "proposed_sha256": "e17393450889013314f82f6a70bfe28e4520d0d9cdea3785fa28cf1b4e6fe52b",
+      "public_read_sha256": "180571d19ff031a4c8e243d4dfeb8744f52c62b0b7c0f94543805f235691e327",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Edstoun-4/calder-corswood-croftmalloch-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Compare three surname readings with the Cowhill buyer and witness. Keep the proposed surname correction open and John’s paternity uncertain.",
+      "capture_sources": 2,
+      "checked_public_sources": 2,
+      "proposed_sources": 8
+    }
+  }
+}

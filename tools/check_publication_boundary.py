@@ -5,14 +5,18 @@ import json
 import re
 
 try:
+    from record_exports import record_rows
     from public_privacy import from_sources, profile_tokens, public_capture
-    from site_analytics import audit as analytics_audit
+    from public_archive_links import NOTEBOOK_PATH
+    from site_analytics import HEAD, analytics_current
     from repair_public_dna import WITHHELD_ASSETS, ATLAS_MODELS, DNA_INDEX
     from public_manuscript_previews import audit_approved_previews
     from public_ydna_research import audit_approved_research, approved_document
 except ModuleNotFoundError:
+    from tools.record_exports import record_rows
     from tools.public_privacy import from_sources, profile_tokens, public_capture
-    from tools.site_analytics import audit as analytics_audit
+    from tools.public_archive_links import NOTEBOOK_PATH
+    from tools.site_analytics import HEAD, analytics_current
     from tools.repair_public_dna import WITHHELD_ASSETS, ATLAS_MODELS, DNA_INDEX
     from tools.public_manuscript_previews import audit_approved_previews
     from tools.public_ydna_research import audit_approved_research, approved_document
@@ -49,6 +53,33 @@ def embedded_json(text):
         yield value
 
 
+def file_capture_issues(path, relative, text):
+    """Scan the large public arrays one entry at a time, including envelope metadata."""
+    issues = set()
+    if NOTEBOOK_PATH.search(text):
+        issues.add('private notebook link')
+    if relative.as_posix() in {
+        'data/records-index.json', 'data/catalogue-search-index.json',
+        'assets/research/record-index.json', 'assets/research/canonical-records.json',
+        'assets/sources/collection-index.json',
+    } and text.lstrip().startswith('['):
+        for value in record_rows(path):
+            issues.update(capture_issues(value))
+    elif relative.as_posix() == 'data/people.json' and '"people":[' in text[:4096]:
+        metadata = {}
+        for person in record_rows(path, people_metadata=metadata):
+            issues.update(capture_issues(person))
+        issues.update(capture_issues(metadata))
+    elif path.suffix == '.json':
+        issues.update(capture_issues(json.loads(text)))
+    else:
+        decoded = unescape(text) if path.suffix == ".html" and "profile_id" in text else text
+        if '"profile_id"' in decoded:
+            for value in embedded_json(decoded):
+                issues.update(capture_issues(value))
+    return issues
+
+
 def audit(web=ROOT / "www", policy=None):
     policy = policy or from_sources()
     failures = []
@@ -75,17 +106,21 @@ def audit(web=ROOT / "www", policy=None):
         if path.suffix.lower() not in {".html", ".json", ".js", ".csv", ".txt", ".md"}:
             continue
         text = path.read_text(encoding="utf-8")
-        approved = approved_document(relative.as_posix(), text)
-        if policy.contains_private_id(text, include_testers=not approved):
-            failures.append(f"Withheld identifier remains: {path.relative_to(web)}")
-        if path.suffix == ".html" and re.search(r'<article\b[^>]*\brepair-tester-row\b', text) and not approved:
-            failures.append(f"Individual DNA panel remains: {path.relative_to(web)}")
-        decoded = unescape(text) if path.suffix == ".html" and "profile_id" in text else text
-        values = [json.loads(text)] if path.suffix == ".json" else embedded_json(decoded) if '"profile_id"' in decoded else []
-        issues = set().union(*(capture_issues(value) for value in values))
+        identifier = policy.contains_private_id(text)
+        panel = path.suffix == ".html" and bool(re.search(r'<article\b[^>]*\brepair-tester-row\b', text))
+        if identifier or panel:
+            # Only tester identifiers and panels can have exceptions. Checking
+            # a fragment's approval may require rereading its entire dossier.
+            approved = approved_document(relative.as_posix(), text)
+            if identifier and (not approved or policy.contains_private_id(text, include_testers=False)):
+                failures.append(f"Withheld identifier remains: {relative}")
+            if panel and not approved:
+                failures.append(f"Individual DNA panel remains: {relative}")
+        if path.suffix == ".html" and HEAD.search(text) and not analytics_current(text):
+            failures.append(f"Missing or duplicate analytics tag: {relative}")
+        issues = file_capture_issues(path, relative, text)
+        del text
         failures.extend(f"{issue} remains: {path.relative_to(web)}" for issue in sorted(issues))
-    _, analytics_failures = analytics_audit(web)
-    failures.extend(f"Missing or duplicate analytics tag: {path}" for path in analytics_failures)
     return failures
 
 

@@ -46,6 +46,11 @@ def with_analytics(html: str) -> str:
     return HEAD.sub(lambda match: match[1] + GOOGLE_TAG, html, count=1)
 
 
+def analytics_current(html: str) -> bool:
+    """Check a complete HTML document using the same rules as the writer."""
+    return html.count(GOOGLE_TAG) == 1 and html == with_analytics(html)
+
+
 def repair(web: Path = WEB) -> dict[str, int]:
     """Ensure one managed tag on each full public HTML page."""
     changed = 0
@@ -67,7 +72,7 @@ def audit(web: Path = WEB) -> tuple[int, list[str]]:
         if not HEAD.search(html):
             continue
         pages += 1
-        if html.count(GOOGLE_TAG) != 1 or html != with_analytics(html):
+        if not analytics_current(html):
             failures.append(str(path.relative_to(web)))
     return pages, failures
 

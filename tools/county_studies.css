@@ -1,0 +1,97 @@
+.cs-county {--cs-rule:#c6cdbb;--cs-accent:#904226;color:#233e34;container-type:inline-size}
+.cs-county [hidden] {display:none!important}
+.cs-county :is(section,article,aside,[id]) {scroll-margin-top:100px}
+.cs-county .cs-hero,.cs-county .cs-entry {display:grid;align-items:center;grid-template-columns: minmax(0,1fr) minmax(0,2fr);gap:3%;padding:0 0 24px}
+.cs-county .cs-hero>div {font-size:13px}
+.cs-county .cs-eyebrow,.cs-county aside h3 {font:700 11px/1.5 var(--g-sans,sans-serif);text-transform:uppercase;letter-spacing:.13em;color:var(--cs-accent)}
+.cs-county .cs-hero h1 {font-size:clamp(32px,3.75cqw,60px);margin:20px 0;line-height:1.08}
+.cs-county h1 em {display:block;font-weight:400;color:#31664f}
+.cs-county .cs-hero p {font:normal clamp(17px,1.75cqw,22px)/1.5 var(--g-serif,Georgia,serif);margin:0 0 22px}
+.cs-county a.cs-primary {display:inline-block;padding:12px 17px;background:#20493c;color:white;text-decoration:none;border-radius:5px;font-size:14px;font-weight:600}
+.cs-county a.cs-primary:hover {background:#34664f}
+.cs-county figure {margin:0;min-width:0}
+.cs-county figcaption {font-size:12px;color:#51665a;margin-top:7px;line-height:1.45}
+.cs-jumps {display:grid;margin-top:20px;counter-reset:chapter}
+.cs-jumps a {border-top:1px solid var(--cs-rule);padding:8px 0;text-decoration:none;font-size:14px;font-weight:600}
+.cs-jumps a::before {counter-increment:chapter;content:counter(chapter,decimal-leading-zero);margin-right:12px;color:var(--cs-accent);font-weight:400}
+.cs-jumps a:hover {text-decoration:underline}
+.cs-viewer[open] {position:fixed;inset:0;margin:auto;background:#faf8ee;border:0;padding:0;width:98vw;height:97dvh;max-width:none;max-height:none;display:flex;flex-direction:column}
+.cs-viewer::backdrop {background:#0f241de8}
+body:has(.cs-viewer[open]) {overflow:hidden}
+.ca-atlas {background:#fffdf5;border:1px solid #b6c2ae;color:#193f3c;min-width:0}
+.ca-controls,.ca-info {display:flex;align-items:center;gap:5px;padding:8px 10px;font:14px/1.45 var(--g-sans,sans-serif)}
+.ca-controls button,.ca-info button,.cs-search button {background:#fffdf5;color:#244e3c;border:1px solid #bcc6b5;border-radius:5px;font:600 14px/1.3 var(--g-sans,sans-serif);padding:7px 11px;cursor:pointer}
+.ca-controls button:disabled {opacity:.42}
+.ca-controls button.ca-expand {margin-left:auto;background:#214538;color:white}
+.ca-info {border-top:1px solid #ccd4c4;min-height:54px}
+.ca-info :is(a,button) {display:inline-block;margin:4px 4px 0 0}
+.ca-info strong {color:#91422f}
+.ca-scroll {overflow:auto;max-height:72vh;overscroll-behavior:contain}
+.cs-map {width:100%;max-width:none;display:block;height:auto;font-family:Georgia,serif;fill:#173f40}
+.cs-map text {paint-order:stroke;stroke:#fffdf5;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.cs-map .ca-label,.cs-map a .ca-note {pointer-events:auto}
+.cs-map .ca-label,.cs-map .ca-heading {font:normal 22px Georgia,serif;fill:#853a33}
+.cs-map .ca-heading {fill:#173f40}
+.cs-map .ca-note,.cs-map .ca-small {font:16px var(--g-sans,sans-serif);fill:#173f40}
+.cs-map .ca-parish {font:13px var(--g-sans,sans-serif);fill:#345d4a;letter-spacing:1px}
+.cs-map .ca-water {font:italic 18px Georgia,serif;fill:#25687d}
+.cs-map [data-town] {cursor:pointer}
+.cs-map path[data-town]:is(:hover,.ca-selected) {stroke:#8c492b;stroke-width:3px;fill:#efcc94}
+.cs-map a:is(:hover,:focus,.ca-selected) .ca-label {fill:#8c3117;stroke:#ffe4a6;stroke-width:6px;text-decoration:underline}
+.cs-viewer[open] .ca-atlas {height:100%;display:flex;flex-direction:column;align-items:stretch}
+.cs-viewer[open] .ca-scroll {min-height:0;max-height:none;flex:1}
+.cs-viewer[open] .cs-map {margin:auto}
+.cs-county .cs-nav {display:flex;flex-wrap:wrap;gap:12px 28px;border-block:1px solid var(--cs-rule);padding:16px 0}
+.cs-county .cs-nav a,.cs-county .cs-ref {font:600 14px/1.5 var(--g-sans,sans-serif);text-underline-offset:4px}
+.cs-county .cs-entry {grid-template-columns:1.85fr 1fr;align-items:start;padding:40px 0;gap:7%;border-bottom:1px solid var(--cs-rule)}
+.cs-county h2 {font-size:clamp(28px,3.4cqw,40px);margin:9px 0 17px}
+.cs-county .cs-entry p,.cs-county #study-question p {font:normal 18px/1.65 var(--g-serif,Georgia,serif);max-width:69ch;margin:0 0 16px}
+.cs-county aside {border-left:2px solid #a8bca0;padding:0 0 0 22px}
+.cs-county aside h3 {color:#466750;margin:0 0 12px}
+.cs-county aside ul {list-style:none;padding:0;margin:0}
+.cs-county aside li {padding:9px 0;margin:0;border-top:1px solid #d7d9ca}
+.cs-county aside a {font-size:16px;font-weight:600}
+.cs-county aside small {display:block;font-size:13px;color:#546858;line-height:1.5}
+.cs-county #study-question {background:#e8ecdf;padding:28px;margin-top:24px}
+.cs-county :is(#study-evidence,#county-sources) {padding:34px 0}
+.cs-county .cs-search {display:flex;align-items:center;gap:15px;margin:18px 0;flex-wrap:wrap}
+.cs-search input {width:min(100%,440px);padding:12px;border:1px solid #859681;border-radius:5px;font:16px var(--g-sans,sans-serif);background:#fff}
+.cs-county .sp-all-people {max-height:520px;overflow:auto;overscroll-behavior:contain;border-block:1px solid var(--cs-rule);padding:0 14px 15px 0}
+.cs-county .sp-people {grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr))}
+.cs-county .sp-people>div {min-width:0;overflow-wrap:anywhere}
+.cs-county summary {cursor:pointer;font-weight:600;padding:16px 0}
+.cs-county #county-sources>details {border-block-start:1px solid var(--cs-rule);margin-top:16px}
+@container (max-width:840px) {
+  .cs-county .cs-hero,.cs-county .cs-entry {display:flex;flex-direction:column;align-items:stretch;gap:24px}
+  .cs-county .cs-hero h1 {margin:12px 0}
+  .cs-county .cs-hero>div {display:contents}
+  .cs-county .cs-hero {gap:14px}
+  .cs-county .cs-hero h1 {margin:0;font-size:37px}
+  .cs-county .cs-hero h1 em {display:inline}
+  .cs-county .cs-hero figure {order:1;margin:0}
+  .cs-county .cs-hero p {order:2;margin:0}
+  .cs-county .cs-primary {order:3;align-self:start}
+  .cs-county .cs-jumps {order:4;margin:0}
+  .cs-county .cs-entry {padding:28px 0}
+  .cs-county .cs-nav {column-gap:18px}
+  .cs-county #study-question {padding:18px}
+  .cs-county .sp-all-people {max-height:60vh;overscroll-behavior:auto}
+}
+/* Retain the catalogue tabs and selection control without a second study heading. */
+body:has(.cs-county) .r-context {display:flex;align-items:center;justify-content:space-between;padding-block:0;gap:8px}
+body:has(.cs-county) .r-context-title {display:none}
+body:has(.cs-county) .r-context-top {order:1;margin:0;padding:0 18px 0 0;width:auto;flex:none}
+body:has(.cs-county) .r-context-controls button {background:transparent;color:#31553b;padding:6px 12px;min-height:30px;border:none;font-size:12px;text-decoration:underline}
+body:has(.cs-county) .r-view-tabs {min-width:0;overflow-x:auto;flex:1;margin:0}
+@media(max-width:980px){
+  body:has(.cs-county) .r-context {display:block}
+  body:has(.cs-county) .r-context-top {display:flex;justify-content:flex-end;padding-inline:14px}
+}
+.sp-page #study-map svg.cs-map {aspect-ratio:auto;max-height:none;border:0;background:transparent}
+.sp-page #study-map .cs-map svg {max-height:none;aspect-ratio:auto;width:revert;height:revert}
+.ca-scroll .cs-map .ca-parish {font-size:14px;letter-spacing:1px}
+.ca-scroll .cs-map .ca-label {font-size:22px}
+.ca-scroll .cs-map .ca-note {font-size:16px}
+.cs-viewer[open] .ca-scroll {align-content:safe center}
+.ca-scroll {scrollbar-width:thin}
+.ca-scroll .cs-map {margin:auto}

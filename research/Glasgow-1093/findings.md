@@ -14,6 +14,8 @@ The reciprocal link to [Brady Family of Sauchie, Stirling & Easter Kennet — Re
 
 ## Current conclusion
 
+**26 December 2026.** The holding conveyed to [William in 1565](/people/glasgow-3522.html) can probably be followed into [George’s 1598 marriage settlement](/people/glasgow-1099.html). The matching eastern neighbour used the names Patersoune and Schelis.
+
 Reviewed: 2026-10-29. Updated to record the corrected live birth estimate; otherwise unchanged.
 
 Father assessment: [William Glasgow (1500)](https://www.wikitree.com/wiki/Glasgow-1098) is **confirmed by record**.
@@ -134,3 +136,9 @@ These "q. [late] John Glasgw" boundary entries in Renwick, *Abstracts of Protoco
 **Citation fixes:**
 - The research brief and evidence_index (also Graham-38221) cite "vol. 6" for 2 Apr, 15 Jul and 1 Sep 1586 and 2 Mar 1598-9. These are **vol. IX nos. 2838, 2903, 2916 and vol. XI no. 3533**.
 - Protocol 307 is dated 5 Aug 1556, not 6 Aug.
+
+## Which William held land beside the Patersones — 26 December 2026
+
+In [1565, no. 847](https://archive.org/details/abstractsprotoc06scogoog/page/n85/mode/1up), Patrick Patersoune was east of the plot and David Lyndesay north. Patrick also used the surname Schelis, confirmed with his wife Agnes Bargille in [no. 655](https://archive.org/details/abstractsprotoc06scogoog/page/n24/mode/1up) and [no. 2241](https://archive.org/details/abstractsprotoc00robegoog/page/n145/mode/1up). In [1598, no. 3492](https://archive.org/details/abstractsprotoc04renwgoog/page/n102/mode/1up), late Patrick Schelis and late David Lindsaye lie in the corresponding directions. In [1600, no. 3700](https://archive.org/details/abstractsprotoc04renwgoog/page/n192/mode/1up), late William Glasgu is the western neighbour of Patrick’s heir. See [the six-entry comparison](/people/glasgow-3522.html) for the limits on this identification.
+
+[No. 2903, 15 July 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/1up) identifies George’s late father William. The [September sale, no. 2916](https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/1up) leaves the given name blank. That back waste lay on the cathedral to market cross route. The sale cannot be used to disprove the later Briggate holding.

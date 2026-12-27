@@ -3,8 +3,19 @@
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
-
 ## Current conclusion
+
+Reviewed 26 December 2026. The marriage entry for Michael Glasgow and [Catharine Baird](https://www.wikitree.com/wiki/Baird-5776) at Kilmarnock on 9 June 1703 records the bride as Katharin. It names her parents William Baird and Jennet Tod. These names identify her side of the family. Neither the groom’s parents nor his age appears in the held index. [1](https://www.findmypast.co.uk/transcript?id=R_694374137%2F1&tab=this) [2](https://www.ancestry.co.uk/search/collections/60144/records/3734966)
+
+## Nethermains and Irvine, 26 December 2026
+
+The earlier Irvine Elizabeth has mother Elizabeth Garven in the index. The 1710 child has mother Baird. In the 1706 entry for Agnes the mother’s forename is uncertain, while Michael’s and Janet’s entries specify Catharine or Katharine Baird. [3](https://www.ancestry.co.uk/search/collections/60143/records/6223340) [4](https://www.ancestry.co.uk/search/collections/60143/records/6223645) [5](https://www.ancestry.co.uk/search/collections/60143/records/21065405) [6](https://www.ancestry.co.uk/search/collections/60143/records/8003224) [7](https://www.ancestry.co.uk/search/collections/60143/records/17145386)
+
+See [the linked households and sources](../ancestry-connections/nethermains-and-irvine-2026-12-26.md).
+
+## Previous assessment and research history
+
+The review above supersedes conflicting dates, index readings and relationship decisions in the earlier notes.
 
 **Mother premise correction — 11 November 2026:** Margaret Donald-1722 remains a tentative working mother at **15% uncertain**, reduced from 43% possible. The earlier reasoning misread an adult 1679 occurrence as a birth and treated the 23% Robert father hypothesis as established. Neither parent is proved; see the dated explanation below.
 

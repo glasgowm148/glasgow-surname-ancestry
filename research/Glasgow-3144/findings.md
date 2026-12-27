@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** The [FamilySearch tree](https://www.familysearch.org/tree/person/details/G5PZ-GKR) is a lead for Elizabeth’s proposed family. The [Bessie recorded at Glasgow in 1623](/people/glasgow-1092.html) had parents Robert Glasgow and Jonet Cuninghame. That entry cannot establish the link to James Glasgow and Christina Bie.
+
 The father relationship with [James Glasgow](https://www.wikitree.com/wiki/Glasgow-991) is assessed as **uncertain**. The only cited support is a FamilySearch tree; its biography names a different James Glasgow profile, and the attached father has not been established from a record.
 
 ## Source findings

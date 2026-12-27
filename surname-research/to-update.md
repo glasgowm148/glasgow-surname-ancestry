@@ -1,5 +1,1133 @@
 # WikiTree work queue
 
+## Three Ayrshire households and their neighbours · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Katherine (Glasgow) Weir (Glasgow-1495)](https://www.wikitree.com/wiki/Glasgow-1495) | OPEN | Compare the guarantees at the end of two consecutive estates and distinguish Glen from the proposed Lochend reading. [Draft](../research/Glasgow-1495/stevenston-glen-and-the-logans-2026-12-27.wiki) |
+| [Agnes Glasgow (Glasgow-3178)](https://www.wikitree.com/wiki/Glasgow-3178) | OPEN | Verify CC9/7/22 from the supplied index and distinguish the reported death in 1627 from registration on 4 March 1628. Test the year of the elder list. [Draft](../research/Glasgow-3178/stevenston-glen-and-the-logans-2026-12-27.wiki) |
+| [Geillis Glasgow (Glasgow-3179)](https://www.wikitree.com/wiki/Glasgow-3179) | OPEN | Separate the Stevenston debt from the Irvine guarantee and compare the name in the burgh accounts. [Draft](../research/Glasgow-3179/stevenston-glen-and-the-logans-2026-12-27.wiki) |
+
+## Three Lothian households and a separate Edinburgh testament · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Elizabeth (Glasgow) Kaine (Glasgow-3915)](https://www.wikitree.com/wiki/Glasgow-3915) | OPEN | Correct the page for Elizabeth’s occupation and compare the two names of Easter Corswood with the precept to James Stensoun. [Draft](../research/Glasgow-3915/calder-corswood-croftmalloch-2026-12-27.wiki) |
+| [John Glasgow (Glasgow-3181)](https://www.wikitree.com/wiki/Glasgow-3181) | OPEN | Distinguish the separate Huchesoun confirmation and compare the landlord with two Calder deeds. [Draft](../research/Glasgow-3181/calder-corswood-croftmalloch-2026-12-27.wiki) |
+| [Margaret Glasgow (Glasgow-3613)](https://www.wikitree.com/wiki/Glasgow-3613) | OPEN | Trace the £8 debt to Wester Whitburn and explain how the estimate for Margaret’s birth depends on her son’s age. [Draft](../research/Glasgow-3613/calder-corswood-croftmalloch-2026-12-27.wiki) |
+| [Cuthbert Keddell (Edstoun-4)](https://www.wikitree.com/wiki/Edstoun-4) | OPEN | Compare three surname readings with the Cowhill buyer and witness. Keep the proposed surname correction open and John’s paternity uncertain. [Draft](../research/Edstoun-4/calder-corswood-croftmalloch-2026-12-27.wiki) |
+
+## The Jedburgh hearing and the two Johns · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Alan Glasgow (Glasgow-3023)](https://www.wikitree.com/wiki/Glasgow-3023) | OPEN | Date the court independently and explain why neither Alan’s age nor the place of his death can be inferred. Distinguish Sir Allan Smith in 1506. [Draft](../research/Glasgow-3023/jedburgh-stirling-high-street-2026-12-27.wiki) |
+| [John Glasgow (Glasgow-1095)](https://www.wikitree.com/wiki/Glasgow-1095) | OPEN | Trace the Smyth family through the western title, distinguish the 1506 buyer from the 1513 witness, and compare the Glasgow and Stirling records. [Draft](../research/Glasgow-1095/jedburgh-stirling-high-street-2026-12-27.wiki) |
+
+## The Briggait carter and the St Roch properties · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jonet (Glasgow) Pady (Glasgow-3917)](https://www.wikitree.com/wiki/Glasgow-3917) | OPEN | Identify a carter at the Briggait holding in 1585 and distinguish the two Padyne admissions in 1599. [Draft](../research/Glasgow-3917/briggait-walkergait-2026-12-27.wiki) |
+| [Archibald Glasgow (Glasgow-1097)](https://www.wikitree.com/wiki/Glasgow-1097) | OPEN | Compare the separate Beith properties to locate the tenement Archibald and Isobell bought in 1551. [Draft](../research/Glasgow-1097/briggait-walkergait-2026-12-27.wiki) |
+| [Robert Glasgow (Glasgow-1096)](https://www.wikitree.com/wiki/Glasgow-1096) | OPEN | Trace the northern boundary of Robert’s property and test its possible identification with Walter Lufe’s land. [Draft](../research/Glasgow-1096/briggait-walkergait-2026-12-27.wiki) |
+
+## The Quothquan tenants · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow (Glasgow-4531)](https://www.wikitree.com/wiki/Glasgow-4531) | OPEN | Identify the twelve recurring names in the Carnwath court lists and the 44 acres at Newmains in the deed of 1560. [Draft](../research/Glasgow-4531/quothquan-tenants-2026-12-27.wiki) |
+| [Thomas Glasgow (Glasgow-4528)](https://www.wikitree.com/wiki/Glasgow-4528) | OPEN | Identify the twelve recurring names in the Carnwath court lists and the 44 acres at Newmains in the deed of 1560. [Draft](../research/Glasgow-4528/quothquan-tenants-2026-12-27.wiki) |
+| [James Glasgow (Glasgow-3910)](https://www.wikitree.com/wiki/Glasgow-3910) | OPEN | Distinguish the Biggar Kello and Threipland marriage from James’s own household and trace the earlier Newmains association. [Draft](../research/Glasgow-3910/quothquan-tenants-2026-12-27.wiki) |
+
+## Hanover and Beaver · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Samuel Glasgow (Glasgow-1134)](https://www.wikitree.com/wiki/Glasgow-1134) | OPEN | Reconsider the Hanover justice using the 1803 district list, the 1810 and 1820 households and the survey of Encouragement. Keep the Cecil and Ohio identifications open. [Draft](../research/Glasgow-1134/hanover-and-beaver-2026-12-27.wiki) |
+| [Samuel Glasgow (Glasgow-3175)](https://www.wikitree.com/wiki/Glasgow-3175) | OPEN | Reopen the 1791 justice identification. A Samuel still appears in the district list in 1803, two years after this man’s reported death. [Draft](../research/Glasgow-3175/hanover-and-beaver-2026-12-27.wiki) |
+| [Ezekiel Glasgow (Glasgow-1135)](https://www.wikitree.com/wiki/Glasgow-1135) | OPEN | Confirm the death date and original burial ground. Compare the conflicting birth and installation dates with the church histories, epitaph and Beaver will index. [Draft](../research/Glasgow-1135/hanover-and-beaver-2026-12-27.wiki) |
+
+## Holkham register · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4063) | OPEN | Flag the same-day Stephens entry at Holkham and distinguish the reported death from the burial indexes. Keep Glasgow pending a line-by-line check of the register. [Draft](../research/Glasgow-4063/holkham-2026-12-27.wiki) |
+
+## Pennsylvania and the Wilson family in Iowa · 27 December 2026
+
+[Compare the seven sons and three pairs of possible duplicate profiles](../research/ancestry-connections/antis-cambria-clearfield-and-logan-2026-12-27.md). Keep the two men named Joseph and the two generations of Richard Taylor distinct. The family evidence is graded for review.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Elizabeth Jane Bell](https://www.wikitree.com/wiki/Bell-17746) | OPEN | A grandson’s account describes the wife of the pioneer John Glasgow in Cambria as a Bell. Their children included Hannah Shoff and the John and James whose farms were next to each other in White Township. [Draft](../research/Bell-17746/pennsylvania-2026-12-27.wiki) |
+| [Mary Bell](https://www.wikitree.com/wiki/Bell-8342) | OPEN | Mary, aged 67, was recorded as William McCracken’s wife in Lawrence Township in 1880. The next household was that of Hezekiah McCracken and Jane. [Draft](../research/Bell-8342/pennsylvania-2026-12-27.wiki) |
+| [Margaret Matilda Bloom](https://www.wikitree.com/wiki/Bloom-1958) | OPEN | Maggie M. Bloom, daughter of Abram and Mary, married William B. Glasgow on 6 April 1893. The McCracken account identifies her as the daughter of Abram Bloom of Jordan. At Knox in 1900 Margaret M. was recorded with Blair and his mother Sarah. [Draft](../research/Bloom-1958/pennsylvania-2026-12-27.wiki) |
+| [Elizabeth R. Douglass](https://www.wikitree.com/wiki/Douglass-1765) | OPEN | Elizabeth and James Glasgow appear in White Township in 1850 and 1860. In the latter year the family included Eliza, Nancy, Lydia and William E. The household next door was that of John Glasgow and Sarah. [Draft](../research/Douglass-1765/pennsylvania-2026-12-27.wiki) |
+| [George Emfield](https://www.wikitree.com/wiki/Emfield-56) | OPEN | George and his wife Rachael A. were living in Logan Township in 1880 with his mother-in-law Sarah Glasgow. Rachael’s notice names her parents Joseph H. Glasgow and Sarah McCracken. [Draft](../research/Emfield-56/pennsylvania-2026-12-27.wiki) |
+| [Joel A. Gates](https://www.wikitree.com/wiki/Gates-2715) | OPEN | Joel A. Gates married Catherine Bell Glasgow. She is identified with him in her brother’s family history and in the Beaver Valley cemetery list. The same compilation gives Frank J. Gates as a son. [Draft](../research/Gates-2715/pennsylvania-2026-12-27.wiki) |
+| [Annie Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasglow-1) | OPEN | The family list of George L. Glasgow identifies his sister Anna by her husband Christopher Shoff. The household of John and Sarah Glasgow includes an Elizabeth, aged three in 1850 and thirteen in 1860. [Draft](../research/Glasglow-1/pennsylvania-2026-12-27.wiki) |
+| [Hannah W (Glasgow) Shoff](https://www.wikitree.com/wiki/Glasgow-1187) | OPEN | Hannah Shoff is named as one of the four married daughters of the settler John Glasgow in the life of her nephew George. The account calls her mother a Bell and names her brothers John and James. [Draft](../research/Glasgow-1187/pennsylvania-2026-12-27.wiki) |
+| [Martin Luther Glasgow](https://www.wikitree.com/wiki/Glasgow-1188) | OPEN | Martin L. Glasgow was born on 6 June 1858 and appears as Martin L., two, in John and Sarah’s household in 1860. His account of the 118-acre farm traces the land back to his grandfather John. [Draft](../research/Glasgow-1188/pennsylvania-2026-12-27.wiki) |
+| [Joseph H. Glasgow](https://www.wikitree.com/wiki/Glasgow-146) | OPEN | The shared spring identifies Richard’s son Joseph. Separate the Logan farmer from Jennie Houck’s father, a tailor. [Draft](../research/Glasgow-146/pennsylvania-2026-12-27.wiki) |
+| [William Blair Glasgow](https://www.wikitree.com/wiki/Glasgow-147) | OPEN | William Blair Glasgow is the boy W. B., six, who follows Joseph and Sarah’s family over the page in 1870. William B. and Maggie Bloom were married on 6 April 1893. Blair’s mother Sarah was living in his household in Knox in June 1900. The state death index places W. Blair at Ferguson Township in 1938. [Draft](../research/Glasgow-147/pennsylvania-2026-12-27.wiki) |
+| [Joseph Albert Glasgow](https://www.wikitree.com/wiki/Glasgow-148) | OPEN | Joseph was a boy of nine in the home of Joseph and Sarah Glasgow in Logan Township in 1870. The McCracken account names his wife Dora. Joseph A. and Dora were in Antis Township with their children in June 1900. [Draft](../research/Glasgow-148/pennsylvania-2026-12-27.wiki) |
+| [Rachael Glasgow](https://www.wikitree.com/wiki/Glasgow-149) | OPEN | Rachael was the daughter of Joseph H. Glasgow and Sarah McCracken. In 1880 she was living in Logan with her husband George and her mother Sarah. Her own notice gives Ann, consistent with the A. in the household and the death index for 13 April 1918. [Draft](../research/Glasgow-149/pennsylvania-2026-12-27.wiki) |
+| [Richard Taylor Glasgow](https://www.wikitree.com/wiki/Glasgow-150) | OPEN | Richard Taylor Glasgow, called Taylor in 1900, was a son of Joseph Glasgow and Sarah McCracken. The McCracken account identifies his wife Sophia and the family in Jordan Township. The 1900 census lists ten children in the household. The state index gives 7 June 1907 for his death. [Draft](../research/Glasgow-150/pennsylvania-2026-12-27.wiki) |
+| [Mary Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-151) | OPEN | Mary, aged eight in Logan in 1860, appears as Mary J., eighteen, ten years later. Both the account of Sarah McCracken’s family and the obituary of Joseph Glasgow identify Mary Jane as the wife of Hezekiah McCracken. [Draft](../research/Glasgow-151/pennsylvania-2026-12-27.wiki) |
+| [Levi Glasgow](https://www.wikitree.com/wiki/Glasgow-152) | OPEN | Levi appears with Joseph and Sarah in two censuses. The family history names his wife Catherine, and his own obituary gives his parents in full as Joseph H. Glasgow and Sarah McCracken. [Draft](../research/Glasgow-152/pennsylvania-2026-12-27.wiki) |
+| [Martha Glasgow](https://www.wikitree.com/wiki/Glasgow-153) | OPEN | Martha, one in 1860 and eleven in 1870, lived with Joseph and Sarah Glasgow in Logan. [Draft](../research/Glasgow-153/pennsylvania-2026-12-27.wiki) |
+| [Jennie M. Glasgow](https://www.wikitree.com/wiki/Glasgow-154) | OPEN | The father-in-law’s trade identifies Jennie with the McVeytown family. Separate her from the Logan farmer’s daughter Mary Jane. [Draft](../research/Glasgow-154/pennsylvania-2026-12-27.wiki) |
+| [John Glasgow of Antis](https://www.wikitree.com/wiki/Glasgow-1549) | OPEN | The 1825 will and three family accounts connect seven sons. James and Taylor held the Antis farm together in 1830. [Draft](../research/Glasgow-1549/pennsylvania-2026-12-27.wiki) |
+| [Sarah G. Glasgow](https://www.wikitree.com/wiki/Glasgow-155) | OPEN | There were two girls called Sarah Glasgow, each three in 1860. One was with the tailor Joseph in McVeytown and the other with the farmer Joseph in Logan. Each family included a Mary aged eight. [Draft](../research/Glasgow-155/pennsylvania-2026-12-27.wiki) |
+| [Richard Glasgow](https://www.wikitree.com/wiki/Glasgow-1551) | OPEN | Richard died at home on 16 February 1859. His estate case identifies Joseph and a distinct, older Richard Taylor as half-brothers. [Draft](../research/Glasgow-1551/pennsylvania-2026-12-27.wiki) |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1552) | OPEN | William Glasgo, a farmer in Beccaria Township, appears in 1850 with the unusual birthplace “on the ocean”. The family account of Andrew identifies William’s father as John, his wife as Mary Femalman, and their children as Thomas, Margaret, Andrew, George W., Sarah, Elizabeth, Martha and Anthony. It gives William’s death as 7 February 1853. [Draft](../research/Glasgow-1552/pennsylvania-2026-12-27.wiki) |
+| [Matthew Glasgow](https://www.wikitree.com/wiki/Glasgow-1553) | OPEN | Matthew Glasgow was a millwright. The account of his son John names Sarah Drake as his first wife and Ruth Corbin as his second. Matthew bought the Copeland mills in 1833, went west in 1847 and died at Pittsburgh in May 1849 on the return journey. [Draft](../research/Glasgow-1553/pennsylvania-2026-12-27.wiki) |
+| [Mary Jane Glasgow McCracken](https://www.wikitree.com/wiki/Glasgow-177) | OPEN | Mary Jane was a daughter of Joseph H. Glasgow and Sarah McCracken. Joseph’s death notice and the McCracken family history name her husband Hezekiah. In 1880 the couple lived next door to William and Mary McCracken. In 1900 Jane gave July 1852 as her birth month and reported eleven births and nine surviving children. [Draft](../research/Glasgow-177/pennsylvania-2026-12-27.wiki) |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1984) | OPEN | John of Antis left $50 to a son Samuel. The life of a McVeytown nephew places his uncle Samuel near Three Springs. The tax list names a single Samuel, and in 1831 Jacob Wise’s survey shows land now belonging to the widow and heirs of Samuel Glasco. [Draft](../research/Glasgow-1984/pennsylvania-2026-12-27.wiki) |
+| [James Glasgow of Antis](https://www.wikitree.com/wiki/Glasgow-2577) | OPEN | James Glasgow and his brother Taylor were the executors and joint heirs of their father John in Antis. In 1830 the brothers were assessed together for 320 acres, four horses and four cows. [Draft](../research/Glasgow-2577/pennsylvania-2026-12-27.wiki) |
+| [Margarette Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-2798) | OPEN | The entry for Andrew Jackson Glasgow identifies his sister Margaret by her exact birthday, 15 August 1827. Their parents were William and Mary. Margaret married Jackson Wilson and lived in Missouri. An Andrew J. Willson and Margarett aged 23 appear in Clark County in 1850. [Draft](../research/Glasgow-2798/pennsylvania-2026-12-27.wiki) |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2875) | OPEN | The son John in the 1825 Antis will is best identified as the settler in Cambria. The Pennsylvania evidence gives no secure father for the John recorded in Glasgow in 1782. [Draft](../research/Glasgow-2875/pennsylvania-2026-12-27.wiki) |
+| [Nancy (Glasgow) Brubaker](https://www.wikitree.com/wiki/Glasgow-2939) | OPEN | Nancy J. Brubaker died at Sankertown, Cambria County, on 14 February 1926. The Pennsylvania death index gives certificate 22244. The Brubaker compilation identifies her as Nancy Jane Glasgow, wife of Jacob Brubaker. [Draft](../research/Glasgow-2939/pennsylvania-2026-12-27.wiki) |
+| [Samuel L. Glasgow](https://www.wikitree.com/wiki/Glasgow-3132) | OPEN | Pennsylvania College lists Samuel L. Glasgow of Williamsburg among its non-graduates. His entry refers to 1842–48, the freshman class, the Philomathaean Society and his later legal career at Huntingdon. [Draft](../research/Glasgow-3132/pennsylvania-2026-12-27.wiki) |
+| [Hannah Etta Glasgow](https://www.wikitree.com/wiki/Glasgow-35) | OPEN | Hannah, aged 22, lived with Taylor Glasgow and Ann in Antis Township in 1850. James, Angeline and Mary follow her in the return. The household continues over the page. [Draft](../research/Glasgow-35/pennsylvania-2026-12-27.wiki) |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-3554) | OPEN | The history of Andrew Jackson Glasgow and Martha identifies Samuel as their son, born on 25 December 1858. It calls his wife Vene Trier. Their family included A. J., Mary Jane, Frank and Eddie. [Draft](../research/Glasgow-3554/pennsylvania-2026-12-27.wiki) |
+| [Taylor Wilson Glasgow](https://www.wikitree.com/wiki/Glasgow-36) | OPEN | Taylor Wilson Glasgow, with his brother James, received the home farm in the 1825 will of John Glasgow. The assessment of 1830 puts them together on 320 acres, and the two farms in 1850 had matching acreages. [Draft](../research/Glasgow-36/pennsylvania-2026-12-27.wiki) |
+| [James Albert Glasgow](https://www.wikitree.com/wiki/Glasgow-45) | OPEN | James, husband of Elizabeth Groff, was living in Jackson Township, Osage County, Missouri, in 1850. A second James Glasgow was farming near his brother Taylor in Antis Township in Pennsylvania that same year. Both households had a Caroline. [Draft](../research/Glasgow-45/pennsylvania-2026-12-27.wiki) |
+| [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-4518) | OPEN | Sarah’s Scottish record needs to be distinguished from the family of John Glasgow of Antis in Pennsylvania. His will names nine children, including daughters Hannah and Jane. [Draft](../research/Glasgow-4518/pennsylvania-2026-12-27.wiki) |
+| [John S. Glasgow](https://www.wikitree.com/wiki/Glasgow-657) | OPEN | John was born on 12 January 1817 according to the account of his son George. His wife Sarah Leamer and his father John are named in the histories of the farm. In 1850 and 1860 John’s family lived next to his brother James in White Township. [Draft](../research/Glasgow-657/pennsylvania-2026-12-27.wiki) |
+| [John Hudson Glasgow](https://www.wikitree.com/wiki/Glasgow-658) | OPEN | The biography of John Hudson Glasgow gives his birth on 17 March 1861, names his parents John Glasgow and Sarah Leamer and identifies George as his brother. [Draft](../research/Glasgow-658/pennsylvania-2026-12-27.wiki) |
+| [George L Glasgow](https://www.wikitree.com/wiki/Glasgow-662) | OPEN | George L. Glasgow was born on the family farm on 8 October 1844. He appears with John and Sarah and the family next door to James in 1850 and again in 1860. His own account names both parents and the pioneer grandfather John. [Draft](../research/Glasgow-662/pennsylvania-2026-12-27.wiki) |
+| [John Glasgow of Cambria](https://www.wikitree.com/wiki/Glasgow-664) | OPEN | John Glasgow settled near the later village of Glasgow in Cambria County about 1818. His grandson George identifies the pioneer’s wife as a Bell and lists their children Eliza Noble, Jane Smiley, Hannah Shoff, Mary Ann Calderwood, John and James. John died in 1845. [Draft](../research/Glasgow-664/pennsylvania-2026-12-27.wiki) |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-665) | OPEN | James was one of two sons of the early Cambria settler John Glasgow and his wife Bell. In both 1850 and 1860 James and Elizabeth lived beside James’s brother John in White Township. In the later return Eliza, Nancy, Lydia and William E. occur between John and the younger girls. [Draft](../research/Glasgow-665/pennsylvania-2026-12-27.wiki) |
+| [William E Glasgow](https://www.wikitree.com/wiki/Glasgow-666) | OPEN | William E., aged nine, is listed with James and Elizabeth Glasgow in 1860. Eliza, Nancy and Lydia precede him and Sarah, Elizabeth and Edith follow. [Draft](../research/Glasgow-666/pennsylvania-2026-12-27.wiki) |
+| [Eliza E (Glasgow) Troxell](https://www.wikitree.com/wiki/Glasgow-668) | OPEN | Eliza was three in 1850 and thirteen in 1860 with James and Elizabeth. In each census the neighbouring family of John and Sarah also had a girl called Eliza. [Draft](../research/Glasgow-668/pennsylvania-2026-12-27.wiki) |
+| [Ida C Glasgow](https://www.wikitree.com/wiki/Glasgow-734) | OPEN | Ida was aged one in 1870 and eleven in 1880. The family history gives 20 December 1868 as her birthday. Her first husband Samuel Gallaher died at Utahville and left a son Hiram W. With William Reynold she had Raymond and twins Clair and Clyde. [Draft](../research/Glasgow-734/pennsylvania-2026-12-27.wiki) |
+| [Francis I. Glasgow](https://www.wikitree.com/wiki/Glasgow-735) | OPEN | Francis, aged one, appears as a son of Andrew J. Glasgow in 1880. Martha was Andrew’s wife and Mary was his mother. [Draft](../research/Glasgow-735/pennsylvania-2026-12-27.wiki) |
+| [Henry Glasgow](https://www.wikitree.com/wiki/Glasgow-736) | OPEN | The Gulich census of 1880 identifies Henry, aged three, as a son of Andrew J. Glasgow. [Draft](../research/Glasgow-736/pennsylvania-2026-12-27.wiki) |
+| [Catharine M. Glasgow](https://www.wikitree.com/wiki/Glasgow-737) | OPEN | Catherine M., aged six, was enumerated with Andrew and Martha in Gulich in June 1880 as a daughter of Andrew. [Draft](../research/Glasgow-737/pennsylvania-2026-12-27.wiki) |
+| [John A. Glasgow](https://www.wikitree.com/wiki/Glasgow-738) | OPEN | John A., aged nine, was identified as Andrew’s son in 1880. The biography gives John’s birth on 14 March 1871. He was unmarried and at home when the history was prepared. [Draft](../research/Glasgow-738/pennsylvania-2026-12-27.wiki) |
+| [Hester Glasgow](https://www.wikitree.com/wiki/Glasgow-739) | OPEN | Hester was three in 1870 and thirteen in 1880. The account of her parents gives her birthday as 2 February 1867 and names her husband Flem Mulholland. Their children included Clair, Bessie, Millard, Celia, Maud and Effie. [Draft](../research/Glasgow-739/pennsylvania-2026-12-27.wiki) |
+| [George W. Glasgow](https://www.wikitree.com/wiki/Glasgow-740) | OPEN | George W. was nine in July 1870 and nineteen in June 1880. Andrew and Martha’s family history gives his birth as 14 August 1860 and reports that he died unmarried at 33. [Draft](../research/Glasgow-740/pennsylvania-2026-12-27.wiki) |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-741) | OPEN | Samuel was born on Christmas Day 1858 according to the account of his father Andrew Jackson Glasgow. He was aged one in 1860, eleven in 1870 and twenty-one in 1880. The history identifies his wife as Vene Trier. [Draft](../research/Glasgow-741/pennsylvania-2026-12-27.wiki) |
+| [Andrew Jackson Glasgow](https://www.wikitree.com/wiki/Glasgow-742) | OPEN | Andrew Jackson Glasgow was born on 15 September 1829 according to his family history. His parents were William and Mary. He was in the Beccaria household in 1850 and farming at Gulich with his wife Martha and their son Samuel by 1860. Mary later appears explicitly as Andrew’s mother. [Draft](../research/Glasgow-742/pennsylvania-2026-12-27.wiki) |
+| [Martha March Glasgow](https://www.wikitree.com/wiki/Glasgow-743) | OPEN | Martha M., born 29 March 1882, was still at home when the history of her parents Andrew and Martha Glasgow was compiled. [Draft](../research/Glasgow-743/pennsylvania-2026-12-27.wiki) |
+| [Catherine Bell Glasgow](https://www.wikitree.com/wiki/Glasgow-774) | OPEN | Catherine Bell Glasgow married Joel A. Gates. The life of George L. Glasgow identifies her among his siblings. The Beaver Valley Cemetery account gives her birth on 28 December 1849, death on 4 April 1902 and parents John Glasgow and Sarah Leamer. [Draft](../research/Glasgow-774/pennsylvania-2026-12-27.wiki) |
+| [Margaret Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-834) | OPEN | Margaret was born on 15 August 1827. Her brother Andrew’s family history names her parents William and Mary Glasgow and says she went to Missouri with Jackson Wilson. In 1850 Andrew J. Willson, a cooper, was living in Clark County with Margarett, 23, and George, one. [Draft](../research/Glasgow-834/pennsylvania-2026-12-27.wiki) |
+| [George A. Houck](https://www.wikitree.com/wiki/Houck-735) | OPEN | George A. Houck was enumerated with Jennie in Altoona in 1870 and 1880. His household in 1880 included sons Joseph and Howard, father-in-law Joseph Glasgow and sister-in-law Sarah G. [Draft](../research/Houck-735/pennsylvania-2026-12-27.wiki) |
+| [Howard G. Houck](https://www.wikitree.com/wiki/Houck-843) | OPEN | Howard was a son of George Houck. In 1880 he lived in Altoona with George and Jennie. The household included the tailor Joseph Glasgow and Sarah G., identified as George’s father-in-law and sister-in-law. [Draft](../research/Houck-843/pennsylvania-2026-12-27.wiki) |
+| [Joseph Glasgow Houck](https://www.wikitree.com/wiki/Houck-844) | OPEN | Joseph was a son of George Houck. In 1880 he lived in Altoona with George and Jennie. The household included the tailor Joseph Glasgow and Sarah G., identified as George’s father-in-law and sister-in-law. [Draft](../research/Houck-844/pennsylvania-2026-12-27.wiki) |
+| [Margaret Hunter](https://www.wikitree.com/wiki/Hunter-18237) | OPEN | Margaret, wife of John Glasgow of Antis, survived to be provided for in his will of January 1825. He made arrangements for her rooms and supplies as the home farm passed to James and Taylor. [Draft](../research/Hunter-18237/pennsylvania-2026-12-27.wiki) |
+| [Sarah J. Leamer](https://www.wikitree.com/wiki/Leamer-31) | OPEN | Sarah Leamer and John Glasgow were the parents of George, Martin, John Hudson and their sisters on the family farm in Cambria. The White Township schedules record the family next to John’s brother James in two successive censuses. [Draft](../research/Leamer-31/pennsylvania-2026-12-27.wiki) |
+| [Robert McCracken](https://www.wikitree.com/wiki/McCracken-104) | OPEN | Robert McCracken and his wife, called Rachael Straw in the family account, had among their children William, born in 1807, and Sarah, born in 1823. The account follows William’s son Hezekiah and Sarah’s daughter Mary Jane Glasgow to their marriage. [Draft](../research/McCracken-104/pennsylvania-2026-12-27.wiki) |
+| [William McCracken](https://www.wikitree.com/wiki/McCracken-138) | OPEN | William, born in 1807, is the first son in the family list of Robert McCracken and his wife Straw. His son Hezekiah married Jane Glasgow, daughter of William’s sister Sarah. [Draft](../research/McCracken-138/pennsylvania-2026-12-27.wiki) |
+| [Sarah McCracken](https://www.wikitree.com/wiki/McCracken-140) | OPEN | Withdraw the 1878 death. Sarah was still living with her son Blair in Knox on 15 June 1900. [Draft](../research/McCracken-140/pennsylvania-2026-12-27.wiki) |
+| [Hezekiah McCracken](https://www.wikitree.com/wiki/McCracken-678) | OPEN | The McCracken history identifies Hezekiah as William’s son and names his wife Jane Glasgow. In 1880 the couple lived beside William and Mary. In June 1900 Hezekiah and Jane had nine children at home, including Clyde, William and Blair. [Draft](../research/McCracken-678/pennsylvania-2026-12-27.wiki) |
+| [Martha Spangle](https://www.wikitree.com/wiki/Spangle-58) | OPEN | Martha was living at Gulich with Andrew Jackson Glasgow and their son Samuel by 1860. George Spangler, 22, and the older Mary Glasgow were also at home. The next two censuses show the growing family. [Draft](../research/Spangle-58/pennsylvania-2026-12-27.wiki) |
+| [Rachina Straw](https://www.wikitree.com/wiki/Straw-33) | OPEN | The McCracken family account calls Robert’s wife Rachael, daughter of Nicholas Straw, and places her death in 1857 at the age of 72. William and Sarah appear among the children. [Draft](../research/Straw-33/pennsylvania-2026-12-27.wiki) |
+| [Virbeena Trier](https://www.wikitree.com/wiki/Trier-238) | OPEN | The history of her husband’s family calls her Vene Trier. Her husband Samuel Glasgow was born on 25 December 1858. The account names their children A. J., Mary Jane, Frank and Eddie. [Draft](../research/Trier-238/pennsylvania-2026-12-27.wiki) |
+| [Ann (Walker) Glasgow](https://www.wikitree.com/wiki/Walker-4533) | OPEN | Ann was aged 48 with Taylor Glasgow and the children in Antis Township in 1850. The return includes Hannah, 22. In 1870 Taylor and Ann were with Angeline and Francis. [Draft](../research/Walker-4533/pennsylvania-2026-12-27.wiki) |
+| [Erastus Wilson](https://www.wikitree.com/wiki/Wilson-112695) | OPEN | Erastus Wilson of Grand River married Mamie E. Williams on 13 March 1898. The Decatur County entry gives his birthplace as Clark County, Missouri, and his parents as A. J. Wilson and M. J. Glasco. [Draft](../research/Wilson-112695/pennsylvania-2026-12-27.wiki) |
+| [John Barnes Wilson](https://www.wikitree.com/wiki/Wilson-57849) | OPEN | John B. Wilson, a labourer born in Missouri, applied with Mary E. Fullerton for a licence on 1 June 1895. B. F. Wilson, 27, supported the application. The return gives 2 June for the wedding. [Draft](../research/Wilson-57849/pennsylvania-2026-12-27.wiki) |
+| [Andrew Jackson Wilson](https://www.wikitree.com/wiki/Wilson-57909) | OPEN | Andrew J. Willson was a Pennsylvania-born cooper in Clark County, Missouri, in 1850. In his household were Margarett, 23, and George, one. The history of Andrew Glasgow’s family identifies Jackson Wilson as the husband of Margaret Glasgow. [Draft](../research/Wilson-57909/pennsylvania-2026-12-27.wiki) |
+| [Miriam Malissa Wilson](https://www.wikitree.com/wiki/Wilson-78952) | OPEN | The Clark County marriage compilation records Miriam M. Wilson with Asa M. Bodkin on 5 November 1876. [Draft](../research/Wilson-78952/pennsylvania-2026-12-27.wiki) |
+
+### Unresolved identities
+
+- [Mary Femalman](new-people/1850_United_States_Pennsylvania_Clearfield_County_Mary_Femalman.md) · HOLD · The Mary of William Glasgo’s household in Beccaria lived with Andrew in Gulich. The 1880 census calls her his mother. The 1898 account gives her surname as Femalman. Its spelling and her reported death in 1893 need independent verification.
+- [Isabella Kinney](new-people/1850_United_States_Pennsylvania_Blair_County_Isabella_Kinney.md) · HOLD · Isabella was Richard Glasgow’s third wife and the mother of his son Richard Taylor. The 1866 litigation names her as Isabella Kinney. Kinney is a name used in the case. Her birth surname remains open.
+- [Richard Taylor Glasgow](new-people/1850_United_States_Pennsylvania_Blair_County_Richard_Taylor_Glasgow.md) · HOLD · The son of Richard and Isabella appears aged 16 in Antis and 27 next door to Joseph in Logan. A case reported in 1866 identifies the two men as half-brothers. He was an uncle of the younger Richard Taylor who married Sophia Hunter.
+- [Joseph Glasgow](new-people/1860_United_States_Pennsylvania_Mifflin_County_Joseph_Glasgow.md) · HOLD · A tailor in McVeytown in 1860, Joseph was living with George and Jennie Houck as a widowed father-in-law in 1880. A different Joseph farmed in Logan at the same time. Their daughters of similar names and ages complicate identification.
+- [Margaret Glasgow](new-people/1860_United_States_Pennsylvania_Mifflin_County_Margaret_Glasgow.md) · HOLD · Margaret, aged 29 in 1860, lived with the tailor Joseph Glasgow and two young girls in McVeytown. She was probably their mother. Glasgow is her household surname. The census does not supply her maiden name, and Joseph was a widower by 1880.
+- [B. F. Wilson](new-people/1891_United_States_Iowa_Decatur_County_B_F_Wilson.md) · HOLD · The groom who married Susanah Smith in Decatur County is probably the Benjamin in the Richland Township census with Susanna. The family names and an affidavit suggest he was a brother of John and Erastus. The middle initial of his mother and the state of his birth need checking.
+
+## Kilwinning, Churchville and Perry Point — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Dr Robert Harris Archer](https://www.wikitree.com/wiki/Archer-5506) | OPEN | Identify the elder physician, his wife Mary and their son Thomas. [Draft](../research/Archer-5506/archer-stump-2026-12-26.wiki) and [evidence](../research/Archer-5506/findings.md). |
+| [Mary Stump](https://www.wikitree.com/wiki/Stump-2022) | OPEN | Compare her 1805 licence with her father’s Perry Point bequest. [Draft](../research/Stump-2022/archer-stump-2026-12-26.wiki) and [evidence](../research/Stump-2022/findings.md). |
+| [John Stump of Perry Point](https://www.wikitree.com/wiki/Stump-831) | OPEN | Distinguish John from his son and record his daughter Mary Archer and granddaughter Hannah. [Draft](../research/Stump-831/archer-stump-2026-12-26.wiki) and [evidence](../research/Stump-831/findings.md). |
+
+- [Andrew Martain](new-people/1728_Scotland_Ayrshire_Kilwinning_Andrew_Martain.md) · Hold for identity review. 5 sources.
+- [Eliza Schaeffer](new-people/1807_United_States_Maryland_Baltimore_Eliza_Schaeffer.md) · Hold for identity review. 11 sources.
+- [Thomas Archer](new-people/1841_United_States_Maryland_Harford_County_Thomas_Archer.md) · Ready for duplicate recheck. 16 sources.
+- [Helen Theresa Gough](new-people/1852_United_States_Maryland_Harford_County_Helen_Theresa_Gough.md) · Ready for duplicate recheck. 11 sources.
+- [Harry Dorsey Gough](new-people/1867_United_States_Maryland_Harford_County_Harry_Dorsey_Gough.md) · Ready for duplicate recheck. 5 sources.
+
+## Deer Creek, Baltimore and the West Nottingham taxpayer — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2104) | OPEN | Retain the four children and stated minority in the Gazette, the grandfather, answer and competing Cecil households. Correct the blanket age inference and add the doctor’s fifth child and his estate. |
+| [George Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2105) | OPEN | Retain the minority, marital uncertainty, census and cemetery references. Explain the insertion of George before Robert, and distinguish him from his nephew. |
+| [Susanna Pannell (Glasgow) Archer](https://www.wikitree.com/wiki/Glasgow-2106) | OPEN | Retain the newspaper, marriage date and index, census and burial. Distinguish licence from wedding and explain the two men named James Glasgow Archer. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2107) | OPEN | Retain both Jameses, age qualification, Gazette and grave. Add the will, the three forms of the wife’s name and the death return. |
+| [Deliverance Hanna (Glasgow) Lee](https://www.wikitree.com/wiki/Glasgow-199) | OPEN | Retain the public account of the 1837 age problem, direct image citation, the earlier memorial citations and conflicting death day. Add the licence, farm and will settlement. |
+| [Elizabeth (Glasgow) Clendenin](https://www.wikitree.com/wiki/Glasgow-2103) | OPEN | Keep the Bible, descendants, date checks, guardian and 1837 difficulty. Add the testimony that identifies the Hanna witnesses. |
+| [Apphia (Moores) Glasgow](https://www.wikitree.com/wiki/Moores-284) | OPEN | Keep the parent links, marriage, sibling, two children, original quotations and qualification about 1791. Add the evidence from the Hanna and Moores estates. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2870) | OPEN | Keep the family Bible, relocated graves, Boydston suggestion, disputed sons, Cecil comparisons, Scottish and postal records. Add the two tax dates with separate identity limits. |
+| [Robert Harris Archer](https://www.wikitree.com/wiki/Archer-5114) | OPEN | Retain the parents, both Lee marriages, four children, dates, cemetery and numbered citations. Add the census images, the service of three generations as elders and the Archer wills. |
+
+### Elizabeth Glasgow, the fifth child
+
+[Hold for identity review](new-people/1823_United_States_Maryland_Harford_County_Elizabeth_Glasgow.md). Keep the wife and the daughter distinct. Compare estate dockets JA 1, pp. 104 and 109 and Pannell’s diary before assigning burial details.
+
+For the four adult children check Eliza Schaeffer against existing profiles before attachment. For Robert Harris Archer check Thomas independently of Dr Robert Harris Archer. The two men named James Glasgow Archer are uncle and nephew.
+
+## Two Georges at Nethermains and the families of their wives — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1058) | OPEN | Distinguish the 1728 groom and the 1743 petitioner from the boy born in 1729. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-3312) | OPEN | Withdraw the 1768 death and separate three dated proceedings concerning Nethermains. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3315) | OPEN | Test the 1763 matriculation against two generations at Nethermains. |
+| [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-3316) | OPEN | Restore the groom’s full surname and distinguish the two William Gardners of Ladykirk. |
+| [Margaret Buchanan](https://www.wikitree.com/wiki/Buchanan-12640) | OPEN | Correct the testament attribution and identify William of Drumakill as Margaret’s father. |
+| [Margaret (Martin) Glasgow](https://www.wikitree.com/wiki/Martin-103040) | OPEN | Name Andrew Martain as the bride’s father and separate the conflicting Ashinyards generations. |
+| [Catharine Baird](https://www.wikitree.com/wiki/Baird-5776) | OPEN | Restore William Baird and Jennet Tod to the account of their daughter’s 1703 marriage. |
+| [Michael Glasgow](https://www.wikitree.com/wiki/Glasgow-1406) | OPEN | Add the named parents of the 1703 bride and distinguish the two daughters named Elizabeth. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-4165) | OPEN | Explain the full maternal surname in the three indexed Irvine baptisms and separate the proposed earlier identity. |
+
+### Checks before making family changes
+
+- Compare Andrew Martain with the preacher’s testament before choosing a WikiTree identity. Keep the two George profiles separate pending the estate papers.
+- Withdraw 27 June 1768 as George’s death. His wife Margaret Buchanan had died by that date. The 1796 Carbeth entry concerns another woman.
+- Preserve the 1703 bride’s named parents while checking their incompatible birth estimates.
+
+## Two Cecil County estates and the Harford wards — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-395) | OPEN | Identify William as Robert’s father, withdraw James and Ann, and place Robert’s death in 1789. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2868) | OPEN | Reconstruct the Cecil household from complete wills and accounts and keep the Scottish baptism separate. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2870) | OPEN | Separate the farmer with wife Sarah and conflicting son names from the John associated with Mary Cranmer. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1134) | OPEN | Identify Samuel the son and Ann the granddaughter, then test the Pennsylvania and Ohio evidence. |
+| [Hannah Glasgow](https://www.wikitree.com/wiki/Glasgow-3289) | OPEN | Trace Hannah from Slicer to Orrick through a codicil, two sibling wills and the four-way settlement. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3290) | OPEN | Distinguish father and son and date the son’s death from his renunciation and the distribution. |
+| [Elizabeth Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-3291) | OPEN | Connect Elizabeth Mary Glasgow and Elizabeth Daugherty through her brothers’ wording and the estate account. |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3292) | OPEN | Identify both parents and bound Adam’s death. |
+| [Ezekiel Glasgow](https://www.wikitree.com/wiki/Glasgow-3293) | OPEN | Identify Ezekiel’s parents and six siblings and place his death between the will and its proof. |
+| [Elizabeth (Glasgow) Clendenin](https://www.wikitree.com/wiki/Glasgow-2103) | OPEN | Identify the married minor in Harford County and reconcile the Bible dates. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2104) | OPEN | Identify Robert’s minor son in the 1794 answer and distinguish his four reported children. |
+| [Ann (Hartshorne) Glasgow](https://www.wikitree.com/wiki/Hartshorne-320) | OPEN | Recover Ann’s identity as widow from the account and her role as mother from two sons’ wills. |
+| [Apphia (Moores) Glasgow](https://www.wikitree.com/wiki/Moores-284) | OPEN | Identify the two Moores grandchildren and qualify the proposed 1791 death limit. |
+
+### New Cecil County biographies
+
+The two younger Williams remain on hold while their individual identities are checked. Robert’s former proposed links to James and Ann are withdrawn.
+
+- [William Glasgow senior](new-people/1777_United_States_Maryland_Cecil_County_William_Glasgow_senior.md) · Ready for review
+- [Jonathan Glasgow](new-people/1777_United_States_Maryland_Cecil_County_Jonathan_Glasgow.md) · Ready for review
+- [William Glasgow, son of William](new-people/1777_United_States_Maryland_Cecil_County_William_Glasgow_son_of_William.md) · HOLD
+- [Rose (Glasgow) Cord](new-people/1777_United_States_Maryland_Cecil_County_Rose_Glasgow_Cord.md) · Ready for review
+- [Margaret (Glasgow) McClure, later Cather](new-people/1777_United_States_Maryland_Cecil_County_Margaret_Glasgow_McClure_Cather.md) · Ready for review
+- [William Glasgow, son of James](new-people/1780_United_States_Maryland_Cecil_County_William_Glasgow_son_of_James.md) · HOLD
+
+## The two Scott Township families and their Iowa descendants — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Joseph Finley Glasgow](https://www.wikitree.com/wiki/Glasgow-1958) | OPEN | Document the 1837 inheritance, distinguish the two Iowa cousins and identify the Stiles farmer’s birth and death dates. |
+| [Rosanna (Glasgow) Kane](https://www.wikitree.com/wiki/Glasgow-2558) | OPEN | Identify the 1837 heir, distinguish the earlier Rosanna N. and compare the 1844 purchaser with Thomas Kane. |
+| [Martha (Glasgow) Patton](https://www.wikitree.com/wiki/Glasgow-2559) | OPEN | Identify Martha Ann among Margaret’s heirs and distinguish the two Patton marriages. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2224) | OPEN | Place Robert, aged 18, with John and Elizabeth and distinguish the older Roberts nearby. |
+| [Nancy Margaret (Glasgow) Smith](https://www.wikitree.com/wiki/Glasgow-2560) | OPEN | Distinguish Nancy M. in John’s household from the Nancy of the same age in James’s. |
+| [John Steele Glasgow](https://www.wikitree.com/wiki/Glasgow-2561) | OPEN | Propose Elizabeth Kirkpatrick as mother and distinguish John Steele from the earlier John S. Preserve the date conflicts. |
+| [Eliza Jane (Glasgow) McNeil](https://www.wikitree.com/wiki/Glasgow-2174) | OPEN | Connect Polly McNeil in the marriage list with the mother reported at Eliza’s death. Check the eldest-daughter clause. |
+| [Robert Anderson Glasgow](https://www.wikitree.com/wiki/Glasgow-2175) | OPEN | Place Robert and Mary R. in household 2611, separate the other Roberts and compare the obituary with the child list. |
+| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-2181) | OPEN | Restore the 1821 birth and distinguish the Dexter soldier who died in 1886 from Joseph F. of Davis County. |
+| [William Allen Glasgow](https://www.wikitree.com/wiki/Glasgow-2182) | OPEN | Connect the Kansas veteran to the Oskaloosa enlistment and distinguish William the son from two grandsons. |
+| [James W Glasgow](https://www.wikitree.com/wiki/Glasgow-2183) | OPEN | Compare the Bible copy, reported mother McNeal and the 1827 birth in the printed family. |
+| [Mary (Glasgow) McCreight](https://www.wikitree.com/wiki/Glasgow-808) | OPEN | Use the Ohio marriage and McCreight bequest to place Mary. Preserve both reported birthdays. |
+| [John Nelson Glasgow](https://www.wikitree.com/wiki/Glasgow-2184) | OPEN | Use age 18 in 1850 to test the printed 1823 date. Keep the original reading visible. |
+| [Nancy Ann Glasgow](https://www.wikitree.com/wiki/Glasgow-2185) | OPEN | Distinguish Nancy A. from Nancy M. next door and compare the Littell family evidence. |
+| [Samuel Lyle Glasgow](https://www.wikitree.com/wiki/Glasgow-192) | OPEN | Identify Samuel L. with James and Sarah, compare the will and clarify the two paternal lines. |
+| [John M Glasgow](https://www.wikitree.com/wiki/Glasgow-1965) | OPEN | Separate the children of Margaret Finley and Elizabeth Kirkpatrick, including the two different boys named John. |
+| [James M Glasgow](https://www.wikitree.com/wiki/Glasgow-193) | OPEN | Identify Rosanna in family 2619, add the will’s distinctions between sons and grandsons and explain the William and Samuel lines. |
+| [Margaret (Finley) Glasgow](https://www.wikitree.com/wiki/Finley-3735) | OPEN | Connect Margaret’s married and maiden names to the three named heirs and separate the two land descriptions. |
+| [Malinda Ann (Best) Glasgow](https://www.wikitree.com/wiki/Best-5908) | OPEN | Name Malinda Ann in the Ohio deed, identify the Stiles widow and her children, and document her death. Keep her maiden surname open. |
+| [Elizabeth (Kirkpatrick) Glasgow](https://www.wikitree.com/wiki/Kirkpatrick-5310) | OPEN | Follow Betsey from her 1831 marriage through the 1847 agreement and distinguish her children from Margaret’s heirs. |
+| [Mary (McNeil) Glasgow](https://www.wikitree.com/wiki/McNeil-3468) | OPEN | Identify Polly in the 1817 marriage list. Restore Rosanna to the account of the nine children. |
+| [Sarah (Lyle) Glasgow](https://www.wikitree.com/wiki/Lyle-1916) | OPEN | Distinguish Sarah’s son Samuel from the children of James’s first marriage in the census household. |
+| [John G Glasgow](https://www.wikitree.com/wiki/Glasgow-1959) | OPEN | Identify John G., called Jack, from his parents, wife, Kansas residence and inheritance. Add his reported birth and death dates. |
+| [James Owen Glasgow](https://www.wikitree.com/wiki/Glasgow-1954) | OPEN | Resolve the O. initial in a contemporary notice. Link James in Kansas to his brother William at Stiles. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-1960) | OPEN | Trace Margaret into the Paris family and distinguish her conflicting middle initials. |
+| [Joseph W Glasgow](https://www.wikitree.com/wiki/Glasgow-1961) | OPEN | Identify Wash in both generations of obituaries. Record the 1850 and 1851 conflict and his death at Bonaparte. |
+
+## Mid Calder witnesses and the Corstoun household — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-991) | OPEN | Compare probable William Smyt with the Harwod name in 1586. George of Mureistoun remains the probable father. Keep the merchant, Fisherrow and Easter Newtoun identities separate pending a direct link. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1082) | OPEN | Add the original baptism and the proposed reading William Smyt. James is the recorded father. The older George’s relationship and the last witness remain open. |
+| [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-3163) | OPEN | Trace indexed Corstoun to Corston in the Kirknewton district using the grant of 1632. Keep the manuscript reading qualified and separate Robert’s later identity from the testament family. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4006) | OPEN | Identify where to look for Robert’s promised holding. Compare Corstoun tenants after 1598 without inferring a succession or a Duddingston identity. |
+
+## Early Scottish, Irish and American families — 26 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3528) | OPEN | Replace the Whitecastle father with James Glasgow, Edinburgh weaver and burgess. Review Isobell Duff as probable mother and the Hall groom’s given name. Check Jean’s two accounts before any merge. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3088) | OPEN | Compare the 1677 daughter with the 1705 Hall bride and explain the possible connection to Marion Hall or Bathgate. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4124) | OPEN | Explain the probable route to Marion Hall through Jean, and exclude the much later newspaper namesakes using the probate date. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2682) | OPEN | Compare the weaver’s daughter in the 1705 Hall entry with Jean baptised in 1677. Keep the identification of the two Jean profiles qualified. |
+| [Isobell (Duffe) Glasgow](https://www.wikitree.com/wiki/Duffe-18) | OPEN | Compare the weaver’s daughter in the 1705 Hall entry with Jean baptised in 1677. Keep the identification of the two Jean profiles qualified. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1376) | OPEN | Separate James of Whitecastle from the Edinburgh weaver named in the Hall marriage entry. |
+| [Catharine Glasgow](https://www.wikitree.com/wiki/Glasgow-1162) | OPEN | Document the College parish widow of John Gardiner as a possible later identity. |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-2712) | OPEN | Preserve both confident parents on WikiTree. Distinguish Alexander’s 29 November baptism from the unsupported birth day. |
+| [Matthew Glasgow](https://www.wikitree.com/wiki/Glasgow-2466) | OPEN | Cite the full Kilwinning baptism transcript naming Jean Wyllie and mark the existing mother confident. Keep all three date readings distinct. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4120) | OPEN | Cite the full Irvine baptism transcript naming Marion Rae and mark the existing mother confident. Keep Margaret Rae’s 1721 entry distinct. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1132) | OPEN | Cite the full Irvine baptism transcript naming Agnes Ferguson and mark the existing mother confident. Separate her identification from the later service of heirs. |
+| [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-1064) | OPEN | Compare the bride of Robert Weir with the 1679 Stevenston child using both marriage entries. Preserve both February dates. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3086) | OPEN | Compare the 1718 bride of William Smith. Her father was John Glasgow. The identification remains possible. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3162) | OPEN | Distinguish the daughter of George from the Piperheugh bride whose father was John. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-209) | OPEN | Cite the family account for John as a child of Hugh Glasgow and Sallie Blair. Review the mother as confident. |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-539) | OPEN | Cite the family account for Hugh as a child of Hugh Glasgow and Sallie Blair. Review the mother as confident. Record the conflict over his twin’s name. |
+| [Clatworthy Glasgow](https://www.wikitree.com/wiki/Glasgow-542) | OPEN | Cite the family account for Clatworthy as a child of Hugh Glasgow and Sallie Blair. Review the mother as probable. |
+| [Nancy Glasgow Cunningham](https://www.wikitree.com/wiki/Glasgow-543) | OPEN | Cite the family account for Nancy as a child of Hugh Glasgow and Sallie Blair. Review the mother as probable. Review the father as probable. Flag the 1865 death and the conflicting name in the twin’s obituary. |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-544) | OPEN | Cite the family account for Alexander as a child of Hugh Glasgow and Sallie Blair. Review the mother as confident. Compare the 1850 census with the proposed birth dates of the brothers. |
+| [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-545) | OPEN | Cite the family account for Mary as a child of Hugh Glasgow and Sallie Blair. Review the mother as probable. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-546) | OPEN | Cite the family account for Robert as a child of Hugh Glasgow and Sallie Blair. Review the mother as confident. Credit the will for Robert’s father and the county history for his occupation. |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-540) | OPEN | Compare the seven children in the family account with the five named in Hugh’s will. Distinguish the two reports of the Cunningham twin. |
+| [Sarah (Blair) Glasgow](https://www.wikitree.com/wiki/Blair-3693) | OPEN | Compare the seven children in the family account with the five named in Hugh’s will. Distinguish the two reports of the Cunningham twin. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3726) | OPEN | Cite the Madison index and the Elliott chart. Treat both proposed parents as possible. Leave the competing Kentucky John and the dates separate. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1133) | OPEN | Distinguish the named Maryland son from a possible earlier son John in Madison County. |
+| [Mary (Stephenson) Glasgow](https://www.wikitree.com/wiki/Stephenson-7559) | OPEN | Cite Mary’s identification in the Jameson family and distinguish the possible Kentucky connection. |
+| [Samuel Glasgow Jr.](https://www.wikitree.com/wiki/Glasgow-611) | OPEN | Cite Jameson, p. 45, for Mary Stephenson as mother. Review her as confident and keep the competing birth and death accounts. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1093) | OPEN | Reconcile the Patersoune and Schelis boundaries and keep the 1586 back waste separate from Briggate. Trace the land John conveyed to his son William. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1099) | OPEN | Reconcile the Patersoune and Schelis boundaries and keep the 1586 back waste separate from Briggate. Cite the July protocol for George’s father William. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1098) | OPEN | Reconcile the Patersoune and Schelis boundaries and keep the 1586 back waste separate from Briggate. Distinguish the two Williams in the 1600 comparison. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3522) | OPEN | Reconcile the Patersoune and Schelis boundaries and keep the 1586 back waste separate from Briggate. Compare George’s 1598 settlement with William’s 1565 holding. |
+| [Archibald Glasgow](https://www.wikitree.com/wiki/Glasgow-1097) | OPEN | Compare the adjoining Bargylle and St Roche lands in 1532–33 with the two descriptions of the southern boundary in 1572/73. Do not infer a descent from the boundaries. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1096) | OPEN | Compare the adjoining Bargylle and St Roche lands in 1532–33 with the two descriptions of the southern boundary in 1572/73. Do not infer a descent from the boundaries. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3181) | OPEN | Compare the rent creditor with James Stevinston of Hirmenschels in Margaret Douglas’s testament. Cite p. 108 for John. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3124) | OPEN | Compare the Johnston and Frizell brothers used in Ely leases. Keep the father uncertain and identify the Montgomery marriage settlement and Ballyshannon memorials to check. |
+| [Jemima (Glasgow) Montgomery](https://www.wikitree.com/wiki/Glasgow-3958) | OPEN | Correct 1806 to the marriage year and cite the pedigree naming Jemima’s father. Check the Montgomery–Glasgow settlement separately. |
+
+## Charles Glasgow and five Scottish parish identities — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Charles Glasgow](https://www.wikitree.com/wiki/Glasgow-4557) | DONE | The 1840 Elphinstone assisted-immigrant papers document Charles Glasgow, aged forty, a gardener and a Roman Catholic native of County Kildare. His own paper names Thos, a labourer, and Anne, whose surname is incompletely read. The family paper names Julie and gives John, 18, Thomas, 15, Daniel, 11, James, 5, and Anne, 13, in that order. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4558) | DONE | Verified documentary father, reciprocal attachment confirmed. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-4559) | DONE | The printed Edinburgh register records Jean Glasgow’s marriage to William Mitchell, merchant, on 16 December 1675. The Scotland’s People index identifies Edinburgh OPR 685/1, 440/164. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4560) | DONE | The Carstairs banns and marriages index names Thomas Glasgow and Gyles Spence on 24 July 1679. The parish reference is 633/10/37, FR41. Both biographies now identify the other person in the entry. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-4561) | DONE | Jean Glasgow and Robert Woodsyd appear in the West Kilbride index on 13 January 1700. The other two indexes refer to the same entry. |
+| [Marion Glasgow](https://www.wikitree.com/wiki/Glasgow-4562) | DONE | The Carriden parish index names Marion Glasgow with John Gray on 30 September 1686. The Ancestry entry gives October 1686. These are treated as one couple. |
+
+## Mary Glasgow and John McGavock of Larne — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-4181) | DONE | Confirmed her marriage between February and May 1843 and distinguished her two half shares from John’s property. |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-4180) | DONE | Verified the £250 paid by his executors and distinguished them from the marriage trustees. |
+| [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-3989) | DONE | Updated the possible identification with John’s wife, preserving the monument evidence and conflicting death years. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3991) | DONE | Cited the second deed and clarified the two uncertain generations. |
+| [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-4013) | DONE | Compared the 1846 sale by a Larne spinster with Jane’s probate date, keeping the identification open. |
+
+## Leithford burial and the Quothquan testament — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4554) | DONE | Verified source-defined record of the deceased Thomas in CC14/5/5. Death has the confirmation bound. Wider identity remains open. |
+| [Walter Glasgow](https://www.wikitree.com/wiki/Glasgow-4555) | DONE | Verified 1647 burial account with named father, no identified numbered attachment. |
+| [Walter Glasgow](https://www.wikitree.com/wiki/Glasgow-1554) | DONE | Distinguished the later baptism from the June 1647 burial. Both profiles now link to the other record. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3296) | DONE | Linked the late Thomas in the 1650 inventory. No kinship was inferred. |
+| [Bessie Glasgow](https://www.wikitree.com/wiki/Glasgow-4547) | DONE | Linked the late Thomas in the 1650 inventory. No kinship was inferred. |
+| [Thomas Gleschow](https://www.wikitree.com/wiki/Glasgow-4528) | DONE | Linked Bessie and the later Thomas in the Quothquan list. Explained the current birth estimate before 1510 and verified the blank death field. |
+
+## Kirkintilloch Janet Kirkwood baptism — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Janet Kirkwood](https://www.wikitree.com/wiki/Kirkwood-2721) | DONE | The Kirkintilloch parish baptism index records Janet Kirkwood on 25 May 1799 as the daughter of John Kirkwood and Margaret Blackwood. The verified WikiTree profile represents that recorded child. |
+
+## Three soldiers identified in the Chelsea registers — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-4551) | DONE | The Royal Hospital Chelsea index records Andrew Glasgow on 26 June 1810 as a soldier in the 89th Regiment of Foot. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4552) | DONE | The Royal Hospital Chelsea index records William Glasgow on 1 June 1822 as a private in the 6th Battalion of the Royal Artillery. Two companion entries place him at Charlemont and the 1859 return repeats his pension details. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4553) | DONE | The Chelsea admission index for 13 October 1828 identifies James Glasgow as a private and gives a birthplace in Nova Scotia. |
+
+## Two John Blacks at Drumoolish — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-3904) | DONE | Corrected the 1866 witness to John Black and reconciled the younger Alexander’s likely father with the marriage and probate records. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-938) | DONE | Named the witness and distinguished the two men in the marriage and census records. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-987) | DONE | Traced his sister Mary’s family through the Heyland rental, maps, revisions and census. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4150) | DONE | Matched the Drumoolish family in the Prescott deed with the census and Rose Ann’s death registration. |
+
+## St Monance, Kirknewton and Portsmouth register identifications — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jeane Glasgow](https://www.wikitree.com/wiki/Glasgow-4548) | DONE | Jeane Glasgow and Robert Aliesone are named together at St Monance, Fife, on 28 May 1652. Both biographies now link the two people recorded in this entry. |
+| [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-4549) | DONE | Agnes Glasgow and Patrik Paul are named together at Kirknewton and East Calder, Midlothian, on 8 July 1670. Both biographies now link the two people recorded in this entry. |
+| [Michael Glasgow](https://www.wikitree.com/wiki/Glasgow-4550) | DONE | Profile created from the National Archives catalogue. The age gives an approximate birth. An original journal check remains open. |
+| [Robert Aliesone](https://www.wikitree.com/wiki/Aliesone-1) | DONE | Linked Jeane Glasgow in the cited 28 May 1652 entry. |
+| [Patrik Paul](https://www.wikitree.com/wiki/Paul-13211) | DONE | Linked Agnes Glasgow in the cited 8 July 1670 entry. |
+
+## Early Ulster draft review — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Glasgow-435](https://www.wikitree.com/wiki/Glasgow-435) | VERIFIED LIVE | The Dunaghy return names Jane as William’s daughter. The live father is confident and the untenable 1841 death is gone. |
+| [Glasgow-4049](https://www.wikitree.com/wiki/Glasgow-4049) | VERIFIED LIVE | The 1851 household names Robert as a son. His father is confident and the 1888 burial is separated from the younger Robert. |
+| [Glasgow-1367](https://www.wikitree.com/wiki/Glasgow-1367) | OPEN | Review the Glenleslie family before any change of parent. The biography covers John as an alternative to Adam and Hugh as a possible brother. Robert’s birth predates the reported 1791 marriage and the niece could be related through Catherine. |
+| [Glasgow-3987](https://www.wikitree.com/wiki/Glasgow-3987) | VERIFIED LIVE | The Larne inscription names Jane Shutter as William’s daughter. The father is confident and Elizabeth’s maternity is uncertain. |
+| [Glasgow-3975](https://www.wikitree.com/wiki/Glasgow-3975) | VERIFIED LIVE | The 1871 Kilrea school entry is already qualified in the biography. Age nine is compatible with the estimated 1862 birth. |
+| [Glasgow-4070](https://www.wikitree.com/wiki/Glasgow-4070) | VERIFIED LIVE | Added the four addresses from Dysart’s letter and the 1894 appraisal proceedings. Both age estimates and the 1891 death notice are live. |
+| [Glasgow-987](https://www.wikitree.com/wiki/Glasgow-987) | OPEN | Review the confidence of the two parent links with the evidence for half siblings. The Prescott and Rochester deeds are cited. They do not name Thomas’s parents. No family change made on this jointly managed profile. |
+| [Glasgow-938](https://www.wikitree.com/wiki/Glasgow-938) | VERIFIED LIVE | Compared 534 Gallowgate with the possible reading 542 and added the 1861 Lisnagaver report as a possible identification. Two Roberts fit. |
+| [Glasgow-3902](https://www.wikitree.com/wiki/Glasgow-3902) | VERIFIED LIVE | Distinguished the 1830 school prize and 1794 shipping entries from the Inishrush farmer. The earlier Adam remains uncertain and James of Larne is an alternative. |
+| [Glasgow-3907](https://www.wikitree.com/wiki/Glasgow-3907) | OPEN | Compare the elder Adam with the father named at the 1851 marriage before upgrading the link. The 1842 notice names Nancy as Adam’s sixth daughter but does not distinguish the two Adam profiles. |
+| [Glasgow-3927](https://www.wikitree.com/wiki/Glasgow-3927) | VERIFIED LIVE | The live deed account distinguishes the seller from the question of parentage. Only Adam is called John Wilson’s grandson. The Ohio identification remains conditional. |
+| [Glasgow-3896](https://www.wikitree.com/wiki/Glasgow-3896) | VERIFIED LIVE | Added both Church Street death notices and the ages of 73 and 75. The Kilrea return distinguishes death from registration. The existing father remains uncertain. |
+| [Glasgow-1543](https://www.wikitree.com/wiki/Glasgow-1543) | OPEN | Check which William Joseph raised before considering any father link. The 1829 deed and three candidates are now discussed. Joseph’s will does not establish biological fatherhood. |
+| [Glasco-149](https://www.wikitree.com/wiki/Glasco-149) | VERIFIED LIVE | Both parents are marked uncertain. The separate marriage notice supports the surname Plunkett but does not identify the 1777 minor. |
+| [Glasgow-1623](https://www.wikitree.com/wiki/Glasgow-1623) | VERIFIED LIVE | James’s marriage names Adam as his father. His year of birth is estimated and the place of marriage is distinguished from birthplace. |
+| [Glasco-143](https://www.wikitree.com/wiki/Glasco-143) | VERIFIED LIVE | Both parent links are uncertain. The watchmaker is distinguished from the servant. Retain the Chesham comparison in research notes only because neither a relative nor a locality connects that burial to Dublin. |
+| [Glasgow-3978](https://www.wikitree.com/wiki/Glasgow-3978) | VERIFIED LIVE | Rachel’s parentage is confident. Her estimated birth follows the cemetery survey and the unsupported Antrim birthplace has been cleared. |
+| [Glasgow-3042](https://www.wikitree.com/wiki/Glasgow-3042) | VERIFIED LIVE | Sarah’s father is uncertain. The biography explains why the four unnamed girls in the census cannot establish her parentage. |
+
+## Bessie Glasgow, Quothquan executrix — 15 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Bessie Glasgow](https://www.wikitree.com/wiki/Glasgow-4547) | DONE | Verified as the Quothquan executrix and John’s documented sister. Birth before 1635 is estimated. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3296) | DONE | Linked his sister Bessie in the sourced description of the Quothquan testament, confirmed 27 May 1650. |
+
+## St Benet Paul's Wharf child profile verifications — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-4545) | DONE | Sarah Glasgow was born 28 January 1779 and baptised 1 March 1779 at St Bene’t Paul’s Wharf. The parish transcription and index name Samuel Glasgow and Sarah. |
+| [Ann Glasgow](https://www.wikitree.com/wiki/Glasgow-4546) | DONE | Ann Glasgow was born 21 October 1780 and baptised 19 November 1780 at St Bene’t Paul’s Wharf. The parish transcription and index name Samuel Glasgow and Sarah. |
+
+## Penicuik child profile verifications — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-4543) | DONE | The Penicuik indexes give Jean Glasgow’s birth on 12 November and baptism on 18 November 1739. They name Alexander William Glasgow and Jean Ritchie. The 1738 marriage index and later family baptisms support the adult household. The 1724 childhood comparison for Alexander and both uncertain live parent links remain separate from the child’s identification. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4544) | DONE | The Penicuik Ancestry views record William Glasgow’s birth on 17 April 1745 and name Andrew Glasgow and Margaret Linton. The detailed Findmypast derivative separately labels baptism 17 April 1754. The couple appears in the 1740 Penicuik marriage index as Andrew Glasgow and Margaret Lintone. |
+
+## Early Ulster profile corrections — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Glasgow-435](https://www.wikitree.com/wiki/Glasgow-435) | DONE | Remove the 1841 death estimate. William’s daughter Jane was alive aged 16 in the 1851 Dunaghy census, household 1, row 3. |
+| [Glasgow-3991](https://www.wikitree.com/wiki/Glasgow-3991) | DONE | Credit Classon Porter for the Larne minutes and distinguish Ann’s named mother from her inferred father on the monument. |
+| [Glasgow-4009](https://www.wikitree.com/wiki/Glasgow-4009) | DONE | Credit Classon Porter for the 1700 surety entry. The Belfast index gives residence and an estate year, leaving birth and death details unknown. |
+| [Glasgow-3990](https://www.wikitree.com/wiki/Glasgow-3990) | DONE | Cite the 17 May 1700 entry naming John Glasgow senior in volume II, page 412. The younger man’s birthplace is unknown. |
+| [Glasgow-4049](https://www.wikitree.com/wiki/Glasgow-4049) | DONE | Estimate birth about 1849 from age two in 1851. The man buried in 1888 aged 75 was too old to be this Robert. |
+| [Glasgow-1367](https://www.wikitree.com/wiki/Glasgow-1367) | DONE | Distinguish the two proposed Adams and the two Johns of Glenleslie. The 1851 returns do not establish Robert’s parents. |
+| [Glasgow-2988](https://www.wikitree.com/wiki/Glasgow-2988) | DONE | Identify the merged profiles and separate the Corvanaghan householder from the proposed Moneymore family. The return gives no birthplace. |
+| [Glasgow-1081](https://www.wikitree.com/wiki/Glasgow-1081) | DONE | Distinguish Porter’s undated session list from the minute of 17 May 1747, which already calls Robert a former member. |
+| [Glasgow-3172](https://www.wikitree.com/wiki/Glasgow-3172) | DONE | Distinguish the copied Kilwaughter hearth list from its modern place assignment. The roll does not show adjoining homes. |
+| [Glasgow-3931](https://www.wikitree.com/wiki/Glasgow-3931) | DONE | Distinguish the two numbered 1740 entries from the likely separate households. The return records residence only. |
+| [Glasgow-4143](https://www.wikitree.com/wiki/Glasgow-4143) | DONE | Qualify the household distinction and remove the birthplace inferred from the 1740 parish return. |
+| [Glasgow-3987](https://www.wikitree.com/wiki/Glasgow-3987) | DONE | Mark Elizabeth’s maternity uncertain. The Larne inscription calls Jane William’s daughter and calls Eliza and Mary their daughters. |
+| [Glasgow-1510](https://www.wikitree.com/wiki/Glasgow-1510) | DONE | Mark Ann uncertain as young Hugh’s mother. The Larne stone names Hugh’s father, and the family chronology conflicts with the inscription. |
+| [Glasgow-1506](https://www.wikitree.com/wiki/Glasgow-1506) | DONE | Explain why Ann is a possible mother of Jean. The baptism names Hugh and the inscription identifies Ann as his wife. |
+| [Glasgow-1507](https://www.wikitree.com/wiki/Glasgow-1507) | DONE | Distinguish Hugh’s residence from Rose’s birthplace and explain the uncertainty over her mother. |
+| [Glasgow-1508](https://www.wikitree.com/wiki/Glasgow-1508) | DONE | Distinguish Hugh’s residence from Mary’s birthplace and explain the uncertainty over her mother. |
+| [Glasgow-3556](https://www.wikitree.com/wiki/Glasgow-3556) | DONE | Keep Archibald as an uncertain father. Betham names a son Thomas, but the Lifford identification is inferential. The 1695 bond records no death. |
+| [Glasgow-4092](https://www.wikitree.com/wiki/Glasgow-4092) | DONE | Explain the inference from the 1892 petition and John’s marriage. Killyless was Andrew’s address, not an established birthplace for Ann. |
+| [Glasgow-4093](https://www.wikitree.com/wiki/Glasgow-4093) | DONE | Explain why Mary’s father is marked confident by inference from Nancy’s estate petition and John’s marriage. |
+| [Glasgow-3975](https://www.wikitree.com/wiki/Glasgow-3975) | DONE | Explain the inferred mother link using the two Sarah Taylors, the 1911 household and the granddaughter who registered Mary Ann’s death. |
+| [Glasgow-4070](https://www.wikitree.com/wiki/Glasgow-4070) | DONE | Cite Nancy’s death notice for 31 October 1891 and distinguish her reported age from her own estimate in the will. |
+| [Glasgow-987](https://www.wikitree.com/wiki/Glasgow-987) | DONE | Correct the register reference for Daniel Neely Glasgow and Mary Jane Boyd’s marriage on 28 June 1888 to Ballymoney page 167, entry 99. |
+| [Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090) | DONE | Describe the two wheels listed against John in 1796 and distinguish the entry from proof of delivery or identity. |
+| [Glasgow-2908](https://www.wikitree.com/wiki/Glasgow-2908) | DONE | Remove the definite marital status from the 1851 summary. The census mark is ambiguous and the 1875 death register says bachelor. |
+| [Glasgow-938](https://www.wikitree.com/wiki/Glasgow-938) | DONE | Correct the generations in the 1901 East Rose Street household, distinguish namesakes in the valuation rolls and qualify the vital details. |
+| [Glasgow-3902](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Distinguish William’s civil death date from the memorial reading and leave the identity of the 1851 groom’s father open. |
+| [Glasgow-3907](https://www.wikitree.com/wiki/Glasgow-3907) | DONE | Distinguish Nancy’s Irish birthplace from her father’s residence and explain why the two records may name the same Adam. |
+| [Glasgow-3905](https://www.wikitree.com/wiki/Glasgow-3905) | DONE | Separate the children named on Adam and Rose’s stone from Nancy Kyle’s possible connection to this family. |
+| [Glasgow-3927](https://www.wikitree.com/wiki/Glasgow-3927) | DONE | Identify the proposed father with the 1772 Inishrush neighbour and mark the link uncertain. The deed gives no kinship. |
+| [Glasgow-3896](https://www.wikitree.com/wiki/Glasgow-3896) | DONE | Cite Daniel’s registered will for his son David and place the notices for James and Daniel junior beside their own entries. |
+| [Glasgow-1143](https://www.wikitree.com/wiki/Glasgow-1143) | DONE | Attribute the 1774 Finlay transaction to Donna Jean Glasgow, qualify Elinor’s surname and remove the petition year as a death estimate. |
+| [Glasgow-1505](https://www.wikitree.com/wiki/Glasgow-1505) | DONE | Remove the unassigned 1783 probate year and Larne residence from the death fields. Two adult Williams were living in the area. |
+| [Shannon-4518](https://www.wikitree.com/wiki/Shannon-4518) | DONE | Estimate birth from Hugh’s role as a tenant in 1764. The date on the copy will does not establish his death. |
+| [Glasgow-1543](https://www.wikitree.com/wiki/Glasgow-1543) | DONE | Record April 1831 without an exact death day. Align the birth estimate with the census discussion and leave Moneymore unassigned. |
+| [Glasgow-2425](https://www.wikitree.com/wiki/Glasgow-2425) | DONE | Remove the unsupported Galway birthplace. The family account places James near Moneymore without giving his brother’s birthplace. |
+| [Glasgow-2426](https://www.wikitree.com/wiki/Glasgow-2426) | DONE | Leave William’s birthplace unknown. The family account places James near Moneymore without giving his brother’s birthplace. |
+| [Glasgow-1504](https://www.wikitree.com/wiki/Glasgow-1504) | DONE | Correct the Emerald Ancestors link to search for Glasgow in County Antrim. |
+| [Glasgow-3325](https://www.wikitree.com/wiki/Glasgow-3325) | DONE | Correct the Emerald Ancestors link to search for Glasgow in County Antrim. |
+| [Glasgow-3327](https://www.wikitree.com/wiki/Glasgow-3327) | DONE | Correct the Emerald Ancestors link to search for Glasgow in County Antrim. |
+| [Glasgow-3960](https://www.wikitree.com/wiki/Glasgow-3960) | DONE | Compare Gortaggle in Annaduff with Gortnasillagh in Rossinver as readings of the 1728 residence. |
+| [Glasco-149](https://www.wikitree.com/wiki/Glasco-149) | DONE | Distinguish the 1770 baptism from the 1768 marriage notice. Mark Margaret’s estimated birth and both proposed parents uncertain. |
+| [Glasgow-4183](https://www.wikitree.com/wiki/Glasgow-4183) | DONE | Record Madden as the birthplace and probable place of death. Distinguish Keady registration from the events. |
+| [Glasgow-4184](https://www.wikitree.com/wiki/Glasgow-4184) | DONE | Record Madden as Henrietta’s birthplace and clarify that her father was present at her death. |
+| [Glasgow-1623](https://www.wikitree.com/wiki/Glasgow-1623) | DONE | Estimate James’s birth from his age in March 1851. Portglenone was the marriage place and his birthplace is unknown. |
+| [Glasco-143](https://www.wikitree.com/wiki/Glasco-143) | DONE | Mark both parents uncertain. The 1785 marriage gives no parents and the estimated ages conflict. |
+| [Glasgow-3978](https://www.wikitree.com/wiki/Glasgow-3978) | DONE | Estimate Rachel’s birth from the reported age of 57 in August 1831. Her birthplace remains unknown. |
+| [Glasgow-3042](https://www.wikitree.com/wiki/Glasgow-3042) | DONE | Mark Sarah’s birth year and proposed father uncertain. The 1800 census gives ages but no names for the girls. |
+
+## The Inishrush names after Hugh Glasgow — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-4143) | DONE | Compared five names in the 1740 return with the lease and Murphy assignment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4090) | DONE | Explained how the two holdings help locate Hugh and what remains unknown. |
+
+## Larne and the Lisnagaver family — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4179) | DONE | Compared the reported marriage with the birth of a grandson and checked the closest household against the original. |
+
+## Lisnagaver freehold application — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-951) | DONE | Compared both ages with the 1829 notice and linked the other candidate. |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-3904) | DONE | Identified the statutory oath and the series of annual Antrim lists. |
+
+## Six reconciled Glasgow family profiles — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jane (Unknown) Glasgow](https://www.wikitree.com/wiki/Unknown-774016) | DONE | An Irish Exchequer bill dated 8 March 1713 names Jane as the wife of Thomas Glasgow. William Humphrys occurs in both this suit and a 1701 suit involving Thomas Glasgow of Lifford and Donegal. |
+| [Abraham Glasgow](https://www.wikitree.com/wiki/Glasgow-4538) | DONE | St Mary’s Chapel in Birmingham recorded the burial of Abraham Glasgow of Hill Street on 16 July 1818. His reported age of 89 suggests a birth about 1729. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-4539) | DONE | George Glasgow entered the Royal Artillery as a cadet in April 1771. The officer who served in Quebec became a lieutenant-general in 1819 and died on 28 October 1820. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4540) | DONE | On 26 March 1789 Peter Glasgow of West Nottingham certified that his uncle John had died intestate after living with him for about 27 years. The inventory listed eleven old shoemaker’s lasts. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-4542) | DONE | The Kirknewton churchyard inscription names Jean Glasgow as the wife of James Kirk. She died on 12 June 1839 aged 73, a year after James died on 10 June 1838. |
+| [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-4541) | DONE | Mary Glasgow was born on 20 August 1770 and baptised at St James, Westminster, on 6 September. The three index entries for this baptism name her parents as John and Eleanor Glasgow. |
+
+## The Little farms at Drumearn — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Glasgow](https://www.wikitree.com/wiki/Glasgow-2057) | DONE | Identified the parties to the 1854 agreement from her son’s will. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2056) | DONE | Added Adam’s identification of Matilda and the proposed legatees. |
+| [Matilda Little](https://www.wikitree.com/wiki/Little-17961) | DONE | Added the will of her brother and the grant to her husband. |
+| [Glasgow Little](https://www.wikitree.com/wiki/Little-17962) | DONE | Corrected the agreement wording and documented the bequests. |
+| [Adam Little](https://www.wikitree.com/wiki/Little-17963) | DONE | Added the farm succession and corrected Wildman names. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1698) | DONE | Compared the original sworn evidence with the separate tithe entry. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4506) | DONE | Added the farming chronology and its limits. |
+
+## Early High Kirk and Kilwinning baptism corrections — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-1100) | DONE | Qualified the birth as before the 6 May 1610 High Kirk baptism, with the parish uncertain. Linked the child and father index views. |
+| [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-1064) | DONE | Explained both September 1679 baptism readings, qualified birth before 24 September and separated the 1748 marriage comparison. |
+
+## Swinton, Polwarth and Eccles baptisms — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-4535) | DONE | Elizabeth Glasgow was born on 28 April 1770 and baptised on 3 May in Swinton and Simprin. The detailed transcript gives Peter Glasgow, cooper, and the abode Cattle. Companion indexes name Jean Anderson as her mother. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4536) | DONE | James Glasgow was born on 29 May 1779 and baptised on 6 June in Polwarth. The parental index names Petter Glasgow and Jean Anderson. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4537) | DONE | James Glasgow was baptised at Eccles, Berwickshire, on 30 December 1779. Both index views name Robert Glasgow and Agnes Whitehead. Their 1779 parish marriage and the later Eccles household support the existing parent profiles. |
+
+## Marion Wilson of Gairbraid and the two Johns — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Hutcheson](https://www.wikitree.com/wiki/Hutcheson-1651) | DONE | Distinguished the two successive tenants in the biography. The structured identity remains under review. |
+| [Thomas Hutcheson](https://www.wikitree.com/wiki/Hutcheson-1647) | DONE | Added the Gairbraid sources and corrected the links to Janet and Helen. The proposed maternal change remains open. |
+| [Agnes Anderson](https://www.wikitree.com/wiki/Anderson-95451) | DONE | Cited the 1588 sasine account naming Agnes as the younger John’s wife. |
+| [Marion Wilson](https://www.wikitree.com/wiki/Wilson-144506) | DONE | Verified the new profile with Malie, Jarden and Jargoun searchable. The two Johns and the proposed replacement of Thomas’s mother remain separate family questions. |
+
+## Children of Cavers, Eccles and the Berwickshire parishes — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Isabel Glasgow](https://www.wikitree.com/wiki/Glasgow-4532) | DONE | Isabel Glasgow was baptised at Cavers on 27 August 1710. The register transcription names her father William Glasgon and gives the abode as Humble Knows. |
+| [Marrion Glasgow](https://www.wikitree.com/wiki/Glasgow-4533) | DONE | Marrion Glasgow was baptised at Eccles on 13 October 1782, daughter of Robert Glasgow and Agnus Whitehead. The same couple are named in the 1779 Eccles marriage index and on the surviving family memorial. |
+| [Isobel Glasgow](https://www.wikitree.com/wiki/Glasgow-4534) | DONE | Isobel Glasgow was born on 13 February 1795 and baptised on 2 March at Eccles. The detailed transcript names Robert Glasgow, a wright, and Agnes Whitehead, with the family at Leitholm. The Eccles marriage and family monument identify the parents. |
+
+## Quothquan court and household records — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4531) | DONE | Verified the 15 May 1526 sitting and the postponed claim against John Kello. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4528) | DONE | Added the earlier Newmains cases and personal notice. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Added the dismissed complaint, inventory and mill acre. |
+| [Margaret Threipland](https://www.wikitree.com/wiki/Threipland-8) | DONE | Compared household witnesses and the Biggar debts. |
+
+## Katherine Campbell of Corsankell — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow elder](https://www.wikitree.com/wiki/Glasgow-1168) | DONE | Verified the link to Katherine Campbell as his wife in the Corsankell account. |
+| [James Glasgow younger](https://www.wikitree.com/wiki/Glasgow-3921) | DONE | Linked Katherine Campbell in the biography and verified the uncertain mother setting. |
+| [Katherine Campbell](https://www.wikitree.com/wiki/Campbell-84306) | DONE | Verified the Corsankell profile and spouse link. Marked the maternity of James younger uncertain. No link to John or Matthew was inferred. |
+
+## Quothquan and the Saltmarket — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4531) | DONE | Created and verified the Upper Quothquan tenant with the 1532 court evidence and a [Clyde valley map](https://www.wikitree.com/photo/png/Glasgow-4531). The Saltmarket comparisons remain open. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4528) | DONE | Verified the shared neighbours, link to John and replacement map. |
+
+## Penicuik baptism and parish family identifications — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Elisabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-4530) | DONE | Elisabeth Glasgow was baptised on 11 May 1712 at Penicuik. The index names both her parents, William Glasgow and Jean Hendersone. The entry giving the family’s residence places them in Penicuik. |
+| [Jean Hendersone](https://www.wikitree.com/wiki/Hendersone-34) | DONE | Jean Hendersone is the mother named in Elisabeth Glasgow’s Penicuik baptism of 11 May 1712. Two views of the baptism and two entries under the father’s name agree on this family. |
+
+## Scottish parish entries and their named partners — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Aliesone](https://www.wikitree.com/wiki/Aliesone-1) | DONE | The St Monance index of banns and marriages names Robert Aliesone and Jeane Glasgow together on 28 May 1652. The parish reference and the published marriage index describe one event. |
+| [Gyles Spence](https://www.wikitree.com/wiki/Spence-9042) | DONE | The Carstairs index of banns and marriages names Gyles Spence and Thomas Glasgow together on 24 July 1679. The parish reference and the published marriage index describe one event. |
+| [Patrik Paul](https://www.wikitree.com/wiki/Paul-13211) | DONE | The Kirknewton and East Calder index of banns and marriages names Patrik Paul and Agnes Glasgow together on 8 July 1670. The parish reference and the published marriage index describe one event. |
+
+## The Quothquan tenant and the Edinburgh bookseller’s family — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Linked Thomas Gleschow in the discussion of early Quothquan tenants without attributing a descent. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4528) | DONE | Verified the saved explanation of the farming and rent orders, the judgment and the [Quothquan map](https://www.wikitree.com/photo/png/Glasgow-4528). The court ordered imprisonment but the record does not say whether Thomas served time. |
+| [Alisone Glasgow](https://www.wikitree.com/wiki/Glasgow-4529) | DONE | Alisone Glasgow married George Cargill, a bookseller, in Edinburgh on 11 March 1651. The register as printed calls her Alison. The index and printed entries describe the same bride and groom. |
+| [George Cargill](https://www.wikitree.com/wiki/Cargill-1283) | DONE | George Cargill, the Edinburgh bookseller, married Alisone Glasgow on 11 March 1651. Baptism indexes naming both parents give five children’s names, Jeane, Sarah, Marie, Gideon and James Cargill. The repeated entries for Sarah, Marie and Gideon do not establish additional children. |
+
+## Daniel of Moyock and the Kilbirnie family — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3004) | DONE | Sourced the 1727 Kilbirnie baptism and the 1750 White marriage. Distinguished the minister’s daughter. |
+| [Daniel Glasgow](https://www.wikitree.com/wiki/Glasgow-4527) | DONE | Verified the father and son from the deeds. Mary is named in the text. Her profile identification is open. |
+
+## The two Thomas Glasgows, Sarah of Currituck and Robert of Ayr — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4524) | DONE | Recorded the July 1796 birth and baptism separately from his brother’s 1800 entry. |
+| [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-4525) | DONE | Linked Sarah to the father who named her in his will. Left maternity open. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4526) | DONE | Verified Ayr’s November 1740 child and linked both named parents. |
+
+## Killycurragh wills and valuations — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1698) | DONE | Added the lease term, family division and codicil. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2056) | DONE | Cited Matilda’s grant and John Senior’s instructions to sell. |
+| [Henry Glasgow](https://www.wikitree.com/wiki/Glasgow-1735) | DONE | Traced lot 28 to Hamilton Thom. |
+
+## Glasgow parish births — 14 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Anabella Glasgow](https://www.wikitree.com/wiki/Glasgow-4510) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Joanna Glasgow](https://www.wikitree.com/wiki/Glasgow-4511) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Isaac Glasgow](https://www.wikitree.com/wiki/Glasgow-4512) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Abigail Glasgow](https://www.wikitree.com/wiki/Glasgow-4514) | DONE | Created and verified one Mid Calder profile with birth and baptism dates. Parent names cited in the biography. |
+| [Rachel Glasgow](https://www.wikitree.com/wiki/Glasgow-4513) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Henry Glasgow](https://www.wikitree.com/wiki/Glasgow-4515) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Rebecca Glasgow](https://www.wikitree.com/wiki/Glasgow-4516) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Walter Glasgow](https://www.wikitree.com/wiki/Glasgow-4517) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-4518) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [John Flint Glasgow](https://www.wikitree.com/wiki/Glasgow-4519) | DONE | Verified the new profile with uncertain birth date and place. Indexed parent names preserved in the biography. |
+| [Henry Glasgow](https://www.wikitree.com/wiki/Glasgow-4520) | DONE | Verified the new profile with uncertain birth date and place. Indexed parent names preserved in the biography. |
+| [Arthur Glasgow](https://www.wikitree.com/wiki/Glasgow-4521) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [Rebekah Glasgow](https://www.wikitree.com/wiki/Glasgow-4522) | DONE | Verified the new profile with uncertain birth date and place. Parents remain unknown. |
+| [McKenzie Glasgow](https://www.wikitree.com/wiki/Glasgow-4523) | DONE | Verified the child’s birth and baptism. Both parents are named in the biography. |
+| [Dougal Glasgow](https://www.wikitree.com/wiki/Glasgow-4509) | DONE | Created and verified the indexed 1785 birth with uncertain date and place. No parents attached. |
+
+## The Killycurragh joint holding — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4145) | DONE | Added the joint tithe and linked William as uncertain father. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1698) | DONE | Linked William as uncertain father and traced lot 42 through Silas and Adelaide’s family. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4506) | DONE | Added the three farmers and Drumeen marriage. |
+| [Henry Glasgow](https://www.wikitree.com/wiki/Glasgow-3135) | DONE | Added the 1850 marriage and compared the joint farmer with the later Henry. |
+| [Ann Glasgow](https://www.wikitree.com/wiki/Glasgow-2057) | DONE | Added D3324/2/1, D3324/1/24 and Drumearn lots 10 and 11. |
+| [Adam Little](https://www.wikitree.com/wiki/Little-17963) | DONE | Added the 1854 division and the valuation. |
+
+## New Row and Killycurragh — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4506) | DONE | William of Killycurragh, husband of a Cunningham, named as the minister’s father in T1959/3 and placed in Derryloran by the university entry. |
+| [Rev. John Glasgow](https://www.wikitree.com/wiki/Glasgow-4507) | DONE | John of New Row, ordained 8 March 1796 and died 13 July 1801. Addison no. 4776 identifies the minister and his father. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-4508) | DONE | Margaret Glasgow, wife of the New Row minister. Their shared Derryloran memorial records her death in October 1817. |
+
+## The original Drumearn heading — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Glasgow](https://www.wikitree.com/wiki/Glasgow-2057) | DONE | Verified the entry for widow Anne Little under Drumearn on p. 25. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4505) | DONE | Verified the alternative Tyrone holding for the John in the 1850 bond. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2989) | DONE | Verified the Drumearn and Gortin comparisons in the tithe and valuation books. |
+
+## Drumeen and the Lissan farms — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4501) | DONE | Verified the three farm building assessments and the two Samuel Hunters. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4505) | DONE | Verified the unlocated 1850 bond and the Tyrone marriage comparison. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2989) | DONE | Verified the county distinction between the will and the bonds. |
+
+## The proposed sons of James Glasgow — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4505) | DONE | Verified uncertain father James Glasgow-2989 and the Drumeen succession note. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3941) | DONE | Verified uncertain father James Glasgow-2989 and the alternative kinships. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2989) | DONE | Verified both sons in the family section and the note distinguishing Drumearn and Drummeen. |
+
+## Drummeen and Coltrim — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4505) | DONE | Created and checked the Drummeen tenant’s profile, with estimated dates and no unproved relatives attached. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4501) | DONE | Compared Drummeen lot 5 with Coltrim lot 14, the 1883 building change and the Miller household. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3941) | DONE | Linked John and set out the evidence for and against brotherhood. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1968) | DONE | Distinguished the Hillsdale account from the Drummeen tenancy and the Armagh bonds for the Drumeen farmer in 1850 and Cookstown grocer in 1851. |
+
+The [Ulster study](https://www.wikitree.com/wiki/Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail) links the new profile. All five saved texts were verified.
+
+## Irish families before 1750, 13 December 2026
+
+All 68 outstanding comparisons were checked against the public biographies. The [profile-by-profile review](../research/irish-glasgows-before-1750-2026-12-13.md) distinguishes the new edits from records already present and proposals that the evidence did not justify.
+
+## Robert and William, sons of James and Margaret — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2425) | DONE | Cited the family account in Faris, p. 9. The estimated dates conflict with William being eldest. James was the brother who settled near Moneymore. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | DONE | Cited the reported birth order and distinguished Margaret’s father from the other William, father of the Coleraine minister. No new family links were made. |
+
+## Three family records — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3305) | DONE | Betham names a nephew James Glasgow on p. 137. The abstract leaves his parents and residence unknown. The will dates from 1760 and probate from 1762. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | DONE | Cited the family recollection printed by Faris and compared all three brothers with the 1824 West Fallowfield will. Samuel of Pennsylvania remains a separate candidate. |
+| [Philip Glasgow](https://www.wikitree.com/wiki/Glasgow-1241) | DONE | Cited the Duncan banns and marriage at Linlithgow and distinguished the 1716 Kirkliston banns. The Dublin watchmaker identification remains open. |
+
+## John and Robert, sons of Hugh the weaver — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-549) | DONE | Verified the shorter biography and cited family history. The 1831 Lissan households are in the family study. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-550) | DONE | Verified the shorter biography and the distinction from the Kilwaughter leaseholder. The 1831 Lissan households are in the family study. |
+
+## Samuel Glasgow of Pennsylvania — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-3175) | DONE | Separated the London defendant from the Pennsylvania family and cited the trial, respite and Washington County list. |
+
+## Thomas of Coltrim — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-4501) | DONE | Replaced the Coltrim draft with a sourced profile. Verified the uncertain father link to Robert and the 1904 death date. Traced the next farmer from Turnaface to Coltrim. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3941) | DONE | Linked possible son Thomas and corrected his 1901 house number to 6 from Forms A and B1. |
+
+## Ellen of Coltrim and Eleanor of Rossmore — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ellen Glasgow](https://www.wikitree.com/wiki/Glasgow-4500) | DONE | Created from death entry 459 after excluding the two proposed matches. Verified recorded sex, age estimate, exact death and confident father link. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3941) | DONE | Identified daughter Ellen and cited the 1818 account of the mill. |
+| [Eleanor Glasgow](https://www.wikitree.com/wiki/Glasgow-2885) | DONE | Withdrew the misattributed Coltrim death and retained the index citation with an explanation. |
+| [James Crawford](https://www.wikitree.com/wiki/Crawford-27255) | DONE | Corrected the shared marriage date to 1 May 1839. Cited Rossmore family 2 on Eleanor’s profile. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2537) | DONE | Checked the marriage date, original age and Cluntyganny household against register images. |
+| [Five Glasgow families](https://www.wikitree.com/wiki/Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail) | DONE | Compared the estimated age of the weaver’s son with Ellen’s birth and the Coltrim household. |
+
+## Lissan farms — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3941) | DONE | Compared the Coltrim surveys and neighbours, qualified the flax identification and cited Thomas’s probate. Saved and verified. |
+| [Five Glasgow families](https://www.wikitree.com/wiki/Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail#Why_look_for_Hugh_near_Inishrush?) | DONE | Explained the Lissan farm comparison and the limits of the evidence for Hugh’s sons. Saved and verified. |
+
+## The route through Alabama and Mississippi — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2769) | DONE | Compared the two census households and explained the implications of the faint 1830 age. |
+| [James J Glasgow](https://www.wikitree.com/wiki/Glasgow-2738) | DONE | Added the two original returns, the Palmetto household, the conflicting birthplaces and the 1860 Pontotoc assessment. |
+| [Fleming N Glasgow](https://www.wikitree.com/wiki/Glasgow-2739) | DONE | Added the census comparison, tax roll and 1865 marriage index. No family or vital fields changed. |
+
+## Inishrush and Bradshaw Creek — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Adam Glasgow of Inishrush](https://www.wikitree.com/wiki/Glasgow-3905) | DONE | Merged the new Glascow-44 here and verified the redirect. The 1772 deed explains the proposed given name. Parentage remains uncertain. |
+| [Adam Glasgow, husband of Rose](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Checked the uncertain father link to the older Adam and cited the alternative that the younger Adam held an inherited share. The separate name comparisons remain under review. |
+| [Five Glasgow families in Ulster](https://www.wikitree.com/wiki/Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail#Two_Johns_and_an_Adam) | DONE | Replaced the diagram and checked the embedded image, enlargement and citations. Compared the first son in the family Bible, both Hughs of 1740 and the 1851 Glenleslie household. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2770) | DONE | Added both family charts, the 1830 and 1840 households, the District 10 tax list and the two land purchases. Parents unchanged. |
+
+## Five Glasgow families and the two Johns — 13 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann McClelland](https://www.wikitree.com/wiki/Glasgow-4092) | DONE | The petition identifies Ann as Nancy’s sister. Their father is marked confident. The identification with Andrew McClelland’s wife remains probable. |
+| [Mary Thompson](https://www.wikitree.com/wiki/Glasgow-4093) | DONE | The sworn petition identifies Mary Thompson as Nancy’s sister. The link to their father is confident. The two possible households were kept separate. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2908) | DONE | The 1851 household, 1875 death and confident paternal link are verified. There is no evidence placing this weaver at the Moneymore hearing. |
+| [Nancy Glasgow](https://www.wikitree.com/wiki/Glasgow-4070) | REVIEWED 15 DEC 2026 | The father link, the petition and both family letters are live. Add the 1891 death notice, the different ages, the four addresses and the 1894 probate proceedings. |
+| [Elizabeth Anderson](https://www.wikitree.com/wiki/Glasgow-4071) | OPEN | Her father is marked confident. Add the death of her husband James at Gortahar on 18 April 1888, reported by their son James. |
+| [John Glasgow, farmer](https://www.wikitree.com/wiki/Glasgow-4090) | DONE | Verified the seven children, places on the Bann map, the separate families of the two Johns, and a link to the five-family study. The proposed Larne father remains uncertain. |
+| [John Glasgow of Lisnagaver](https://www.wikitree.com/wiki/Glasgow-867) | DONE | John’s marriage and Nancy’s estate letters identify his family, including Elizabeth, also called Lizzie Madden. He was dead by February 1892. The withdrawn Drogheda identification is excluded. |
+| [James Garvin Glasgow](https://www.wikitree.com/wiki/Glasgow-2406) | DONE | James’s letters of 2 and 8 February 1892 identify his father John and sisters Ann Bellingham and Lizzie Madden. His 1895 deed and the Craigavole tenancy are also documented. |
+| [Robert Glasgow of Giles County](https://www.wikitree.com/wiki/Glasgow-2769) | OPEN | The separate death date field still says about 1860. The last secure date is his appearance in 1850. Compared the 1800 and 1810 Newberry households and the 1820 and 1850 Tennessee censuses. The Giles genealogy names Thomas as Robert’s father. The proposed links to Archibald and James J remain uncertain. |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3902) | REVIEWED 15 DEC 2026 | Added the Wilson deed and the question of whether Adam and the John who went to Ohio were brothers. Other record reviews remain open. |
+| [John Glasgow of Larne](https://www.wikitree.com/wiki/Glasgow-4179) | RESOLVED | The biography already tests the proposed Lisnagaver connection against the marriage and birth chronology. |
+| [Archibald Glasgow](https://www.wikitree.com/wiki/Glasgow-2304) | OPEN | Added the original household ages and the competing Wilson household in 1800. A separate comparison of estate 647 and guardianship 646 remains open. |
+| [John Glasgow of Ohio](https://www.wikitree.com/wiki/Glasgow-822) | OPEN | Added John’s letter describing bees at Inishrush and distinguished his son Arthur’s occupation in 1850. The earlier family-history review remains open. |
+
+## The Newberry sixth and Anne Finley’s will — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1983) | DONE | Added 1797 bequests, the filed letter and the 1821 conveyance through John Rogers. |
+| [Rachel Wilson](https://www.wikitree.com/wiki/Wilson-78088) | DONE | Identified the Antrim holdings behind her grandson’s claim. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1144) | DONE | Added recorded will and Crozier evidence, distinguishing the proposed relationship from the title. |
+| [Mary Glasgow](https://www.wikitree.com/wiki/Crosier-512) | DONE | Added the will naming her as sister and the children as nephews and nieces. |
+| [Wilson Glasgow](https://www.wikitree.com/wiki/Glasgow-1982) | DONE | Added the 1794 witness record and 1797 bequest. |
+
+## Wilson inheritance proceedings — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1143) | DONE | Corrected the links to his wife and added their grandson’s court evidence. |
+| [Rachel Wilson](https://www.wikitree.com/wiki/Wilson-78088) | DONE | Added the deed and original pleadings and preserved the competing accounts of Ann’s death. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1144) | DONE | Linked Mary and distinguished the two lines of Wilson descent in the original papers. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1983) | DONE | Distinguished his 1817 answer from his supplemental 1818 inheritance claim. |
+
+## Innisrush Bay rents and the four acres — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Identified the 1734 lease map and the separate schedule of rents in the Ellis agreement of May 1831. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3903) | DONE | Distinguished the 1853 grantees from the occupiers in the 1856 conveyance to Andrew Orr. |
+
+## The Ellis sale map — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Explained the missing rental entry with the excluded strip and the commissioners’ deed. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3927) | DONE | Traced the buyer’s farm alongside James’s and located their joint village property between Orr holdings. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3903) | DONE | Added the July 1853 grant and the map evidence for plots 29 and 47. |
+
+## Inishrush plot 47 — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Cited the 1832 house entries, the 1833 survey and the retained Glasgow interest in plot 47. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3927) | DONE | Traced the buyer in the 1832 field book and plot 47. Identified two possible parcels making up the nine acres. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3903) | DONE | Connected the farm on plot 29 with the Glasgow half of plot 47 through the 1892 conveyance. |
+
+## Innisrush boundaries — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Added the 1772 farm and garden and tested the young heir interpretation. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3927) | DONE | Distinguished the Bible names from the evidence of Wilson descent. |
+| [Unknown Glasgow](https://www.wikitree.com/wiki/Glasgow-3905) | DONE | Added the two land records and resolved three outstanding memorials. A separate older Adam remains unproved. |
+
+## Innisrush Bay and Ballykeel — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Adam Glasgow (Glasgow-3902)](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Added the explicit Wilson grandson clause, original lease and surname discrepancy. |
+| [John Glasgow of Inishrush (Glasgow-3927)](https://www.wikitree.com/wiki/Glasgow-3927) | DONE | Cited the division of the Wilson holding, the £350 sale and the limits of the kinship evidence. |
+| [John Glasgow, father of the Lisnagaver family (Glasgow-4090)](https://www.wikitree.com/wiki/Glasgow-4090) | DONE | Distinguished the 1831 farmer from the father named in the 1846 marriage. |
+| [Robert Glasgow of Ballykeel (Glasgow-1143)](https://www.wikitree.com/wiki/Glasgow-1143) | DONE | Added the 1824 renewal tracing his lease to John Crawford. |
+
+## Newberry marriage and land evidence — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Archibald Glasgow (Glasgow-2304)](https://www.wikitree.com/wiki/Glasgow-2304) | DONE | Added the 1795 gift and division bond, Disher mortgage entry and 1819 deed to Isaac King. Verified the saved text and citations. |
+| [Mary (Spence) Glasgow (Spence-8850)](https://www.wikitree.com/wiki/Spence-8850) | DONE | Cited her stepmother’s gift, the heirs’ bond and both administration bonds. James Spence is identified in prose as the likely father. No parent attached. |
+
+## Archibald Glasgow’s administration — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Archibald Glasgow (Glasgow-2304)](https://www.wikitree.com/wiki/Glasgow-2304) | DONE | Added the 1817 Kings Creek deed, 1818 bond and sale, and 1820 bond for the remaining estate. Five image links and full text verified. [Record analysis](../research/Glasgow-2304/newberry-estate-1818.md). |
+
+## Giles County and Newberry — 12 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James J Glasgow (Glasgow-2738)](https://www.wikitree.com/wiki/Glasgow-2738) | DONE | Added the 1850 household and distinguished the younger Newberry James. Four original image links checked. [Verified text](../research/Glasgow-2738/verified-2026-12-12.wiki) · [Newberry evidence](../research/Glasgow-4090/ydna-and-newberry-2026-12-12.md). |
+
+## Glasgow wills and testaments — 12 December 2026
+
+[Verified profile and research page changes](../research/transcriptions/wills-live-2026-12-12.md). Status applies only to the testament text described here. Other amendments remain separate.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow of Hirmenschelis](https://www.wikitree.com/wiki/Glasgow-3181) | DONE | Separated the court date of 4 May 1577 from the likely death in November 1576. Identified Margaret and both daughters. |
+| [Margaret Hutcheson](https://www.wikitree.com/wiki/Hutcheson-1656) | DONE | Margaret submitted the inventory for her daughters, the executors. Her surname is unclear. The separate Huchesoun fragment cannot settle it. |
+| [Katherine Glasgow](https://www.wikitree.com/wiki/Glasgow-3590) | DONE | Named Margaret as her mother and distinguished her role from the two girls’ appointment as executors. |
+| [Marjorie Glasgow](https://www.wikitree.com/wiki/Glasgow-3589) | DONE | Explained why Marjorie or Marjory is the preferred reading of the second daughter’s name. Marioun remains possible. |
+| [Katherine Glasgow of Stevenston](https://www.wikitree.com/wiki/Glasgow-1495) | DONE | Identified William, James and probably Jonet Weir as the minor executors and likely children of Katherine and Thomas Weir. |
+| [James Glasgow of Quothquan](https://www.wikitree.com/wiki/Glasgow-3910) | DONE | Corrected three sons to two from “my twa sones” on image 737. The marriage portion points to Robert Wauch as a probable son-in-law. |
+| [Margaret Threipland](https://www.wikitree.com/wiki/Threipland-8) | DONE | Compared the two sons’ inheritance and identified Thomas Wauche as a possible grandson. Distinguished Helen Howisone’s husband Thomas and son John Threipland. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4456) | DONE | Corrected the number of sons in his father’s will and compared his mother’s nomination of John and William. |
+| [Helen Glasgow of Thankerton](https://www.wikitree.com/wiki/Glasgow-3909) | DONE | Identified Thomas as her son and Jonet as a possible daughter. Peter Broun’s executrix was Bessie. His gift was to William’s children. |
+| [Archibald Glasgow of Leith](https://www.wikitree.com/wiki/Glasgow-3078) | DONE | Recorded Agnes Watson and sons Archibald, George and William. Thomas Glasgow, overseer, and William Glasgow, creditor, had different roles. The link to the shoemaker remains uncertain. |
+| [James Glasgow, surgeon](https://www.wikitree.com/wiki/Glasgow-4124) | DONE | Cited the will of 15 June 1716, probate of 21 August 1719 and the separate 1733 index. Named mother Isabell Duff, sister Jean and executor John Barclay. |
+| [James Glasgow, weaver](https://www.wikitree.com/wiki/Glasgow-2682) | DONE | Compared the father named in the Edinburgh index with the surgeon’s will. The family had two boys baptised James. |
+| [Isabell Duff](https://www.wikitree.com/wiki/Duffe-18) | DONE | Added the surgeon’s own identification of his mother and compared the Edinburgh testament index. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3088) | DONE | Recorded the £50 legacy to the surgeon’s sister Jean and explained the proposed identification. |
+| [William Glasgow of Currituck](https://www.wikitree.com/wiki/Glasgow-428) | DONE | Recorded Susanah as sole executrix, Caleb, Sarah, Abiah, Elizabeth and provision for an unborn child. Flagged the two attached Caleb profiles. |
+| [John Glasgow of Ballinalack](https://www.wikitree.com/wiki/Glasgow-1699) | DONE | Separated the ending dated 12 October 1899 from the will signed 24 May 1905. Matched the family list and the two executrixes to 1905. Both quotations are unchanged. |
+| [Caleb Glasgow](https://www.wikitree.com/wiki/Glasgow-363) | HELD | Resolve the 1781 death and 1803 will before assigning the will. Another manager holds this profile. |
+
+## Lisnagaver, Larne and Lissan evidence — 12 December 2026
+
+[Verified edits and deferred catalogue work](../research/Glasgow-4090/live-review-2026-12-12.md)
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [John Glasgow, farmer](https://www.wikitree.com/wiki/Glasgow-4090) | DONE | Clarified the two sons’ birth counties, the 1846 addresses, Samuel’s age and the gap in the Larne baptisms. The proposed father remains uncertain. |
+| [John Glasgow of Larne](https://www.wikitree.com/wiki/Glasgow-4179) | DONE | Distinguished the marriage chronology from a register entry and corrected the lease date to 1757. |
+| [Rose Allan](https://www.wikitree.com/wiki/Allan-6611) | DONE | Qualified the 1769 marriage source and possible maternity. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2908) | DONE | Compared his census and death ages and retained a birth about 1790. |
+| [Eliza Glasgow](https://www.wikitree.com/wiki/Glasgow-1360) | DONE | Distinguished the two sisters. Replaced the unsupported death about 1845 with before 30 March 1851. |
+| [Mary Ann McCracken](https://www.wikitree.com/wiki/McCracken-5681) | DONE | Corrected the birth county to Antrim, cited the 1840 marriage year and traced her family, tenancy and remarriage. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-987) | DONE | Confirmed County Antrim birth, added the reported 1840 marriage and family death return, and separated the 1901 Coltrim household. |
+| [Alexander Glasgow, older candidate](https://www.wikitree.com/wiki/Glasgow-3904) | DONE | Compared townland totals and the three later farms, replacing the unsupported Plantation-acre conversion. |
+| [Robert Glasgow of Coltrim](https://www.wikitree.com/wiki/Glasgow-3941) | DONE | Followed the three Lissan holdings through the valuation revisions, distinguishing the two Samuel Hunters. |
+| [Alexander Glasgow of Lisnagaver](https://www.wikitree.com/wiki/Glasgow-951) | DONE | Added the 1851 deaths table and a short comparison of the brothers’ holdings. |
+| [Ann Glasgow Bellingham](https://www.wikitree.com/wiki/Glasgow-1371) | DONE | Corrected her birth county to Londonderry, identified her mother and cited the married-name evidence. |
+| [John Glasgow of Lisnagaver](https://www.wikitree.com/wiki/Glasgow-867) | DONE | Corrected the father and witness accounts. The petition and James’s letters identify John’s siblings and daughters and rule out death in 1895. |
+| [Unnamed child of Alexander and Mary](https://www.wikitree.com/wiki/Glasgow-3940) | DONE | Removed the unsupported death before 1841. Recorded the unresolved identification with Mary. |
+| [Margaret Garvin](https://www.wikitree.com/wiki/Garvin-1831) | DONE | Confirmed County Londonderry birth, identified Rockfield as her address and distinguished the Craigavole namesakes. |
+| [John Glasco of Inishrush](https://www.wikitree.com/wiki/Glasgow-3927) | DONE | Compared the 1799 and 1831 subscribers, the two householders and the uncertain Drumcon entry. |
+| [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3902) | DONE | Compared the 1799 declaration with the households and tithe order in Tamlaght O’Crilly. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2989) | DONE | Distinguished the Drumeen probate entries from the Derryloran family and the Drummeen letting. |
+
+## Paisley brothers and Alderney marriages — 12 December 2026
+
+Live text and changed fields checked after saving.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Robert Glasgow (1882–1883)](https://www.wikitree.com/wiki/Glasgow-4436) | DONE | Original birth and death, age 16 months and both parents confident. |
+| [Robert Glasgow (1888–1890)](https://www.wikitree.com/wiki/Glasgow-4437) | DONE | Original birth and death, age 21 months and both parents confident. |
+| [Tarbert Marshall Glasgow](https://www.wikitree.com/wiki/Glasgow-4435) | DONE | Both Alderney marriages and signatures as Ian, with the age discrepancy. |
+| [Robert Glasgow (born 1903)](https://www.wikitree.com/wiki/Glasgow-4438) | DONE | Distinguished both older namesakes. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4409) | DONE | Reconciled the ten children in 1911 and qualified the renumbering. |
+| [Margaret Kilpatrick](https://www.wikitree.com/wiki/Kilpatrick-3111) | DONE | Identified both sons who died before 1911 and qualified the renumbering. |
+| [John Glasgow Jr.](https://www.wikitree.com/wiki/Glasgow-4446) | DONE | Linked his brother’s death to the address in the 1884 notice. The infant is unnamed. |
+
+## WikiTree+ managed suggestions — 12 December 2026
+
+The [managed report](https://plus.wikitree.com/function/WTWebUser/Suggestions.htm?UserID=24779879) started with 78 rows. The refreshed report shows 4 active. These need further evidence or manager action before a profile amendment can be made. The status histories confirm 70 corrected rows and 4 false suggestions. 34 managed biographies or sets of vital fields were saved and read back. Reciprocal spouse hints count separately. Dates taken only from memorial indexes are uncertain. Family links were verified on Muir-7553, Dickens-3224, Fisher-39921 and Fisher-39925. Each Fisher marriage was checked in both directions.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Glasgow-1122](https://www.wikitree.com/wiki/Glasgow-1122) | ACTIVE ON WIKITREE+ | [419](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=419&UserID1=27489823&UserID2=52259569) — The Crawford records establish parentage. They do not prove a marriage or identify the father securely with the Robert born in 1742. |
+| [Glasgow-4462](https://www.wikitree.com/wiki/Glasgow-4462) | ACTIVE ON WIKITREE+ | [419](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=419&UserID1=52259583&UserID2=52259576) — The kirk session records William acknowledging paternity and both parents being absolved. A later marriage remains unproved. |
+| [Glasgow-2867](https://www.wikitree.com/wiki/Glasgow-2867) | CORRECTED | [693](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=693&UserID1=42060861&UserID2=0) — Qualified the broad Scottish birthplace estimate and distinguished it from the ship’s home port. |
+| [Glasgow-4093](https://www.wikitree.com/wiki/Glasgow-4093) | CORRECTED | [693](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=693&UserID1=51571191&UserID2=0) — Marked Ireland as an estimated birthplace from the family in the 1892 probate citation. |
+| [Stephenson-14548](https://www.wikitree.com/wiki/Stephenson-14548) | CORRECTED | [603](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=603&UserID1=51032738&UserID2=0) — Used the colonial name for Mary’s estimated birthplace. Washington County was formed later. |
+| [Collins-50774](https://www.wikitree.com/wiki/Collins-50774) | CORRECTED | [603](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=603&UserID1=51321174&UserID2=0) — Used the colonial name for David’s estimated birthplace. Franklin County was formed later. |
+| [Glasgow-1053](https://www.wikitree.com/wiki/Glasgow-1053) | CORRECTED | [693](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=693&UserID1=27479821&UserID2=0) — Marked Ireland as an uncertain family-based estimate, without assigning a county. |
+| [Glasgow-3127](https://www.wikitree.com/wiki/Glasgow-3127) | CORRECTED | [615](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=615&UserID1=44224632&UserID2=0) — Cited the Stubton household and probate evidence for the probable identification of the captain. |
+| [Glasgow-378](https://www.wikitree.com/wiki/Glasgow-378) | ACTIVE ON WIKITREE+ | [213](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=213&UserID1=10018641&UserID2=10018630) — The child’s profile is managed by someone else. The existing DNA statement does not identify the tests needed to confirm her father. |
+| [Glasgow-2867](https://www.wikitree.com/wiki/Glasgow-2867) | FALSE | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=42060861&UserID2=42060874) — The 1704 Glencorse husband is separately profiled. The 1754 shipmaster is not identified as that man. |
+| [Davidson-20783](https://www.wikitree.com/wiki/Davidson-20783) | FALSE | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=42060874&UserID2=42060861) — The 1704 Glencorse husband is separately profiled. The 1754 shipmaster is not identified as that man. |
+| [McCaheran-1](https://www.wikitree.com/wiki/McCaheran-1) | CORRECTED | [572](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=572&UserID1=51547071&UserID2=0) — Qualified the possible burial and cited the McAughern baptism at Gortereigh and the 1861 namesake. |
+| [Glasgow-1399](https://www.wikitree.com/wiki/Glasgow-1399) | CORRECTED | [575](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=575&UserID1=28960628&UserID2=54818928) — Cited the Wylie cemetery entry and the Donbought marriage for Margaret’s dates and identity. |
+| [Unknown-766161](https://www.wikitree.com/wiki/Unknown-766161) | ACTIVE ON WIKITREE+ | [592](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=592&UserID1=51560452&UserID2=44929091) — The memorial association alone cannot identify Amy York as Cynthia’s mother. Check the Washington death certificate for 10 May 1916, Centralia, Lewis County. |
+| [Fisher-39920](https://www.wikitree.com/wiki/Fisher-39920) | CORRECTED | [579](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=579&UserID1=51560382&UserID2=9002919), [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560382&UserID2=9002919), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560382&UserID2=9002919) — Added George Fisher’s reported dates and Indiana birthplace from memorial 9002919. |
+| [Reece-3993](https://www.wikitree.com/wiki/Reece-3993) | CORRECTED | [579](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=579&UserID1=51560385&UserID2=9002935), [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560385&UserID2=9002935), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560385&UserID2=9002935) — Added John Reece’s reported dates and Larwill birthplace from memorial 9002935. |
+| [Muir-7553](https://www.wikitree.com/wiki/Muir-7553) | CORRECTED | [591](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=591&UserID1=51560387&UserID2=32752647) — Family link verified with Muir-4284. |
+| [Dickens-3224](https://www.wikitree.com/wiki/Dickens-3224) | CORRECTED | [592](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=592&UserID1=51560389&UserID2=44664612) — Family link verified with Skinner-13000. |
+| [Fisher-39921](https://www.wikitree.com/wiki/Fisher-39921) | CORRECTED | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=51560424&UserID2=14258259) — Family link verified with Rink-118. |
+| [Reece-3994](https://www.wikitree.com/wiki/Reece-3994) | CORRECTED | [579](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=579&UserID1=51560430&UserID2=55846940), [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560430&UserID2=55846940), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560430&UserID2=55846940) — Cited the Indiana Gold Star Honor Roll for Samuel’s birth and his death in action in France. |
+| [Rink-118](https://www.wikitree.com/wiki/Rink-118) | CORRECTED | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=14258259&UserID2=51560424) — Family link verified with Fisher-39921. |
+| [Glasgow-4086](https://www.wikitree.com/wiki/Glasgow-4086) | FALSE | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=51560423&UserID2=43296580) — Frances is already linked to Roy under his birth name, Paulson-1377. The adopted-name profile needs duplicate review. No merge made. |
+| [Whitley-3661](https://www.wikitree.com/wiki/Whitley-3661) | FALSE | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=43296580&UserID2=51560423) — Frances is already linked to Roy under his birth name, Paulson-1377. The adopted-name profile needs duplicate review. No merge made. |
+| [Fisher-39925](https://www.wikitree.com/wiki/Fisher-39925) | CORRECTED | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=51560429&UserID2=14099236) — Family link verified with Armour-385. |
+| [Armour-385](https://www.wikitree.com/wiki/Armour-385) | CORRECTED | [593](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=593&UserID1=14099236&UserID2=51560429) — Family link verified with Fisher-39925. |
+| [Glasgow-4075](https://www.wikitree.com/wiki/Glasgow-4075) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560277&UserID2=9002912), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560277&UserID2=9002912) — Added the dates reported for Robert J. Glasgow in Find a Grave memorial 9002912. |
+| [Isdal-10](https://www.wikitree.com/wiki/Isdal-10) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560297&UserID2=9002903), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560297&UserID2=9002903) — Both dates are already correct on Isdal-10, from Will County death certificate 47205. |
+| [Glasgow-4077](https://www.wikitree.com/wiki/Glasgow-4077) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560329&UserID2=9002932), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560329&UserID2=9002932) — Cited the conflicting birth years for Catherine Reece and added her reported death date. |
+| [Glasgow-4078](https://www.wikitree.com/wiki/Glasgow-4078) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560332&UserID2=9002944), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560332&UserID2=9002944) — Added the dates reported for James Morton Glasgow in Find a Grave memorial 9002944. |
+| [Glasgow-4079](https://www.wikitree.com/wiki/Glasgow-4079) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560340&UserID2=9002945), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560340&UserID2=9002945) — Added Anna M. George’s birth and death dates from the Plainfield Township Cemetery transcription. |
+| [Glasgow-4080](https://www.wikitree.com/wiki/Glasgow-4080) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560347&UserID2=126219368), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560347&UserID2=126219368) — Added the dates reported for George Jarold Glasgow in Find a Grave memorial 126219368. |
+| [Glasgow-4081](https://www.wikitree.com/wiki/Glasgow-4081) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560352&UserID2=9002952), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560352&UserID2=9002952) — Added the dates reported for Albert Glasgow in Find a Grave memorial 9002952. |
+| [Glasgow-4082](https://www.wikitree.com/wiki/Glasgow-4082) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560357&UserID2=9002950), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560357&UserID2=9002950) — Added the dates reported for Edward C. Glasgow in Find a Grave memorial 9002950. |
+| [Paulson-1652](https://www.wikitree.com/wiki/Paulson-1652) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560381&UserID2=9002915), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560381&UserID2=9002915) — Added the dates reported for Ellen B. Paulson Glasgow in Find a Grave memorial 9002915. |
+| [George-20416](https://www.wikitree.com/wiki/George-20416) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560386&UserID2=9002946), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560386&UserID2=9002946) — Added Robert George’s dates from the cemetery transcription and noted the conflicting birth day. |
+| [Muir-7553](https://www.wikitree.com/wiki/Muir-7553) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560387&UserID2=9002949), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560387&UserID2=9002949) — Added Lizzie’s dates and the family photograph identifying her father. |
+| [Dickens-3224](https://www.wikitree.com/wiki/Dickens-3224) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560389&UserID2=9002954), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560389&UserID2=9002954) — Added Bertha’s dates and cited her family household and Lanark school record. |
+| [Glasgow-4083](https://www.wikitree.com/wiki/Glasgow-4083) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560411&UserID2=9002910), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560411&UserID2=9002910) — Added the dates reported for Ethel M. Glasgow in Find a Grave memorial 9002910. |
+| [Glasgow-4084](https://www.wikitree.com/wiki/Glasgow-4084) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560415&UserID2=8745887), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560415&UserID2=8745887) — Added the dates reported for Arthur M. Glasgow in Find a Grave memorial 8745887. |
+| [Glasgow-4085](https://www.wikitree.com/wiki/Glasgow-4085) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560418&UserID2=9002916), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560418&UserID2=9002916) — Added Hazel Mae Glasgow’s birth and death dates from the Plainfield Township Cemetery transcription. |
+| [Fisher-39921](https://www.wikitree.com/wiki/Fisher-39921) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560424&UserID2=9011618), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560424&UserID2=9011618) — Added Elslie’s reported dates and cited Edith Rink’s obituary for their marriage. |
+| [Fisher-39922](https://www.wikitree.com/wiki/Fisher-39922) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560425&UserID2=9002922), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560425&UserID2=9002922) — Added the dates reported for Lewis S. Fisher in Find a Grave memorial 9002922. |
+| [Fisher-39923](https://www.wikitree.com/wiki/Fisher-39923) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560427&UserID2=8756534), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560427&UserID2=8756534) — Added the dates reported for George G. Fisher Jr. in Find a Grave memorial 8756534. |
+| [Fisher-39924](https://www.wikitree.com/wiki/Fisher-39924) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560428&UserID2=9002928), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560428&UserID2=9002928) — Added Martha Rose Fisher’s birth and death dates from the Plainfield Township Cemetery transcription. |
+| [Fisher-39925](https://www.wikitree.com/wiki/Fisher-39925) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560429&UserID2=24617392), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560429&UserID2=24617392) — Added Albert’s dates and cited the 1940 household and Lois Armour’s obituary. |
+| [Reece-3995](https://www.wikitree.com/wiki/Reece-3995) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560432&UserID2=9002937), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560432&UserID2=9002937) — Added the dates reported for Dale A. Reece in Find a Grave memorial 9002937. |
+| [Glasgow-4087](https://www.wikitree.com/wiki/Glasgow-4087) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560436&UserID2=70221152), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560436&UserID2=70221152) — Added the dates reported for Donald Dickens Glasgow in Find a Grave memorial 70221152. |
+| [Unknown-766161](https://www.wikitree.com/wiki/Unknown-766161) | CORRECTED | [574](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=574&UserID1=51560452&UserID2=102689048), [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560452&UserID2=102689048) — Added the dates reported for Cynthia Glasgow in Find a Grave memorial 102689048. |
+| [Glasgow-4076](https://www.wikitree.com/wiki/Glasgow-4076) | CORRECTED | [577](https://plus.wikitree.com/function/WTStatus/Status.htm?ErrID=577&UserID1=51560319&UserID2=9002918) — Added Margaret Fisher’s reported death date from memorial 9002918. |
+
+## Lisnagaver father links — 12 December 2026
+
+- [[Glasgow-4093]] — VERIFIED LIVE 12 December 2026. Mary Thompson’s father is marked confident on the combined sibling and marriage evidence. Her dates and husband’s first name remain unresolved.
+- [[Glasgow-4090]] — VERIFIED LIVE 12 December 2026. All seven attached children have confident father status. The table distinguishes the marriage record from the six inferences. [Save history and deferred catalogue work](../research/Glasgow-4090/live-review-2026-12-12.md).
+
+## Nancy Glasgow estate papers — 11 December 2026
+
+- [[Glasgow-951]] — VERIFIED LIVE 11 December 2026. The existing father John Glasgow is now marked confident. Shortened the biography, preserved citations in the [evidence study](https://www.wikitree.com/wiki/Space:Alexander_Glasgow_of_Lisnagaver_-_Evidence_and_Research_Notes) and checked both public pages.
+- [[Glasgow-4090]] — VERIFIED LIVE 12 December 2026. The biography includes the evidence for Alexander, the other siblings and the two probate extracts.
+- [[Glasgow-4070]] — VERIFIED LIVE 12 December 2026. Added the petition, family letters and the father inference.
+- [[Glasgow-867]] — VERIFIED LIVE 12 December 2026. The petition and letters identify John as Nancy’s brother and Elizabeth as Lizzie Madden. They rule out a death in 1895.
+- [[Glasgow-2406]] — VERIFIED LIVE 12 December 2026. Verified his letters naming his father John and sisters Ann and Lizzie.
+- [[Glasgow-1371]] — The sibling group is verified live. Check the Vow address in the correspondence before adding that detail.
+- [[Glasgow-973]] — Identify the son of Alexander listed at Tecumseh in Robert Dysart’s 1892 reply.
+- Verified 15 December 2026. [[Glasgow-938]] — Record the 1892 Gallowgate address and distinguish the two house numbers.
+- [[Glasgow-3167]] — Record the February 1892 Rasharkin address under Mary’s birth surname.
+- [[Glasgow-438]] — Record the 1892 Newcastle address as reported by Robert Dysart.
+
+## WikiTree+ link error 966 — 10 December 2026
+
+All 25 rows in the managed report were checked. Three rows shared one status, giving 23 distinct statuses, all marked Corrected. A fresh report showed zero active suggestions.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Cited the archived council burial guide. Marked the previously repaired Inverclyde citations Corrected. |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-951) | DONE | Replaced the obsolete census search-results link with the National Archives collection access page. Verified the two other flagged URLs were already absent. |
+| [Elder-7300](https://www.wikitree.com/wiki/Elder-7300) | DONE | Replaced the unavailable tithe image URL with the archived National Archives image, film 004587426, image 34. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3967) | DONE | Linked the National Archives collection page and retained CSO/RP/1833/6068 and original reference 1833/6354. |
+| [Robert Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | DONE | Replaced the unavailable digitised volume link with the National Records of Scotland Library holding, F19801T, and retained the printed citation. |
+| [Christina Glasgow](https://www.wikitree.com/wiki/Glasgow-3057) | DONE | The existing cemetery link opened successfully and showed Christina under monument 267589. Marked Corrected. |
+
+## Inverclyde archive links — 10 December 2026
+
+The 6 December WikiTree+ snapshot listed 19 Inverclyde suggestions. The eight managed profiles received verified archive links for 18 entries. The owner authorised the one-link correction on the ninth profile for the final entry.
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Added and verified alternate archive access for the 1830 marriage notice, Watt Library Intimations 1826–1850, PDF p. 259. |
+| [Robert Glasgow of Beith](https://www.wikitree.com/wiki/Glasgow-2963) | DONE | Added and verified alternate archive access for the notice distinguishing the captain’s 1830 marriage, Watt Library Intimations 1826–1850, PDF p. 259. |
+| [Captain Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Added and verified alternate archive access for the dated newspaper and surname indexes, Port Glasgow finding aid, newspaper subject index and burial guide. |
+| [Jane Elder Glasgow](https://www.wikitree.com/wiki/Glasgow-3416) | DONE | Added and verified alternate archive access for both Greenock Telegraph notices, Watt Library surname indexes G p. 155 and M part 2 p. 130. |
+| [Margaret Sym Glasgow](https://www.wikitree.com/wiki/Glasgow-3417) | DONE | Added and verified alternate archive access for the 1851 Greenock Advertiser notice, Watt Library surname index G p. 155. |
+| [Margaret Williamson](https://www.wikitree.com/wiki/Williamson-22514) | DONE | Added and verified alternate archive access for the 1830 and 1839 notices at PDF p. 259 and the 1849 notice in the surname index U–Z p. 175. |
+| [Rev. Archibald Williamson](https://www.wikitree.com/wiki/Williamson-22515) | DONE | Added and verified alternate archive access for the 1830 marriage notice naming him, Watt Library Intimations 1826–1850, PDF p. 259. |
+| [Margaret Sym](https://www.wikitree.com/wiki/Sym-76) | DONE | Added and verified alternate archive access for the 1849 Greenock Advertiser notice, Watt Library surname index U–Z p. 175. |
+| [Janet Jessie Thorburn](https://www.wikitree.com/wiki/Macfie-413) | DONE | Replaced the council URL in the 2 April 1863 Greenock Advertiser death notice citation with the [byte-identical archived S–T surname index, PDF p. 543](https://web.archive.org/web/20211116123526id_/https://www.inverclyde.gov.uk/assets/attach/5560/Intimations-Surnames-S-T.pdf#page=543). Verified the exact link change live. |
+
+## Jesse Glasgow descendant research — 10 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Jesse Glasgow](https://www.wikitree.com/wiki/Glasgow-119) | HOLD | Original 1860 and 1870 household citations reviewed. Profile is orphaned and retains its prior biography. Verified reciprocal child links from Joseph’s and Elias’s profiles. |
+| [Joseph Leigh Glasgow](https://www.wikitree.com/wiki/Glasgow-4495) | DONE | Created from Loyd’s death registration and linked as his father. Added the 1874 marriage, 1880 census and 1916 Iowa death indexes and the inferred link to Jesse. |
+| [Sarah Henrietta Shaver](https://www.wikitree.com/wiki/Shaver-4006) | DONE | Created from Loyd’s death registration and linked to him and Joseph. Vital years are uncertain and the 1874 marriage return remains outstanding. |
+| [Loyd Oscar Glasgow](https://www.wikitree.com/wiki/Glasgow-4492) | DONE | Created and verified with parents named on his death registration and spouse paired in the 1918 Alberta indexes. |
+| [Ruth Susanne Boehme](https://www.wikitree.com/wiki/Boehme-336) | DONE | Created and verified as Loyd’s spouse and Marie and Roy’s mother. No speculative parent attachments. |
+| [Marie Glasgow Hagen](https://www.wikitree.com/wiki/Glasgow-4493) | DONE | Created and verified from her death registration and the two matching 1936 index entries. Original return 2273 outstanding. |
+| [Roy Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4494) | DONE | Created from his death registration and verified with both named parents. |
+| [Karl O. Hagen](https://www.wikitree.com/wiki/Hagen-3401) | DONE | Created and linked to Marie from paired Alberta marriage indexes. The Calgary burial remains an unproved candidate. |
+| [Noreen Hagen Stone](https://www.wikitree.com/wiki/Hagen-3402) | DONE | Created and verified from her published obituary. Only deceased profiles were included. |
+| [Marvin Stone](https://www.wikitree.com/wiki/Stone-35739) | DONE | Created and linked to Noreen with the marriage date and place from her obituary. Exact death date not known. |
+| [Ilene Hagen](https://www.wikitree.com/wiki/Hagen-3403) | DONE | Created from her sister Noreen’s obituary. The profile explains the inferred common parents and the unverified potential death-informant match. |
+| [Chris Stone](https://www.wikitree.com/wiki/Unknown-773604) | DONE | Created from Noreen’s obituary and verified both adoptive parent indicators. Birth surname and exact dates not known. |
+
+## Jesse Glasgow’s Iowa and Illinois records — 11 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Elias Major Glasgow](https://www.wikitree.com/wiki/Glasgow-4496) | DONE | Created and linked to Jesse as named in both the Iowa marriage and death indexes. |
+| [Emily Catherine Roffe](https://www.wikitree.com/wiki/Roffe-241) | DONE | Created as Elias’s mother and Jesse’s spouse from the two marriage indexes. The conflicting August dates remain unresolved. |
+| [Elizabeth J. Glasgow](https://www.wikitree.com/wiki/Glasgow-444) | HOLD | Existing non-managed profile matches the 1867 marriage and Eliza J. Twente in the 1870 census. No duplicate created or parent links changed. |
+
+## Verified profile merge — 10 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Fredric Charles Glasgow](https://www.wikitree.com/wiki/Glasgow-1723) | DONE | Merged Glasgow-4333 into Glasgow-1723. Verified the redirect and retained parents Samuel Johnston Glasgow and Catherine Bole, wife Nancy Stouppe, son Harold Agnew Glasgow, and both profiles’ sourced biography details. |
+
+## Ann Houston’s ScotlandsPeople citations — 10 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Added stable ScotlandsPeople links inside the register and index citations, spelled out Old Parish Registers, and kept the full references and the distinction between the 1817 index and manuscript. |
+
+## Scottish source citation corrections — 10 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | DONE | Distinguished the Jean Orr index entry from the 16 March 1817 Kilbirnie manuscript reading “James Orr Bridge”. Completed the register citations and retained the public Virtual Volumes links. |
+| [Ann Muir](https://www.wikitree.com/wiki/Muir-7657) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Archibald Williamson](https://www.wikitree.com/wiki/Williamson-22515) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Bridget O'Bryne](https://www.wikitree.com/wiki/O%27Bryne-17) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [David Glasgow](https://www.wikitree.com/wiki/Glasgow-4433) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-4431) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [George Gemmel](https://www.wikitree.com/wiki/Gemmel-161) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1090) | DONE | Confirmed removal of the purchaser-only image link from the live profile. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-2714) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-4171) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [George Glasgow](https://www.wikitree.com/wiki/Glasgow-4457) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [George Muir](https://www.wikitree.com/wiki/Muir-7658) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Isabel Porteous](https://www.wikitree.com/wiki/Porteous-1786) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Isobell Glasgow](https://www.wikitree.com/wiki/Glasgow-4062) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1142) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1572) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1573) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3648) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4394) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4410) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4434) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4440) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-3416) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Janet Glasgow](https://www.wikitree.com/wiki/Glasgow-4411) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Janet Riddet](https://www.wikitree.com/wiki/Riddet-8) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Jean McConechie](https://www.wikitree.com/wiki/McConechie-2) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Jean Simpson](https://www.wikitree.com/wiki/Simpson-19200) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Joan Glasgow](https://www.wikitree.com/wiki/Glasgow-4105) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1065) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1073) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1579) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3698) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3849) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-424) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4409) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4446) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4453) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [John Riddet](https://www.wikitree.com/wiki/Riddet-28) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Jonet Cunningham](https://www.wikitree.com/wiki/Cunningham-22604) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Margaret Anderson](https://www.wikitree.com/wiki/Anderson-57123) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3417) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-4407) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Margaret Kilpatrick](https://www.wikitree.com/wiki/Kilpatrick-3111) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Margaret Sym](https://www.wikitree.com/wiki/Sym-76) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Margaret Williamson](https://www.wikitree.com/wiki/Williamson-22514) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Marion Glasgow](https://www.wikitree.com/wiki/Glasgow-4408) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [Mary Easton](https://www.wikitree.com/wiki/Easton-3895) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Rachel Glasgow](https://www.wikitree.com/wiki/Glasgow-3311) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1078) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2963) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3309) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | DONE | Revised the Inverclyde citation with the archive or newspaper title and record locator. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3897) | DONE | Confirmed that the live profile has one biography. The separate father review remains open. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4436) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4437) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4438) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4439) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Tarbert Glasgow](https://www.wikitree.com/wiki/Glasgow-4435) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3177) | DONE | Replaced an expired results page and pasted interface text with the St Giles 1861 census index citation for Thomas Glasgw. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3646) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [Unknown Affleck](https://www.wikitree.com/wiki/Affleck-597) | DONE | Removed the expired death search and documented that the underlying entry identifying this woman is unestablished. |
+| [Unknown Chapman](https://www.wikitree.com/wiki/Chapman-32535) | DONE | Removed an expired death search and qualified what the index establishes about the named mother. |
+| [William Gilmour](https://www.wikitree.com/wiki/Gilmour-2022) | DONE | Replaced the broken Sorbie family-history link with the checked Internet Archive copy. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3647) | DONE | Revised the ScotlandsPeople citation and removed an expired or purchaser-only link. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4393) | DONE | Revised the ScotlandsPeople citation to give the record or search details in the text. |
+
 ## Jean Simpson's West Kilbride baptism comparison — 2 December 2026
 
 | Profile | Status | Change |
@@ -254,40 +1382,40 @@ Proposed WikiTree changes from the audit of the Larne & Kilwaughter branch. Each
 
 ### Relationship status
 
-- [[Glasgow-1143]] — Set the father link to Glasgow-1502 to uncertain (it has no status; the other three sons' links are uncertain). Keep the attachment. Add the caution that Robert-1502 is recorded only for the South Side in 1700-1701.
-- [[Glasgow-4090]] — After confirming the live state, set the father link to Glasgow-4179 to uncertain; keep it. Lead the biography with the 1846 marriage record that defines the profile, move the 1796 Desertoghill entry to a "Possible identity" section, and mark the Desertoghill birthplace and "before 1772" as uncertain.
-- [[Glasgow-3967]] — Keep the dates and keep the father link to Glasgow-1081 flagged uncertain. No record supports that link; whether to detach it is the owner's decision. Note that the Duneane birthplace rests only on the 1705 Synod row, that the 1705 elder is only possibly the man of 1698 and 1703, and that he was a ruling elder, not a minister.
+- [[Glasgow-1143]] — RESOLVED 13 December 2026. Marked the link to the older Robert uncertain. The Ballykeel deeds name Robert’s wife and son but give no father.
+- [[Glasgow-4090]] — VERIFIED LIVE 12 December 2026. The birth estimate is explained. Desertoghill and the Larne father are marked uncertain.
+- [[Glasgow-3967]] — RESOLVED 13 December 2026. The elder’s records do not establish his birthplace at Duneane or identify his father.
 
 ### Biography wording
 
-- [[Glasgow-1081]] — Replace "probable close relatives" (John-3913) with the "possibly close kin" wording; give the overseer appointment as probably 29 May 1701; add the session-list, 1722 commissioner and Synod notes; state that one James or two is unresolved. Do not split.
-- [[Glasgow-3913]] — Same kinship wording; "John Glasgow, sen." dated 3 March, April and 17 May 1700; birth about 1648 or earlier.
-- [[Glasgow-3970]] — Same kinship wording for his two attached sons.
-- [[Glasgow-1502]] — Active 1700-1701 (not 1699-1700), South Side only; birth before about 1679; the 1747 session Robert is probably Robert-1143.
-- [[Glasgow-1505]] — Cite the 1739/40, 1741 and 1743 mortcloth receipts to the derivative account, not Porter; "Major" may mean "the elder"; birth about 1713 or earlier, death after 6 January 1775.
-- [[Glasgow-1144]] — Death before 13 July 1793; memorial 159661's third life is "Elinor [surname unclear] otherwise Agnew" and its registration is probably 18 April 1766.
-- [[Glasgow-1504]] — Add the "James Glasgow junior" note (1738/9); birth about 1706 or earlier.
+- [[Glasgow-1081]] — RESOLVED 13 December 2026. Porter printed 1700. Three weekday checks favour 1701 for James’s appointment. Left kinship to John open.
+- [[Glasgow-3913]] — RESOLVED 13 December 2026. Cited the April meeting-house appointment, clarified the 1700 sequence and explained the probable year of James’s later appointment.
+- [[Glasgow-3970]] — RESOLVED 13 December 2026. The 1653 examinations identify Robert at Larne. They do not settle the proposed relationships to the next generation.
+- [[Glasgow-1502]] — RESOLVED 13 December 2026. The dates May 1700 and February 1700/01 and the South Side role are already clear. A study category was the only draft difference.
+- [[Glasgow-1505]] — RESOLVED 13 December 2026. Cited the October 1760 ropewalk lease. The mortcloth receipts are already discussed. The lease gives no father for James.
+- [[Glasgow-1144]] — RESOLVED 13 December 2026. The equity complaint supports the existing estimate of late 1775. The 1793 date is probate. The lease identifies James as Robert’s son.
+- [[Glasgow-1504]] — RESOLVED 13 December 2026. Explained the 1738/9 lease and the possible older namesakes. Junior supplies no kinship.
 
 ### Dates and places
 
-- [[Wilson-78088]] — Birth about 1690 to 1712 (the present 1680 is an unsourced placeholder); death 1742 as given in the 1817 pleading.
-- [[Glasgow-1143]] — Birth about 1708 or earlier; death after 20 December 1764, probably after April 1772.
-- [[Glasgow-3961]] — Birth about 1648 or earlier.
+- [[Wilson-78088]] — RESOLVED 13 December 2026. Replaced 1680 with about 1700 as a rough estimate. The reported 1729 marriage and children in 1731 and 1733 suggest a broad range.
+- [[Glasgow-1143]] — RESOLVED 13 December 2026. Marked the link to the older Robert uncertain. The Ballykeel deeds name Robert’s wife and son but give no father.
+- [[Glasgow-3961]] — RESOLVED 13 December 2026. The Glenarm entry establishes the householder. It supplies neither a birth year nor a father.
 - [[Unknown-763421]] — Jane, wife of James Glasgow-3991: born 22 July 1740 to 21 July 1741, died 21 July 1820 (Larne monument).
-- [[Glasgow-1499]] — Show the death, 8 July 1767, as recorded on the monument, not as an estimate.
-- [[Glasgow-1506]] — Death 8 January 1733/4 (monument, "Jane ye first"), if she is that child.
-- [[Glasgow-1510]] — Death 30 November 1756 aged eleven; born December 1744 to November 1745.
+- [[Glasgow-1499]] — RESOLVED 13 December 2026. The session account and the monument agree on 8 July 1767. Marked the date certain.
+- [[Glasgow-1506]] — RESOLVED 13 December 2026. Jean’s 1731 baptism and the possible match to Jane on the gravestone are already distinguished.
+- [[Glasgow-1510]] — RESOLVED 13 December 2026. The monument gives 30 November 1756 and an age of eleven. The date is already marked certain. The maternal accounts differ.
 - [[Glasgow-3324]] — Death 5 October 1816 aged 53.
-- [[Glasgow-3991]] — Born 15 April 1747 to 14 April 1748.
+- [[Glasgow-3991]] — RESOLVED 13 December 2026. The stone names Hugh and Ann as parents. The reported age distinguishes this James from the older ropemaker.
 - [[Glasgow-3992]] — Born 26 May 1767 to 25 May 1768.
-- [[Glasgow-1509]] — Born before 27 October 1743; the 1737 and 1802 dates rest on an unseen stone.
+- [[Glasgow-1509]] — RESOLVED 13 December 2026. The 1760 lease, later assignments and competing fathers are covered. The surviving deeds do not name his father.
 - [[Glasgow-3986]] — Born before about 1774; alive December 1830; 1773 and 1831 are unchecked.
 - [[Glasgow-1983]] — Born about September or October 1762 (stone age), not 1763.
-- [[Murray-20395]] — Birth about 1711 or earlier.
+- [[Murray-20395]] — RESOLVED 13 December 2026. Identified four children in the chronology and distinguished the reported marriage dates.
 - [[Glasgow-2769]] — Death after 1850; "about 1860" has no basis.
-- [[Glasgow-3931]] — Birth about 1719 or earlier.
+- [[Glasgow-3931]] — RESOLVED 13 December 2026. The biography distinguishes Tamlaght O’Crilly entry 1195 from 1272. Neither names the householder’s father.
 - [[Glasgow-3977]] — County Antrim birthplace (1773) conflicts with her father's emigration; mark unsupported, do not blank.
-- [[Glasgow-3978]] — County Antrim birthplace (1775) conflicts with her father's emigration; mark unsupported, do not blank.
+- Verified 15 December 2026. [[Glasgow-3978]] — County Antrim birthplace (1775) conflicts with her father's emigration; mark unsupported, do not blank.
 - [[Glasgow-2304]] — South Carolina birthplace conflicts with a birth in 1768/9; mark unsupported, do not blank.
 
 ### Research notes only, no field change
@@ -297,25 +1425,25 @@ Proposed WikiTree changes from the audit of the Larne & Kilwaughter branch. Each
 - [[Glasgow-3989]] — Possible duplicate of Glasgow-4181. Hold both.
 - [[Glasgow-3986]] — Now only a weak rival father for Alexander-951.
 - [[Glasgow-1022]] — The William-1505 attachment is historical; not identified with John Glasgow, farmer.
-- [[Glasgow-867]] — Add the 1846 witnesses James Garvin and Wm Neely and the bride's residence.
-- [[Glasgow-4179]] — Note that the son link from Glasgow-4090 has no record.
+- [[Glasgow-867]] — VERIFIED LIVE 12 December 2026. The 1846 witnesses and Margaret Garvin’s residence at Rockfield were checked against the marriage entry.
+- [[Glasgow-4179]] — RESOLVED 13 December 2026. The biography already tests the proposed Lisnagaver connection against the marriage and birth chronology.
 
 ### Drafts
 
-- [[Glasgow-951]] — The pending replacement draft (`research/Glasgow-951/research-update-2026-09-29.wiki`) still carries the "Two routes to Alexander" table and the James-3986 "alternative route" row. Replace them with the John-farmer wording now on the catalogue page before pasting, and recompute the draft's preservation fingerprint.
+- [[Glasgow-951]] — DONE 11 December 2026. The new biography and evidence page supersede this draft.
 - Free-space page "Glasgow Branches in Early Ireland" — the local draft now states Alexander's probable father and no longer places John of Glenleslie at Lisnagaver.
 
 ## Glasgow-951 source audit — 6 October 2026
 
 Findings from a re-read of Alexander Glasgow's records are in the top section of `research/Glasgow-951/findings.md` and in the related profiles' findings. Nothing has been changed on WikiTree.
 
-- [[Glasgow-951]] — Correct the 1888 death informant from Nancy to Mary Glasgow and drop the daughter-Nancy question; add James Anderson's Gortahar death and Robert's survival in January 1892 to the parentage notes. Carried in the pending replacement draft.
+- [[Glasgow-951]] — DONE 11 December 2026. The new biography and evidence page supersede this draft.
 - [[Glasgow-438]] — Replace the research note saying that "Nancy Glasgow" registered Alexander's death; the informant reads Mary.
 - [[Glasgow-4071]] — Add husband James Anderson's death, 18 April 1888, Gortahar, reported age 94, son James informant.
 - [[Anderson-104743]] — Add death 18 April 1888, Gortahar (widower, retired farmer, 94); birth about 1793–94. Not in the public catalogue; manual edit.
 - [[Glasgow-3940]] — Withdraw "died before 1841"; note Mary (Glasgow-3167) as the leading candidate, without merging. Review the death date field.
 - [[Glasgow-3904]] — Completed profile: any note on the 1888 Gortahar death should say daughter Mary, not Nancy. Research note only.
-- [[Glasgow-3975]] — Add the 1871 Kilrea school entry (probable); review the birth estimate, about 1861–62.
+- Verified 15 December 2026. [[Glasgow-3975]] — Add the 1871 Kilrea school entry (probable); review the birth estimate, about 1861–62.
 - [[Glasgow-3167]] — Research note: probable informant at her father's 1888 death; possible identity with the 1838 child. No merge.
 
 
@@ -325,11 +1453,11 @@ All 275 retained newspaper notices were re-researched against WikiTree (nine reg
 
 ### Existing-profile amendments
 
-- [[Braccan-2]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Died at Christ-church-lane, Dublin, on the 24 th (September 1765) per Faulkner's transcription, and by 28 Sep 1765 per the Freeman's Journal. Described as wife o
+- [[Braccan-2]] — RESOLVED 13 December 2026. Distinguished the watchmaker’s wife from Mary Braccan, the baptismal sponsor. Her maiden name remains open.
 - [[Drake-13873]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Son of Rev John Drake, rector of Stourton.
 - [[Dunlop-2144]] — Newspaper identity review 6 Oct 2026. Relationships: Dunlop-2189 daughter of Dunlop-2144 → upgrade to confident
 - [[Dunlop-2189]] — Newspaper identity review 6 Oct 2026. Relationships: Dunlop-2189 daughter of Dunlop-2144 → upgrade to confident
-- [[Glasco-147]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Watchmaker of Christ-church-lane, Dublin, styled 'junior' in Sep 1765, when his wife died.; Married Teresa Plunkett, reported Sep 1768. Watchmaker of Christ-church-lane.
+- [[Glasco-147]] — RESOLVED 13 December 2026. Separated the 1770 death from the 1772 inventory. Marked the parent links uncertain. The shared trade and address suggest the father.
 - [[Glasco-170]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Styled 'Rev.' in Dec 1780, when Michael Rogers was ordered to pay ten guineas, to be given to public charities, for assaulting him. This is his latest dated app
 - [[Glasgow-1076]] — Add the 1785 St Vincent staff-surgeon appointment (probable identification), the 1808 Ayr county meeting and the 1835 Allan v. Glasgow's Trustees appeal.
 - [[Glasgow-1140]] — Identify him as James Glasgow, minister of Edinburgh Castle (Fasti; 1737 and 1738 newspaper notices). Add the section below; set death date 9 Feb 1746 (Edinburgh, certain); set father Glasgow-1073 and mother Scott-40313 to confident.
@@ -354,11 +1482,11 @@ All 275 retained newspaper notices were re-researched against WikiTree (nine reg
 - [[Glasgow-3412]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Listed among Masters in Surgery in a Glasgow University degree report stating that gentlemen from Ireland were admitted to degrees during the 1824-25 session (t; Surgeon, formerly of Vera Cruz, Mexico; died at New Orleans on 26 November 1833; son of the late Robert Glasgow of Cookstown, County Tyrone.; Master of Surgery (C.M.), University of
 - [[Glasgow-3785]] — Newspaper identity review 6 Oct 2026. Relationships: Glasgow-3785 (George Mark Glasgow) son of Lt-Gen George Glasgow RA (d. 28 Oct 1820); no WikiTree profile yet (draft from groups 1050144942/1050057308) → add confident
 - [[Glasgow-3814]] — Add the strongly compatible 1856 retired-merchant candidate and possible 1858 uncle context, with the missing will/deed family bridge explicit. Newspaper identity review 6 Oct 2026. Add sourced facts: Linen and woollen draper, William Street, Cookstown, in 1846; retired from business by 1 Jan 1856, when he received a silver ewer and cake basket at the Imperia
-- [[Glasgow-3896]] — Add the two Belfast death notices of 21 October 1871, corroborating Church Street residence at death and stating newspaper age 73 alongside civil-register age 75. Preserve the complete captured biography; no parentage change. Newspaper identity review 6 Oct 2026. Add sourced facts: Death notice: died 16 Oct 1871, Church Street, Kilrea, aged 75.; Death notice: died 16 Oct 1871, Church Street, Kilre
-- [[Glasgow-3907]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Married John Kyle of Tyanee on 14 Jan 1842. Described as the 'sixth daughter' of Adam Glasgow of Inishrush, so he had at least six daughters; only Eliza and Nan
+- Verified 15 December 2026. [[Glasgow-3896]] — Add the two Belfast death notices of 21 October 1871, corroborating Church Street residence at death and stating newspaper age 73 alongside civil-register age 75. Preserve the complete captured biography; no parentage change. Newspaper identity review 6 Oct 2026. Add sourced facts: Death notice: died 16 Oct 1871, Church Street, Kilrea, aged 75.; Death notice: died 16 Oct 1871, Church Street, Kilre
+- Verified 15 December 2026. [[Glasgow-3907]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Married John Kyle of Tyanee on 14 Jan 1842. Described as the 'sixth daughter' of Adam Glasgow of Inishrush, so he had at least six daughters; only Eliza and Nan
 - [[Glasgow-4293]] — Newspaper identity review 6 Oct 2026. Relationships: Glasgow-4293 daughter of Glasgow-4340 → upgrade to confident; Glasgow-4293 spouse of W. Brooke Broadbent → add confident Add sourced facts: Full name Margaret George Glasgow; married W. Brooke Broadbent, formerly of Manchester, at New York, 5 Oct 1891.
 - [[Glasgow-4340]] — Newspaper identity review 6 Oct 2026. Relationships: Glasgow-4340 son of Glasgow-2656 → add uncertain; Glasgow-4340 spouse of Pike-9903 → add confident; Glasgow-4293 daughter of Glasgow-4340 → upgrade to confident Add sourced facts: Partner with William Glasgow in Drapersfield Mills, Cookstown, January 1864 (contacts for the house formerly the residence of the late Robert Glasgow).; Of Drapersfiel
-- [[Glasgow-938]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Probable: living at Lisnagaver, Rasharkin, January 1861, when as a neighbour he warned James M'Caughern of a falling gable and raised the alarm.
+- Verified 15 December 2026. [[Glasgow-938]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Probable: living at Lisnagaver, Rasharkin, January 1861, when as a neighbour he warned James M'Caughern of a falling gable and raised the alarm.
 - [[Graham-21720]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Irish death notice: 'formerly of Rasharkin' (the phrase follows Robert's name and applies to the couple).
 - [[McClure-6341]] — Newspaper identity review 6 Oct 2026. Add sourced facts: Probably the Jane Glasgow who gave evidence at the Antrim Assizes in July 1838 as mother of Anne Armstrong (d. 23 June 1838 at Ballyclug); alive and a widow in 
 - [[Pike-9902]] — Newspaper identity review 6 Oct 2026. Relationships: Pike-9903 daughter of Pike-9902 → upgrade to confident Add sourced facts: Styled 'Richard Pike, Esq., Beechgrove, Dungannon' in Feb 1864.
@@ -726,7 +1854,7 @@ people may exist on uncaptured pages.
 
 | Person | Status | Handoff |
 | --- | --- | --- |
-| [Robert Glasgow (Glasgow-4063)](https://www.wikitree.com/wiki/Glasgow-4063), Holkham record dated 23 March 1559 Old Style | **MATCHED — exact source and 1560 modern-date explanation verified** | [Resolved evidence](../research/Glasgow-4063/1559_England_Holkham_Robert_Glasgow.md) |
+| [Robert Glasgow (Glasgow-4063)](https://www.wikitree.com/wiki/Glasgow-4063), Holkham record dated 23 March 1559 Old Style | **MATCHED** to this Findmypast reference and modern year. [Surname under review](../research/ancestry-connections/earliest-isolated-profiles-2026-12-27.md) | [Resolved evidence](../research/Glasgow-4063/1559_England_Holkham_Robert_Glasgow.md) |
 | Andrew Glasgow, [Corsoun?], will 6 February and death 7 February 1597/8; confirmed 10 July 1598 | **MATCHED — Glasgow-3163; complete family reconstruction corrected** | [Findings](../research/Glasgow-3163/findings.md) |
 | John Glasgow, Hirmenschelis, index date 4 May 1577 | **MATCHED — Glasgow-3181; death month March/year unresolved; Katherine and Marjory are the lawful children; accepted human reading supersedes Androw** | [Findings](../research/Glasgow-3181/findings.md) |
 | Margaret Glasgow, Croftmalloch, died December 1578; index date 8 November 1580 | **MATCHED — Glasgow-3613; Cuthbert Kaddell/Keddell expressly her son** | [Findings](../research/Glasgow-3613/findings.md) |
@@ -958,7 +2086,6 @@ proved.
 | 1 | [William Glasgow (about 1660), Glasgow-1026, Kirknewton](https://www.wikitree.com/wiki/Glasgow-1026) | **Structured cleanup after the completed 1671 split:** remove unsupported middle name `Walter`; clear unproved birth and death places; retain Walter-1554 only as uncertain father; retain Bessie-1545 and William-1318 as supported children; keep Robert-2867, James-1025 and John-1544 uncertain; correct the stale biography sentence saying Andrew-1546 is still attached. [Full findings](../research/Glasgow-1026/findings.md) |
 | 2 | [William Glasgow (before 1625), Glasgow-3515, Kirknewton/Mid Calder](https://www.wikitree.com/wiki/Glasgow-3515) | Treat this as a record-defined father scaffold, not a proved son of Glasgow-1087. Retain the four Kirknewton baptismal children; keep the 1648 Mid Calder twins uncertain; remove or mark Andrew-1319 uncertain because no record names him as William's son. [Full findings](../research/Glasgow-3515/findings.md) |
 | 3 | [Andrew Glasgow (about 1645), Glasgow-1319, Kirknewton](https://www.wikitree.com/wiki/Glasgow-1319) | Add direct baptism evidence for Bessie-1493 and William-1026; change the birth to an uncertain adult-status estimate/place unknown; mark Glasgow-3515 uncertain or detach it. [Full findings](../research/Glasgow-1319/findings.md) |
-| 4 | [John Glasgow (before about 1590), Glasgow-3608, Mid Calder](https://www.wikitree.com/wiki/Glasgow-3608) | Add the 1608/1609 baptisms proving children John-1086 and William-1087. Mark Stephen-1029/Graham-38221 unsupported, remove unproved birth/death places, and keep Glasgow-1561 as a no-merge duplicate candidate. [Full findings](../research/Glasgow-3608/findings.md) |
 | 5 | [William Glasgow (adult 1526–1534), Glasgow-1098, Glasgow burgh](https://www.wikitree.com/wiki/Glasgow-1098) | Correct remission entry 3433 to 3412; add protocol 1196 proving wife Esbell Brade and son John-1093; use death before 28 October 1564/place unknown and marriage before 31 December 1534; remove unsupported 1500 Stirlingshire birth and 1543 High Street death. Keep all other children and father John-1095 uncertain. [Full findings](../research/Glasgow-1098/findings.md) |
 
 ## Pre-1700 graph claims audited 27 July 2026
@@ -1144,7 +2271,7 @@ duplicate-prevention history.
 | [Robert Glasgow (about 1737), Glasgow-550, claimed County Londonderry](https://www.wikitree.com/wiki/Glasgow-550) | **DONE — APPLIED LIVE 18 SEPTEMBER 2026** |
 | [John Glasgow (about 1801), Glasgow-867, Lisnagaver, County Antrim](https://www.wikitree.com/wiki/Glasgow-867) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** |
 | [Samuel Glasgow (about 1790), Glasgow-2908, Lisnagaver, County Antrim](https://www.wikitree.com/wiki/Glasgow-2908) | **Complete:** brother/father chain and original death are present. |
-| [Hugh Glasgow (1739), Glasgow-540, County Londonderry; later Pennsylvania](https://www.wikitree.com/wiki/Glasgow-540) | **Complete:** will-proved family and exact will/probate dates are present. |
+| [Hugh Glasgow (1739), Glasgow-540, County Londonderry; later Pennsylvania](https://www.wikitree.com/wiki/Glasgow-540) | **Complete:** will-proved family and exact will/probate dates are present. [12 December 2026 biography correction](https://www.wikitree.com/index.php?title=Glasgow-540&diff=259347605&oldid=259341662) restored family history excerpts and cited the conflicting birth years and twin accounts. The separate parentage review remains open. |
 
 ## Checked and not counted
 
@@ -1195,11 +2322,9 @@ the audit sections below and are not repeated here.
 | [Hugh Glasgow (Glasgow-1603), Ayrshire scaffold](https://www.wikitree.com/wiki/Glasgow-1603) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Father and son remain uncertain; the Ayrshire place is retained uncertain and the online-tree scaffold, geographic mismatch and possible missing generation are now documented. | [Findings](../research/Glasgow-1603/findings.md) |
 | [John Glasgow (Glasgow-1604), Ayrshire scaffold](https://www.wikitree.com/wiki/Glasgow-1604) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Father, all three sons, both places and dates remain explicitly uncertain; online-tree derivation and the possible Glasgow-3145 duplicate are documented, with no new son or merge. | [Findings](../research/Glasgow-1604/findings.md) |
 | [William Glasgow (Glasgow-1605), Polwarth](https://www.wikitree.com/wiki/Glasgow-1605) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Father and both children are retained uncertain; the Polwarth baptism is distinguished from Cavers, Hawick and Ulster same-name hypotheses, with all vitals, places and links preserved. | [Findings](../research/Glasgow-1605/findings.md) |
-| [James Glasgow (Glasgow-1702), Tyrone](https://www.wikitree.com/wiki/Glasgow-1702) | BLOCKED — NOT MANAGED BY GLASGOW-933 (orphaned) | Retain William Glasgow-2915 and Margaret Mitchell-48576 as uncertain parents; the 1799 William-and-Mary baptism is a strong candidate, not proof of this exact family. Preserve the supported Ballynasollus account. | [Complete draft](../research/Glasgow-1702/Glasgow-1702.md) · [Findings](../research/Glasgow-1702/findings.md) |
 | [Adam Dickie Glasgow (Glasgow-1781), Ballymena](https://www.wikitree.com/wiki/Glasgow-1781) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Structured birthplace changed to uncertain Ballymena, County Antrim. | [Findings](../research/Glasgow-1781/findings.md) |
 | [Janet Glasgow Woodside (Glasgow-2249), claimed Ireland](https://www.wikitree.com/wiki/Glasgow-2249) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Father and birth fields uncertain; lack of Irish-birth and parentage proof explained without detaching the working link. | [Findings](../research/Glasgow-2249/findings.md) |
 | [William Glasgow (Glasgow-2462), Inveresk](https://www.wikitree.com/wiki/Glasgow-2462) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Retain own baptism/parents; mark Polwarth children Glasgow-3362/1605 uncertain because their baptisms name only a father William. | [Complete draft](../research/Glasgow-2462/Glasgow-2462.md) · [Findings](../research/Glasgow-2462/findings.md) |
-| [William Glasgow (Glasgow-2731), Hawick](https://www.wikitree.com/wiki/Glasgow-2731) | BLOCKED — NOT MANAGED BY GLASGOW-933 (orphaned) | Retain Glasgow-3331 as an uncertain father. The 1692 Hawick baptism proves William as Margaret's father but supplies no ancestry; retain the no-merge distinction from Glasgow-1605. | [Complete draft](../research/Glasgow-2731/Glasgow-2731.md) · [Findings](../research/Glasgow-2731/findings.md) |
 | [Captain Robert Glasgow (Glasgow-2867), shipmaster](https://www.wikitree.com/wiki/Glasgow-2867) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | The spouse correction is complete. Replace Glasgow-2867 with the strong Glencorse candidate Glasgow-3011 in the father field of Christian-3492, John-3491 and James-2868 in controlled changes, retaining uncertain status and never leaving a father blank. Correct the biography's stale attached-wife sentence; retain the maritime evidence and all citations. | [Complete draft](../research/Glasgow-2867/Glasgow-2867.md) · [Findings](../research/Glasgow-2867/findings.md) |
 | [James Glasgow (Glasgow-2868)](https://www.wikitree.com/wiki/Glasgow-2868) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Replace the uncertain shipmaster Glasgow-2867 father link with the probable Glencorse candidate Glasgow-3011 in one controlled correction, retaining uncertain status and never leaving the father blank. Add the sourced identity distinction; the baptism names Robert but does not prove which same-name man he was. | [Complete draft](../research/Glasgow-2868/Glasgow-2868.md) · [Findings](../research/Glasgow-2868/findings.md) |
 | [John Glasgow (Glasgow-3491)](https://www.wikitree.com/wiki/Glasgow-3491) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Replace the uncertain shipmaster Glasgow-2867 father link with the probable Glencorse candidate Glasgow-3011 in one controlled correction, retaining uncertain status and never leaving the father blank. Add the sourced identity distinction; the baptism names Robert but does not prove which same-name man he was. | [Complete draft](../research/Glasgow-3491/Glasgow-3491.md) · [Findings](../research/Glasgow-3491/findings.md) |
@@ -1251,7 +2376,6 @@ the audit sections below and are not repeated here.
 | [William Glasgow (Glasgow-3587), Hummelknows](https://www.wikitree.com/wiki/Glasgow-3587) | DONE — VERIFIED LIVE 19 AUGUST 2026 | The 4 March 1708/09 marriage now has the sourced Hummelknows locality; Cavers birthplace and Glasgow-1605 remain uncertain, while Isabel remains an unattached candidate child. | [Findings](../research/Glasgow-3587/findings.md) |
 | [Marjorie Glasgow (Glasgow-3589), formerly assigned to Hirmanscheillis](https://www.wikitree.com/wiki/Glasgow-3589) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | The corrected 1577 testament names [Androw?/Andrew], not Marjorie. Retain populated parents uncertain, mark existence uncertain and do not cite this testament as her evidence. | [Complete draft](../research/Glasgow-3589/Glasgow-3589.md) · [Findings](../research/Glasgow-3589/findings.md) |
 | [Margaret Glasgow (Glasgow-3598), Edinburgh](https://www.wikitree.com/wiki/Glasgow-3598) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Marriage and cordiner occupation added; birth estimate uncertain/place unknown; craft cluster remains only a lead. | [Findings](../research/Glasgow-3598/findings.md) |
-| [John Glasgow (Glasgow-3296), Quodquen/Montfoid/Mid Calder](https://www.wikitree.com/wiki/Glasgow-3296) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026:** Glasgow-3608 redirects here. The 1608/1609 Mid Calder baptisms are added with both children uncertain; the distinct Montfoid and Quodquen evidence is preserved, unsupported parents are marked uncertain, and the three-place identity is not inferred. | [Complete draft](../research/Glasgow-3296/Glasgow-3296.md) · [Findings](../research/Glasgow-3296/findings.md) |
 | [Margaret Glasgow Edstoun (Glasgow-3613), Croftmalloch](https://www.wikitree.com/wiki/Glasgow-3613) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Correct death to December 1578. Existing son Edstoun-4 is Cuthbert Kaddell/Keddell; Margaret is proved mother, while John Easton remains only an uncertain father. | [Complete draft](../research/Glasgow-3613/Glasgow-3613.md) · [Findings](../research/Glasgow-3613/findings.md) |
 | [Adam Glasgow (Glasgow-3902), Inishrush](https://www.wikitree.com/wiki/Glasgow-3902) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Retain Glasgow-3905 as an explicitly uncertain structural placeholder, not as documentary proof of Adam's father; death-place and child-confidence corrections also remain. | [Findings](../research/Glasgow-3902/findings.md) |
 | [John Glasco (Glasgow-3927), Inishrush 1831](https://www.wikitree.com/wiki/Glasgow-3927) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Add the separate 1821 McKeown-Bible/Rev. Joseph Orr evidence to the pending Glasgow-822 identity review. Correct the 1847 letter: R. Mulhollan supplied western-Canada/potato news, while McCaivey supplied the James Glasgow/Henry Barkly report. Retain sources and keep Glasgow-3905 explicitly uncertain; do not merge or add a shared parent. | [Complete draft](../research/Glasgow-3927/Glasgow-3927.md) · [Findings](../research/Glasgow-3927/findings.md) |
@@ -1266,7 +2390,7 @@ the audit sections below and are not repeated here.
 | [Jonet Cunningham (Cunningham-22604), Scotland](https://www.wikitree.com/wiki/Cunningham-22604) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Birth uncertain/place removed; uncertain identity links and no-merge boundary retained. | [Findings](../research/Cunningham-22604/findings.md) |
 | [Margaret Graham (Graham-38221), Glasgow](https://www.wikitree.com/wiki/Graham-38221) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Protocol already live; birth/place qualified and spouse confidence corrected. | [Findings](../research/Graham-38221/findings.md) |
 | [John Kyle (Kyle-3461), Tyanee](https://www.wikitree.com/wiki/Kyle-3461) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Add Glasgow-3907 as spouse and marriage 14 January 1842; clear/mark 1822 birth uncertain and infer no father/occupation/children. | [Complete draft](../research/Kyle-3461/Kyle-3461.md) · [Findings](../research/Kyle-3461/findings.md) |
-| [Margaret McCullough (McCullough-1964), family tradition](https://www.wikitree.com/wiki/McCullough-1964) | OPEN | Recast 1733 marriage/name as late tradition; mark 1715 birth, 1765 death, places and parents uncertain and infer no father from the 1740 list. | [Findings](../research/McCullough-1964/findings.md) |
+| [Margaret McCullough (McCullough-1964), family tradition](https://www.wikitree.com/wiki/McCullough-1964) | RESOLVED | The family history is already cited. No independent record names the parents of the three sons together. |
 | [Margaret Rolland (Rolland-239), Glasgow](https://www.wikitree.com/wiki/Rolland-239) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Protocols and Rowand spelling live; spouse confident; birth qualified and false 1551 marriage date removed. | [Findings](../research/Rolland-239/findings.md) |
 | [Margaret Scott (Scott-69166), Hummelknows](https://www.wikitree.com/wiki/Scott-69166) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Add 4 March 1708/09 marriage to Glasgow-3587; mark 1690 birth uncertain and treat Isabel as candidate child only. | [Complete draft](../research/Scott-69166/Scott-69166.md) · [Findings](../research/Scott-69166/findings.md) |
 | [Rosanna Unknown (Unknown-761034), Bann Valley](https://www.wikitree.com/wiki/Unknown-761034) | DONE — VERIFIED LIVE 19 AUGUST 2026 | The retained before-1778 birth boundary and reported 1822 death are uncertain; descendant evidence and limits are live, Daniel is an uncertain son, and Thomas remains Confident only because his co-managed profile is outside the manager-only edit scope. | [Findings](../research/Unknown-761034/findings.md) |
@@ -1275,14 +2399,8 @@ the audit sections below and are not repeated here.
 
 | Profile | Status | Updates required | Complete handoff |
 | --- | --- | --- | --- |
-| [Robert Glasgow (Glasgow-546), Pennsylvania](https://www.wikitree.com/wiki/Glasgow-546) | BLOCKED — NOT MANAGED BY GLASGOW-933 (orphaned) | Add Cushing's descendant-property statement and the 1881 probate index locator. The eight probate images remain unread; infer no Hugh or Adam relationship. | [Complete draft](../research/Glasgow-546/Glasgow-546.md) · [Findings](../research/Glasgow-546/findings.md) |
-| [Hugh Glasgow (Glasgow-548), early Ulster tradition](https://www.wikitree.com/wiki/Glasgow-548) | BLOCKED — NOT MANAGED BY GLASGOW-933 (manager Quinn-2008) | Preserve the complete sourced family account and explain the limits of the 1740 and 1772 identity candidates. Qualify the traditional marriage, dates and parentage. The 1796 migration is already correctly described as the younger Hugh’s household. | [Complete draft](../research/Glasgow-548/Glasgow-548.md) · [Findings](../research/Glasgow-548/findings.md) |
-| [John Glasgow (Glasgow-549), first-named son of Hugh](https://www.wikitree.com/wiki/Glasgow-549) | BLOCKED — NOT MANAGED BY GLASGOW-933 (orphaned) | Qualify the estimated vital dates and parentage as late tradition; distinguish the unrelated 1831 material. John remains an unproved candidate for the Inishrush family, with no new parent attachment. | [Complete draft](../research/Glasgow-549/Glasgow-549.md) · [Findings](../research/Glasgow-549/findings.md) |
-| [Robert Glasgow (Glasgow-550), claimed Londonderry](https://www.wikitree.com/wiki/Glasgow-550) | BLOCKED — NOT MANAGED BY GLASGOW-933 (orphaned) | Qualify the unsupported vital dates and parentage; distinguish the later 1831 Robert and excluded namesakes. The Inishrush father hypothesis remains unproved. | [Complete draft](../research/Glasgow-550/Glasgow-550.md) · [Findings](../research/Glasgow-550/findings.md) |
-| [Barbara Glasgow (Glasgow-567), Edinburgh](https://www.wikitree.com/wiki/Glasgow-567) | BLOCKED — NOT MANAGED BY GLASGOW-933 (manager Little-4631) | Clarify Barbara’s documented 1611 maternity and unresolved parents and marriage; preserve birth-estimate reasoning, namesake records, FamilySearch conflation warning and all citations. Add the protocol evidence and cautiously stated family hypotheses. | [Complete draft](../research/Glasgow-567/Glasgow-567.md) · [Findings](../research/Glasgow-567/findings.md) |
 | [Rev. James Patrick Glasgow (Glasgow-635), Maryland](https://www.wikitree.com/wiki/Glasgow-635) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Birth date is unknown and Scotland retained only as an uncertain secondary-source origin; the 1736 installation, All Hallows service and exact 23 March 1753 Snow Hill death are now sourced. | [Findings](../research/Glasgow-635/findings.md) |
 | [Arthur Glasgow (Glasgow-649), born about 1750, claimed Moneymore; later Rockbridge](https://www.wikitree.com/wiki/Glasgow-649) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Conflicting origin accounts and the unproved collateral hypothesis are live; both attached parents are explicitly uncertain. | [Findings](../research/Glasgow-649/findings.md) |
-| [John Glasgow (Glasgow-822), born 1767, Ireland; later Ohio](https://www.wikitree.com/wiki/Glasgow-822) | BLOCKED — NOT MANAGED BY GLASGOW-933 (manager Weir-2957) | Add the independent 1821 McKeown Bible and Drimbolg evidence and explain unresolved Larne/Inishrush kinship and DNA limits; qualify conflicting 1831 denomination transcriptions while preserving the existing migration corrections, family details, quotations and sources. | [Complete draft](../research/Glasgow-822/Glasgow-822.md) · [Findings](../research/Glasgow-822/findings.md) |
 | [Alexander Glasgow (Glasgow-951), Lisnagaver](https://www.wikitree.com/wiki/Glasgow-951) | **DONE — APPLIED LIVE 17 SEPTEMBER 2026** | Add the inspected Nancy death notice and dated parentage tests; retain the competing John death readings and approximate ages without changing family links. | [Complete draft](../research/Glasgow-951/Glasgow-951.md) · [Findings](../research/Glasgow-951/findings.md) |
 | [Margaret (Glasgow) Winters (Glasgow-1053)](https://www.wikitree.com/wiki/Glasgow-1053) | DONE — VERIFIED LIVE 25 AUGUST 2026 | Preserved as a separate uncertain Winters-family identity; false Glenleslie parents detached without removing spouse or children. | [Findings](../research/Glasgow-1053/findings.md) |
 | [John Glasgow (Glasgow-1022), Glenleslie](https://www.wikitree.com/wiki/Glasgow-1022) | DONE — VERIFIED LIVE 19 AUGUST 2026 | Change marriage year from 1839 to uncertain 1791; retain Glasgow-867/2908 as uncertain sons and detach Glasgow-1367. Record Glasgow-2056 only as a nephew candidate: his 1850 marriage names father Henry Glasgow. | [Findings](../research/Glasgow-1022/findings.md) |
@@ -1324,7 +2442,6 @@ is intentionally non-detachment guidance, not a request to remove the person.
 
 ### Glasgow profiles
 
-[Glasgow-187](../research/Glasgow-187/findings.md) · [Glasgow-539](../research/Glasgow-539/findings.md) · [Glasgow-540](../research/Glasgow-540/findings.md) · [Glasgow-546](../research/Glasgow-546/findings.md) · [Glasgow-548](../research/Glasgow-548/findings.md) · [Glasgow-549](../research/Glasgow-549/findings.md) · [Glasgow-550](../research/Glasgow-550/findings.md) · [Glasgow-567](../research/Glasgow-567/findings.md) · [Glasgow-591](../research/Glasgow-591/findings.md) · [Glasgow-635](../research/Glasgow-635/findings.md) · [Glasgow-649](../research/Glasgow-649/findings.md) · [Glasgow-822](../research/Glasgow-822/findings.md) · [Glasgow-867](../research/Glasgow-867/findings.md) · [Glasgow-938](../research/Glasgow-938/findings.md) · [Glasgow-951](../research/Glasgow-951/findings.md)
 
 [Glasgow-987](../research/Glasgow-987/findings.md) · [Glasgow-991](../research/Glasgow-991/findings.md) · [Glasgow-1022](../research/Glasgow-1022/findings.md) · [Glasgow-1024](../research/Glasgow-1024/findings.md) · [Glasgow-1025](../research/Glasgow-1025/findings.md) · [Glasgow-1026](../research/Glasgow-1026/findings.md) · [Glasgow-1027](../research/Glasgow-1027/findings.md) · [Glasgow-1028](../research/Glasgow-1028/findings.md) · [Glasgow-1029](../research/Glasgow-1029/findings.md) · [Glasgow-1030](../research/Glasgow-1030/findings.md) · [Glasgow-1057](../research/Glasgow-1057/findings.md) · [Glasgow-1073](../research/Glasgow-1073/findings.md) · [Glasgow-1078](../research/Glasgow-1078/findings.md) · [Glasgow-1081](../research/Glasgow-1081/findings.md) · [Glasgow-1093](../research/Glasgow-1093/findings.md) · [Glasgow-1096](../research/Glasgow-1096/findings.md) · [Glasgow-1097](../research/Glasgow-1097/findings.md) · [Glasgow-1098](../research/Glasgow-1098/findings.md) · [Glasgow-1099](../research/Glasgow-1099/findings.md) · [Glasgow-1100](../research/Glasgow-1100/findings.md) · [Glasgow-1101](../research/Glasgow-1101/findings.md) · [Glasgow-1102](../research/Glasgow-1102/findings.md) · [Glasgow-1136](../research/Glasgow-1136/findings.md) · [Glasgow-1140](../research/Glasgow-1140/findings.md)
 
@@ -1334,13 +2451,11 @@ is intentionally non-detachment guidance, not a request to remove the person.
 
 [Glasgow-3305](../research/Glasgow-3305/findings.md)
 
-[Glasgow-3515](../research/Glasgow-3515/findings.md) · [Glasgow-3522](../research/Glasgow-3522/findings.md) · [Glasgow-3538](../research/Glasgow-3538/findings.md) · [Glasgow-3556](../research/Glasgow-3556/findings.md) · [Glasgow-3587](../research/Glasgow-3587/findings.md) · [Glasgow-3589](../research/Glasgow-3589/findings.md) · [Glasgow-3590](../research/Glasgow-3590/findings.md) · [Glasgow-3598](../research/Glasgow-3598/findings.md) · [Glasgow-3608](../research/Glasgow-3608/findings.md) · [Glasgow-3613](../research/Glasgow-3613/findings.md) · [Glasgow-3896](../research/Glasgow-3896/findings.md) · [Glasgow-3899](../research/Glasgow-3899/findings.md) · [Glasgow-3902](../research/Glasgow-3902/findings.md) · [Glasgow-3903](../research/Glasgow-3903/findings.md) · [Glasgow-3904](../research/Glasgow-3904/findings.md) · [Glasgow-3905](../research/Glasgow-3905/findings.md) · [Glasgow-3907](../research/Glasgow-3907/findings.md) · [Glasgow-3913](../research/Glasgow-3913/findings.md) · [Glasgow-3916](../research/Glasgow-3916/findings.md) · [Glasgow-3921](../research/Glasgow-3921/findings.md) · [Glasgow-3923](../research/Glasgow-3923/findings.md)
 
 Graph-audit additions: [Glasgow-992](../research/Glasgow-992/findings.md) · [Glasgow-1067](../research/Glasgow-1067/findings.md) · [Glasgow-1084](../research/Glasgow-1084/findings.md) · [Glasgow-1167](../research/Glasgow-1167/findings.md) · [Glasgow-1314](../research/Glasgow-1314/findings.md) · [Glasgow-1434](../research/Glasgow-1434/findings.md) · [Glasgow-2682](../research/Glasgow-2682/findings.md) · [Glasgow-2867](../research/Glasgow-2867/findings.md) · [Glasgow-3015](../research/Glasgow-3015/findings.md) · [Glasgow-3018](../research/Glasgow-3018/findings.md) · [Glasgow-3077](../research/Glasgow-3077/findings.md) · [Glasgow-3103](../research/Glasgow-3103/findings.md) · [Glasgow-3109](../research/Glasgow-3109/findings.md) · [Glasgow-3119](../research/Glasgow-3119/findings.md) · [Glasgow-3337](../research/Glasgow-3337/findings.md) · [Glasgow-3368](../research/Glasgow-3368/findings.md) · [Glasgow-3407](../research/Glasgow-3407/findings.md) · [Glasgow-3908](../research/Glasgow-3908/findings.md) · [Glasgow-3911](../research/Glasgow-3911/findings.md)
 
 ### Other profile findings
 
-[Cunningham-22604](../research/Cunningham-22604/findings.md) · [Graham-38221](../research/Graham-38221/findings.md) · [Kyle-3461](../research/Kyle-3461/findings.md) · [McCullough-1964](../research/McCullough-1964/findings.md) · [Rolland-239](../research/Rolland-239/findings.md) · [Scott-69166](../research/Scott-69166/findings.md) · [Shaw-37533](../research/Shaw-37533/findings.md) · [Unknown-761034](../research/Unknown-761034/findings.md)
 
 <!-- BEGIN FINDMYPAST-GLASGOW-AUDIT-PRE 1650 -->
 ## Findmypast Glasgow surname audit before 1650
@@ -1635,8 +2750,8 @@ No uncertain early parentage was upgraded. The following biography/source change
 
 | Profile | Status | Outstanding change | Draft |
 | --- | --- | --- | --- |
-| [Glasgow-1101](https://www.wikitree.com/wiki/Glasgow-1101) | OPEN — new record inspected 30 Sep 2026 | Add the inspected Betham family abstract while preserving the clerical career, 1689 Thomas context, full PRONI research scope and unresolved identities; no relationship status change. | [Complete draft](../research/Glasgow-1101/Glasgow-1101.md) |
-| [Glasgow-3556](https://www.wikitree.com/wiki/Glasgow-3556) | OPEN — new record inspected 30 Sep 2026 | Add Betham’s named eldest son and the qualified Lifford purchase transcription to the complete biography, retaining all court/deed detail and uncertain father status. Reconcile existing 1701 evidence with the stale 1695 death bound and preserve prior assessments in Research Notes. | [Complete draft](../research/Glasgow-3556/Glasgow-3556.md) |
+| [Glasgow-1101](https://www.wikitree.com/wiki/Glasgow-1101) | RESOLVED | Betham’s abstract and the links to Elizabeth, Thomas and Margaret are already present. |
+| [Glasgow-3556](https://www.wikitree.com/wiki/Glasgow-3556) | RESOLVED | Added the Lifford purchase, Betham’s abstract and the litigation naming Jane. Distinguished the possible identifications. |
 
 ## Latest findings identity review — 30 September 2026
 
@@ -1789,7 +2904,7 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Kilbirnie selected working father — 16 October 2026
 
-| [Rev. John Glasgow](https://www.wikitree.com/wiki/Glasgow-1073) | OPEN | Review complete retained biography and uncertain father replacement; old father remains an alternative, mother independent, duplicate and child audit open. |
+| [Rev. John Glasgow](https://www.wikitree.com/wiki/Glasgow-1073) | SUPERSEDED | The biography was verified on 10 December 2026. The father comparison stays open in the research plan pending a kinship record. |
 | [John Glasgow, Ayrshire generation](https://www.wikitree.com/wiki/Glasgow-1604) | OPEN | Review complete retained biography and uncertain father replacement; old father remains an alternative, mother independent, duplicate and child audit open. |
 | [Robert Glasgow, baptised 1618](https://www.wikitree.com/wiki/Glasgow-1078) | OPEN | Review complete retained biography and uncertain father replacement; old father remains an alternative, mother independent, duplicate and child audit open. |
 | [Jonet Cunningham](https://www.wikitree.com/wiki/Cunningham-22604) | OPEN | Review complete retained biography and uncertain father replacement; old father remains an alternative, mother independent, duplicate and child audit open. |
@@ -1804,11 +2919,11 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Larne selected working family —16 October 2026
 
-| [Glasgow-3970](https://www.wikitree.com/wiki/Glasgow-3970) | OPEN | Review complete retained biography: two uncertain paternal joins and one independently assessed maternal join; retain possible duplicate accounts and previous pending amendments. |
+| [Glasgow-3970](https://www.wikitree.com/wiki/Glasgow-3970) | RESOLVED | The 1653 examinations identify Robert at Larne. They do not settle the proposed relationships to the next generation. |
 | [Glasgow-1027](https://www.wikitree.com/wiki/Glasgow-1027) | OPEN | Review complete retained biography: two uncertain paternal joins and one independently assessed maternal join; retain possible duplicate accounts and previous pending amendments. |
 | [Cunningham-20923](https://www.wikitree.com/wiki/Cunningham-20923) | OPEN | Review complete retained biography: two uncertain paternal joins and one independently assessed maternal join; retain possible duplicate accounts and previous pending amendments. |
 | [Glasgow-1078](https://www.wikitree.com/wiki/Glasgow-1078) | OPEN | Review complete retained biography: two uncertain paternal joins and one independently assessed maternal join; retain possible duplicate accounts and previous pending amendments. |
-| [Glasgow-3172](https://www.wikitree.com/wiki/Glasgow-3172) | OPEN | Review complete retained biography: two uncertain paternal joins and one independently assessed maternal join; retain possible duplicate accounts and previous pending amendments. |
+| [Glasgow-3172](https://www.wikitree.com/wiki/Glasgow-3172) | RESOLVED | The 1667 shipping account and Belfast admission document the mariner. The proposed family still depends on identity comparisons. |
 | [Glasgow-3971](https://www.wikitree.com/wiki/Glasgow-3971) | OPEN | Review complete retained biography: two uncertain paternal joins and one independently assessed maternal join; retain possible duplicate accounts and previous pending amendments. |
 
 
@@ -1829,7 +2944,7 @@ The August completion entries remain historical. The live parent fields are now 
 | [Robert Glasgow, Glasgow cordiner](https://www.wikitree.com/wiki/Glasgow-1027) | OPEN | Review complete additive biography: uncertain 1652 adult/1618 child identity and separately assessed parents; preserve Larne and Lorimer alternatives and prior amendments. |
 | [Jonet Cunningham](https://www.wikitree.com/wiki/Cunningham-20923) | OPEN | Review complete additive biography: uncertain 1652 adult/1618 child identity and separately assessed parents; preserve Larne and Lorimer alternatives and prior amendments. |
 | [Robert Glasgow, baptised in 1618](https://www.wikitree.com/wiki/Glasgow-1078) | OPEN | Review complete additive biography: uncertain 1652 adult/1618 child identity and separately assessed parents; preserve Larne and Lorimer alternatives and prior amendments. |
-| [Robert Glaskow of Larne](https://www.wikitree.com/wiki/Glasgow-3970) | OPEN | Review complete additive biography: uncertain 1652 adult/1618 child identity and separately assessed parents; preserve Larne and Lorimer alternatives and prior amendments. |
+| [Robert Glaskow of Larne](https://www.wikitree.com/wiki/Glasgow-3970) | RESOLVED | The 1653 examinations identify Robert at Larne. They do not settle the proposed relationships to the next generation. |
 
 
 ## Issobell McCaskie working family —16 October 2026
@@ -1843,7 +2958,7 @@ The August completion entries remain historical. The live parent fields are now 
 
 | [James Glasgow, Isobell Duffe household](https://www.wikitree.com/wiki/Glasgow-2682) | OPEN | Review complete additive biography: selected uncertain Johnne→Duffe James or John→Kirknewton William family; preserve all existing grades, dates, rival identities and completed corrections; no mother. |
 | [Johnne Glasgow, Inveresk child of 1632](https://www.wikitree.com/wiki/Glasgow-1151) | OPEN | Review complete additive biography: selected uncertain Johnne→Duffe James or John→Kirknewton William family; preserve all existing grades, dates, rival identities and completed corrections; no mother. |
-| [William Glasgow, Kirknewton householder](https://www.wikitree.com/wiki/Glasgow-1026) | OPEN | Review complete additive biography: selected uncertain Johnne→Duffe James or John→Kirknewton William family; preserve all existing grades, dates, rival identities and completed corrections; no mother. |
+| [William Glasgow, Kirknewton householder](https://www.wikitree.com/wiki/Glasgow-1026) | RESOLVED | Corrected the claims about Ann in three baptism indexes. Added the 1681 banns and corrected the Irish will comparison. |
 | [John Glasgow, Kirknewton/East Calder father](https://www.wikitree.com/wiki/Glasgow-3610) | OPEN | Review complete additive biography: selected uncertain Johnne→Duffe James or John→Kirknewton William family; preserve all existing grades, dates, rival identities and completed corrections; no mother. |
 
 
@@ -1862,7 +2977,7 @@ The August completion entries remain historical. The live parent fields are now 
 | [Michael Glasgow, Irvine skinner and saddler](https://www.wikitree.com/wiki/Glasgow-1406) | OPEN | Review complete additive biography: uncertain Michael/Robert and James/older-William placements; preserve alternative identities and unchanged family fields. |
 | [Robert Glasgow, Ayr father in 1670–1671](https://www.wikitree.com/wiki/Glasgow-1512) | OPEN | Review complete additive biography: uncertain Michael/Robert and James/older-William placements; preserve alternative identities and unchanged family fields. |
 | [James Glasgow, Kirknewton/East Calder father](https://www.wikitree.com/wiki/Glasgow-3526) | OPEN | Review complete additive biography: uncertain Michael/Robert and James/older-William placements; preserve alternative identities and unchanged family fields. |
-| [William Glasgow, older Kirknewton householder](https://www.wikitree.com/wiki/Glasgow-1026) | OPEN | Review complete additive biography: uncertain Michael/Robert and James/older-William placements; preserve alternative identities and unchanged family fields. |
+| [William Glasgow, older Kirknewton householder](https://www.wikitree.com/wiki/Glasgow-1026) | RESOLVED | Corrected the claims about Ann in three baptism indexes. Added the 1681 banns and corrected the Irish will comparison. |
 | [John Glasgow, indexed in 1717](https://www.wikitree.com/wiki/Glasgow-3525) | OPEN | Review complete additive biography: uncertain Michael/Robert and James/older-William placements; preserve alternative identities and unchanged family fields. |
 | [Helen Glasgow, tree-held 1714 account](https://www.wikitree.com/wiki/Glasgow-3527) | OPEN | Review complete additive biography: uncertain Michael/Robert and James/older-William placements; preserve alternative identities and unchanged family fields. |
 
@@ -1887,11 +3002,11 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Glenarm and Stevenston working families — 16 October 2026
 
-| [Elizabeth Glascho of Glenarm](https://www.wikitree.com/wiki/Glasgow-3961) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
-| [Robert Glaskow of Larne](https://www.wikitree.com/wiki/Glasgow-3970) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
+| [Elizabeth Glascho of Glenarm](https://www.wikitree.com/wiki/Glasgow-3961) | RESOLVED | The Glenarm entry establishes the householder. It supplies neither a birth year nor a father. |
+| [Robert Glaskow of Larne](https://www.wikitree.com/wiki/Glasgow-3970) | RESOLVED | The 1653 examinations identify Robert at Larne. They do not settle the proposed relationships to the next generation. |
 | [James Glasgow, father with Mary Auld at Stevenston](https://www.wikitree.com/wiki/Glasgow-4170) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
 | [John Glasgow, father with Barbara Alason at Kilwinning](https://www.wikitree.com/wiki/Glasgow-3375) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
-| [John Glascho of Kilwaughter](https://www.wikitree.com/wiki/Glasgow-3913) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
+| [John Glascho of Kilwaughter](https://www.wikitree.com/wiki/Glasgow-3913) | RESOLVED | Cited the April meeting-house appointment, clarified the 1700 sequence and explained the probable year of James’s later appointment. |
 | [John Glasgow, Kilwinning child and possible Stevenston father](https://www.wikitree.com/wiki/Glasgow-1434) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
 | [James Glasgow, Kilwinning/Park household alternative](https://www.wikitree.com/wiki/Glasgow-3105) | OPEN | Review two selected uncertain fathers, dependent paternal-sibling hypotheses and retained alternative parents/identities; preserve prior evidence and dates. |
 
@@ -1910,10 +3025,10 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Dublin and Irvine working families — 16 October 2026
 
-| [Philip Glasco, provisional elder Dublin account](https://www.wikitree.com/wiki/Glasco-146) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments. |
+| [Philip Glasco, provisional elder Dublin account](https://www.wikitree.com/wiki/Glasco-146) | RESOLVED | Cited the elder watchmaker’s death notice and the 1773 advertisement in which Thomas names his father Philip. |
 | [Thomas Glasgow, Uphall/Duncan account](https://www.wikitree.com/wiki/Glasgow-1242) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments. |
-| [Philip Glasgow, Scottish child and Dublin candidate](https://www.wikitree.com/wiki/Glasgow-1241) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments. |
-| [Philip Glasco, younger inventory-profile account](https://www.wikitree.com/wiki/Glasco-147) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments. |
+| [Philip Glasgow, Scottish child and Dublin candidate](https://www.wikitree.com/wiki/Glasgow-1241) | RESOLVED | Reviewed on 13 December 2026. The parent link is unchanged. See the current biography and local relationship assessment. |
+| [Philip Glasco, younger inventory-profile account](https://www.wikitree.com/wiki/Glasco-147) | RESOLVED | Separated the 1770 death from the 1772 inventory. Marked the parent links uncertain. The shared trade and address suggest the father. |
 | [Philip Glasco junior, Teresa Plunkett household](https://www.wikitree.com/wiki/Glasgow-3932) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments.  Restore the misplaced Kilrea biography from the complete sourced Dublin draft, retaining actual current/replacement comparison. |
 | [James Glasgow, Irvine Rae household](https://www.wikitree.com/wiki/Glasgow-4158) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments. |
 | [Hugh Glasgow, Irvine Service household](https://www.wikitree.com/wiki/Glasgow-3109) | OPEN | Review the selected uncertain Dublin/Irvine fathers, separated elder/junior events and surviving profile identities; preserve all source citations and prior amendments. |
@@ -1922,7 +3037,7 @@ The August completion entries remain historical. The live parent fields are now 
 ## Calder and Irvine working families — 16 October 2026
 
 | [John Glasgow, Calder/Meek household](https://www.wikitree.com/wiki/Glasgow-3481) | OPEN | Review the selected uncertain Calder/Irvine parents and retained child/adult and co-parent alternatives; preserve all existing source dates and earlier amendments.;add24October1730baptism-date conflict with full prior draft retained. |
-| [William Glasgow, older Kirknewton McCook household](https://www.wikitree.com/wiki/Glasgow-1026) | OPEN | Review the selected uncertain Calder/Irvine parents and retained child/adult and co-parent alternatives; preserve all existing source dates and earlier amendments. |
+| [William Glasgow, older Kirknewton McCook household](https://www.wikitree.com/wiki/Glasgow-1026) | RESOLVED | Corrected the claims about Ann in three baptism indexes. Added the 1681 banns and corrected the Irish will comparison. |
 | [John Glasgow, Kirknewton child of 1702](https://www.wikitree.com/wiki/Glasgow-1544) | OPEN | Review the selected uncertain Calder/Irvine parents and retained child/adult and co-parent alternatives; preserve all existing source dates and earlier amendments. |
 | [George Glasgow, Irvine Margt household](https://www.wikitree.com/wiki/Glasgow-4165) | OPEN | Review the selected uncertain Calder/Irvine parents and retained child/adult and co-parent alternatives; preserve all existing source dates and earlier amendments. |
 | [John Glasgow, father of the 1687 George](https://www.wikitree.com/wiki/Glasgow-1057) | OPEN | Review the selected uncertain Calder/Irvine parents and retained child/adult and co-parent alternatives; preserve all existing source dates and earlier amendments. |
@@ -1932,7 +3047,7 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Conditional Polwarth–Cavers–Ulster family — 16 October 2026
 
-| [William Glasgow, traditional Ulster ancestor](https://www.wikitree.com/wiki/Glasgow-591) | OPEN | Review the very uncertain William father model through possible Polwarth/Cavers/Ulster identity; preserve young-father objections, migration traditions and competing Scottish identities. |
+| [William Glasgow, traditional Ulster ancestor](https://www.wikitree.com/wiki/Glasgow-591) | RESOLVED | The Cavankilgreen deed refers to the Glasgows collectively. It gives no forename to identify William. |
 | [William Glasgow, Cavers Covenanter](https://www.wikitree.com/wiki/Glasgow-4138) | OPEN | Review the very uncertain William father model through possible Polwarth/Cavers/Ulster identity; preserve young-father objections, migration traditions and competing Scottish identities. |
 | [William Glasgow, Polwarth child of 1658](https://www.wikitree.com/wiki/Glasgow-1605) | OPEN | Review the very uncertain William father model through possible Polwarth/Cavers/Ulster identity; preserve young-father objections, migration traditions and competing Scottish identities. |
 | [William Glasgow, Inveresk child of 1639](https://www.wikitree.com/wiki/Glasgow-2462) | OPEN | Review the very uncertain William father model through possible Polwarth/Cavers/Ulster identity; preserve young-father objections, migration traditions and competing Scottish identities. |
@@ -1940,15 +3055,15 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Larne and Inishrush working family — 16 October 2026
 
-| [Adam Glasgow of Inishrush](https://www.wikitree.com/wiki/Glasgow-3902) | OPEN | Review the selected uncertain James-1509 father, possible Adam/Alexander brotherhood and competing generations; preserve the separate mothers and younger Alexander-951’s unresolved parentage. Full private comparisons remain outside the public site where necessary. |
+| [Adam Glasgow of Inishrush](https://www.wikitree.com/wiki/Glasgow-3902) | REVIEWED 15 DEC 2026 | Review the selected uncertain James-1509 father, possible Adam/Alexander brotherhood and competing generations; preserve the separate mothers and younger Alexander-951’s unresolved parentage. Full private comparisons remain outside the public site where necessary. |
 | [Older Alexander Glasgow, reconstructed Bann Valley father](https://www.wikitree.com/wiki/Glasgow-3904) | OPEN | Review the selected uncertain James-1509 father, possible Adam/Alexander brotherhood and competing generations; preserve the separate mothers and younger Alexander-951’s unresolved parentage. Full private comparisons remain outside the public site where necessary. |
-| [James Glasgow, older Larne ropemaker](https://www.wikitree.com/wiki/Glasgow-1509) | OPEN | Review the selected uncertain James-1509 father, possible Adam/Alexander brotherhood and competing generations; preserve the separate mothers and younger Alexander-951’s unresolved parentage. Full private comparisons remain outside the public site where necessary. |
+| [James Glasgow, older Larne ropemaker](https://www.wikitree.com/wiki/Glasgow-1509) | RESOLVED | The 1760 lease, later assignments and competing fathers are covered. The surviving deeds do not name his father. |
 
 
 ## West Kilbride and Manokin working family — 16 October 2026
 
 | [John Glasgow, West Kilbride father](https://www.wikitree.com/wiki/Glasgow-3161) | OPEN | Review the conditional Ayrshire/Maryland family through the 1679 John and 1700 Patrick childhoods; preserve conflicting estimates, alternative identities and independently unassigned mothers. |
-| [Rev. Patrick Glasgow, Manokin and Snow Hill](https://www.wikitree.com/wiki/Glasgow-635) | OPEN | Review the conditional Ayrshire/Maryland family through the 1679 John and 1700 Patrick childhoods; preserve conflicting estimates, alternative identities and independently unassigned mothers. |
+| [Rev. Patrick Glasgow, Manokin and Snow Hill](https://www.wikitree.com/wiki/Glasgow-635) | RESOLVED | The live death date is already 15 March 1753, with the Gazette notice cited. |
 | [John Glasgow, Kilwinning father](https://www.wikitree.com/wiki/Glasgow-3375) | OPEN | Review the conditional Ayrshire/Maryland family through the 1679 John and 1700 Patrick childhoods; preserve conflicting estimates, alternative identities and independently unassigned mothers. |
 | [Patrick Glasgow, West Kilbride child](https://www.wikitree.com/wiki/Glasgow-3160) | OPEN | Review the conditional Ayrshire/Maryland family through the 1679 John and 1700 Patrick childhoods; preserve conflicting estimates, alternative identities and independently unassigned mothers. |
 
@@ -1972,17 +3087,17 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Leitrim and Tyrone working family — 16 October 2026
 
-| [John Glasgow of Gortigillagh](https://www.wikitree.com/wiki/Glasgow-3960) | OPEN | Review the very uncertain Tyrone–Leitrim father model; retain the same-John alternative, guessed generations and existing unproved John–James link. |
-| [John Glasgow of the Tyrone family tradition](https://www.wikitree.com/wiki/Glasgow-551) | OPEN | Review the very uncertain Tyrone–Leitrim father model; retain the same-John alternative, guessed generations and existing unproved John–James link. |
+| [John Glasgow of Gortigillagh](https://www.wikitree.com/wiki/Glasgow-3960) | RESOLVED | The 1728 agreement identifies John as a Leitrim gentleman. His relationship to the Tyrone family remains unresolved. |
+| [John Glasgow of the Tyrone family tradition](https://www.wikitree.com/wiki/Glasgow-551) | RESOLVED | The family history places John in Tyrone. The Leitrim deed does not identify him as Hugh’s father. |
 | [James Glasgow of Aghadonvane](https://www.wikitree.com/wiki/Glasgow-3124) | OPEN | Review the very uncertain Tyrone–Leitrim father model; retain the same-John alternative, guessed generations and existing unproved John–James link. |
 
 
 ## Kilwinning and Mary Auld working family — 16 October 2026
 
-| [John Glasgow, Mary Auld household](https://www.wikitree.com/wiki/Glasgow-2467) | OPEN | Review the uncertain Kilwinning parent pair via the possible 1703 child identity; preserve the old descent suggestion, estimated generations and 1683 mother-name conflict. |
-| [John Glasgow, Jean Wyllie household](https://www.wikitree.com/wiki/Glasgow-1065) | OPEN | Review the uncertain Kilwinning parent pair via the possible 1703 child identity; preserve the old descent suggestion, estimated generations and 1683 mother-name conflict. |
-| [Jean Wyllie / Wylie](https://www.wikitree.com/wiki/Wyllie-1044) | OPEN | Review the uncertain Kilwinning parent pair via the possible 1703 child identity; preserve the old descent suggestion, estimated generations and 1683 mother-name conflict. |
-| [John Glasgow, Kilwinning child of 1703](https://www.wikitree.com/wiki/Glasgow-2464) | OPEN | Review the uncertain Kilwinning parent pair via the possible 1703 child identity; preserve the old descent suggestion, estimated generations and 1683 mother-name conflict. |
+| [John Glasgow, Mary Auld household](https://www.wikitree.com/wiki/Glasgow-2467) | DONE | Closed 10 December 2026. The identity of Mary Auld’s husband with the 1703 child remains unproved. The 1721 Byres child is the stronger residence candidate. No parent attachment is proposed. |
+| [John Glasgow, Jean Wyllie household](https://www.wikitree.com/wiki/Glasgow-1065) | DONE | Closed 10 December 2026. The identity of Mary Auld’s husband with the 1703 child remains unproved. The 1721 Byres child is the stronger residence candidate. No parent attachment is proposed. |
+| [Jean Wyllie / Wylie](https://www.wikitree.com/wiki/Wyllie-1044) | DONE | Closed 10 December 2026. The identity of Mary Auld’s husband with the 1703 child remains unproved. The 1721 Byres child is the stronger residence candidate. No parent attachment is proposed. |
+| [John Glasgow, Kilwinning child of 1703](https://www.wikitree.com/wiki/Glasgow-2464) | DONE | Closed 10 December 2026. The 1703 child remains an alternative for Mary Auld’s husband. The separate review of the child’s recorded father remains open below. |
 
 
 ## West Calder and Anderson working family — 16 October 2026
@@ -1995,16 +3110,16 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Kilclone and Gordon working family — 16 October 2026
 
-| [Patrick Glasco of the Kilclone memorial](https://www.wikitree.com/wiki/Glasgow-3920) | OPEN | Review the very uncertain Gordon Patrick father for the Kilclone Patrick; retain the age 60 memorial reading, pre 1707 child, no mother and absent migration bridge. |
+| [Patrick Glasco of the Kilclone memorial](https://www.wikitree.com/wiki/Glasgow-3920) | RESOLVED | The memorial identifies James as Patrick’s son. It supplies no link to the proposed earlier Patrick. |
 | [Patrick / Patrike Glasgow of Gordon](https://www.wikitree.com/wiki/Glasgow-1440) | OPEN | Review the very uncertain Gordon Patrick father for the Kilclone Patrick; retain the age 60 memorial reading, pre 1707 child, no mother and absent migration bridge. |
-| [James Glasco, Kilclone memorial erector](https://www.wikitree.com/wiki/Glasgow-3924) | OPEN | Review the very uncertain Gordon Patrick father for the Kilclone Patrick; retain the age 60 memorial reading, pre 1707 child, no mother and absent migration bridge. |
+| [James Glasco, Kilclone memorial erector](https://www.wikitree.com/wiki/Glasgow-3924) | RESOLVED | Marked Patrick confident as James’s father and cited the conflicting 1736 and 1738 readings for his brothers. |
 
 
 ## Corvanaghan and Moneymore working family — 16 October 2026
 
-| [James Glasgow of Corvanaghan](https://www.wikitree.com/wiki/Glasgow-2988) | OPEN | Review the very uncertain Corvanaghan father through possible Moneymore identity; retain the Mitchell alternative, unproved older pedigree and 1759 Drumcarn limits. Private full comparisons remain withheld where needed. |
-| [James Glasgow, older family account](https://www.wikitree.com/wiki/Glasgow-1025) | OPEN | Review the very uncertain Corvanaghan father through possible Moneymore identity; retain the Mitchell alternative, unproved older pedigree and 1759 Drumcarn limits. Private full comparisons remain withheld where needed. |
-| [James Glasgow of Moneymore](https://www.wikitree.com/wiki/Glasgow-1024) | OPEN | Review the very uncertain Corvanaghan father through possible Moneymore identity; retain the Mitchell alternative, unproved older pedigree and 1759 Drumcarn limits. Private full comparisons remain withheld where needed. |
+| [James Glasgow of Corvanaghan](https://www.wikitree.com/wiki/Glasgow-2988) | RESOLVED | Cited the family account for Moneymore. It gives no evidence that the Corvanaghan householder was the same James. |
+| [James Glasgow, older family account](https://www.wikitree.com/wiki/Glasgow-1025) | RESOLVED | Removed the death date and place assigned from the Drumcarn will. Cited Margaret, their five children and Samuel’s possible Pennsylvania will. |
+| [James Glasgow of Moneymore](https://www.wikitree.com/wiki/Glasgow-1024) | RESOLVED | Cited the account naming James and Margaret as parents of the son who settled near Moneymore. Distinguished the two Roberts. |
 
 
 ## Currituck–Pasquotank working family — 16 October 2026
@@ -2048,17 +3163,17 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Hugh–McCullough probable parents — 17 October 2026
 
-| [Hugh Glasgow, Pennsylvania emigrant](https://www.wikitree.com/wiki/Glasgow-540) | OPEN | Explain probable Hugh–McCullough parentage from the explicit family account and household check; retain independent source limitations. |
-| [Hugh Glasgow, elder Irish weaver](https://www.wikitree.com/wiki/Glasgow-548) | OPEN | Explain probable Hugh–McCullough parentage from the explicit family account and household check; retain independent source limitations. |
-| [Margaret McCullough](https://www.wikitree.com/wiki/McCullough-1964) | OPEN | Explain probable Hugh–McCullough parentage from the explicit family account and household check; retain independent source limitations. |
+| [Hugh Glasgow, Pennsylvania emigrant](https://www.wikitree.com/wiki/Glasgow-540) | RESOLVED | The biography cites the descendant account and Hugh’s own will. The will identifies his children, leaving the earlier generation dependent on family history. |
+| [Hugh Glasgow, elder Irish weaver](https://www.wikitree.com/wiki/Glasgow-548) | RESOLVED | The family history identifies the weaver and his wife. Neither 1740 entry states the occupation needed to identify him. |
+| [Margaret McCullough](https://www.wikitree.com/wiki/McCullough-1964) | RESOLVED | The family history is already cited. No independent record names the parents of the three sons together. |
 
 
 ## Moneymore probable father — 17 October 2026
 
-| [Robert Glasgow, Adams County emigrant](https://www.wikitree.com/wiki/Glasgow-12) | OPEN | Explain the probable Moneymore father; preserve the earlier uncertain assessment and independent maternity/identity questions. |
+| [Robert Glasgow, Adams County emigrant](https://www.wikitree.com/wiki/Glasgow-12) | RESOLVED | The existing biography explains the Moneymore attribution and the limits of the pension evidence. No source inspected here resolves the additional child claim. |
 | [Arthur Glasgow, Rockbridge](https://www.wikitree.com/wiki/Glasgow-649) | OPEN | Explain the probable Moneymore father; preserve the earlier uncertain assessment and independent maternity/identity questions. |
-| [Joseph Glasgow, Wythe County](https://www.wikitree.com/wiki/Glasgow-1543) | OPEN | Explain the probable Moneymore father; preserve the earlier uncertain assessment and independent maternity/identity questions. |
-| [James Glasgow, Moneymore father account](https://www.wikitree.com/wiki/Glasgow-1024) | OPEN | Explain the probable Moneymore father; preserve the earlier uncertain assessment and independent maternity/identity questions. |
+| [Joseph Glasgow, Wythe County](https://www.wikitree.com/wiki/Glasgow-1543) | REVIEWED 15 DEC 2026 | Explain the probable Moneymore father; preserve the earlier uncertain assessment and independent maternity/identity questions. |
+| [James Glasgow, Moneymore father account](https://www.wikitree.com/wiki/Glasgow-1024) | RESOLVED | Cited the account naming James and Margaret as parents of the son who settled near Moneymore. Distinguished the two Roberts. |
 
 
 ## Currituck will father review — 17 October 2026
@@ -2072,9 +3187,9 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Earlier Tyrone probable father roles — 17 October 2026
 
-| [Hugh Glasgow, elder Tyrone–Londonderry weaver](https://www.wikitree.com/wiki/Glasgow-548) | OPEN | Explain the two probable traditional father roles; preserve independent Scottish, 1740 and Leitrim identity questions and unmarked live flags. |
-| [John Glasgow, Tyrone family-history account](https://www.wikitree.com/wiki/Glasgow-551) | OPEN | Explain the two probable traditional father roles; preserve independent Scottish, 1740 and Leitrim identity questions and unmarked live flags. |
-| [William Glasgow, traditional Scottish ancestor account](https://www.wikitree.com/wiki/Glasgow-591) | OPEN | Explain the two probable traditional father roles; preserve independent Scottish, 1740 and Leitrim identity questions and unmarked live flags. |
+| [Hugh Glasgow, elder Tyrone–Londonderry weaver](https://www.wikitree.com/wiki/Glasgow-548) | RESOLVED | The family history identifies the weaver and his wife. Neither 1740 entry states the occupation needed to identify him. |
+| [John Glasgow, Tyrone family-history account](https://www.wikitree.com/wiki/Glasgow-551) | RESOLVED | The family history places John in Tyrone. The Leitrim deed does not identify him as Hugh’s father. |
+| [William Glasgow, traditional Scottish ancestor account](https://www.wikitree.com/wiki/Glasgow-591) | RESOLVED | The Cavankilgreen deed refers to the Glasgows collectively. It gives no forename to identify William. |
 
 
 ## Duddingston–Corsoun family review — 17 October 2026
@@ -2111,8 +3226,8 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Scottish–Donegal family review — 17 October 2026
 
-| [Archibald Glasgow, Ramelton cleric](https://www.wikitree.com/wiki/Glasgow-1101) | OPEN | Add the sourced family confidence assessment; preserve other dates, relationships and complete text. |
-| [Thomas Glasgow of Lifford and Raphoe](https://www.wikitree.com/wiki/Glasgow-3556) | OPEN | Add the sourced family confidence assessment; preserve other dates, relationships and complete text. |
+| [Archibald Glasgow, Ramelton cleric](https://www.wikitree.com/wiki/Glasgow-1101) | RESOLVED | Betham’s abstract and the links to Elizabeth, Thomas and Margaret are already present. |
+| [Thomas Glasgow of Lifford and Raphoe](https://www.wikitree.com/wiki/Glasgow-3556) | RESOLVED | Added the Lifford purchase, Betham’s abstract and the litigation naming Jane. Distinguished the possible identifications. |
 | [George Glasgow, Glasgow burgess](https://www.wikitree.com/wiki/Glasgow-1099) | OPEN | Add the sourced family confidence assessment; preserve other dates, relationships and complete text. |
 | [Margaret Stewart or Steuart](https://www.wikitree.com/wiki/Stewart-65226) | OPEN | Add the sourced family confidence assessment; preserve other dates, relationships and complete text. |
 | [Elizabeth, Archibald’s wife](https://www.wikitree.com/wiki/Unknown-761582) | OPEN | Add the sourced family confidence assessment; preserve other dates, relationships and complete text. |
@@ -2120,8 +3235,8 @@ The August completion entries remain historical. The live parent fields are now 
 
 ## Killybegs family review — 17 October 2026
 
-| [James Glasgow, Killybegs collector](https://www.wikitree.com/wiki/Glasgow-3001) | OPEN | Add the inspected tax-balance context and selected uncertain Thomas/James connection; James’s birth is unknown. Preserve other dates, relationships and complete text. |
-| [Thomas Glasgow of Lifford and Raphoe](https://www.wikitree.com/wiki/Glasgow-3556) | OPEN | Add the inspected tax-balance context and selected uncertain Thomas/James connection; James’s birth is unknown. Preserve other dates, relationships and complete text. |
+| [James Glasgow, Killybegs collector](https://www.wikitree.com/wiki/Glasgow-3001) | RESOLVED | The Killybegs collector’s balance is already cited. The account establishes neither a death date nor descent from Thomas. |
+| [Thomas Glasgow of Lifford and Raphoe](https://www.wikitree.com/wiki/Glasgow-3556) | RESOLVED | Added the Lifford purchase, Betham’s abstract and the litigation naming Jane. Distinguished the possible identifications. |
 
 
 ## Murieston family review — 17 October 2026
@@ -2138,23 +3253,23 @@ The August completion entries remain historical. The live parent fields are now 
 | [John Glasgow of Corsankell and Kilwinning](https://www.wikitree.com/wiki/Glasgow-3193) | OPEN | Add the sourced preferred Ayrshire placement and retained alternative; preserve other relationships, dates and full text. |
 | [James Glasgow of Mid Calder and Fisherrow](https://www.wikitree.com/wiki/Glasgow-991) | OPEN | Add the sourced preferred Ayrshire placement and retained alternative; preserve other relationships, dates and full text. |
 | [John Glasgow of Kilwinning](https://www.wikitree.com/wiki/Glasgow-1604) | OPEN | Add the sourced preferred Ayrshire placement and retained alternative; preserve other relationships, dates and full text. |
-| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | OPEN | Add the sourced preferred Ayrshire placement and retained alternative; preserve other relationships, dates and full text. |
+| [Rev. John Glasgow of Kilbirnie](https://www.wikitree.com/wiki/Glasgow-1073) | DONE — VERIFIED LIVE 10 DECEMBER 2026 | The revised Research Notes describe the Ayrshire hypothesis, the attached alternative and the outstanding evidence. |
 
 
 ## Cookstown–Gortin working family — 17 October 2026
 
 | [John Glasgow of Gortin](https://www.wikitree.com/wiki/Glasgow-2539) | OPEN | Add two qualified working father links and separately probable Hillsdale core; retain all conflicts, alternatives and complete text. |
-| [James Glasgow of the Cookstown Mitchell family](https://www.wikitree.com/wiki/Glasgow-1970) | OPEN | Add two qualified working father links and separately probable Hillsdale core; retain all conflicts, alternatives and complete text. |
-| [James Glasgow of Drumearn](https://www.wikitree.com/wiki/Glasgow-1025) | OPEN | Add two qualified working father links and separately probable Hillsdale core; retain all conflicts, alternatives and complete text. |
+| [James Glasgow of the Cookstown Mitchell family](https://www.wikitree.com/wiki/Glasgow-1970) | RESOLVED | The Hillsdale history identifies the Mitchell family. The Gortin and Corvanaghan comparisons do not resolve the father. |
+| [James Glasgow, husband of Margaret Rutherford](https://www.wikitree.com/wiki/Glasgow-1025) | RESOLVED | Removed the death date and place assigned from the Drumcarn will. Cited Margaret, their five children and Samuel’s possible Pennsylvania will. |
 | [John Glasgow of the Hillsdale family](https://www.wikitree.com/wiki/Glasgow-1968) | OPEN | Add two qualified working father links and separately probable Hillsdale core; retain all conflicts, alternatives and complete text. |
-| [James Glasgow of Corvanaghan](https://www.wikitree.com/wiki/Glasgow-2988) | OPEN | Add two qualified working father links and separately probable Hillsdale core; retain all conflicts, alternatives and complete text. |
-| [Unknown Mitchell, wife of the Cookstown James](https://www.wikitree.com/wiki/Mitchell-34480) | OPEN | Add two qualified working father links and separately probable Hillsdale core; retain all conflicts, alternatives and complete text. |
+| [James Glasgow of Corvanaghan](https://www.wikitree.com/wiki/Glasgow-2988) | RESOLVED | Cited the family account for Moneymore. It gives no evidence that the Corvanaghan householder was the same James. |
+| [Unknown Mitchell, wife of the Cookstown James](https://www.wikitree.com/wiki/Mitchell-34480) | RESOLVED | The Hillsdale history gives her surname. It supplies no given name or evidence connecting her to the Gortin household. |
 
 
 ## Kilwaughter continuity confidence — 17 October 2026
 
-| [James Glasgow of Kilwaughter](https://www.wikitree.com/wiki/Glasgow-1081) | OPEN | Add probable James continuity across 1669–1726 and its limits; John continuity already probable, parent and kinship grades unchanged. |
-| [John Glasgow senior of Kilwaughter](https://www.wikitree.com/wiki/Glasgow-3913) | OPEN | Add probable James continuity across 1669–1726 and its limits; John continuity already probable, parent and kinship grades unchanged. |
+| [James Glasgow of Kilwaughter](https://www.wikitree.com/wiki/Glasgow-1081) | RESOLVED | Porter printed 1700. Three weekday checks favour 1701 for James’s appointment. Left kinship to John open. |
+| [John Glasgow senior of Kilwaughter](https://www.wikitree.com/wiki/Glasgow-3913) | RESOLVED | Cited the April meeting-house appointment, clarified the 1700 sequence and explained the probable year of James’s later appointment. |
 
 
 ## Libberton record-parent confidence — 17 October 2026
@@ -2257,12 +3372,12 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Elder-7251](https://www.wikitree.com/wiki/Elder-7251) | OPEN | [Complete proposed biography](/people/elder-7251.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Elder-741](https://www.wikitree.com/wiki/Elder-741) | OPEN | [Complete proposed biography](/people/elder-741.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Gammon-934](https://www.wikitree.com/wiki/Gammon-934) | OPEN | [Complete proposed biography](/people/gammon-934.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasco-143](https://www.wikitree.com/wiki/Glasco-143) | OPEN | [Complete proposed biography](/people/glasco-143.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasco-143](https://www.wikitree.com/wiki/Glasco-143) | REVIEWED 15 DEC 2026 | [Complete proposed biography](/people/glasco-143.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasco-144](https://www.wikitree.com/wiki/Glasco-144) | OPEN | [Complete proposed biography](/people/glasco-144.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasco-148](https://www.wikitree.com/wiki/Glasco-148) | OPEN | [Complete proposed biography](/people/glasco-148.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasco-173](https://www.wikitree.com/wiki/Glasco-173) | OPEN | [Complete proposed biography](/people/glasco-173.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1024](https://www.wikitree.com/wiki/Glasgow-1024) | OPEN | [Public additions; complete comparison retained locally](/people/glasgow-1024.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1025](https://www.wikitree.com/wiki/Glasgow-1025) | OPEN | [Public additions; complete comparison retained locally](/people/glasgow-1025.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasco-148](https://www.wikitree.com/wiki/Glasco-148) | RESOLVED | Cited the Temple Street will index and distinguished the Omagh publican. Marked both parent links uncertain. |
+| [Glasco-173](https://www.wikitree.com/wiki/Glasco-173) | RESOLVED | Cited Sarah’s baptism naming Thomas and Catherine. Explained why it does not establish that the watchmaker was their son. |
+| [Glasgow-1024](https://www.wikitree.com/wiki/Glasgow-1024) | RESOLVED | Cited the account naming James and Margaret as parents of the son who settled near Moneymore. Distinguished the two Roberts. |
+| [Glasgow-1025](https://www.wikitree.com/wiki/Glasgow-1025) | RESOLVED | Removed the death date and place assigned from the Drumcarn will. Cited Margaret, their five children and Samuel’s possible Pennsylvania will. |
 | [Glasgow-1027](https://www.wikitree.com/wiki/Glasgow-1027) | OPEN | [Complete proposed biography](/people/glasgow-1027.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1058](https://www.wikitree.com/wiki/Glasgow-1058) | OPEN | [Complete proposed biography](/people/glasgow-1058.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1066](https://www.wikitree.com/wiki/Glasgow-1066) | OPEN | [Complete proposed biography](/people/glasgow-1066.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2281,8 +3396,8 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-1133](https://www.wikitree.com/wiki/Glasgow-1133) | OPEN | [Complete proposed biography](/people/glasgow-1133.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1134](https://www.wikitree.com/wiki/Glasgow-1134) | OPEN | [Complete proposed biography](/people/glasgow-1134.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1135](https://www.wikitree.com/wiki/Glasgow-1135) | OPEN | [Complete proposed biography](/people/glasgow-1135.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1143](https://www.wikitree.com/wiki/Glasgow-1143) | OPEN | [Complete proposed biography](/people/glasgow-1143.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1144](https://www.wikitree.com/wiki/Glasgow-1144) | OPEN | [Complete proposed biography](/people/glasgow-1144.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-1143](https://www.wikitree.com/wiki/Glasgow-1143) | RESOLVED | Marked the link to the older Robert uncertain. The Ballykeel deeds name Robert’s wife and son but give no father. |
+| [Glasgow-1144](https://www.wikitree.com/wiki/Glasgow-1144) | RESOLVED | The equity complaint supports the existing estimate of late 1775. The 1793 date is probate. The lease identifies James as Robert’s son. |
 | [Glasgow-1146](https://www.wikitree.com/wiki/Glasgow-1146) | OPEN | [Complete proposed biography](/people/glasgow-1146.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1148](https://www.wikitree.com/wiki/Glasgow-1148) | OPEN | [Complete proposed biography](/people/glasgow-1148.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1150](https://www.wikitree.com/wiki/Glasgow-1150) | OPEN | [Complete proposed biography](/people/glasgow-1150.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2292,7 +3407,7 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-1163](https://www.wikitree.com/wiki/Glasgow-1163) | OPEN | [Complete proposed biography](/people/glasgow-1163.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1167](https://www.wikitree.com/wiki/Glasgow-1167) | OPEN | [Complete proposed biography](/people/glasgow-1167.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1189](https://www.wikitree.com/wiki/Glasgow-1189) | OPEN | [Complete proposed biography](/people/glasgow-1189.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-12](https://www.wikitree.com/wiki/Glasgow-12) | OPEN | [Complete proposed biography](/people/glasgow-12.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-12](https://www.wikitree.com/wiki/Glasgow-12) | RESOLVED | The existing biography explains the Moneymore attribution and the limits of the pension evidence. No source inspected here resolves the additional child claim. |
 | [Glasgow-1218](https://www.wikitree.com/wiki/Glasgow-1218) | OPEN | [Complete proposed biography](/people/glasgow-1218.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1222](https://www.wikitree.com/wiki/Glasgow-1222) | OPEN | [Complete proposed biography](/people/glasgow-1222.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1226](https://www.wikitree.com/wiki/Glasgow-1226) | OPEN | [Complete proposed biography](/people/glasgow-1226.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2318,10 +3433,10 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-1453](https://www.wikitree.com/wiki/Glasgow-1453) | OPEN | [Complete proposed biography](/people/glasgow-1453.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1463](https://www.wikitree.com/wiki/Glasgow-1463) | OPEN | [Complete proposed biography](/people/glasgow-1463.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1481](https://www.wikitree.com/wiki/Glasgow-1481) | OPEN | [Complete proposed biography](/people/glasgow-1481.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1492](https://www.wikitree.com/wiki/Glasgow-1492) | OPEN | [Complete proposed biography](/people/glasgow-1492.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-1492](https://www.wikitree.com/wiki/Glasgow-1492) | RESOLVED | Cited the family recollection printed by Faris and compared all three brothers with the 1824 West Fallowfield will. Samuel of Pennsylvania remains a separate candidate. |
 | [Glasgow-1496](https://www.wikitree.com/wiki/Glasgow-1496) | OPEN | [Complete proposed biography](/people/glasgow-1496.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1505](https://www.wikitree.com/wiki/Glasgow-1505) | OPEN | [Complete proposed biography](/people/glasgow-1505.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1509](https://www.wikitree.com/wiki/Glasgow-1509) | OPEN | [Complete proposed biography](/people/glasgow-1509.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-1505](https://www.wikitree.com/wiki/Glasgow-1505) | RESOLVED | Cited the October 1760 ropewalk lease. The mortcloth receipts are already discussed. The lease gives no father for James. |
+| [Glasgow-1509](https://www.wikitree.com/wiki/Glasgow-1509) | RESOLVED | The 1760 lease, later assignments and competing fathers are covered. The surviving deeds do not name his father. |
 | [Glasgow-1520](https://www.wikitree.com/wiki/Glasgow-1520) | OPEN | [Complete proposed biography](/people/glasgow-1520.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1522](https://www.wikitree.com/wiki/Glasgow-1522) | OPEN | [Complete proposed biography](/people/glasgow-1522.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1524](https://www.wikitree.com/wiki/Glasgow-1524) | OPEN | [Complete proposed biography](/people/glasgow-1524.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2341,14 +3456,14 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-1780](https://www.wikitree.com/wiki/Glasgow-1780) | OPEN | [Complete proposed biography](/people/glasgow-1780.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1781](https://www.wikitree.com/wiki/Glasgow-1781) | OPEN | [Complete proposed biography](/people/glasgow-1781.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-1968](https://www.wikitree.com/wiki/Glasgow-1968) | OPEN | [Complete proposed biography](/people/glasgow-1968.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-1970](https://www.wikitree.com/wiki/Glasgow-1970) | OPEN | [Complete proposed biography](/people/glasgow-1970.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-1970](https://www.wikitree.com/wiki/Glasgow-1970) | RESOLVED | The Hillsdale history identifies the Mitchell family. The Gortin and Corvanaghan comparisons do not resolve the father. |
 | [Glasgow-1983](https://www.wikitree.com/wiki/Glasgow-1983) | OPEN | [Complete proposed biography](/people/glasgow-1983.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2054](https://www.wikitree.com/wiki/Glasgow-2054) | OPEN | [Complete proposed biography](/people/glasgow-2054.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2056](https://www.wikitree.com/wiki/Glasgow-2056) | OPEN | [Complete proposed biography](/people/glasgow-2056.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2058](https://www.wikitree.com/wiki/Glasgow-2058) | OPEN | [Complete proposed biography](/people/glasgow-2058.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2059](https://www.wikitree.com/wiki/Glasgow-2059) | OPEN | [Complete proposed biography](/people/glasgow-2059.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-2425](https://www.wikitree.com/wiki/Glasgow-2425) | OPEN | [Complete proposed biography](/people/glasgow-2425.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-2426](https://www.wikitree.com/wiki/Glasgow-2426) | OPEN | [Complete proposed biography](/people/glasgow-2426.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-2425](https://www.wikitree.com/wiki/Glasgow-2425) | RESOLVED | Cited the family account in Faris, p. 9. The estimated dates conflict with William being eldest. James was the brother who settled near Moneymore. |
+| [Glasgow-2426](https://www.wikitree.com/wiki/Glasgow-2426) | RESOLVED | Cited the reported birth order and distinguished Margaret’s father from the other William, father of the Coleraine minister. No new family links were made. |
 | [Glasgow-2454](https://www.wikitree.com/wiki/Glasgow-2454) | OPEN | [Complete proposed biography](/people/glasgow-2454.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2460](https://www.wikitree.com/wiki/Glasgow-2460) | OPEN | [Complete proposed biography](/people/glasgow-2460.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2461](https://www.wikitree.com/wiki/Glasgow-2461) | OPEN | [Complete proposed biography](/people/glasgow-2461.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2367,11 +3482,11 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-2871](https://www.wikitree.com/wiki/Glasgow-2871) | OPEN | [Complete proposed biography](/people/glasgow-2871.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2898](https://www.wikitree.com/wiki/Glasgow-2898) | OPEN | [Complete proposed biography](/people/glasgow-2898.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2901](https://www.wikitree.com/wiki/Glasgow-2901) | OPEN | [Complete proposed biography](/people/glasgow-2901.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-2908](https://www.wikitree.com/wiki/Glasgow-2908) | OPEN | [Complete proposed biography](/people/glasgow-2908.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-2908](https://www.wikitree.com/wiki/Glasgow-2908) | DONE | The census and death were checked. The Moneymore farmer was withdrawn as a candidate for this weaver. |
 | [Glasgow-2915](https://www.wikitree.com/wiki/Glasgow-2915) | OPEN | [Complete proposed biography](/people/glasgow-2915.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2965](https://www.wikitree.com/wiki/Glasgow-2965) | OPEN | [Complete proposed biography](/people/glasgow-2965.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-2981](https://www.wikitree.com/wiki/Glasgow-2981) | OPEN | [Complete proposed biography](/people/glasgow-2981.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-2988](https://www.wikitree.com/wiki/Glasgow-2988) | OPEN | [Complete proposed biography](/people/glasgow-2988.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-2988](https://www.wikitree.com/wiki/Glasgow-2988) | RESOLVED | Cited the family account for Moneymore. It gives no evidence that the Corvanaghan householder was the same James. |
 | [Glasgow-2990](https://www.wikitree.com/wiki/Glasgow-2990) | OPEN | [Complete proposed biography](/people/glasgow-2990.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3000](https://www.wikitree.com/wiki/Glasgow-3000) | OPEN | [Complete proposed biography](/people/glasgow-3000.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3003](https://www.wikitree.com/wiki/Glasgow-3003) | OPEN | [Complete proposed biography](/people/glasgow-3003.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2397,8 +3512,8 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-3165](https://www.wikitree.com/wiki/Glasgow-3165) | OPEN | [Complete proposed biography](/people/glasgow-3165.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3166](https://www.wikitree.com/wiki/Glasgow-3166) | OPEN | [Complete proposed biography](/people/glasgow-3166.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3167](https://www.wikitree.com/wiki/Glasgow-3167) | OPEN | [Complete proposed biography](/people/glasgow-3167.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3172](https://www.wikitree.com/wiki/Glasgow-3172) | OPEN | [Complete proposed biography](/people/glasgow-3172.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3175](https://www.wikitree.com/wiki/Glasgow-3175) | OPEN | [Complete proposed biography](/people/glasgow-3175.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3172](https://www.wikitree.com/wiki/Glasgow-3172) | RESOLVED | The 1667 shipping account and Belfast admission document the mariner. The proposed family still depends on identity comparisons. |
+| [Glasgow-3175](https://www.wikitree.com/wiki/Glasgow-3175) | RESOLVED | Superseded by the verified biography of 13 December 2026. Other possible identifications remain in the research notes. |
 | [Glasgow-3186](https://www.wikitree.com/wiki/Glasgow-3186) | OPEN | [Complete proposed biography](/people/glasgow-3186.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3187](https://www.wikitree.com/wiki/Glasgow-3187) | OPEN | [Complete proposed biography](/people/glasgow-3187.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3290](https://www.wikitree.com/wiki/Glasgow-3290) | OPEN | [Complete proposed biography](/people/glasgow-3290.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2407,7 +3522,7 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-3313](https://www.wikitree.com/wiki/Glasgow-3313) | OPEN | [Complete proposed biography](/people/glasgow-3313.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3322](https://www.wikitree.com/wiki/Glasgow-3322) | OPEN | [Complete proposed biography](/people/glasgow-3322.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3324](https://www.wikitree.com/wiki/Glasgow-3324) | OPEN | [Complete proposed biography](/people/glasgow-3324.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3326](https://www.wikitree.com/wiki/Glasgow-3326) | OPEN | [Complete proposed biography](/people/glasgow-3326.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3326](https://www.wikitree.com/wiki/Glasgow-3326) | RESOLVED | The chronology identifies Will. In the 1758 shipping report William was the vessel. The captain’s forename is missing. |
 | [Glasgow-3358](https://www.wikitree.com/wiki/Glasgow-3358) | OPEN | [Complete proposed biography](/people/glasgow-3358.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3364](https://www.wikitree.com/wiki/Glasgow-3364) | OPEN | [Complete proposed biography](/people/glasgow-3364.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3365](https://www.wikitree.com/wiki/Glasgow-3365) | OPEN | [Complete proposed biography](/people/glasgow-3365.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2426,24 +3541,24 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-3598](https://www.wikitree.com/wiki/Glasgow-3598) | OPEN | [Complete proposed biography](/people/glasgow-3598.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3743](https://www.wikitree.com/wiki/Glasgow-3743) | OPEN | [Complete proposed biography](/people/glasgow-3743.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3814](https://www.wikitree.com/wiki/Glasgow-3814) | OPEN | [Complete proposed biography](/people/glasgow-3814.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3902](https://www.wikitree.com/wiki/Glasgow-3902) | OPEN | [Complete proposed biography](/people/glasgow-3902.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3927](https://www.wikitree.com/wiki/Glasgow-3927) | OPEN | [Complete proposed biography](/people/glasgow-3927.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3902](https://www.wikitree.com/wiki/Glasgow-3902) | REVIEWED 15 DEC 2026 | [Complete proposed biography](/people/glasgow-3902.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3927](https://www.wikitree.com/wiki/Glasgow-3927) | REVIEWED 15 DEC 2026 | [Complete proposed biography](/people/glasgow-3927.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3929](https://www.wikitree.com/wiki/Glasgow-3929) | OPEN | [Complete proposed biography](/people/glasgow-3929.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3941](https://www.wikitree.com/wiki/Glasgow-3941) | OPEN | [Complete proposed biography](/people/glasgow-3941.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3944](https://www.wikitree.com/wiki/Glasgow-3944) | OPEN | [Complete proposed biography](/people/glasgow-3944.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3944](https://www.wikitree.com/wiki/Glasgow-3944) | RESOLVED | Elizabeth’s baptism identifies her father. Later newspaper and postal references give no link to this household. |
 | [Glasgow-395](https://www.wikitree.com/wiki/Glasgow-395) | OPEN | [Complete proposed biography](/people/glasgow-395.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3959](https://www.wikitree.com/wiki/Glasgow-3959) | OPEN | [Complete proposed biography](/people/glasgow-3959.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3960](https://www.wikitree.com/wiki/Glasgow-3960) | OPEN | [Complete proposed biography](/people/glasgow-3960.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3959](https://www.wikitree.com/wiki/Glasgow-3959) | RESOLVED | The Ballyboggy lease identifies John in 1740. The Chester County notices offer no evidence connecting him to Pennsylvania. |
+| [Glasgow-3960](https://www.wikitree.com/wiki/Glasgow-3960) | RESOLVED | The 1728 agreement identifies John as a Leitrim gentleman. His relationship to the Tyrone family remains unresolved. |
 | [Glasgow-3969](https://www.wikitree.com/wiki/Glasgow-3969) | OPEN | [Complete proposed biography](/people/glasgow-3969.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3971](https://www.wikitree.com/wiki/Glasgow-3971) | OPEN | [Complete proposed biography](/people/glasgow-3971.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-3986](https://www.wikitree.com/wiki/Glasgow-3986) | OPEN | [Complete proposed biography](/people/glasgow-3986.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-3991](https://www.wikitree.com/wiki/Glasgow-3991) | OPEN | [Complete proposed biography](/people/glasgow-3991.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-3991](https://www.wikitree.com/wiki/Glasgow-3991) | RESOLVED | The stone names Hugh and Ann as parents. The reported age distinguishes this James from the older ropemaker. |
 | [Glasgow-3992](https://www.wikitree.com/wiki/Glasgow-3992) | OPEN | [Complete proposed biography](/people/glasgow-3992.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4013](https://www.wikitree.com/wiki/Glasgow-4013) | OPEN | [Complete proposed biography](/people/glasgow-4013.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4014](https://www.wikitree.com/wiki/Glasgow-4014) | OPEN | [Complete proposed biography](/people/glasgow-4014.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4027](https://www.wikitree.com/wiki/Glasgow-4027) | OPEN | [Complete proposed biography](/people/glasgow-4027.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090) | OPEN | [Complete proposed biography](/people/glasgow-4090.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-4093](https://www.wikitree.com/wiki/Glasgow-4093) | OPEN | [Complete proposed biography](/people/glasgow-4093.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090) | DONE — VERIFIED LIVE 12 December 2026 | The published text uses entry 13 as the starting point. |
+| [Glasgow-4093](https://www.wikitree.com/wiki/Glasgow-4093) | DONE | The live page explains both possible households, the ages and the sworn petition. |
 | [Glasgow-4095](https://www.wikitree.com/wiki/Glasgow-4095) | OPEN | [Complete proposed biography](/people/glasgow-4095.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4100](https://www.wikitree.com/wiki/Glasgow-4100) | OPEN | [Public additions; complete comparison retained locally](/people/glasgow-4100.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4101](https://www.wikitree.com/wiki/Glasgow-4101) | OPEN | [Complete proposed biography](/people/glasgow-4101.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2462,25 +3577,24 @@ Existing-profile searches and their limits are recorded in each complete sourced
 | [Glasgow-4157](https://www.wikitree.com/wiki/Glasgow-4157) | OPEN | [Complete proposed biography](/people/glasgow-4157.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4158](https://www.wikitree.com/wiki/Glasgow-4158) | OPEN | [Complete proposed biography](/people/glasgow-4158.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-4165](https://www.wikitree.com/wiki/Glasgow-4165) | OPEN | [Complete proposed biography](/people/glasgow-4165.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-4179](https://www.wikitree.com/wiki/Glasgow-4179) | OPEN | [Complete proposed biography](/people/glasgow-4179.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-4179](https://www.wikitree.com/wiki/Glasgow-4179) | RESOLVED | The biography already tests the proposed Lisnagaver connection against the marriage and birth chronology. |
 | [Glasgow-438](https://www.wikitree.com/wiki/Glasgow-438) | OPEN | [Complete proposed biography](/people/glasgow-438.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-549](https://www.wikitree.com/wiki/Glasgow-549) | OPEN | [Complete proposed biography](/people/glasgow-549.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-549](https://www.wikitree.com/wiki/Glasgow-549) | RESOLVED | Superseded by the verified biography of 13 December 2026. Other possible identifications remain in the research notes. |
 | [Glasgow-585](https://www.wikitree.com/wiki/Glasgow-585) | OPEN | [Complete proposed biography](/people/glasgow-585.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-634](https://www.wikitree.com/wiki/Glasgow-634) | OPEN | [Complete proposed biography](/people/glasgow-634.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-649](https://www.wikitree.com/wiki/Glasgow-649) | OPEN | [Complete proposed biography](/people/glasgow-649.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-664](https://www.wikitree.com/wiki/Glasgow-664) | OPEN | [Complete proposed biography](/people/glasgow-664.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-804](https://www.wikitree.com/wiki/Glasgow-804) | OPEN | [Complete proposed biography](/people/glasgow-804.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-822](https://www.wikitree.com/wiki/Glasgow-822) | OPEN | [Complete proposed biography](/people/glasgow-822.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-867](https://www.wikitree.com/wiki/Glasgow-867) | OPEN | [Complete proposed biography](/people/glasgow-867.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Glasgow-951](https://www.wikitree.com/wiki/Glasgow-951) | OPEN | [Complete proposed biography](/people/glasgow-951.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Glasgow-867](https://www.wikitree.com/wiki/Glasgow-867) | DONE | The witnesses, bride’s residence, siblings and children are documented. The father link was already confident. |
+| [Glasgow-951](https://www.wikitree.com/wiki/Glasgow-951) | DONE — VERIFIED LIVE 11 December 2026 | Short biography saved. The full evidence is linked from the profile. |
 | [Glasgow-991](https://www.wikitree.com/wiki/Glasgow-991) | OPEN | [Complete proposed biography](/people/glasgow-991.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Glasgow-993](https://www.wikitree.com/wiki/Glasgow-993) | OPEN | [Complete proposed biography](/people/glasgow-993.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Gray-27691](https://www.wikitree.com/wiki/Gray-27691) | OPEN | [Complete proposed biography](/people/gray-27691.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Gray-32439](https://www.wikitree.com/wiki/Gray-32439) | OPEN | [Complete proposed biography](/people/gray-32439.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Grey-2711](https://www.wikitree.com/wiki/Grey-2711) | OPEN | [Complete proposed biography](/people/grey-2711.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Hay-867](https://www.wikitree.com/wiki/Hay-867) | OPEN | [Complete proposed biography](/people/hay-867.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Herbison-475](https://www.wikitree.com/wiki/Herbison-475) | OPEN | [Complete proposed biography](/people/herbison-475.html#wikitree-update): add the cited record passages with their identity qualifications. |
-| [Hutcheson-361](https://www.wikitree.com/wiki/Hutcheson-361) | OPEN | [Complete proposed biography](/people/hutcheson-361.html#wikitree-update): add the cited record passages with their identity qualifications. |
+| [Hutcheson-361](https://www.wikitree.com/wiki/Hutcheson-361) | RESOLVED | The Edinburgh marriage names a tailor. Neither it nor the Channelkirk entry identifies the minister in County Down. |
 | [Kilpatrick-3023](https://www.wikitree.com/wiki/Kilpatrick-3023) | OPEN | [Complete proposed biography](/people/kilpatrick-3023.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [King-67628](https://www.wikitree.com/wiki/King-67628) | OPEN | [Complete proposed biography](/people/king-67628.html#wikitree-update): add the cited record passages with their identity qualifications. |
 | [Linton-898](https://www.wikitree.com/wiki/Linton-898) | OPEN | [Complete proposed biography](/people/linton-898.html#wikitree-update): add the cited record passages with their identity qualifications. |
@@ -2572,9 +3686,9 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 ## Dublin probable father — 18 October 2026
 
 | [Thomas Glasco, Margaret Duffy’s husband](https://www.wikitree.com/wiki/Glasco-144) | OPEN | Philip Glasco-146 replaces Thomas Glasco-173 as the selected probable father, 67%. The 1773 Dublin groom/watchmaker identity is preferred, not proved. |
-| [Philip Glasco, elder Dublin watchmaker](https://www.wikitree.com/wiki/Glasco-146) | OPEN | Thomas Glasco-144 is selected as a probable son, 67%, through the named-father advertisement and the local 1773 marriage comparison. This does not strengthen Philip’s uncertain Scottish ancestry. |
-| [Thomas Glasco, father with Catherine in 1760](https://www.wikitree.com/wiki/Glasco-173) | OPEN | Thomas’s attached son Glasco-144 now follows Philip Glasco-146 in the local working tree, at 67%; this former father attachment is retained as an ungraded alternative. Thomas’s 1760 Sarah/Catherine household remains a separate record account. |
-| [Thomas Glasco, Mary King’s husband](https://www.wikitree.com/wiki/Glasco-143) | OPEN | The existing Thomas-144 father remains ungraded. His father’s proposed father is now Philip Glasco-146 at 67%; this supplies no new proof for the Mary King licence or this man’s identity. |
+| [Philip Glasco, elder Dublin watchmaker](https://www.wikitree.com/wiki/Glasco-146) | RESOLVED | Cited the elder watchmaker’s death notice and the 1773 advertisement in which Thomas names his father Philip. |
+| [Thomas Glasco, father with Catherine in 1760](https://www.wikitree.com/wiki/Glasco-173) | RESOLVED | Cited Sarah’s baptism naming Thomas and Catherine. Explained why it does not establish that the watchmaker was their son. |
+| [Thomas Glasco, Mary King’s husband](https://www.wikitree.com/wiki/Glasco-143) | REVIEWED 15 DEC 2026 | The existing Thomas-144 father remains ungraded. His father’s proposed father is now Philip Glasco-146 at 67%; this supplies no new proof for the Mary King licence or this man’s identity. |
 
 
 ## Edinburgh apprentice family review —18 October 2026
@@ -2603,15 +3717,15 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 
 ## Larne ropemaker’s preferred father —18 October 2026
 
-| [James Glasgow, Larne ropemaker](https://www.wikitree.com/wiki/Glasgow-1509) | OPEN | Hugh Glasgow-1499 is now the selected possible father, 52%, replacing William-1505 locally. William remains an uncertain alternative, 27%. The repeated James forename is a substantial caution, not proof of an infant death; no mother or vital field changes. |
-| [Hugh Glasgow, Larne elder and merchant](https://www.wikitree.com/wiki/Glasgow-1499) | OPEN | James Glasgow-1509, the older Larne ropemaker, is now selected as a possible son, 52%, from the reported 1737/1762 family account and the Glasgow–Shutter network. The younger James-3991 remains separate. Ann is not newly assigned as mother. |
-| [William Glasgow, older Larne merchant](https://www.wikitree.com/wiki/Glasgow-1505) | OPEN | William is retained as an uncertain father alternative for the Larne ropemaker James-1509, 27%. Hugh-1499 is now the preferred possible father, 52%. The 1760 William witness remains positive association evidence with an unresolved identity, not a father clause. |
+| [James Glasgow, Larne ropemaker](https://www.wikitree.com/wiki/Glasgow-1509) | RESOLVED | The 1760 lease, later assignments and competing fathers are covered. The surviving deeds do not name his father. |
+| [Hugh Glasgow, Larne elder and merchant](https://www.wikitree.com/wiki/Glasgow-1499) | RESOLVED | The session account and the monument agree on 8 July 1767. Marked the date certain. |
+| [William Glasgow, older Larne merchant](https://www.wikitree.com/wiki/Glasgow-1505) | RESOLVED | Cited the October 1760 ropewalk lease. The mortcloth receipts are already discussed. The lease gives no father for James. |
 
 
 ## Glenleslie brother correction —18 October 2026
 
 | [Hugh Glasgow, weaver](https://www.wikitree.com/wiki/Glasgow-3956) | OPEN | Hugh is selected as the Glenleslie Robert’s probable brother, 74%, replacing the old uncertain son placement locally. His own parents remain unknown. The inference depends on identifying Mary’s 1862 marriage with Robert’s 1851 niece. |
-| [Robert Glasgow, Glenleslie identity](https://www.wikitree.com/wiki/Glasgow-1367) | OPEN | Hugh Glasgow-3956 is selected as a probable brother, 74%, of the 1851 Glenleslie Robert; the old uncertain son interpretation is superseded locally. This does not resolve this account’s Lisnagaver identity or other attached children. |
+| [Robert Glasgow, Glenleslie identity](https://www.wikitree.com/wiki/Glasgow-1367) | REVIEWED 15 DEC 2026 | Hugh Glasgow-3956 is selected as a probable brother, 74%, of the 1851 Glenleslie Robert; the old uncertain son interpretation is superseded locally. This does not resolve this account’s Lisnagaver identity or other attached children. |
 | [Mary Glasgow, later Montgomery](https://www.wikitree.com/wiki/Glasgow-3957) | OPEN | Hugh Glasgow-3956 already represents Mary’s record-named father: confident 99% for the 1862 marriage role. Her probable identification as Robert’s 1851 niece supports Hugh and Robert as brothers, 74%; her father is not a new attachment. |
 
 
@@ -2706,10 +3820,10 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 
 ## Kirknewton index wording —20 October 2026
 
-| [Glasgow-1026](https://www.wikitree.com/wiki/Glasgow-1026) | OPEN | Correct/qualify the Ann McCook source attribution; inspected baptism indexes name father William only. Preserve existing attachments. |
+| [Glasgow-1026](https://www.wikitree.com/wiki/Glasgow-1026) | RESOLVED | Corrected the claims about Ann in three baptism indexes. Added the 1681 banns and corrected the Irish will comparison. |
 | [Glasgow-1545](https://www.wikitree.com/wiki/Glasgow-1545) | OPEN | Correct/qualify the Ann McCook source attribution; inspected baptism indexes name father William only. Preserve existing attachments. |
-| [Glasgow-1318](https://www.wikitree.com/wiki/Glasgow-1318) | OPEN | Correct/qualify the Ann McCook source attribution; inspected baptism indexes name father William only. Preserve existing attachments. |
-| [McCook-217](https://www.wikitree.com/wiki/McCook-217) | OPEN | Correct/qualify the Ann McCook source attribution; inspected baptism indexes name father William only. Preserve existing attachments. |
+| [Glasgow-1318](https://www.wikitree.com/wiki/Glasgow-1318) | RESOLVED | Cited the father-only baptism index and separated the two Irish generations of Williams from the Scottish child. |
+| [McCook-217](https://www.wikitree.com/wiki/McCook-217) | RESOLVED | Explained why the baptism indexes leave Ann’s maternity open. The 1681 banns name Marion Glasgow. |
 
 
 ## Lindsaylands apprentice father — 20 October 2026
@@ -2720,10 +3834,10 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 
 ## Kirknewton couple and maternal comparison —20 October 2026
 
-| [William Glasgow, older Kirknewton householder](https://www.wikitree.com/wiki/Glasgow-1026) | OPEN | Probable intended spouse Marion-3025, 69%; new 1681 couple selected. Own father remains 24%. |
+| [William Glasgow, older Kirknewton householder](https://www.wikitree.com/wiki/Glasgow-1026) | RESOLVED | Corrected the claims about Ann in three baptism indexes. Added the 1681 banns and corrected the Irish will comparison. |
 | [Marion Glasgow, recorded in 1655](https://www.wikitree.com/wiki/Glasgow-3025) | OPEN | Probable intended spouse William-1026, 69%; possible daughter Bessie-1545, 54%. |
 | [Bessie Glasgow](https://www.wikitree.com/wiki/Glasgow-1545) | OPEN | Replace the local maternal selection with Marion-3025, 54%; Ann McCook retained as an alternative. |
-| [Ann McCook](https://www.wikitree.com/wiki/McCook-217) | OPEN | Bessie’s inherited maternity retained as an unselected alternative; other relationships unchanged. |
+| [Ann McCook](https://www.wikitree.com/wiki/McCook-217) | RESOLVED | Explained why the baptism indexes leave Ann’s maternity open. The 1681 banns name Marion Glasgow. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-1546) | OPEN | The 1700 Cook entries are banns; new 18 May entry and 14 June qualification, father remains 58%. |
 
 
@@ -2736,10 +3850,10 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 
 ## Killycurragh generations and Coleraine couple —20 October 2026
 
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1318) | OPEN | New possible son: the Killycurragh Cunningham husband, 36%; Scottish child-to-adult identity remains unproved. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025) | OPEN | Existing father William-1026 reassessed from 12% to 32%, possible; new full-letter family context, migration still unproved. |
-| [William Walter Glasgow](https://www.wikitree.com/wiki/Glasgow-1026) | OPEN | James-1025’s existing son relationship is now possible at 32%; the Killycurragh route remains a qualified Scottish identity hypothesis. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | OPEN | New probable daughter Margaret, wife of Rev. John of Coleraine, 84%; distinguish the letter’s two William grandfathers. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1318) | RESOLVED | Cited the father-only baptism index and separated the two Irish generations of Williams from the Scottish child. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025) | RESOLVED | Removed the death date and place assigned from the Drumcarn will. Cited Margaret, their five children and Samuel’s possible Pennsylvania will. |
+| [William Walter Glasgow](https://www.wikitree.com/wiki/Glasgow-1026) | RESOLVED | Corrected the claims about Ann in three baptism indexes. Added the 1681 banns and corrected the Irish will comparison. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | RESOLVED | Cited the reported birth order and distinguished Margaret’s father from the other William, father of the Coleraine minister. No new family links were made. |
 | [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1698) | OPEN | Existing father remains 66%; the named grandfather now has a possible 36% father candidate and a strongly supported minister son. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4145) | OPEN | Existing father remains 82%; distinguish the two Killycurragh William generations and the minister’s 94% father role. |
 
@@ -2774,10 +3888,10 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 | [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-4029) | OPEN | John of Peters Township is the strongly supported father, 98%; the child Joseph remains distinct from the adult will witness. |
 | [Nancy Glascoe](https://www.wikitree.com/wiki/Glascoe-11) | OPEN | John of Peters Township remains a possible father at 37%, conditional on identifying Nancy with the will’s daughter Agnes. No Maryland-to-Pennsylvania identity bridge is established. |
 | [Ann Unknown](https://www.wikitree.com/wiki/Unknown-764130) | OPEN | The checked 1779 abstract names Ann as John’s wife. It does not explicitly identify her as mother of his children; existing maternal attachments remain unassessed. |
-| [James Glasgow II](https://www.wikitree.com/wiki/Glasgow-1024) | OPEN | Extend James of Moneymore’s probable fatherhood to the preferred fourth-brother account John of Peters Township, at 76%; the other three sons remain 85% and James’s own older father remains 18%. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-12) | OPEN | John of Peters Township is assessed as a probable brother at 83%. The established Robert–Arthur–Joseph brotherhood and their James-of-Moneymore father ratings are unchanged. |
+| [James Glasgow II](https://www.wikitree.com/wiki/Glasgow-1024) | RESOLVED | Cited the account naming James and Margaret as parents of the son who settled near Moneymore. Distinguished the two Roberts. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-12) | RESOLVED | The existing biography explains the Moneymore attribution and the limits of the pension evidence. No source inspected here resolves the additional child claim. |
 | [Arthur Glasgow](https://www.wikitree.com/wiki/Glasgow-649) | OPEN | John of Peters Township is assessed as a probable brother at 83%. The established Robert–Arthur–Joseph brotherhood and their James-of-Moneymore father ratings are unchanged. |
-| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-1543) | OPEN | John of Peters Township is assessed as a probable brother at 83%. The established Robert–Arthur–Joseph brotherhood and their James-of-Moneymore father ratings are unchanged. |
+| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-1543) | REVIEWED 15 DEC 2026 | John of Peters Township is assessed as a probable brother at 83%. The established Robert–Arthur–Joseph brotherhood and their James-of-Moneymore father ratings are unchanged. |
 
 
 ## 21 October 2026 — Dundonald family
@@ -2823,15 +3937,15 @@ Burial-defined Walter remains on source-verification HOLD in the existing creati
 
 | Person | Status | Change |
 | --- | --- | --- |
-| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3556) | OPEN | Add the original 1713 Jane wife entry, probable spouse 88%, husband identity 89%, and newly read 1677/1686 court evidence; correct 1686 month to November; no parentage grade change. |
-| [Archibald Glasgow](https://www.wikitree.com/wiki/Glasgow-1101) | OPEN | Cross-reference Thomas’s probable wife Jane; retain father 86%. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3556) | RESOLVED | Added the Lifford purchase, Betham’s abstract and the litigation naming Jane. Distinguished the possible identifications. |
+| [Archibald Glasgow](https://www.wikitree.com/wiki/Glasgow-1101) | RESOLVED | Betham’s abstract and the links to Elizabeth, Thomas and Margaret are already present. |
 
 ## 21 October 2026 — Rynd court network
 
 | Person | Status | Change |
 | --- | --- | --- |
-| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3556) | OPEN | Add original 1712 and 1718 Exchequer entries; correct the 1713 plaintiff to David Rynd; no parentage or spouse confidence change. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3960) | OPEN | Add the 1718 defendant as a 35% possible earlier identity; retain the 1728 Leitrim record and existing very uncertain father model. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3556) | RESOLVED | Added the Lifford purchase, Betham’s abstract and the litigation naming Jane. Distinguished the possible identifications. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3960) | RESOLVED | The 1728 agreement identifies John as a Leitrim gentleman. His relationship to the Tyrone family remains unresolved. |
 
 
 ## 21 October 2026 — Edinburgh older-weaver identity and probable ancestry
@@ -2900,10 +4014,10 @@ Other matched entries are supporting citations to existing children. No new pare
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-1103) | OPEN | Review existing father at98% (proved); retain explicit source and identity limits. No new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1057) | OPEN | Review existing father at97% (proved); retain explicit source and identity limits. No new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1105) | OPEN | Review existing father at76% (probable); retain explicit source and identity limits. No new father attachment. |
-| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-1499) | OPEN | Review existing father at28% (uncertain); retain explicit source and identity limits. No new father attachment. |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-1499) | RESOLVED | The session account and the monument agree on 8 July 1767. Marked the date certain. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2462) | OPEN | Review existing father at73% (probable); retain explicit source and identity limits. No new father attachment. |
 | [William Daniel Glasgow](https://www.wikitree.com/wiki/Glasgow-1158) | OPEN | Review existing father at12% (uncertain); retain explicit source and identity limits. No new father attachment. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1143) | OPEN | Review existing father at25% (uncertain); retain explicit source and identity limits. No new father attachment. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1143) | RESOLVED | Marked the link to the older Robert uncertain. The Ballykeel deeds name Robert’s wife and son but give no father. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1068) | OPEN | Review existing father at94% (proved); retain explicit source and identity limits. No new father attachment. |
 | [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-1056) | OPEN | Review existing father at58% (possible); retain explicit source and identity limits. No new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1927) | OPEN | Review existing father at98% (proved); retain explicit source and identity limits. No new father attachment. |
@@ -2915,9 +4029,9 @@ Other matched entries are supporting citations to existing children. No new pare
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1075) | OPEN | Review existing father at99% (proved); retain explicit source and identity limits. No new father attachment. |
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-1023) | OPEN | Review existing father at98% (proved); retain explicit source and identity limits. No new father attachment. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-3052) | OPEN | Review existing father at17% (uncertain); retain explicit source and identity limits. No new father attachment. |
-| [John / Jo Glascho](https://www.wikitree.com/wiki/Glasgow-3913) | OPEN | Review existing father at24% (uncertain); retain explicit source and identity limits. No new father attachment. |
+| [John / Jo Glascho](https://www.wikitree.com/wiki/Glasgow-3913) | RESOLVED | Cited the April meeting-house appointment, clarified the 1700 sequence and explained the probable year of James’s later appointment. |
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-1309) | OPEN | Review existing father at89% (probable); retain explicit source and identity limits. No new father attachment. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3990) | OPEN | Review existing father at21% (uncertain); retain explicit source and identity limits. No new father attachment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3990) | RESOLVED | The Killroot administration index gives no relationship to John of Ballyboggy. |
 | [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-1929) | OPEN | Review existing father at93% (proved); retain explicit source and identity limits. No new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3375) | OPEN | Review existing father at19% (uncertain); retain explicit source and identity limits. No new father attachment. |
 
@@ -2927,17 +4041,17 @@ Other matched entries are supporting citations to existing children. No new pare
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-357) | OPEN | Review existing father at 29% (uncertain); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-563) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [Isaac Wesley (Glascow) Glasgow](https://www.wikitree.com/wiki/Glascow-14) | OPEN | Review existing father at 44% (possible); no new father attachment. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3959) | OPEN | Review existing father at 18% (uncertain); no new father attachment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3959) | RESOLVED | The Ballyboggy lease identifies John in 1740. The Chester County notices offer no evidence connecting him to Pennsylvania. |
 | [Joseph S Glasgow](https://www.wikitree.com/wiki/Glasgow-653) | OPEN | Review existing father at 93% (proved); no new father attachment. |
 | [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1058) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1343) | OPEN | Review existing father at 97% (proved); no new father attachment.;24October derivative-record supplement preserves identity limits. Add companion 1727 baptism citations; keep vital bounds and grades unchanged. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1022) | OPEN | Review existing father at 27% (uncertain); no new father attachment. |
-| [Charles James Glasgow](https://www.wikitree.com/wiki/Glasgow-2917) | OPEN | Review existing father at 82% (probable); no new father attachment. |
+| [Charles James Glasgow](https://www.wikitree.com/wiki/Glasgow-2917) | RESOLVED | Charles’s baptism identifies his parents. His identification with the man at Cross remains open. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3011) | OPEN | Review existing father at 88% (probable); no new father attachment. |
 | [Robert Barclay Glasgow](https://www.wikitree.com/wiki/Glasgow-8) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-1620) | OPEN | Review existing father at 97% (proved); no new father attachment. Add qualified held child-entry citations; preserve existing family assessments and unresolved identities. |
 | [Wilson Crossier Glasgow](https://www.wikitree.com/wiki/Glasgow-1982) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2916) | OPEN | Review existing father at 23% (uncertain); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2916) | RESOLVED | The biography distinguishes inherited dates from records. No evidence ties James to the Scottish baptism of Charles. |
 | [David Glasgow](https://www.wikitree.com/wiki/Glasgow-1218) | OPEN | Review existing father at 97% (proved); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1513) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [James M Glasgow](https://www.wikitree.com/wiki/Glasgow-193) | OPEN | Review existing father at 93% (proved); no new father attachment. |
@@ -2972,12 +4086,12 @@ Other matched entries are supporting citations to existing children. No new pare
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-424) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Robert Barclay Glasgow](https://www.wikitree.com/wiki/Glasgow-835) | OPEN | Review existing father at 73% (probable); no new father attachment. |
 | [Elijah Hawking Glasgow](https://www.wikitree.com/wiki/Glasgow-108) | OPEN | Review existing father at 36% (possible); no new father attachment. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1318) | OPEN | Review existing father at 57% (possible); no new father attachment. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1318) | RESOLVED | Cited the father-only baptism index and separated the two Irish generations of Williams from the Scottish child. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1530) | OPEN | Review existing father at 84% (probable); no new father attachment. |
 | [Arthur Glasgow](https://www.wikitree.com/wiki/Glasgow-2239) | OPEN | Review existing father at 93% (proved); no new father attachment. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2769) | OPEN | Review existing father at 51% (possible); no new father attachment. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2769) | DONE | The new biography compares the unnamed child in South Carolina with both suggested fathers. The link remains uncertain. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2981) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1065) | OPEN | Review existing father at 48% (possible); no new father attachment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1065) | DONE | Superseded by the original baptism and the verified connection to George Glasgow-4457 recorded below. Live father checked 10 December 2026. |
 | [Robert (Glasgow) Glasgow of Montgreenan](https://www.wikitree.com/wiki/Glasgow-1076) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2054) | OPEN | Review existing father at 97% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2990) | OPEN | Review existing father at 22% (uncertain); no new father attachment. |
@@ -2996,7 +4110,7 @@ Other matched entries are supporting citations to existing children. No new pare
 | [Isaac C Glasko](https://www.wikitree.com/wiki/Glasko-4) | OPEN | Review existing father at 88% (probable); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1387) | OPEN | Review existing father at 36% (possible); no new father attachment. |
 | [Robert Glasgow Sr](https://www.wikitree.com/wiki/Glasgow-1049) | OPEN | Review existing father at 54% (possible); no new father attachment. |
-| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-987) | OPEN | Review existing father at 57% (possible); no new father attachment. |
+| [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-987) | REVIEWED 15 DEC 2026 | Review existing father at 57% (possible); no new father attachment. |
 | [Robert Alexander / Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-997) | OPEN | Updated 26 October 2026: existing father John Glasgow, 62% probable → 93% documented from family account pp. 3–4. Distinguish separate brother Robert; preserve vital fields. No new father attachment. |
 | [Hew Glasgow](https://www.wikitree.com/wiki/Glasgow-1067) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1149) | OPEN | Review existing father at 97% (proved); no new father attachment. |
@@ -3007,14 +4121,14 @@ Other matched entries are supporting citations to existing children. No new pare
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1702) | OPEN | Review existing father at 42% (possible); no new father attachment. |
 | [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-2540) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3051) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [Daniel Glasgow](https://www.wikitree.com/wiki/Glasgow-3896) | OPEN | Review existing father at 55% (possible); no new father attachment. |
+| [Daniel Glasgow](https://www.wikitree.com/wiki/Glasgow-3896) | REVIEWED 15 DEC 2026 | Review existing father at 55% (possible); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-546) | OPEN | Review existing father at 94% (proved); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-585) | OPEN | Review existing father at 31% (possible); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2721) | OPEN | Review existing father at 33% (possible); no new father attachment. |
-| [Phillip Glasco](https://www.wikitree.com/wiki/Glasco-147) | OPEN | Review existing father at 81% (probable); no new father attachment. |
+| [Phillip Glasco](https://www.wikitree.com/wiki/Glasco-147) | RESOLVED | Separated the 1770 death from the 1772 inventory. Marked the parent links uncertain. The shared trade and address suggest the father. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1055) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-1321) | OPEN | Review existing father at 95% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1504) | OPEN | Review existing father at 34% (possible); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1504) | RESOLVED | Explained the 1738/9 lease and the possible older namesakes. Junior supplies no kinship. |
 | [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1529) | OPEN | Review existing father at 61% (probable); no new father attachment. |
 | [Ralph Glasgow](https://www.wikitree.com/wiki/Glasgow-1537) | OPEN | Review existing father at 52% (possible); no new father attachment. |
 | [Robert Anderson Glasgow](https://www.wikitree.com/wiki/Glasgow-1625) | OPEN | Review existing father at 98% (proved); no new father attachment. |
@@ -3026,7 +4140,7 @@ Other matched entries are supporting citations to existing children. No new pare
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3077) | OPEN | Review existing father at 45% (possible); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3093) | OPEN | Review existing father at 43% (possible); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3331) | OPEN | Review existing father at 21% (uncertain); no new father attachment. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4179) | OPEN | Review existing father at 48% (possible); no new father attachment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4179) | RESOLVED | The biography already tests the proposed Lisnagaver connection against the marriage and birth chronology. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-634) | OPEN | Review existing father at 47% (possible); no new father attachment. |
 | [Alexander Glasgow Esq](https://www.wikitree.com/wiki/Glasgow-971) | OPEN | Review existing father at 97% (proved); no new father attachment. |
 | [James McClure Glasgow](https://www.wikitree.com/wiki/Glasgow-1780) | OPEN | Review existing father at 96% (proved); no new father attachment. |
@@ -3040,15 +4154,15 @@ Other matched entries are supporting citations to existing children. No new pare
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-2822) | OPEN | Review existing father at 97% (proved); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3324) | OPEN | Review existing father at 76% (probable); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3415) | OPEN | Review existing father at 96% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3991) | OPEN | Review existing father at 99% (proved); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3991) | RESOLVED | The stone names Hugh and Ann as parents. The reported age distinguishes this James from the older ropemaker. |
 | [Wilson Archibald Glasgow](https://www.wikitree.com/wiki/Glasgow-405) | OPEN | Review existing father at 49% (possible); no new father attachment. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4090) | OPEN | Review existing father at 37% (possible); no new father attachment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4090) | DONE — VERIFIED LIVE 12 December 2026 | Retained the existing Larne father and marked him uncertain. |
 | [John Cameron Glasgow](https://www.wikitree.com/wiki/Glasgow-466) | OPEN | Review existing father at 67% (probable); no new father attachment. |
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-544) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [William Barclay Glasgow](https://www.wikitree.com/wiki/Glasgow-875) | OPEN | Review existing father at 71% (probable); no new father attachment. |
 | [Isaac Moodey Glasko](https://www.wikitree.com/wiki/Glasko-3) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3523) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [James Glasco](https://www.wikitree.com/wiki/Glasco-148) | OPEN | Review existing father at 12% (uncertain); no new father attachment. |
+| [James Glasco](https://www.wikitree.com/wiki/Glasco-148) | RESOLVED | Cited the Temple Street will index and distinguished the Omagh publican. Marked both parent links uncertain. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-1050) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1146) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Allexander Glasgow](https://www.wikitree.com/wiki/Glasgow-1152) | OPEN | Review existing father at 99% (proved); no new father attachment. |
@@ -3090,7 +4204,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1191) | OPEN | Review existing father at 72% (probable); no new father attachment. |
 | [Joseph Dorris Glasgow](https://www.wikitree.com/wiki/Glasgow-121) | OPEN | Review existing father at 84% (probable); no new father attachment. |
 | [Abraham Glasgow](https://www.wikitree.com/wiki/Glasgow-1235) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [Mary Glascow](https://www.wikitree.com/wiki/Glasgow-1241) | OPEN | Review existing father at 52% (possible); no new father attachment. |
+| [Philip Glasgow](https://www.wikitree.com/wiki/Glasgow-1241) | RESOLVED | Reviewed on 13 December 2026. The parent link is unchanged. See the current biography and local relationship assessment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-14) | OPEN | Review existing father at 77% (probable); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1473) | OPEN | Review existing father at 58% (possible); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1496) | OPEN | Review existing father at 16% (uncertain); no new father attachment. |
@@ -3098,12 +4212,12 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1552) | OPEN | Review existing father at 65% (probable); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1598) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-160) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1623) | OPEN | Review existing father at 99% (proved); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1623) | REVIEWED 15 DEC 2026 | Review existing father at 99% (proved); no new father attachment. |
 | [Stewart Steele Glasgow](https://www.wikitree.com/wiki/Glasgow-17) | OPEN | Review existing father at 79% (probable); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2070) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [James W Glasgow](https://www.wikitree.com/wiki/Glasgow-2183) | OPEN | Review existing father at 85% (probable); no new father attachment. |
 | [Issac Glasgow](https://www.wikitree.com/wiki/Glasgow-2363) | OPEN | Review existing father at 43% (possible); no new father attachment. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | OPEN | Review existing father at 46% (possible); no new father attachment. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | RESOLVED | Reviewed on 13 December 2026. The parent link is unchanged. See the current biography and local relationship assessment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2433) | OPEN | Review existing father at 49% (possible); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2439) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2474) | OPEN | Review existing father at 98% (proved); no new father attachment. |
@@ -3123,8 +4237,8 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-2385) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3129) | OPEN | Review existing father at 61% (probable); no new father attachment. |
 | [James Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-803) | OPEN | Review existing father at 39% (possible); no new father attachment. |
-| [Thomas Glasco](https://www.wikitree.com/wiki/Glasco-143) | OPEN | Review existing father at 17% (uncertain); no new father attachment. |
-| [Margaret Glasco](https://www.wikitree.com/wiki/Glasco-149) | OPEN | Review existing father at 34% (possible); no new father attachment. |
+| [Thomas Glasco](https://www.wikitree.com/wiki/Glasco-143) | REVIEWED 15 DEC 2026 | Review existing father at 17% (uncertain); no new father attachment. |
+| [Margaret Glasco](https://www.wikitree.com/wiki/Glasco-149) | REVIEWED 15 DEC 2026 | Review existing father at 34% (possible); no new father attachment. |
 | [Philip Glasco](https://www.wikitree.com/wiki/Glasco-150) | OPEN | Review existing father at 66% (probable); no new father attachment. |
 | [Ann Glasco](https://www.wikitree.com/wiki/Glasco-169) | OPEN | Review existing father at 27% (uncertain); no new father attachment. |
 | [Rosetta Glasco](https://www.wikitree.com/wiki/Glasco-171) | OPEN | Review existing father at 86% (probable); no new father attachment. |
@@ -3159,7 +4273,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1131) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1132) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Ezekiel Glasgow](https://www.wikitree.com/wiki/Glasgow-1135) | OPEN | Review existing father at 93% (proved); no new father attachment. |
-| [Nathaniel Glasgow M.A.](https://www.wikitree.com/wiki/Glasgow-1136) | OPEN | Review existing father at 21% (uncertain); no new father attachment. |
+| [Nathaniel Glasgow M.A.](https://www.wikitree.com/wiki/Glasgow-1136) | RESOLVED | The 1710 theology register is already cited alongside the 1707 degree. Neither identifies Nathaniel’s father. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1139) | OPEN | Review existing father at 98% (proved); no new father attachment.;24October derivative-record supplement preserves identity limits. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1140) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Francis Marion Glasgow](https://www.wikitree.com/wiki/Glasgow-115) | OPEN | Review existing father at 82% (probable); no new father attachment. |
@@ -3252,8 +4366,8 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1511) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Daniel Glasgow](https://www.wikitree.com/wiki/Glasgow-3322) | OPEN | Review existing father at 34% (possible); no new father attachment. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3088) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3967) | OPEN | Review existing father at 26% (uncertain); no new father attachment. |
-| [Janet Glasgow Woodside](https://www.wikitree.com/wiki/Glasgow-2249) | OPEN | Review existing father at 41% (possible); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3967) | RESOLVED | The elder’s records do not establish his birthplace at Duneane or identify his father. |
+| [Janet Glasgow Woodside](https://www.wikitree.com/wiki/Glasgow-2249) | RESOLVED | No inspected source identifies Janet’s parents or confirms her reported Irish birthplace. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3368) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3013) | OPEN | Review existing father at 88% (probable); no new father attachment. |
 | [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-3284) | OPEN | Review existing father at 98% (proved); no new father attachment. |
@@ -3269,7 +4383,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3587) | OPEN | Review existing father at 29% (uncertain); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-2681) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-2730) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [George Glasgow R.E](https://www.wikitree.com/wiki/Glasgow-3966) | OPEN | Review existing father at 24% (uncertain); no new father attachment. |
+| [George Glasgow R.E](https://www.wikitree.com/wiki/Glasgow-3966) | RESOLVED | George’s service as a ruling elder at Keady in 1713 does not identify his father. |
 | [Isabell Glasgow](https://www.wikitree.com/wiki/Glasgow-3370) | OPEN | Replace selected father Glasgow-1605 with Glasgow-4138, probable76%; retain old father possible38%. |
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-3514) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-3108) | OPEN | Review existing father at 98% (proved); no new father attachment. |
@@ -3302,7 +4416,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-1335) | OPEN | Review existing father at 81% (probable); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1932) | OPEN | Review existing father at 78% (probable); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1444) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1505) | OPEN | Review existing father at 29% (uncertain); no new father attachment. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1505) | RESOLVED | Cited the October 1760 ropewalk lease. The mortcloth receipts are already discussed. The lease gives no father for James. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-4119) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Christian Glasgow](https://www.wikitree.com/wiki/Glasgow-3492) | OPEN | Review existing father at 89% (probable); no new father attachment. |
 | [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-1441) | OPEN | Review existing father at 99% (proved); no new father attachment. |
@@ -3341,21 +4455,21 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Bessie Glasgow](https://www.wikitree.com/wiki/Glasgow-1340) | OPEN | Review existing father at 80% (probable); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3424) | OPEN | Review existing father at 94% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1930) | OPEN | Review existing father at 78% (probable); no new father attachment. |
-| [Richard Glasgow](https://www.wikitree.com/wiki/Glasgow-3925) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3926) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Richard Glasgow](https://www.wikitree.com/wiki/Glasgow-3925) | RESOLVED | The stone calls Richard a brother of James. It names Patrick as James’s father. Left the inference about Richard ungraded. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3926) | RESOLVED | The inscription leaves William’s age uncertain and identifies his brother James. Left the inference about Patrick ungraded. |
 | [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-4133) | OPEN | Review existing father at 94% (proved); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-1341) | OPEN | Review existing father at 90% (proved); no new father attachment. |
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-1237) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4129) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-3931) | OPEN | Review existing father at 12% (uncertain); no new father attachment. |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-3931) | RESOLVED | The biography distinguishes Tamlaght O’Crilly entry 1195 from 1272. Neither names the householder’s father. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1442) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-1928) | OPEN | Review existing father at 78% (probable); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4120) | OPEN | Review existing father at 97% (proved); no new father attachment. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2425) | OPEN | Review existing father at 18% (uncertain); no new father attachment. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2425) | RESOLVED | Reviewed on 13 December 2026. The parent link is unchanged. See the current biography and local relationship assessment. |
 | [Grizell Glasgow](https://www.wikitree.com/wiki/Glasgow-1245) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Marion Glasgow](https://www.wikitree.com/wiki/Glasgow-3425) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-87) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | OPEN | Review existing father at 23% (uncertain); no new father attachment. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | RESOLVED | Reviewed on 13 December 2026. The parent link is unchanged. See the current biography and local relationship assessment. |
 | [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-2449) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-4122) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-2451) | OPEN | Review existing father at 73% (probable); no new father attachment. |
@@ -3363,23 +4477,23 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Katherine Glasgow](https://www.wikitree.com/wiki/Glasgow-1472) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3004) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-3422) | OPEN | Review existing father at 94% (proved); no new father attachment. |
-| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3325) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3325) | RESOLVED | The 1728 chronology entry already names Jean and her parents. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-2450) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [George Glasgow](https://www.wikitree.com/wiki/Glasgow-3312) | OPEN | Review existing father at 83% (probable); no new father attachment. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-1239) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3006) | OPEN | Review existing father at 98% (proved); no new father attachment. Add saved baptism-index comparisons; preserve unresolved date/identity conflicts and existing parent grades. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3326) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3326) | RESOLVED | The chronology identifies Will. In the 1758 shipping report William was the vessel. The captain’s forename is missing. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3487) | OPEN | Review existing father at 78% (probable); no new father attachment. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3489) | OPEN | Review existing father at 98% (proved); no new father attachment.;24October derivative-source supplement retains vitals/grades and records source conflicts. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3924) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-1506) | OPEN | Review existing father at 95% (proved); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3924) | RESOLVED | Marked Patrick confident as James’s father and cited the conflicting 1736 and 1738 readings for his brothers. |
+| [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-1506) | RESOLVED | Jean’s 1731 baptism and the possible match to Jane on the gravestone are already distinguished. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-1344) | OPEN | Review existing father at 92% (proved); no new father attachment.;24October derivative-source supplement retains vitals/grades and records source conflicts. |
 | [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-1240) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-1322) | OPEN | Review existing father at 74% (probable); no new father attachment. |
-| [Helen Glasgow](https://www.wikitree.com/wiki/Glasgow-3327) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Helen Glasgow](https://www.wikitree.com/wiki/Glasgow-3327) | RESOLVED | The chronology already places Hellen with James and Sarah in 1732. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-4113) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-3313) | OPEN | Review existing father at 51% (possible); no new father attachment. |
-| [Ann Taggard Glasgow](https://www.wikitree.com/wiki/Glasgow-1500) | OPEN | Review existing father at 99% (proved); no new father attachment. |
+| [Ann Taggard Glasgow](https://www.wikitree.com/wiki/Glasgow-1500) | RESOLVED | Added Robert Glasgow’s 1817 answer to the evidence that Ann survived Archibald Wilson. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3007) | OPEN | Review existing father at 93% (proved); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3053) | OPEN | Review existing father at 79% (probable); no new father attachment. |
 
@@ -3387,27 +4501,27 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 ## 22 October 2026 — seventh father confidence coverage batch
 
 | [McKenzie Glasgow](https://www.wikitree.com/wiki/Glasgow-3588) | OPEN | Review existing father at 59% (possible); no new father attachment. |
-| [Rose Glasgow](https://www.wikitree.com/wiki/Glasgow-1507) | OPEN | Review existing father at 97% (proved); no new father attachment. |
+| [Rose Glasgow](https://www.wikitree.com/wiki/Glasgow-1507) | RESOLVED | The 1735 chronology entry names Hugh as Rose’s father and leaves her mother unidentified. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1445) | OPEN | Review existing father at 57% (possible); no new father attachment. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-3469) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-549) | OPEN | Review existing father at 83% (probable); no new father attachment. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-549) | RESOLVED | Reviewed on 13 December 2026. Hugh remains the probable father in the family account. The live biography identifies the source. No change to the parent link. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2867) | OPEN | Review existing father at 8% (uncertain); no new father attachment. |
 | [Jannet Glasgow](https://www.wikitree.com/wiki/Glasgow-3008) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-3426) | OPEN | Review existing father at 87% (probable); no new father attachment. |
-| [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-1508) | OPEN | Review existing father at 97% (proved); no new father attachment. |
+| [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-1508) | RESOLVED | The 1736 baptism is already cited. The St Cedma’s inscription identifies a different Mary. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1469) | OPEN | Review existing father at 17% (uncertain); no new father attachment. |
 | [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-3316) | OPEN | Review existing father at 84% (probable); no new father attachment. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-550) | OPEN | Review existing father at 82% (probable); no new father attachment. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-550) | RESOLVED | Reviewed on 13 December 2026. Hugh remains the probable father in the family account. The live biography identifies the source. No change to the parent link. |
 | [Anna (Glasgow) Allan](https://www.wikitree.com/wiki/Glasgow-3005) | OPEN | Review existing father at 58% (possible); no new father attachment. |
 | [Janet Glasgow](https://www.wikitree.com/wiki/Glasgow-3423) | OPEN | Review existing father at 89% (probable); no new father attachment. |
-| [Rachel Glasgow](https://www.wikitree.com/wiki/Glasgow-1501) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Rachel Glasgow](https://www.wikitree.com/wiki/Glasgow-1501) | RESOLVED | The family reconstruction already identifies Rachel as a daughter of Robert Glasgow and Rachel Wilson. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3478) | OPEN | Review existing father at 86% (probable); no new father attachment. Add saved baptism-index comparisons; preserve unresolved date/identity conflicts and existing parent grades. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1320) | OPEN | Review existing father at 76% (probable); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3305) | OPEN | Review existing father at 12% (uncertain); no new father attachment. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3305) | RESOLVED | Reviewed on 13 December 2026. The parent link is unchanged. See the current biography and local relationship assessment. |
 | [Charles Glasgow](https://www.wikitree.com/wiki/Glasgow-1515) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-1607) | OPEN | Review existing father at 91% (proved); no new father attachment. |
-| [Christian Glasgow](https://www.wikitree.com/wiki/Glasgow-3328) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2989) | OPEN | Review existing father at 19% (uncertain); no new father attachment. |
+| [Christian Glasgow](https://www.wikitree.com/wiki/Glasgow-3328) | RESOLVED | The Larne chronology already names Christian and her parents in 1740. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2989) | RESOLVED | The two Drumearn householders cannot be distinguished by age or parentage from the 1766 return. |
 | [Michael Glasgow](https://www.wikitree.com/wiki/Glasgow-1416) | OPEN | Review existing father at 89% (probable); no new father attachment. |
 | [Isabel Glasgow](https://www.wikitree.com/wiki/Glasgow-4121) | OPEN | Review existing father at 97% (proved); no new father attachment. |
 | [David Glasgow](https://www.wikitree.com/wiki/Glasgow-1228) | OPEN | Review existing father at 95% (proved); no new father attachment. |
@@ -3421,10 +4535,10 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-1413) | OPEN | Review existing father at 92% (proved); no new father attachment. |
 | [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-4108) | OPEN | Review existing father at 67% (probable); no new father attachment. |
 | [David Glasgow](https://www.wikitree.com/wiki/Glasgow-3456) | OPEN | Review existing father at 55% (possible); no new father attachment. |
-| [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-3945) | OPEN | Review existing father at 96% (proved); no new father attachment. |
+| [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-3945) | RESOLVED | Marked both parents confident. Elizabeth’s baptism at St Michan’s names James and Cathrine and gives two separate sponsors. |
 | [Lowdenner Glasgow](https://www.wikitree.com/wiki/Glasgow-771) | OPEN | Review existing father at 36% (possible); no new father attachment. |
 | [Janet Glasgow](https://www.wikitree.com/wiki/Glasgow-1432) | OPEN | Review existing father at 69% (probable); no new father attachment.;24October derivative-source supplement retains vitals/grades and records source conflicts. |
-| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-1510) | OPEN | Review existing father at 99% (proved); no new father attachment. |
+| [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-1510) | RESOLVED | The monument gives 30 November 1756 and an age of eleven. The date is already marked certain. The maternal accounts differ. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-2849) | OPEN | Review existing father at 89% (probable); no new father attachment. |
 | [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-4126) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Jean Glasgow](https://www.wikitree.com/wiki/Glasgow-1332) | OPEN | Review existing father at 62% (probable); no new father attachment. |
@@ -3491,7 +4605,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-1482) | OPEN | Review existing father at 87% (probable); no new father attachment. |
 | [Nathaniel Glasgow](https://www.wikitree.com/wiki/Glasgow-1452) | OPEN | Review existing father at 68% (probable); no new father attachment. |
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-3594) | OPEN | Review existing father at 92% (proved); no new father attachment. |
-| [Rachel McCrackin](https://www.wikitree.com/wiki/Glasgow-3978) | OPEN | Review existing father at 99% (proved); no new father attachment. |
+| [Rachel McCrackin](https://www.wikitree.com/wiki/Glasgow-3978) | REVIEWED 15 DEC 2026 | Review existing father at 99% (proved); no new father attachment. |
 | [Hadassah Esther (Glasgow) Dryden](https://www.wikitree.com/wiki/Glasgow-1964) | OPEN | Review existing father at 79% (probable); no new father attachment. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-1481) | OPEN | Review existing father at 64% (probable); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2492) | OPEN | Review existing father at 65% (probable); no new father attachment. |
@@ -3549,7 +4663,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Margaret Glasgow](https://www.wikitree.com/wiki/Glasgow-2071) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1350) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-3346) | OPEN | Review existing father at 98% (proved); no new father attachment. |
-| [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-3042) | OPEN | Review existing father at 54% (possible); no new father attachment. |
+| [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-3042) | REVIEWED 15 DEC 2026 | Review existing father at 54% (possible); no new father attachment. |
 | [Agnes Glasgow](https://www.wikitree.com/wiki/Glasgow-3402) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1533) | OPEN | Review existing father at 95% (proved); no new father attachment. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3392) | OPEN | Review existing father at 97% (proved); no new father attachment. |
@@ -3566,7 +4680,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Helen Glasgow](https://www.wikitree.com/wiki/Glasgow-1352) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [David Glasgow](https://www.wikitree.com/wiki/Glasgow-3348) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-3096) | OPEN | Review existing father at 97% (proved); no new father attachment. |
-| [Jane Shutter Glasgow](https://www.wikitree.com/wiki/Glasgow-3987) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Jane Shutter Glasgow](https://www.wikitree.com/wiki/Glasgow-3987) | REVIEWED 15 DEC 2026 | Review existing father at 98% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-3542) | OPEN | Review existing father at 84% (probable); no new father attachment. |
 | [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-2718) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Mary Glasgow](https://www.wikitree.com/wiki/Glasgow-1353) | OPEN | Review existing father at 95% (proved); no new father attachment. |
@@ -3591,7 +4705,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [James Ramsay Glasgow](https://www.wikitree.com/wiki/Glasgow-3743) | OPEN | Review existing father at 78% (probable); no new father attachment. |
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-3394) | OPEN | Review existing father at 97% (proved); no new father attachment. |
 | [Elizabeth Glasgow](https://www.wikitree.com/wiki/Glasgow-3988) | OPEN | Review existing father at 94% (proved); no new father attachment. |
-| [Elizabeth Anderson](https://www.wikitree.com/wiki/Glasgow-4071) | OPEN | Review existing father at 91% (proved); no new father attachment. |
+| [Elizabeth Anderson](https://www.wikitree.com/wiki/Glasgow-4071) | DONE — VERIFIED LIVE 12 December 2026 | John Glasgow, farmer, retained and marked confident. |
 | [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-3929) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1194) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [Rachel Ramsey (Glasgow) Graham](https://www.wikitree.com/wiki/Glasgow-1935) | OPEN | Review existing father at 97% (proved); no new father attachment. |
@@ -3629,7 +4743,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Henry Glasgow](https://www.wikitree.com/wiki/Glasgow-1735) | OPEN | Review existing father at 94% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2877) | OPEN | Review existing father at 79% (probable); no new father attachment. |
 | [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-2959) | OPEN | Review existing father at 9% (uncertain); no new father attachment. |
-| [Ann McClelland](https://www.wikitree.com/wiki/Glasgow-4092) | OPEN | Review existing father at 88% (probable); no new father attachment. |
+| [Ann McClelland](https://www.wikitree.com/wiki/Glasgow-4092) | DONE — VERIFIED LIVE 12 December 2026 | John Glasgow, farmer, retained and marked confident. |
 | [Margaret (Glasgow) Walkinshaw](https://www.wikitree.com/wiki/Glasgow-43) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Azubah Glasko](https://www.wikitree.com/wiki/Glasko-7) | OPEN | Review existing father at 86% (probable); no new father attachment. |
 | [Nancy Glasgow](https://www.wikitree.com/wiki/Glasgow-1369) | OPEN | Review existing father at 99% (proved); no new father attachment. |
@@ -3698,7 +4812,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Alexander McNutt Glasgow](https://www.wikitree.com/wiki/Glasgow-3797) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-2985) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Margaret Crawford Glasgow](https://www.wikitree.com/wiki/Glasgow-3125) | OPEN | Review existing father at 97% (proved); no new father attachment. |
-| [Nancy Glasgow](https://www.wikitree.com/wiki/Glasgow-4070) | OPEN | Review existing father at 90% (proved); no new father attachment. |
+| [Nancy Glasgow](https://www.wikitree.com/wiki/Glasgow-4070) | DONE — VERIFIED LIVE 12 December 2026 | John Glasgow, farmer, retained and marked confident. |
 | [Sussana H. (Glasgow) Stevenson](https://www.wikitree.com/wiki/Glasgow-1939) | OPEN | Review existing father at 96% (proved); no new father attachment. |
 | [Asa H. Glasgow](https://www.wikitree.com/wiki/Glasgow-63) | OPEN | Review existing father at 84% (probable); no new father attachment. |
 | [Jessy Glasgow](https://www.wikitree.com/wiki/Glasgow-1203) | OPEN | Review existing father at 96% (proved); no new father attachment. |
@@ -3719,7 +4833,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [George Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2105) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-3029) | OPEN | Review existing father at 91% (proved); no new father attachment. |
 | [Priscilla Glasgow](https://www.wikitree.com/wiki/Glasgow-2773) | OPEN | Review existing father at 88% (probable); no new father attachment. |
-| [Nancy Glasgow](https://www.wikitree.com/wiki/Glasgow-3907) | OPEN | Review existing father at 95% (proved); no new father attachment. |
+| [Nancy Glasgow](https://www.wikitree.com/wiki/Glasgow-3907) | REVIEWED 15 DEC 2026 | Review existing father at 95% (proved); no new father attachment. |
 | [Thomas Leishman Glasgow](https://www.wikitree.com/wiki/Glasgow-1471) | OPEN | Review existing father at 85% (probable); no new father attachment. |
 | [Mary Ann (Glasgow) Wright](https://www.wikitree.com/wiki/Glasgow-1926) | OPEN | Review existing father at 91% (proved); no new father attachment. |
 | [Jesse Glasgow](https://www.wikitree.com/wiki/Glasgow-119) | OPEN | Review existing father at 65% (probable); no new father attachment. |
@@ -3853,7 +4967,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Sarah Jane (Glasgow) Gilleland](https://www.wikitree.com/wiki/Glasgow-1566) | OPEN | Review existing father at 74% (probable); no new father attachment. |
 | [Mary (Glasgow) Stewart](https://www.wikitree.com/wiki/Glasgow-2223) | OPEN | Review existing father at 88% (probable); no new father attachment. |
 | [Ralph Glasgow](https://www.wikitree.com/wiki/Glasgow-2703) | OPEN | Review existing father at 24% (uncertain); no new father attachment. |
-| [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-435) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-435) | REVIEWED 15 DEC 2026 | Review existing father at 98% (proved); no new father attachment. |
 | [Peter Glasgow](https://www.wikitree.com/wiki/Glasgow-1457) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1676) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Jane Glasgow](https://www.wikitree.com/wiki/Glasgow-2014) | OPEN | Review existing father at 97% (proved); no new father attachment. |
@@ -4050,7 +5164,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-1395) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1459) | OPEN | Review existing father at 99% (proved); no new father attachment. |
 | [Robert Washington Glasgow](https://www.wikitree.com/wiki/Glasgow-2554) | OPEN | Review existing father at 86% (probable); no new father attachment. |
-| [Unknown Glasgow](https://www.wikitree.com/wiki/Glasgow-4023) | OPEN | Review existing father at 93% (proved); no new father attachment. |
+| [Unknown Glasgow](https://www.wikitree.com/wiki/Glasgow-4023) | VERIFIED LIVE | 2026-12-13: Both existing parents marked uncertain after comparison of the original letter and marriage; no links removed. Supersedes the October draft. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-59) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Samuel Johnston Glasgow](https://www.wikitree.com/wiki/Glasgow-1722) | OPEN | Review existing father at 98% (proved); no new father attachment. |
 | [Rhoda Montgomery (Glasgow) Condit](https://www.wikitree.com/wiki/Glasgow-2231) | OPEN | Review existing father at 87% (probable); no new father attachment. |
@@ -4066,7 +5180,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 | [Susanna Rachel Glasgow](https://www.wikitree.com/wiki/Glasgow-2228) | OPEN | Review existing father at 87% (probable); no new father attachment. |
 | [Charles F Glasko](https://www.wikitree.com/wiki/Glasko-10) | OPEN | Review existing father at 93% (proved); no new father attachment. |
 | [George Glasgow](https://www.wikitree.com/wiki/Glasgow-562) | OPEN | Review existing father at 99% (proved); no new father attachment. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4049) | OPEN | Review existing father at 98% (proved); no new father attachment. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-4049) | REVIEWED 15 DEC 2026 | Review existing father at 98% (proved); no new father attachment. |
 | [Mary Jane Buenavesta Glasgow](https://www.wikitree.com/wiki/Glasgow-125) | OPEN | Review existing father at 87% (probable); no new father attachment. |
 | [Erasmus S. Glasgow](https://www.wikitree.com/wiki/Glasgow-922) | OPEN | Review existing father at 73% (probable); no new father attachment. |
 | [Rachael S Glasgow](https://www.wikitree.com/wiki/Glasgow-149) | OPEN | Review existing father at 66% (probable); no new father attachment. |
@@ -4150,7 +5264,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 
 ## 22 October 2026 — Glenleslie father comparison
 
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1367) | OPEN | Explain unselected John father hypothesis at 18%, with the census first-marriage counterevidence; no parent addition. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-1367) | REVIEWED 15 DEC 2026 | Explain unselected John father hypothesis at 18%, with the census first-marriage counterevidence; no parent addition. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1022) | OPEN | Retain Robert as an unselected 18% son comparison; no earlier wife, mother or union inferred. |
 
 
@@ -4214,7 +5328,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 
 ## 23 October 2026 — Maryland and Smith County family
 
-| [Glasgow-635](https://www.wikitree.com/wiki/Glasgow-635) | OPEN | Existing son James-634 now 95% confident from the specific biographical father clause; preserve the selected upstream father at 26% and all prior sources. |
+| [Glasgow-635](https://www.wikitree.com/wiki/Glasgow-635) | RESOLVED | The live death date is already 15 March 1753, with the Gazette notice cited. |
 | [Glasgow-634](https://www.wikitree.com/wiki/Glasgow-634) | OPEN | Existing father: 47% → 95% confident; existing son James-2492: 65% → 94%. Add the inspected biographical family clauses and preserve the maternal-name question. |
 | [Glasgow-2492](https://www.wikitree.com/wiki/Glasgow-2492) | OPEN | Existing father: 65% → 94% confident. Add possible son Wesley-2476 at 35% from Smith County chronology, without treating the census citations as a parent clause. |
 | [Glasgow-2476](https://www.wikitree.com/wiki/Glasgow-2476) | OPEN | New possible father James-2492 at 35%; local working hypothesis from Smith County chronology, awaiting named-parent or property evidence. |
@@ -4223,13 +5337,13 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 ## 23 October 2026 — Glenleslie original and possible father
 
 | [Glasgow-1022](https://www.wikitree.com/wiki/Glasgow-1022) | OPEN | Add possible son Robert-1367 at38% after inspecting the original marriage heading; correct age100 and nephew John’s vagrant occupation. Preserve the private complete comparison. |
-| [Glasgow-1367](https://www.wikitree.com/wiki/Glasgow-1367) | OPEN | Replace unnamed uncertain father with John-1022 as a possible working father38%; retain the old scaffold as an alternative and qualify the Glenleslie identity. Correct the original census marriage heading and nephew occupation. |
+| [Glasgow-1367](https://www.wikitree.com/wiki/Glasgow-1367) | REVIEWED 15 DEC 2026 | Replace unnamed uncertain father with John-1022 as a possible working father38%; retain the old scaffold as an alternative and qualify the Glenleslie identity. Correct the original census marriage heading and nephew occupation. |
 | [Glasgow-1050](https://www.wikitree.com/wiki/Glasgow-1050) | OPEN | Add the inspected1851 original mortality source explicitly naming Andrew as John’s son; retain99% father confidence, existing dates and all descendant identity limits. |
 
 
 ## 23 October 2026 — Hawthorne nephew abstract
 
-| [James Glasgow (Glasgow-3305)](https://www.wikitree.com/wiki/Glasgow-3305) | OPEN | Add the inspected 1760 Hawthorne will/1762 probate abstract naming nephew James Glasgow; retain candidate identity and existing uncertain father 12%. No new father or vital-field change. |
+| [James Glasgow (Glasgow-3305)](https://www.wikitree.com/wiki/Glasgow-3305) | RESOLVED | Betham names a nephew James Glasgow on p. 137. The abstract leaves his parents and residence unknown. The will dates from 1760 and probate from 1762. |
 
 
 ## 23 October 2026 — Ohio John’s Irish origin
@@ -4241,7 +5355,7 @@ Twenty additional transcripts are recorded under existing people or qualified ca
 
 | [Glasgow-1226](https://www.wikitree.com/wiki/Glasgow-1226) | OPEN | Add the inspected 1701 Duncan marriage, 1716 Clarkson banns/residences and corrected 1711 Philip account. Clarkson adult’s proposed father confidence 22% → 30%; no new father selection or confident join. |
 | [Glasgow-1242](https://www.wikitree.com/wiki/Glasgow-1242) | OPEN | Add the inspected 1701 Duncan marriage, 1716 Clarkson banns/residences and corrected 1711 Philip account. Clarkson adult’s proposed father confidence 22% → 30%; no new father selection or confident join. |
-| [Glasgow-1241](https://www.wikitree.com/wiki/Glasgow-1241) | OPEN | Add the inspected 1701 Duncan marriage, 1716 Clarkson banns/residences and corrected 1711 Philip account. Existing father confidence 52% → 72%; Dublin identity remains uncertain. |
+| [Glasgow-1241](https://www.wikitree.com/wiki/Glasgow-1241) | RESOLVED | Cited the Duncan banns and marriage at Linlithgow and distinguished the 1716 Kirkliston banns. The Dublin watchmaker identification remains open. |
 | [Glasgow-3932](https://www.wikitree.com/wiki/Glasgow-3932) | OPEN | Correct the editorial Mary label in the Scottish comparison; junior’s selected father remains uncertain 18%, with no migration proof. |
 
 
@@ -4344,7 +5458,7 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 
 ## Saved Gazette index conflict — 23 October 2026
 
-| [Rev. Patrick Glasgow](https://www.wikitree.com/wiki/Glasgow-635) | OPEN | Add the qualified Maryland Gazette index conflict: 15 March 1753 versus church histories’ 23 March. Retain the existing death field, sources and family assessments; inspect the original notice before resolving it. Complete sourced proposal preserved. |
+| [Rev. Patrick Glasgow](https://www.wikitree.com/wiki/Glasgow-635) | RESOLVED | The live death date is already 15 March 1753, with the Gazette notice cited. |
 
 ### Huntingdon probable father connections — 23 October 2026
 
@@ -4368,10 +5482,10 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 
 | Profile | Status | Amendment |
 | --- | --- | --- |
-| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-951) | OPEN | Existing father confidence to 90%; no new father. Complete pending biography retained. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-867) | OPEN | Add scoped family confidence review; preserve existing confident flag and all prior pending amendments. |
-| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2908) | OPEN | Existing father confidence to 95%; no new father. Complete pending biography retained. |
-| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4090) | OPEN | Add scoped family confidence review; preserve existing confident flag and all prior pending amendments. |
+| [Alexander Glasgow](https://www.wikitree.com/wiki/Glasgow-951) | DONE — VERIFIED LIVE 11 December 2026 | John Glasgow retained as father and marked confident. The estate evidence raises the local estimate to 96%. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-867) | DONE | The witnesses, bride’s residence, siblings and children are documented. The father link was already confident. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2908) | DONE — VERIFIED LIVE 12 December 2026 | John Glasgow, farmer, retained and marked confident. |
+| [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4090) | DONE — VERIFIED LIVE 12 December 2026 | Each family link has its own cited assessment. |
 
 
 ### Jane Dysart father replacement — 23 October 2026
@@ -4379,7 +5493,7 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 | Profile | Status | Amendment |
 | --- | --- | --- |
 | [Jane Catherine Dysart](https://www.wikitree.com/wiki/Glasglow-11) | OPEN | Replace ungraded father Alexander-3904 with John-4090, 92% confident inference; preserve mother and full biography. |
-| [John Glasgow, farmer](https://www.wikitree.com/wiki/Glasgow-4090) | OPEN | Add Jane as confidently inferred daughter, 92%; retain all earlier pending amendments and separate upstream assessment. |
+| [John Glasgow, farmer](https://www.wikitree.com/wiki/Glasgow-4090) | DONE — VERIFIED LIVE 12 December 2026 | Jane Dysart is discussed as a likely daughter. Her separate parent change remains with her own profile. |
 
 
 ### Duddingston father and Tyrone original — 23 October 2026
@@ -4388,20 +5502,20 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 | --- | --- | --- |
 | [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1150) | OPEN | Regrade existing James Glasgow-1150–Robert Glasgow-1156 father pair 86%→91%, with original burial still uninspected; preserve prior pending amendments. |
 | [Robert Glasgow I](https://www.wikitree.com/wiki/Glasgow-1156) | OPEN | Regrade existing James Glasgow-1150–Robert Glasgow-1156 father pair 86%→91%, with original burial still uninspected; preserve prior pending amendments. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-591) | OPEN | Clarify the original 1725 collective Glasgow boundary occupiers; no individual forename or parent change. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-591) | RESOLVED | The Cavankilgreen deed refers to the Glasgows collectively. It gives no forename to identify William. |
 
 
 ### Faris original-book reassessment — 23 October 2026
 
 | Profile | Status | Amendment |
 | --- | --- | --- |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-12) | OPEN | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-12) | RESOLVED | The existing biography explains the Moneymore attribution and the limits of the pension evidence. No source inspected here resolves the additional child claim. |
 | [Arthur Glasgow](https://www.wikitree.com/wiki/Glasgow-649) | OPEN | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
-| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-1543) | OPEN | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
+| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-1543) | REVIEWED 15 DEC 2026 | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-4027) | OPEN | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
 | [Mary Arter](https://www.wikitree.com/wiki/Glasgow-4030) | OPEN | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
-| [James Glasgow II](https://www.wikitree.com/wiki/Glasgow-1024) | OPEN | Correct the catalogue-based Moneymore father claim from the actual book; retain attachment and separately supported sibling relationships. |
-| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | OPEN | Add the qualified1824WestFallowfield will identity lead; father remains23%. |
+| [James Glasgow II](https://www.wikitree.com/wiki/Glasgow-1024) | RESOLVED | Cited the account naming James and Margaret as parents of the son who settled near Moneymore. Distinguished the two Roberts. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | RESOLVED | The letter and will are compared in the biography. The two profiles remain separate. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1657) | OPEN | Clarify Bannside/Drumack origins and the1858Crawford landlord trail; no parent confidence change. |
 | [James McClure Glasgow](https://www.wikitree.com/wiki/Glasgow-1780) | OPEN | Clarify Bannside/Drumack origins and the1858Crawford landlord trail; no parent confidence change. |
 
@@ -4410,11 +5524,11 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 
 | Profile | Status | Amendment |
 | --- | --- | --- |
-| [James Glasgow II](https://www.wikitree.com/wiki/Glasgow-1024) | OPEN | Reconcile four probable Irish father roles with the explicit family letter; no American-emigrant or Scottish-parent upgrade. |
-| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | OPEN | Reconcile four probable Irish father roles with the explicit family letter; no American-emigrant or Scottish-parent upgrade. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2425) | OPEN | Reconcile four probable Irish father roles with the explicit family letter; no American-emigrant or Scottish-parent upgrade. |
-| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | OPEN | Reconcile four probable Irish father roles with the explicit family letter; no American-emigrant or Scottish-parent upgrade. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025) | OPEN | Reconcile four probable Irish father roles with the explicit family letter; no American-emigrant or Scottish-parent upgrade. |
+| [James Glasgow II](https://www.wikitree.com/wiki/Glasgow-1024) | RESOLVED | Cited the account naming James and Margaret as parents of the son who settled near Moneymore. Distinguished the two Roberts. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | RESOLVED | The letter and will are compared in the biography. The two profiles remain separate. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-2425) | RESOLVED | The family account is now cited on the brothers’ profiles. The conflicting dates remain unverified. |
+| [William Glasgow](https://www.wikitree.com/wiki/Glasgow-2426) | RESOLVED | The family account is now cited on the brothers’ profiles. The conflicting dates remain unverified. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025) | RESOLVED | Removed the death date and place assigned from the Drumcarn will. Cited Margaret, their five children and Samuel’s possible Pennsylvania will. |
 | [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2872) | OPEN | Retain rival Samuel identity and John father72%; add Irish-letter family comparison. |
 
 
@@ -4424,8 +5538,8 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 | --- | --- | --- |
 | [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-2872) | OPEN | Preferred replacement father James Glasgow-1025, 67% probable, for Samuel Glasgow-2872; John Glasgow-2870 retained as an unselected 25% uncertain alternative, previously 72% probable. No mother, vital date, person merge or live attachment is changed. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2870) | OPEN | Preferred replacement father James Glasgow-1025, 67% probable, for Samuel Glasgow-2872; John Glasgow-2870 retained as an unselected 25% uncertain alternative, previously 72% probable. No mother, vital date, person merge or live attachment is changed.;24October derivative-record supplement preserves identity limits. |
-| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025) | OPEN | Preferred replacement father James Glasgow-1025, 67% probable, for Samuel Glasgow-2872; John Glasgow-2870 retained as an unselected 25% uncertain alternative, previously 72% probable. No mother, vital date, person merge or live attachment is changed. |
-| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | OPEN | Preferred replacement father James Glasgow-1025, 67% probable, for Samuel Glasgow-2872; John Glasgow-2870 retained as an unselected 25% uncertain alternative, previously 72% probable. No mother, vital date, person merge or live attachment is changed. |
+| [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025) | RESOLVED | Removed the death date and place assigned from the Drumcarn will. Cited Margaret, their five children and Samuel’s possible Pennsylvania will. |
+| [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1492) | RESOLVED | Duplicate task for the West Fallowfield man. His separate Glasgow-2872 review remains open. |
 | [Hugh Glasgow](https://www.wikitree.com/wiki/Glasgow-2873) | OPEN | Add indexed1799Hugh sale,H-3:253,as exact title test;father82% unchanged. |
 | [John Glasgow](https://www.wikitree.com/wiki/Glasgow-2871) | OPEN | Add indexed1799Hugh sale,H-3:253,as exact title test;father82% unchanged. |
 
@@ -4448,7 +5562,7 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 | Profile | Status | Amendment |
 | --- | --- | --- |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-3678) | OPEN | New possible father Joseph Glasgow-1543, 30%, with will-subject identity and biological role both unresolved. Original 1829 William/Sally deed verified; William 563 retained as compatible will subject. No mother, vital date or live change. |
-| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-1543) | OPEN | New possible biologicalfather hypothesis Joseph 1543→William 3678 at 30%; will William identity and biologicalrole both unresolved. Compatible William 563 remains, 559 weaker; upbringing does not prove sonship. Realestate/furniture to nephew Robert, remainingproperty to Williamchildren. Original 1829 William/Sally Reed Creek deed confirmsadult/locality, notkinship; dateconflict retained. Josephfather James 35% and allmothers/vitals unchanged. |
+| [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-1543) | REVIEWED 15 DEC 2026 | New possible biologicalfather hypothesis Joseph 1543→William 3678 at 30%; will William identity and biologicalrole both unresolved. Compatible William 563 remains, 559 weaker; upbringing does not prove sonship. Realestate/furniture to nephew Robert, remainingproperty to Williamchildren. Original 1829 William/Sally Reed Creek deed confirmsadult/locality, notkinship; dateconflict retained. Josephfather James 35% and allmothers/vitals unchanged. |
 | [Sarah (Patterson) Glasgow](https://www.wikitree.com/wiki/Patterson-13881) | OPEN | Original 1829 Reed Creek deed checked: William and Sally co-grantors, 190 acres,$1,050; faintopeningday/3 Juneearlierclaim versus 8 Juneinbothacknowledgments retained; recorded 12 January 1830. Husband’s possible Josephfather 30% separately qualified; no maternal change. |
 
 ## 24 October 2026 — Findmypast direct-source supplement
@@ -4485,7 +5599,7 @@ Twenty provider transcripts are reviewed in fifteen documentary groups. Existing
 | Profile | Status | Amendment |
 | --- | --- | --- |
 | [Nancy (Glasgow) McClelland](https://www.wikitree.com/wiki/Glasgow-2003) | OPEN | Nancy’s existing Robert father: research confidence 81% → 91%; add copied-source qualification. WikiTree already marks this father confident, so no certainty-mark amendment. |
-| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-12) | OPEN | Reconcile daughter Nancy’s overlooked explicit child designation: 81% → 91% research confidence. Original Faris page uninspected; Robert’s own father stays 35%. |
+| [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-12) | RESOLVED | The existing biography explains the Moneymore attribution and the limits of the pension evidence. No source inspected here resolves the additional child claim. |
 
 
 ### Rathdowney: original marriage and witnesses — 24 October 2026
@@ -4786,7 +5900,7 @@ HOLD: [complete sourced draft](new-people/1846_United_States_Ohio_Hamilton_Cinci
 
 ## 31 October 2026 — qualified original Mary Glasgow will
 
-| [Mary, wife of James Glasgow](https://www.wikitree.com/wiki/Crosier-512) | OPEN | Add the partial original1822will reading and source limitation; no parent, surname or confidence amendment. |
+| [Mary, wife of James Glasgow](https://www.wikitree.com/wiki/Crosier-512) | RESOLVED | Cited Mary’s 1822 will naming her son John and Wilson’s widow. Identified Robert as witness. |
 
 
 ## 31 October 2026 — Holly Walk census and open family role
@@ -4859,7 +5973,7 @@ HOLD: [complete sourced draft](new-people/1846_United_States_Ohio_Hamilton_Cinci
 | [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3706) | OPEN | Add qualified held-record comparison; no event, date or relationship change. |
 | [Agnes (Whitehead) Glasgow](https://www.wikitree.com/wiki/Whitehead-9630) | OPEN | Add qualified held-record comparison; no event, date or relationship change. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-4139) | OPEN | Add qualified held-record comparison; no event, date or relationship change. |
-| [Thomas Glasco](https://www.wikitree.com/wiki/Glasco-143) | OPEN | Add qualified held-record comparison; no event, date or relationship change. |
+| [Thomas Glasco](https://www.wikitree.com/wiki/Glasco-143) | REVIEWED 15 DEC 2026 | Add qualified held-record comparison; no event, date or relationship change. |
 | [Thomas Glasgow](https://www.wikitree.com/wiki/Glasgow-1449) | OPEN | Add qualified held-record comparison; no event, date or relationship change. |
 | [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1320) | OPEN | Correct the father link in the biography to the already selected probable Andrew-1336; retain distinct old1239claim in notes. |
 | [Andrew Glasgow](https://www.wikitree.com/wiki/Glasgow-1336) | OPEN | Add qualified held-record comparison; no event, date or relationship change. |
@@ -5251,7 +6365,7 @@ HOLD: [complete sourced draft](new-people/1846_United_States_Ohio_Hamilton_Cinci
 
 | Profile | Status | Change |
 | --- | --- | --- |
-| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | OPEN | Drafted the comparison with Hugh Bell’s wife, distinguished by the 1832 marriage and childbirth and 1835 death. Awaiting a focus-preserving WikiTree write connection. |
+| [Ann Houston](https://www.wikitree.com/wiki/Houston-4780) | OPEN | Drafted the comparison with Hugh Bell’s wife, distinguished by the 1832 marriage and childbirth and 1835 death. [Complete draft](../research/Houston-4780/Houston-4780.md) |
 
 ### Margarat Houston’s original death entry — 30 November 2026
 
@@ -5354,7 +6468,7 @@ HOLD: [complete sourced draft](new-people/1846_United_States_Ohio_Hamilton_Cinci
 
 - [[Glasgow-1142]] — DONE. Saved the 1804 sequestration and 1800 Alexander Glasgow index references, with their identity limits.
 
-- [[Houston-4780]] — Saved the Greenock and Paisley sources for the cooper James Orr, with his mother Margaret Love and the distinction from the 1802 Newton shoemaker.
+- [[Houston-4780]] — DONE. Saved the Greenock and Paisley sources for the cooper James Orr, with his mother Margaret Love and the distinction from the 1802 Newton shoemaker.
 
 - [[Glasgow-1142]] — DONE. Saved the West Calder and Linlithgow minutes check with original citations. The reported death place remains unverified.
 
@@ -5363,3 +6477,9 @@ HOLD: [complete sourced draft](new-people/1846_United_States_Ohio_Hamilton_Cinci
 - [[Houston-4780]] — DONE. Added and verified the February 1816 committee minute naming James Orr at Bridge and compared it with the 1817 distributions and death. The Newton shoemaker identification remains open.
 - [[Glasgow-1573]] — DONE. Added and verified the 1804–1816 poor-fund search for the child of Ann Houston.
 - [[Glasgow-1142]] — DONE. Added and verified the 1779 dispatch naming a St Vincent planter as a same-name comparison.
+
+## Completed 10 December 2026 — Rev. John Glasgow of Kilbirnie
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Rev. John Glasgow](https://www.wikitree.com/wiki/Glasgow-1073) | DONE — VERIFIED LIVE 10 DECEMBER 2026 | Cited the 1689–90 synod appearances and the 1694 northern-supply act. Reconciled the two households and added the family evidence and father comparisons. The father research remains open. |

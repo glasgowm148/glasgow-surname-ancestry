@@ -1,8 +1,10 @@
 # Findings: [James Glasgow (Glasgow-3305), born 1740, Moneymore, County Londonderry, Ireland](https://www.wikitree.com/wiki/Glasgow-3305)
 
-Last updated: 2026-10-23
+Last updated: 2026-12-13
 
 ## Current conclusion
+
+**13 December 2026. Coltrim comparison.** This James is still a 10% alternative for [Robert of Coltrim](/people/glasgow-3941.html). The preferred uncertain father is now [James Glasgow](/people/glasgow-2989.html) at 25%, subject to the identification of the Drumeen farmer. See [the Armagh probate indexes](https://apps.proni.gov.uk/ProniNames_IE/SearchPage.aspx) for James (1820 and 1822) and John (1850).
 
 Reviewed: 23 October 2026. **The Hawthorne nephew is now confirmed in the manuscript abstract. His identification with this James remains an open candidate, and the existing father stays at 12% uncertain.**
 

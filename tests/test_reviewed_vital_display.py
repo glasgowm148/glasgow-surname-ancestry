@@ -8,6 +8,50 @@ from tools.reviewed_vital_display import apply, refresh_family_summaries
 
 
 class ReviewedVitalDisplayTests(unittest.TestCase):
+    def test_last_sighting_respects_explicitly_unset_death_year(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'assets/research').mkdir(parents=True)
+            (root / 'people').mkdir()
+            vital = dict(date='after 1900-06-15', display_date='After 15 June 1900',
+                         status='uncertain', place=None, place_status='unknown')
+            review = dict(status='approved', subject='Example-1', project_tree_vitals=True,
+                          vitals={'death': vital}, catalogue_projection={'death_year': None})
+            (root / 'assets/research/assessments.json').write_text(json.dumps({'assessments': [review]}))
+            (root / 'people/example-1.json').write_text(json.dumps(
+                dict(vitals=review['vitals'], research_assessments=[review])))
+            person = dict(id='Example-1', died=1878, deathplace='Earlier assignment')
+            model = dict(people=[person], meta={})
+            apply(model, root, lambda _: 'other', {})
+            self.assertIsNone(person['died'])
+            self.assertEqual('After 15 June 1900', person['deathDisplay'])
+            self.assertEqual('', person['deathplace'])
+            self.assertIsNone(model['meta']['reviewedVitalDisplay']['Example-1']['died'])
+
+    def test_explicit_withdrawal_clears_death_without_imputing_a_year(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'assets/research').mkdir(parents=True)
+            (root / 'people').mkdir()
+            vital = dict(date=None, status='unknown', place=None, place_status='unknown')
+            review = dict(status='approved', subject='Example-1', project_tree_vitals=True,
+                          vitals={'death': vital})
+            (root / 'assets/research/assessments.json').write_text(json.dumps({'assessments': [review]}))
+            path = root / 'people/example-1.json'
+            dossier = dict(vitals=review['vitals'], research_assessments=[review])
+            path.write_text(json.dumps(dossier))
+            person = dict(id='Example-1', born=1729, died=1768,
+                          deathDisplay='27 June 1768', deathplace='Ayr')
+            model = dict(people=[person], meta={})
+            display = apply(model, root, lambda place: 'other', {})['Example-1']
+            self.assertIsNone(person['died'])
+            self.assertEqual(1729, person['born'])
+            self.assertEqual(('Death unknown', ''), (display['deathDisplay'], display['deathplace']))
+            vital.pop('status')
+            path.write_text(json.dumps(dossier))
+            with self.assertRaisesRegex(ValueError, 'requires a dated'):
+                apply(model, root, lambda place: 'other', {})
+
     def test_reviewed_death_boundary_removes_stale_exact_metadata(self):
         from bs4 import BeautifulSoup
         from tools import repair_person_hierarchy as renderer

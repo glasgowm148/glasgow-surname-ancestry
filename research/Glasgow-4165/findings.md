@@ -1,8 +1,22 @@
 # Findings: Glasgow-4165
 
-Last updated: 2026-11-05
+Last updated: 2026-12-26
 
 ## Current conclusion
+
+Reviewed 26 December 2026. The later full-name readings supersede the comparison based on Margt alone.
+
+The index entries for Isabel, Magdalen and Mary give the mother as Margaret Martine. The surname strengthens the comparison with the household of [George Glasgow](https://www.wikitree.com/wiki/Glasgow-1058) and [Margaret Martin](https://www.wikitree.com/wiki/Martin-103040) at Irvine. The three entries alone cannot identify the father as the child baptised in 1687. [1](https://www.ancestry.co.uk/search/collections/60143/records/12995652) [2](https://www.ancestry.co.uk/search/collections/60143/records/20284470) [3](https://www.ancestry.co.uk/search/collections/60143/records/2169890) [4](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624876&tab=this)
+
+## Nethermains and Irvine, 26 December 2026
+
+A George of Nethermains petitioned in 1743 concerning land at Kilwinning, during the interval between these baptisms. A designation as shipmaster or an explicit mention of the children would help distinguish the man who appeared there. [5](https://archive.org/details/WSSocietySessionPapersIndexAtoK/page/n342/mode/1up) [6](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3574665&tab=this)
+
+See [the linked households and sources](../ancestry-connections/nethermains-and-irvine-2026-12-26.md).
+
+## Previous assessment and research history
+
+The review above supersedes conflicting dates, index readings and relationship decisions in the earlier notes.
 
 Reviewed: 2026-11-05.
 

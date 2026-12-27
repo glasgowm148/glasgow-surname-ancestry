@@ -13,11 +13,13 @@
     "children": [
       {
         "name": "John Glasgow",
-        "relationship": "son and sole executor"
+        "relationship": "son and sole executor",
+        "evidence_step": "renunciation"
       },
       {
         "name": "William Glasgow",
-        "relationship": "son"
+        "relationship": "son who renounced executorship",
+        "evidence_step": "renunciation"
       }
     ],
     "other_kin": []
@@ -42,6 +44,18 @@
       "status": "explicit",
       "evidence_step": "margaret-two-sons",
       "profile_id": "Glasgow-4456"
+    },
+    {
+      "name": "Thomas Wauche",
+      "role": "Legatee, son of Robert",
+      "status": "explicit",
+      "evidence_step": "wauche"
+    },
+    {
+      "name": "Robert Wauche",
+      "role": "Father of Thomas",
+      "status": "explicit",
+      "evidence_step": "wauche"
     }
   ],
   "steps": [
@@ -57,6 +71,26 @@
       "proves": "Margaret was the mother of John and William.",
       "does_not_prove": "The later identities of either son remain open.",
       "confidence": "The two names and the mother–son relationship are clear."
+    },
+    {
+      "id": "renunciation",
+      "title": "William renounces the office",
+      "page_label": "CC14/5/2, image 931, court act",
+      "original": "[…] W[illia]m Glesgow, ane of the tua ex[ecuto]ris […] renunceit the said office of ex[ecuto]rie […] Jo[n] Glesgow […]",
+      "reading": "William declined the appointment. John alone took up the office.",
+      "explanation": "Compare the nomination of both sons with the confirmation to John alone and the recorded declaration by William.",
+      "proves": "There were two nominees and one serving executor.",
+      "does_not_prove": "Renunciation of the office gives no reason to remove William from the family."
+    },
+    {
+      "id": "wauche",
+      "title": "The four-pound legacy",
+      "page_label": "CC14/5/2, image 931, bequest after the nomination",
+      "original": "[…] to Thomas Wauche, sone to R[ober]t Wauche, foure pundis […]",
+      "reading": "Margaret leaves four pounds to Thomas, son of Robert Wauche.",
+      "explanation": "Compare the similar name and marriage portion in James’s debts, image 737.",
+      "proves": "Robert was Thomas’s father.",
+      "does_not_prove": "Thomas is a possible grandson. That depends on identifying his father and the marriage."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "saltcoats-1637",
-  "intro": "The Saltcoats estate administration explicitly names John Glasgow's widow and twice identifies Katherine and Agnes as his lawful children. It does not call the widow their mother, and the household evidence excludes Glasgow-1030 as the present identification.",
+  "intro": "Isobell Gray is John’s widow and the presumed mother of Katherine and Agnes. The Saltcoats household is distinct from Glasgow-1030.",
   "people": [
     {
       "name": "John Glasgow",
@@ -76,9 +76,9 @@
       "alt": "Opening of John Glasgow's testament dative naming him as a Saltcoats sailor and Isobell Gray as his widow.",
       "original": "vmqle Johne glasgow sailler in Salt-coittis within the parochin of Ardrossane ... maid & gevin up be Issobell gray his relict",
       "reading": "the late John Glasgow, sailor in Saltcoats within the parish of Ardrossan ... made and given up by Isobell Gray, his widow",
-      "explanation": "The occupation and locality travel with John's name across a line break: Salt- ends the first line and coittis begins the next. Later, Issobell Gray is followed by his relict, the period legal description of his widow. Widowhood is explicit; motherhood is not, and an administrator could act for children without being their mother.",
+      "explanation": "The occupation and the place Saltcoittis carry across a line break. Issobell Gray is followed by his relict, meaning his widow.",
       "proves": "John Glasgow was a sailor in Saltcoats and Isobell Gray was his widow.",
-      "does_not_prove": "It does not identify him with Glasgow-1030 or state that Isobell was the mother of the children named on the next page.",
+      "does_not_prove": "The occupation alone cannot identify the sailor with Glasgow-1030.",
       "confidence": "high",
       "marks": [
         {
@@ -151,7 +151,7 @@
               "gray has a deep y descender extending below the line.",
               "his relict is separately spaced; relict has tall l and t strokes marking the legal noun."
             ],
-            "uncertainty": "Widow is explicit; no word in this sample calls Isobell the daughters' mother."
+            "uncertainty": "The spelling here is Issobell."
           }
         }
       ],
@@ -167,9 +167,9 @@
       "alt": "Continuation naming Katherine and Agnes Glasgow as lawful children and John Glasgow as their father.",
       "original": "In name & behalff of Kathrein & Agnes glasgow his lawfull bairnes ... to the defunct thair father",
       "reading": "In the name and on behalf of Katherine and Agnes Glasgow, his lawful children ... to the deceased, their father.",
-      "explanation": "Read the first line for both names, the next for his lawfull bairnes, and the following line for thair father. The Scots word bairnes means children, while thair father repeats the paternal relationship from the children's perspective. The double wording makes John their father independently of representation, but still does not name their mother.",
+      "explanation": "Read the names together with his lawfull bairnes and thair father. Both passages identify Katherine and Agnes as John’s children.",
       "proves": "Katherine and Agnes Glasgow were lawful children of the deceased John Glasgow.",
-      "does_not_prove": "The clause does not expressly identify Isobell Gray as their mother or name a daughter Mary.",
+      "does_not_prove": "There is no daughter Mary here.",
       "confidence": "high",
       "marks": [
         {
@@ -243,7 +243,7 @@
               "A clear word gap precedes father.",
               "father starts with a long f descending below the line, followed by a tall h."
             ],
-            "uncertainty": "The paternal relationship is explicit; the phrase names no mother."
+            "uncertainty": "The phrase refers to both daughters."
           }
         }
       ],
@@ -359,7 +359,7 @@
               "The short of attaches the kin term directly to the father's name on the next segment."
             ],
             "comparison": "The earlier page uses his lawfull bairnes for the same two daughters.",
-            "uncertainty": "The child relationship is explicit; lawful is a legal status term, not evidence of maternity."
+            "uncertainty": "This term describes the role in the proceedings."
           }
         },
         {

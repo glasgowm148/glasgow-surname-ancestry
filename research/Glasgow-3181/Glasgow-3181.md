@@ -4,13 +4,13 @@
 
 == Biography ==
 
-'''John Glasgow''' was the man indexed in the sixteenth century as being “in Hirmenschelis.” His surviving testament is a testament dative—an estate administration prepared after his death—not a will dictated by him. The entry was recorded on 4 May 1577. Its death clause says that John died in '''March''', but the year-numerals have not been read securely.<ref name="JohnTestament">National Records of Scotland, Edinburgh Commissary Court, CC8/8/5, images 276–277, testament dative and inventory of Johne Glasgw. The published index is ''Commissariot of Edinburgh: Register of Testaments, 1514–1600'', [https://archive.org/details/commissariotreco16scot/page/n117/mode/2up?q=Glasgow p. 109], entry dated 4 May 1577.</ref><ref name="FMPIndex">[https://www.findmypast.co.uk/transcript?id=SCOT%2FWILLS%2F057444&tab=this Findmypast, Scotland, Will and Testament Index 1481–1807, record SCOT/WILLS/057444], John Glasgow in Hirmenschelis, 4 May 1577. This is a derivative index entry.</ref>
+'''John Glasgow''' was the man indexed in the sixteenth century as being “in Hirmenschelis.” His surviving testament is a testament dative—an estate administration prepared after his death—not a will dictated by him. The entry was recorded on 4 May 1577. The working reading is November 1576. The exact month and year are less secure than the court date.<ref name="JohnTestament">National Records of Scotland, Edinburgh Commissary Court, CC8/8/5, images 276–277, testament dative and inventory of Johne Glasgw. The published index is ''Commissariot of Edinburgh: Register of Testaments, 1514–1600'', [https://archive.org/details/commissariotreco16scot/page/n117/mode/2up?q=Glasgow p. 109], entry dated 4 May 1577.</ref><ref name="FMPIndex">[https://www.findmypast.co.uk/transcript?id=SCOT%2FWILLS%2F057444&tab=this Findmypast, Scotland, Will and Testament Index 1481–1807, record SCOT/WILLS/057444], John Glasgow in Hirmenschelis, 4 May 1577. This is a derivative index entry.</ref>
 
 {{Image|file=Glasgow-3181.png|align=c|size=xl|caption=Image 276, NRS CC8/8/5}}
 
 === Family ===
 
-Margaret, John's widow, submitted the inventory on behalf of the children. Her surname is written in a Cochrane-like form and is probably '''Cochrane''', although the exact reading remains uncertain. The record names two lawful children, Katherine and a second child whose forename is provisionally read Androw or Andrew. The confirmation later repeats that they were executors-dative to John, “thair father.” The pronoun before “lawful bairns” is unresolved, so the wording does not independently prove that Margaret was their mother.<ref name="JohnTestament" />
+Margaret, John’s widow, submitted the inventory for Katherine and Marjory. Her surname is difficult to read. The record does not securely identify it with Hutcheson.<ref name="JohnTestament" />
 
 {| class="wikitable sortable" style="padding:5px; width:100%;"
 |+ '''Household named in John's testament'''
@@ -19,11 +19,11 @@ Margaret, John's widow, submitted the inventory on behalf of the children. Her s
 ! style="background-color:#E1F0B4;" | Relationship
 ! style="background-color:#E1F0B4;" | Evidence
 |-
-| Margaret [Cochrane?] || Widow; maternity unproved || Submitted the estate for the lawful children; surname and relationship to them remain unresolved.
+| Margaret [surname uncertain] || Widow; maternity unproved || Submitted the estate for the lawful children; surname and relationship to them remain unresolved.
 |-
 | [[Glasgow-3590|Katherine Glasgow]] || Lawful daughter || Named executor-dative to her father.
 |-
-| Androw/Andrew Glasgow || Lawful child || Named executor-dative to his father; forename reading remains provisional.
+| [[Glasgow-3589|Marjory Glasgow]] || Lawful daughter || The second child in the opening clause is read as m[ar]iory.
 |}
 
 A later debt entry says that '''Katherin Glasgow, servant''' was owed wages. She may have been John's daughter Katherine, but that clause does not identify the servant as his child.<ref name="JohnTestament" />
@@ -57,7 +57,7 @@ but the remaining figures have not been read securely.<ref name="JohnTestament" 
 
 The useful confirmation wording repeats:
 
-<blockquote>“the saidis Katharine & [Androw?] Glasgwis in executouris dativis
+<blockquote>“the saidis Katharine & [second name indistinct] Glasgwis in executouris dativis
 to the said umquhile Johne Glasgw thair father”</blockquote>
 
 This is independent confirmation that John was the children's father. John's
@@ -70,7 +70,7 @@ name="JohnTestament" />
 
 === Dates and place ===
 
-The 4 May 1577 date belongs to the court register, not to John's death. March is clear in the death clause, but the following year is unresolved. The safest structured death statement is therefore before 4 May 1577, uncertain.
+The marginal court date of 4 May 1577 sets a safe latest bound. The working reading of November 1576 differs from an earlier reading of March. The exclusion of Ninian’s legatee holds under either reading.
 
 Hirmenschelis is supplied by the published and Findmypast indexes. The corresponding word in the manuscript remains difficult. Published Calder court extracts and a place-name study associate historical Hirdmanschiels forms with Hermand in West Calder, but that modern identification should remain qualified.<ref name="Hermand">Hardy Bertram McCall, ''The History and Antiquities of the Parish of Mid-Calder'' (1894), [https://www.electricscotland.com/history/westcalder/mid_calder.pdf Calder court extracts]; ''The Germanic Toponymicon of Southern Scotland'', University of Glasgow thesis, [https://theses.gla.ac.uk/1343/1/2003scott1phd.pdf place-name study].</ref>
 
@@ -84,9 +84,7 @@ This John cannot be the brother named in [[Glasgow-3188|Ninian Glasgow's]] 1613 
 
 [[Hutcheson-1656|Margaret Hutcheson]] remains attached as John's wife, but the manuscript does not securely read Hutcheson, Hoghame or Hochaine. She is only a possible profile identity for the widow Margaret and should be treated as uncertain. Margaret's presentation of the inventory for John's children is consistent with her being their mother, but it is not proof of maternity.
 
-[[Glasgow-3589|Marjorie Glasgow]] remains attached pending further evidence, but the high-resolution reading does not name Marjorie. Her parent links should be uncertain, and this testament should not be cited as proof that she existed.
-
-[[Glasgow-3163|Andrew Glasgow]] of the Calder Cleir area is the leading possible identity for the record's Androw/Andrew because his name, generation and nearby Calder geography fit. His 1597/8 testament establishes a separate adult household but does not identify his father.<ref>National Records of Scotland, Edinburgh Commissary Court, CC8/8/32, images 123–124, testament of Andrew Glasgow, 1597/8.</ref> The two men should not be connected without an additional record.
+The reading of [[Glasgow-3589|Marjory Glasgow]] alongside [[Glasgow-3590|Katherine]] in the opening clause supersedes the suggestion of a son Andrew. This entry supplies no link to [[Glasgow-3163|Andrew of Corsoun]].<ref name="JohnTestament" />
 
 == Sources ==
 

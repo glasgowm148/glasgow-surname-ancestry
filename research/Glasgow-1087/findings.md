@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** The [Scotland’s People](https://www.scotlandspeople.gov.uk/) Mid Calder index, OPR 694, 10/94, lists [Johne](/people/glasgow-2452.html) and [Issobell](/people/glasgow-2454.html) on 3 February 1648, each with William as father. The shared date is compatible with twins. The original page could distinguish a common birth from a joint baptism.
+
 Reviewed: 2026-10-15
 
 Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its exact record role and unresolved conflicts; this reuses existing captures and proposes no new person or relationship.
@@ -57,7 +59,6 @@ transfer their children to Glasgow-1087 merely because his age and locality fit.
 
 ## Relationship actions
 
-- Father `Jhone Glasgow`: the index supports the name only. Glasgow-3608 may
   serve as an uncertain record-defined placeholder, but its dates, parents and
   wider identity are not proved.
 - Glasgow-1086: possible brother from a 1608 derivative entry; compare the

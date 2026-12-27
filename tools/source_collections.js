@@ -13,7 +13,6 @@ if(nf&&section){
  setFromUrl(nf.elements.clip,['clip'],valid.clip);setFromUrl(evidenceControl,['evidence','relationship','relationships'],valid.evidence);setFromUrl(identityControl,['identity'],valid.identity);
  // Chip facets and timeline state (kept in the URL with the form controls).
  let events=[];try{events=JSON.parse(section.dataset.events||'[]')}catch{}
- const eventLabels=new Map(events);
  const identityChips=[['matched','Probable / strong'],['possible','Possible'],['unassigned','No profile yet']];
  const state={event:params.get('event')||'',country:params.get('country')||'',variant:params.get('variant')||'',decade:/^\d{4}$/.test(params.get('decade')||'')?params.get('decade'):'',view:params.get('view')==='people'?'people':'notices'};
  const info=cards.map(c=>({c,years:(c.dataset.year||'').split(',').filter(Boolean),first:Number((c.dataset.year||'').split(',')[0])||null,papers:(c.dataset.paper||'').split('|'),tags:new Set((c.dataset.evidence||'').trim().split(/\s+/).filter(Boolean)),identity:c.dataset.identity||'possible',event:c.dataset.event||'other',country:c.dataset.country||'Unresolved',variants:(c.dataset.variant||'').split(/\s+/).filter(Boolean),text:c.textContent.toLowerCase()}));

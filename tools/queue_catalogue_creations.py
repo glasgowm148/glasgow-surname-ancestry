@@ -23,6 +23,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_research_catalog as catalogue
 from research_integrity import HELD_STATUSES, canonical_id, hold_status, validate_creation_document
 from sync_familysearch_links import load_matches
+from tools.site_routes import read_routes, render_routes
+from tools.record_exports import project_subject, update_record_subjects
 from catalogue_machine_data import build_machine_models, build_network, compact_resolver_row, _wikitree_profile_url
 try:
     from relationship_update_changes import catalogue_changes, normalise_change
@@ -48,15 +50,12 @@ def creation_routes(web, slugs, restored_aliases=None):
     if not path.exists():
         return None
     text = path.read_text(encoding='utf-8')
-    prefix = 'window.GlasgowRoutes='
-    if not text.startswith(prefix):
-        raise ValueError('Unsupported unified route schema')
-    routes, end = json.JSONDecoder().raw_decode(text[len(prefix):])
+    routes, suffix = read_routes(text)
     for slug in slugs:
         if slug in routes and routes[slug] != slug and (restored_aliases or {}).get(slug) != routes[slug]:
             raise ValueError(f'{slug}: reviewed creation conflicts with an existing route alias')
         routes[slug] = slug
-    return prefix + json.dumps(routes, ensure_ascii=False, separators=(',', ':')) + text[len(prefix) + end:]
+    return render_routes(routes, suffix)
 
 
 def publish_creation_aliases(root, entries):
@@ -269,6 +268,12 @@ def reviewed_people(root=ROOT, catalogue_ids=None, *, merge_state=None):
         if len(requested) != len(set(requested)):
             raise ValueError("Duplicate requested catalogue IDs")
         known = {entry.get("catalogue_id") for entry in entries if isinstance(entry, dict)}
+        # Some reviewed accounts predate the creation manifest. An active
+        # workbench merge still identifies their archived route and survivor.
+        known.update(old for old, target in merges.items()
+                     if re.fullmatch(r"record-[a-z0-9]+(?:-[a-z0-9]+)*", old)
+                     and not target.startswith("record-")
+                     and re.fullmatch(r"[^/\\\s]+-[1-9][0-9]*", target))
         if set(requested) - known:
             raise ValueError(f"Unknown requested catalogue IDs: {sorted(set(requested) - known)}")
         selected = {merges.get(ident, ident) for ident in requested}
@@ -330,6 +335,17 @@ def reviewed_people(root=ROOT, catalogue_ids=None, *, merge_state=None):
         if not age_proven and not any(int(year) <= 1900 for year in re.findall(r"\b(1\d{3})\b", historical)):
             raise ValueError(f"{slug}: public historical status is not established")
     entries = _project_creation_merges(entries, merges, reasons)
+    for entry in entries:
+        slug = entry["catalogue_id"]
+        receipt = _read(root / "research" / slug / "catalogue-profile-link.json", {})
+        space = receipt.get("free_space_url")
+        if not space:
+            continue
+        if (receipt.get("catalogue_id") != slug or not receipt.get("matched_at")
+                or not receipt.get("evidence_note")
+                or not re.fullmatch(r"https://www\.wikitree\.com/wiki/Space:[^\s?#]+", space)):
+            raise ValueError(f"{slug}: invalid reviewed WikiTree Space destination")
+        entry["reviewed_space"] = receipt
     return entries
 
 
@@ -352,6 +368,10 @@ def reviewed_records(root=ROOT, catalogue_ids=None):
 
 def reviewed_audits(root=ROOT, catalogue_ids=None):
     return {entry["catalogue_id"]: {
+        "recommended_action": "do_not_create", "identity_status": "free_space_only",
+        "identity_note": entry["reviewed_space"]["evidence_note"],
+        "reviewed_at": entry["reviewed_space"]["matched_at"], "candidates": [],
+    } if entry.get("reviewed_space") else {
         "recommended_action": "create_new_profile" if entry.get("creation_status", "creation_ready") == "creation_ready" else "hold",
         "identity_status": "distinct_documentary_person" if entry.get("creation_status", "creation_ready") == "creation_ready" else entry["creation_status"],
         "identity_note": entry["assessment"], "draft_path": entry["draft_path"],
@@ -396,6 +416,11 @@ def decorate_person(person, entry):
             raise ValueError(f"{entry['catalogue_id']}: occupations must be a list of nonblank strings")
         person["occupations"] = deepcopy(occupations)
     person["_birth_estimate_suppressed"] = not bool(person["birth"])
+    if space := entry.get("reviewed_space"):
+        person.update(wikitree_free_space_url=space["free_space_url"], profile_disposition="free_space_only",
+                      has_wikitree_destination=True, missing_profile=False, profile_work_status="linked_free_space",
+                      creation_ready=False, pending_profile_creation=False, creation_status="linked_free_space",
+                      needs_wikitree_update=False, creation_candidates=[], profile_work_candidate_count=0)
     person["likely_living"] = False  # reviewed_people enforces historical evidence.
     return person
 
@@ -473,7 +498,7 @@ def _search_row(person, dossier):
         "map_key", "name", "profile_ids", "first_names", "last_names_at_birth", "last_names_current", "suffixes", "has_suffix",
         "gender", "birth", "birth_note", "birth_location", "birth_location_note", "death", "death_location", "spouses", "father", "mother",
         "children", "cluster", "clusters", "descendants", "evidence", "recorded_in", "regions")}
-    update = creation_update(person)
+    update = creation_update(person) or {}
     years = lambda value: [int(y) for y in re.findall(r"\b(\d{4})\b", value)]
     birth_years, death_years = years(person["birth"]), years(person["death"])
     qualities = catalogue._unique(e.get("source_quality") for e in dossier["evidence"])
@@ -482,11 +507,13 @@ def _search_row(person, dossier):
                date_years=sorted(set(birth_years + death_years + [int(r["filter_year"]) for r in person["records"] if isinstance(r.get("filter_year"), (int, float))])),
                birth_year=birth_years[0] if birth_years else None, death_year=death_years[0] if death_years else None,
                missing_father=not person["father"], missing_mother=not person["mother"], missing_vital_location=not person["birth_location"] or not person["death_location"],
-               estimated_location=bool(person["birth_location_note"]), has_profile=False, wikitree_free_space_url="", profile_disposition="",
-               has_wikitree_destination=False, missing_profile=True, creation_ready=person["creation_ready"], pending_profile_creation=True,
+               estimated_location=bool(person["birth_location_note"]), has_profile=False,
+               wikitree_free_space_url=person["wikitree_free_space_url"], profile_disposition=person["profile_disposition"],
+               has_wikitree_destination=person["has_wikitree_destination"], missing_profile=person["missing_profile"],
+               creation_ready=person["creation_ready"], pending_profile_creation=person["pending_profile_creation"],
                creation_status=person["creation_status"], profile_work_status=person["profile_work_status"],
-               profile_work_candidate_count=person["profile_work_candidate_count"], needs_wikitree_update=True,
-               wikitree_update_significance=update["significance"], wikitree_update_summary=update["summary"],
+               profile_work_candidate_count=person["profile_work_candidate_count"], needs_wikitree_update=bool(update),
+               wikitree_update_significance=update.get("significance", 0), wikitree_update_summary=update.get("summary", ""),
                wikitree_update_relationship_changes=deepcopy(catalogue_changes(update)),
                has_original_record="original" in qualities, has_open_questions=bool(dossier["open_questions"]),
                uncertain_identity=person["uncertain_identity"],
@@ -528,6 +555,7 @@ def refresh_creation_statistics(root):
     """Refresh catalogue counts and maintained statistical panels from current public models."""
     from bs4 import BeautifulSoup
     from tools.catalogue_search_markup import compact_statistics
+    from tools.catalogue_locations import region_pages
     web = Path(root) / 'www'
     people = _read(web / 'data/people.json', {'people': []})['people']
     searches = _read(web / 'data/catalogue-search-index.json', [])
@@ -538,6 +566,9 @@ def refresh_creation_statistics(root):
         for person in people}
     places = _read(web / 'data/places-index.json', [])
     locations = {place['id']: place['slug'] for place in places}
+    # New documentary identities can introduce a region to the statistics
+    # panel. Build its link target and the matching browse cards together.
+    _, region_cards = region_pages(people, locations, web=web, keep_layout=True)
     records = _read(web / 'data/records-index.json', None)
     if records is None:
         records = _read(web / 'assets/research/record-index.json', None)
@@ -551,17 +582,26 @@ def refresh_creation_statistics(root):
     compact = compact_statistics(html)
     detailed = BeautifulSoup(html, 'html.parser')
     changed = []
-    for relative in ('catalogue.html', 'catalogue/index.html', 'catalogue/advanced.html', 'statistics/index.html'):
+    for relative in ('catalogue.html', 'catalogue/index.html', 'catalogue/advanced.html',
+                     'people/index.html', 'statistics/index.html'):
         path = web / relative
         if not path.exists():
             continue
         original = path.read_text(encoding='utf-8')
         soup = BeautifulSoup(original, 'html.parser')
-        hero = soup.select_one('.catalogue-hero .lede')
-        if hero is not None:
-            hero.string = f'Search {len(people):,} historical people connected with the Glasgow surname.'
-        for total in soup.select('#catalogue-total'):
-            total.string = f'{len(people):,}'
+        for block in soup.select('details.browse-section'):
+            title = block.select_one('summary span')
+            grid = block.select_one('.browse-grid')
+            if title and title.get_text(strip=True) == 'Browse by country or region' and grid:
+                grid.clear()
+                grid.append(BeautifulSoup(''.join(region_cards), 'html.parser'))
+                count = block.select_one('summary small')
+                if count:
+                    count.string = catalogue._count_words(len(region_cards), 'region', 'regions')
+        for label in soup.select('a.browse-card[href*="missingProfile=1"] span'):
+            if 'documentary identities without confirmed destinations' in label.get_text():
+                missing = sum(work_counts.values()) - work_counts['linked_free_space']
+                label.string = catalogue.profile_work_summary(work_counts, missing)
         section = soup.select_one('#statistics')
         if section is not None:
             fragment = compact if relative != 'statistics/index.html' else html
@@ -599,19 +639,14 @@ def retire_creation_context(web, retired, restored=()):
         positions = [packed['fields'].index(key) for key in ('id', 'slug', 'selection_id') if key in packed['fields']]
         packed['rows'] = [row for row in packed['rows'] if not any(row[index] in retired for index in positions)]
         _write(packed_path, packed)
+    update_record_subjects(web / 'data/records-index.json', retired, restored)
     for relative in ('assets/research/record-index.json', 'assets/research/event-index.json'):
         path = web / relative
         if not path.exists():
             continue
         rows = _read(path, [])
         for row in rows:
-            original = row.get('native_merge_original_person')
-            if original in restored and original not in retired:
-                row['p'] = row.pop('native_merge_original_person')
-            old = row.get('p')
-            if old in retired:
-                row.setdefault('native_merge_original_person', old)
-                row['p'] = retired[old]
+            project_subject(row, retired, restored, field='p')
             for participant in row.get('participants', []):
                 original = participant.get('native_merge_original_id')
                 if original in restored and original not in retired:
@@ -681,6 +716,15 @@ def archive_retired_creation(web, old, target):
             link = soup.new_tag("a", href=f"/people/{target}.html")
             link.string = "Open the current catalogue profile"
             actions.append(link)
+    # A regenerated shell may lack the original permanent research-note anchors.
+    if original.get("research_findings") and not soup.select_one("#research-findings"):
+        from tools.repair_person_hierarchy import _finding_entries, _research_findings_html
+
+        entries = _finding_entries(old, original)
+        if entries:
+            section = _research_findings_html(old, original, {}, entries)
+            soup.select_one("#archived-documentary-account").insert_after(
+                BeautifulSoup(section, "html.parser"))
     for link in soup.select('a[href="#wikitree-update"]'):
         link["href"] = "#archived-documentary-account"
         link.string = "Archived account"
@@ -740,10 +784,9 @@ def apply_creations(root=ROOT, catalogue_ids=None):
             restored_aliases.setdefault(slug, next(iter(moved.values())).casefold())
     routes_content = creation_routes(web, [p['catalogue_id'] for p in people], restored_aliases)
     if routes_content is not None and retired:
-        prefix = 'window.GlasgowRoutes='
-        routes, end = json.JSONDecoder().raw_decode(routes_content[len(prefix):])
+        routes, suffix = read_routes(routes_content)
         routes.update(retired)
-        routes_content = prefix + json.dumps(routes, separators=(',', ':')) + routes_content[len(prefix) + end:]
+        routes_content = render_routes(routes, suffix)
     combined = _read(web / "data/people.json", {"people": []})
     for person in people:
         for old in combined["people"]:
@@ -785,7 +828,7 @@ def apply_creations(root=ROOT, catalogue_ids=None):
                     f"[{r['source_title']}]({r['source_url']}) — {r.get('year') or 'Undated'}; {r.get('record_location') or 'place not established'}. {r.get('association') or ''} {r.get('note') or ''}" for r in person["records"])}]}]
             finding_source = next((f.get("source_path") for f in findings if f.get("source_path")), str(MANIFEST))
             cases.resolve_relative_urls(dossier, links)
-            dossier.update(research_findings=findings, profile_work=audits[slug], pending_profile_creation=True,
+            dossier.update(research_findings=findings, profile_work=audits[slug], pending_profile_creation=bool(update),
                            creation_ready=person["creation_ready"], creation_status=person["creation_status"], wikitree_update=update, similar_people=[], potential_parentage={})
             dossier["provenance"]["research_findings"] = finding_source
             if person["creation_merged_source_accounts"]:
@@ -797,9 +840,13 @@ def apply_creations(root=ROOT, catalogue_ids=None):
             network = project_network(imported_network, dossier if dossier.get("data_view") == "reviewed" else None)
             _write(web / f"people/{slug}.network.json", network)
             soup = BeautifulSoup(cases.page_shell(person, dossier, findings, links, resolved=True), "html.parser")
-            soup.select_one("#research-tools").insert(0, BeautifulSoup(creation_panel(update), "html.parser"))
+            if update:
+                soup.select_one("#research-tools").insert(0, BeautifulSoup(creation_panel(update), "html.parser"))
             destination = soup.select_one(".profile-wikitree-actions")
-            if destination:
+            if destination and person["wikitree_free_space_url"]:
+                from tools.repair_profile_wikitree_links import action
+                destination.replace_with(BeautifulSoup(action(person), "html.parser"))
+            elif destination:
                 destination.clear()
                 destination.append(BeautifulSoup(f'<span>{"New WikiTree profile to create" if person["creation_ready"] else _hold_title(person["creation_status"])}</span><a href="{escape(person["creation_source_url"], quote=True)}">Inspect the original source</a>', "html.parser"))
             for link in soup.select('a[href]'):

@@ -10,6 +10,34 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ResearchQueueTests(unittest.TestCase):
+    def test_legacy_amendments_require_catalogue_confirmation_and_respect_completion(self):
+        from tools.build_research_queue import pending_update
+        person = dict(catalogue_id='test-1', wikitree_update={'profile_id': 'Test-1'})
+        self.assertFalse(pending_update(person, set()))
+        self.assertTrue(pending_update(person, {'test-1'}))
+        self.assertFalse(pending_update(dict(person, wikitree_comparison={'pending': False}), {'test-1'}))
+        person['wikitree_update']['pending'] = False
+        self.assertFalse(pending_update(person, {'test-1'}))
+        person['wikitree_update']['pending'] = True
+        self.assertTrue(pending_update(person, set()))
+
+    def test_historical_audit_links_to_available_profile_and_study_sections(self):
+        from tools.build_research_queue import audit_destination
+        with tempfile.TemporaryDirectory() as directory:
+            web = Path(directory)
+            profile = web / 'people/glasgow-1.html'
+            profile.parent.mkdir()
+            url = '/people/glasgow-1.html#wikitree-update'
+            profile.write_text('<section id="overview"></section>')
+            self.assertEqual(audit_destination(web, url), '/people/glasgow-1.html#overview')
+            for marker in ['id="wikitree-update"', 'data-r-fragment-anchors="overview wikitree-update"']:
+                profile.write_text('<div ' + marker + '></div>')
+                self.assertEqual(audit_destination(web, url), url)
+            study = web / 'branches/irish/index.html'
+            study.parent.mkdir(parents=True)
+            study.write_text('<article id="chapter-ramelton"></article>')
+            self.assertEqual(audit_destination(web, '/branches/irish/#ramelton'), '/branches/irish/#chapter-ramelton')
+
     def test_registered_identity_holds_retain_candidates_and_review_date(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -141,7 +169,7 @@ class ResearchQueueTests(unittest.TestCase):
             self.assertEqual(1, len(suggestions))
             soup = BeautifulSoup(render_new_profiles(suggestions), 'html.parser')
             self.assertEqual('/research/subjects/family/#jane', soup.select_one('li a')['href'])
-            self.assertIn('Needs updated on WikiTree', soup.select_one('h2').text)
+            self.assertEqual('Suggested new WikiTree profiles', soup.select_one('h2').text)
             person['wikitext'] = 'Empty placeholder'
             path.write_text(json.dumps(dict(groups=[dict(slug='family', people=[person])])))
             with self.assertRaises(ValueError):
@@ -254,7 +282,7 @@ class ResearchQueueTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             web = Path(directory)
             (web / 'data').mkdir()
-            publish_full_queue(web, template, [row], None)
+            publish_full_queue(web, template, [row], None, [dict(row, reviewed_on='2026-12-14')])
             rows = BeautifulSoup(json.loads((web / QUEUE_ROWS.lstrip('/')).read_text())['html'], 'html.parser')
             self.assertEqual('A < B', rows.select_one('a').text)
             self.assertIsNone(rows.select_one('script'))
@@ -262,3 +290,6 @@ class ResearchQueueTests(unittest.TestCase):
             self.assertEqual(1, len(page.select('#research-queue tbody tr')))
             self.assertIsNotNone(page.select_one('#research-queue details').get('open'))
             self.assertIsNone(page.select_one('.rq-full'))
+            self.assertIsNotNone(page.select_one('a[href="/candidate-matches/"]'))
+            self.assertIsNotNone(page.select_one('a[href*="needsUpdate=1"]'))
+            self.assertEqual('A < B', page.select_one('#wikitree-new-profiles li strong').text)

@@ -1,6 +1,44 @@
 # Findings: Glasgow-664
 
+Last updated: 2026-12-27
+
 ## Current conclusion
+
+Reviewed: 2026-12-27
+
+John Glasgow settled near the later village of Glasgow in Cambria County about 1818. His grandson George identifies the pioneer’s wife as a Bell and lists their children Eliza Noble, Jane Smiley, Hannah Shoff, Mary Ann Calderwood, John and James. John died in 1845.
+
+His sons [John](https://www.wikitree.com/wiki/Glasgow-657) and [James](https://www.wikitree.com/wiki/Glasgow-665) held neighbouring farms in White Township in 1850 and 1860. Martin later described part of the land as his grandfather’s.
+
+The will of [John at Antis](https://www.wikitree.com/wiki/Glasgow-1549) provides a legacy to a son John. The McVeytown family locates this brother in Cambria. The first-hand evidence for John’s birthplace and exact birth year is still missing. The Cambria history calls him Pennsylvania-born. Do not equate the birth tradition in Scotland with the separate 1782 city baptism.
+
+## Family evidence
+
+The percentages describe individual relationships. A first rating of an existing attachment records the first review.
+
+- Father [John Glasgow of Antis](https://www.wikitree.com/wiki/Glasgow-1549) · **86% → 97%**. The will names a son John. George traces his grandfather, the husband of a Bell who died in Cambria in 1845, back to the immigrant near Bellwood. Matthew’s son independently places his uncle John in Cambria. John Jr. was already on the Antis tax list in 1811.
+- Mother [Margaret Hunter](https://www.wikitree.com/wiki/Hunter-18237) · **New proposal → 91%**. George’s account takes his grandfather John through the pioneer couple near Bellwood and gives the wife’s surname as Hunter. The will and the history of the McVeytown family independently anchor that identification.
+- Spouse [Elizabeth Jane Bell](https://www.wikitree.com/wiki/Bell-17746) · **Previously ungraded → 96%**. George identifies his grandfather as the settler who married a Bell, died in 1845 and had sons John and James. The succeeding households and the inherited farm identify the same family.
+- Child [John S. Glasgow](https://www.wikitree.com/wiki/Glasgow-657) · **72% → 98%**. George names his father John, his paternal grandparents John and Miss Bell, and his uncle James. Martin’s account traces the land to grandfather John. The neighbouring households in White Township match the two brothers.
+- Child [James Glasgow](https://www.wikitree.com/wiki/Glasgow-665) · **73% → 97%**. The list of the settler’s children includes James and John. The same two men head neighbouring farms in both 1850 and 1860 and the histories identify the farm and the family that remained there.
+- Child [Hannah W (Glasgow) Shoff](https://www.wikitree.com/wiki/Glasgow-1187) · **95% → 98%**. The obituary places Hannah in the family of the early settler John. The history supplies Hannah’s married name Shoff within the six-child family of John and Miss Bell. The two younger generations identify the farm.
+
+## Source comparisons
+
+- [Huntingdon County, Pennsylvania, Wills 1822–1847, volumes 3–4, register pp. 139–140, John Glasgow of Antis Township, will 21 January 1825, proved 12 March 1825, FamilySearch, Pennsylvania Probate Records, image 103 of 607](https://familysearch.org/ark:/61903/3:1:3QS7-L99B-T8NH?cc=1999196&wc=9PM6-7MN%3A268496101%2C268530601). John made his will on 21 January 1825. James and Taylor were his sons, joint executors and equal devisees of the home property, about 322 acres and 72 perches. Margaret retained rooms, provisions and use of household property. The remaining payments fell due in stages. Hannah and Jane each had $200, as did Mathew, John, William and Richard. Samuel had $50. The residue provision counted nine children. Probate followed on 12 March.
+- [1850 United States census, White Township, Cambria County, p. 4A, families 50 and 51, lines 31–41, NARA M432, roll 761](https://archive.org/details/populationschedu0761unix/page/n10/mode/1up). James, 31, and Elizabeth, 25, headed family 50, with John, Eliza and a two-year-old girl. Next came farmer John, 33, and Sarah, 28, with Mary J., George, Elizabeth and Eliza. The two farms were valued at $900 and $1,100 respectively.
+- [1860 United States census, White Township, Cambria County, Roseland post office, p. 311, stamped 537, families 2184–2185, lines 2–20, NARA M653, roll 1088](https://archive.org/details/populationschedu1088unix/page/n540/mode/1up). John, 43, and Sarah, 40, appear with Mary J., 18, George, 16, Elizabeth, 13, Eliza, 11, Sarah M., 8, Laura A., 5, and Martin L., 2. Next come James, 40, and Elizabeth, 36, with John, 17, Eliza, 13, Nancy, 12, Lydia, 10, William E., 9, Sarah, 7, Elizabeth, 4, and Edith, 2.
+- [J. Simpson Africa, History of Huntingdon and Blair Counties, Blair section, pp. 37–39, Antes Township](https://archive.org/details/historyofhunting00afri/page/n725/mode/1up). The account lists John’s 100 acres by improvement in 1787. In 1811 John, John Jr., William and Richard appear, with Samuel and another Richard among single freemen. In 1830 James and Taylor are entered together with 320 acres, four horses and four cows. Richard has 150 acres and Mary 187.
+- [Biographical and Portrait Cyclopedia of Cambria County, Pennsylvania (Philadelphia, Union Publishing Co., 1896), G. L. Glasgow, pp. 279–280](https://archive.org/details/biographicalport00unio/page/280/mode/1up). George L. was born on the family farm on 8 October 1844 to John and Sarah Leamer. His grandfather John, husband of a Bell, settled near the later village of Glasgow about 1818 and died in 1845. The account names four married daughters, Eliza Noble, Jane Smiley, Hannah Shoff and Mary Ann Calderwood, and sons John and James. It takes this family back to a John near Bellwood who married a Hunter. George’s father John was born 12 January 1817 and died 12 January 1881. Among George’s siblings, Catherine Bell is identified as the wife of Joel A. Gates.
+- [Biographical and Portrait Cyclopedia of Cambria County, Pennsylvania (Philadelphia, Union Publishing Co., 1896), M. L. and John Hudson Glasgow, p. 281](https://archive.org/details/biographicalport00unio/page/281/mode/1up). Martin’s sketch names him M. L., brother of G. L. and J. H. He was born on the homestead 6 June 1858. His 118 acres were part of his grandfather John’s original tract. The companion sketch explicitly identifies John Hudson Glasgow, born 17 March 1861, as a son of John and Sarah Leamer and brother of George.
+- [Commemorative Biographical Encyclopedia of the Juniata Valley, vol. I (J. M. Runk, 1897), John Glasgow of McVeytown, p. 623](https://archive.org/details/commemorativebio01cham/page/623/mode/1up). The merchant John was a son of Matthew Glasgow, a millwright from Huntingdon County. His Scottish grandfather’s children included Taylor near Bellwood, James near Taylor, John in Cambria, Richard near Glen Hope, Samuel near Three Springs, Jane and Matthew. Matthew bought the Copeland mills in 1833, moved west in 1847 and died at Pittsburgh on the return journey in May 1849 aged 62. Sarah Drake was his first wife and Ruth Corbin his second.
+- [Commemorative Biographical Record of Central Pennsylvania, part 2 (Chicago, J. H. Beers, 1898), A. J. Glasgow, p. 596](https://archive.org/details/commemorativebio02jhbe_0/page/596/mode/1up). Andrew’s grandfather John and his wife reportedly left Ireland in 1781. Their son William was born during the crossing, married Mary Femalman, lived at Wooster and later farmed near the county line. William died 7 February 1853 and Mary on 17 April 1893. Their children were Thomas, Margaret, A. J., George W., Sarah, Elizabeth, Martha and Anthony. Margaret was born 15 August 1827 and went to Missouri with Jackson Wilson. Andrew was born 15 September 1829 and stayed on the farm with Martha Spangler. Elizabeth, born in Cambria, married Sebastian Clow. Martha married William Charlston. George married Margaret Shaw.
+
+## Previous research
+
+The material below preserves the previous record and questions. The review dated 27 December 2026 supersedes earlier placements and percentages where they differ.
+
+### Earlier conclusion
 
 **Original will review — 24 October 2026:** The original will now proves that the Antis/Sinking Valley John had a son John. This independently supports the previously compiled report of a young emigrant son John. The Cambria adult’s reported 1777 Scottish generation, 1820 Allegheny Township household and central Pennsylvania continuity make him the leading checked identity for that son. The will supplies no residence, wife or age for its John, so identification with the Cambria adult remains a probable inference. Daill and Glasgow birthplace claims are not equated or verified. The original will names wife Margaret, sons Richard, William, John, Samuel, Matthew, James and Taylor, and daughters Hannah and Jane. James and Taylor receive the 322-acre, 72-perch home tract jointly, subject to Margaret’s support and the legacies, and are appointed executors. The register records probate and the grant to both executors on 12 March 1825. The will names no mother for the children, no Hunter maiden surname, and no Scottish father for its testator. The widow Margaret is not automatically each child’s mother. The exact percentage assesses the complete father–child identification and is subjective. The original establishes the named family roles; identification of later adults, precise vital dates, maternal parentage and earlier Scottish ancestry require their own evidence. No live WikiTree save or vital-field change is made.
 
@@ -19,29 +57,29 @@ Another unrecorded son John or a different Scottish immigrant remains possible. 
 <!-- site-audit-2026-10-07:overall-conclusion -->
 John Glasgow was born on 10 November 1777 at Daill, Argyll, and died on 21 May 1845 at Glasgow, Cambria County, Pennsylvania, according to his profile, which names his wife as Elizabeth Bell; he appears in the 1820 census of Allegheny Township, Cambria County. He is a possible match for the John Glasgow listed under Allegheny Township in a Huntingdon County election-meeting list of 1799, the township having passed from Huntingdon to Cambria County in 1804, but no record bridges the two. A father-and-son link with the John Glasgo who headed a Huntingdon County household in 1790 is only a hypothesis.
 
-## Additional newspaper originals — 5 October 2026
+### Additional newspaper originals — 5 October 2026
 
 John Glasgow, Allegheny Township list in Huntingdon County context, 1799: Profile exact birth 10 November 1777, Daill, Argyll, and death 21 May 1845, Glasgow, Cambria, Pennsylvania, fit the period. Its existing spouse has a profile-stated Huntingdon birthplace, a tree lead only; later Cambria locality and adult chronology make this a stronger regional candidate, without a direct bridge to the township list. Identity remains unresolved. Compatible candidates have chronology only, without an individual place, occupation or family bridge. These three John contexts may involve different men; the two Allegheny reprints are one list. No family or life-date change follows.
 
-## Source findings
+### Source findings
 
 John Glasgow is named under Allegheny Township in a township-grouped list accompanying Huntingdon County election-meeting material. Two issues repeat the same township list. Resolution V directs the proceedings to be signed by the chairman, secretary and citizens present; the township names follow Robert Galbraith, chairman. John is apparently a participating citizen, without an individually specified office or signature mark. This is Huntingdon County context, not modern Allegheny County; no family role is stated. Identity remains unresolved. Compatible candidates have chronology only, without an individual place, occupation or family bridge. These three John contexts may involve different men; the two Allegheny reprints are one list. [The North American (Philadelphia), 1799-09-10, p.3](https://www.newspapers.com/image/587806805/), [Pennsylvania Weekly Telegraph (Oracle of Dauphin and Harrisburgh Advertiser), 1799-09-18, p.2](https://www.newspapers.com/image/1140587856/)
 
-## Next questions
+### Next questions
 
 Inspect local tax, probate, land and original list/meeting records; compare the candidates’ own source evidence before attaching any occurrence.
 
 <!-- nir-2026-10-06-scotland-misc+us-1785-1799 -->
-## Newspaper identity review — 6 October 2026
+### Newspaper identity review — 6 October 2026
 
 - [The North American (Philadelphia), 1799-09-10, p.3](https://www.newspapers.com/image/587806805/): John Glasgow (participating citizen listed under Allegheny Township, Huntingdon County election meeting (1799)) — **possible** match. There is a township-level place continuity. Cambria County was created in 1804 from Huntingdon and Somerset Counties, and was 'originally divided into three townships, Allegheny, Cambria and Conemaugh' (Cambria County 'Origin of Cambria County'), so Allegheny Township was carried over from Huntingdon. Glasgow-664 (John Glasgow, b. 10 Nov 1777 per profile, d. 21 May 1845 at Glasgow, Cambria County; wife Elizabeth Bell, born Huntingdon) appears in the 1820 census of Allegheny Township, Cambria County (profile citation; confirmed in the USGenWeb 1820 Cambria transcription, which lists John and James Glasgow in Allegheny). He would have been about 21 in 1799. Name, township and region agree across 1799 and 1820. However, the USGenWeb 1790 Huntingdon County transcription shows a 'John Glasgo' head of household (1 male 16+, 5 males under 16, 1 female) already in Huntingdon County in 1790. That Sources: [USGenWeb Census Project, Huntingdon County, Pennsylvania, 1790 census transcription (page 116: John Glasgo)](https://www.us-census.org/pub/usgenweb/census/pa/huntingdon/1790/); [USGenWeb Census Project, Cambria County, Pennsylvania, 1820 census transcription, Allegheny Township (John and James Glasgow)](https://www.us-census.org/pub/usgenweb/census/pa/cambria/1820/allegheny.txt); [Cambria County, 'Origin of Cambria County' (formed 26 March 1804 from Huntingdon and Somerset; original townships Allegheny, Cambria, Conemaugh)](https://www.cambriacountypa.gov/download/97/origin-of-cambria-county/1288/origin-of-cambria-county.pdf)
 
-## Relationship assessment — newspaper identity review, 6 October 2026
+### Relationship assessment — newspaper identity review, 6 October 2026
 
 - John Glasgow (Allegheny Township, 1799) — possible same person as, or possible kin of — Glasgow-664 / unprofiled John Glasgo (Huntingdon County 1790): **research note only** (WikiTree now: not linked). No kinship is stated in the notice. The 1790 Huntingdon John Glasgo household had five boys under 16, and Glasgow-664 (b. c.1777) is later in the same Allegheny Township. A father–son connection is a hypothesis for the Huntingdon/Cambria tax and land records, not a proposal. ([The North American (Philadelphia), 1799-09-10, p.3](https://www.newspapers.com/image/587806805/))
 
 <!-- queue-record-integration-2026-10-17:start -->
-## Record findings and identity limits — 17 October 2026
+### Record findings and identity limits — 17 October 2026
 
 ### Possible John Glasgow, Allegheny Township list in Huntingdon County context, 1799
 John Glasgow is named under Allegheny Township in a township-grouped list accompanying Huntingdon County election-meeting material. ([The North American (Philadelphia), 1799-09-10, p.3](https://www.newspapers.com/image/587806805/).) ([Pennsylvania Weekly Telegraph (Oracle of Dauphin and Harrisburgh Advertiser), 1799-09-18, p.2](https://www.newspapers.com/image/1140587856/).)
@@ -52,7 +90,7 @@ This may concern [Glasgow-664](https://www.wikitree.com/wiki/Glasgow-664). Profi
 <!-- queue-record-integration-2026-10-17:end -->
 
 
-## Source findings — Huntingdon and Cambria, 17 October 2026
+### Source findings — Huntingdon and Cambria, 17 October 2026
 
 [John Glasgow-1549, contributed family account in the saved public WikiTree biography: John and Margaret Hunter travelled in 1781 with young sons Richard and John (2); reviewed 17 October 2026; underlying family source unidentified](https://www.wikitree.com/wiki/Glasgow-1549)
 
@@ -64,12 +102,12 @@ This may concern [Glasgow-664](https://www.wikitree.com/wiki/Glasgow-664). Profi
 
 [John S. Glasgow Jr., Glasgow-664, saved public WikiTree biography and family; reported 1777–1845 life and Elizabeth Bell household](https://www.wikitree.com/wiki/Glasgow-664)
 
-## Next questions — parentage
+### Next questions — parentage
 
 Inspect the cited Huntingdon will image 103 and adjacent continuation pages for John, the other named children, property descriptions and prior settlements. Trace the source behind the family account and inspect deeds, tax lists and any estate releases linking Sinking Valley to Allegheny/Cambria. Check the original 1790 and 1820 census pages and the basis of the younger John’s exact birthday and Daill birthplace. A named son in the will must still be identified with the Cambria adult; an omitted son is not by itself an exclusion. Keep the Scottish Richard/Ezekiel ancestry as a separate question.
 
 
-## Original Huntingdon will — 24 October 2026
+### Original Huntingdon will — 24 October 2026
 
 The original will now proves that the Antis/Sinking Valley John had a son John. This independently supports the previously compiled report of a young emigrant son John. The Cambria adult’s reported 1777 Scottish generation, 1820 Allegheny Township household and central Pennsylvania continuity make him the leading checked identity for that son. The will supplies no residence, wife or age for its John, so identification with the Cambria adult remains a probable inference. Daill and Glasgow birthplace claims are not equated or verified. The original will names wife Margaret, sons Richard, William, John, Samuel, Matthew, James and Taylor, and daughters Hannah and Jane. James and Taylor receive the 322-acre, 72-perch home tract jointly, subject to Margaret’s support and the legacies, and are appointed executors. The register records probate and the grant to both executors on 12 March 1825. The will names no mother for the children, no Hunter maiden surname, and no Scottish father for its testator. The widow Margaret is not automatically each child’s mother. The exact percentage assesses the complete father–child identification and is subjective. The original establishes the named family roles; identification of later adults, precise vital dates, maternal parentage and earlier Scottish ancestry require their own evidence. No live WikiTree save or vital-field change is made.
 

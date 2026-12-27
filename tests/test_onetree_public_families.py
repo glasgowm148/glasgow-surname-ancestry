@@ -41,6 +41,52 @@ class PublicFamiliesTests(unittest.TestCase):
                     perspectives={'Child-1': {'relationship': 'father'},
                                   'Father-1': {'relationship': 'son'}})
 
+    def test_current_historical_relative_outside_surname_can_keep_both_parents(self):
+        (self.site / 'data').mkdir()
+        child = 'Bride-1'
+        index = [dict(id=child, json_url='/people/bride-1.json', html_url='/people/bride-1.html')]
+        (self.site / 'data/people-index.json').write_text(json.dumps(index))
+        parents = [dict(id='record-father', relationship='father', assertion_id='A-father'),
+                   dict(id='Mother-1', relationship='mother', assertion_id='A-mother')]
+        for row in parents:
+            row.update(publication_status='approved', display='current', status='strongly_supported')
+        claims = [dict(assertion_id=r['assertion_id'], publication_status='approved',
+                       status=r['status'], source_ids=['will'], probability={'value': .97},
+                       people=[child, r['id']], lifecycle='current', display='current',
+                       perspectives={child: {'relationship': r['relationship']}},
+                       allow_new_relationship=True, working_selection=True, basis='Will')
+                  for r in parents]
+        subject = dict(id=child, birthDisplay='1740-01-01', parents=[
+            dict(role='mother', id='Mother-1', status='unmarked')])
+
+        def sync(person, entries=parents, private=False):
+            dossier = dict(id=child, private=private, relationships={'parents': entries})
+            (self.site / 'people/bride-1.json').write_text(json.dumps(dossier))
+            people = [person, dict(id='record-father', childrenRecorded=[]),
+                      dict(id='Mother-1', childrenRecorded=[])]
+            return self.run_sync(people, {}, assessments=claims), people
+
+        summary, items = sync(copy.deepcopy(subject))
+        self.assertEqual([child], summary['publicFamilyScopeIds'])
+        self.assertEqual([], summary['publicFamilyNewIds'])
+        self.assertEqual({'mother', 'father'}, {p['role'] for p in items[0]['parents']})
+        for p in items[0]['parents']:
+            self.assertEqual('strongly_supported', p['status'])
+        for p in items[1:]:
+            self.assertEqual([child], [r['id'] for r in p['childrenRecorded']])
+        prior = dict(subject, parents=[dict(role='father', id='Other-1')])
+        for args in [(prior,), (subject, parents, True), (dict(subject, born=1999),),
+                     (subject, parents + [dict(parents[0], id='Other-1')]),
+                     (subject, [dict(parents[0], display='alternative')]),
+                     (subject, [dict(parents[0], withheld=True)])]:
+            self.assertEqual([], sync(*copy.deepcopy(args))[0]['publicFamilyScopeIds'])
+        claims[0]['working_selection'] = False
+        self.assertEqual([], sync(copy.deepcopy(subject))[0]['publicFamilyScopeIds'])
+        attached = dict(subject, parents=[dict(role='father', id='record-father', status='unmarked')])
+        self.assertEqual([child], sync(copy.deepcopy(attached))[0]['publicFamilyScopeIds'])
+        claims[0]['source_ids'] = []
+        self.assertEqual([], sync(attached)[0]['publicFamilyScopeIds'])
+
     def test_qualitative_stepmother_does_not_change_biological_mother(self):
         mother = dict(id='Mother-1', role='mother', status='unmarked', inModel=True)
         people = [dict(id='Child-1', parents=[copy.deepcopy(mother)]),

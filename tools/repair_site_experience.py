@@ -46,7 +46,17 @@ def branch_navigation(branch, branches, hubs):
     return navigation + '</nav>'
 
 
-def repair_local_study_navigation(changed):
+def county_navigation(page, region_id, studies):
+    if region_id != 'scottish-families' or not any(row.get('county') for row in studies):
+        return page
+    try:
+        from tools.repair_research_groups import scottish_study_navigation
+    except ModuleNotFoundError:
+        from repair_research_groups import scottish_study_navigation
+    return scottish_study_navigation(page, studies)
+
+
+def repair_local_study_navigation(changed, *, branch_ids=None):
     """Refresh study links without rebuilding biographies or memberships."""
     path = WEB / 'assets/research/branches.json'
     branches = json.loads(path.read_text())
@@ -55,15 +65,20 @@ def repair_local_study_navigation(changed):
             branch['topic_ids'] = branch_topic_ids(branch, set())
     hubs = [b for b in branches if b['kind'] == 'region']
     for branch in branches:
+        if branch_ids is not None and branch['id'] not in branch_ids:
+            continue
         relative = f'branches/{branch["id"]}/index.html'
         page = (WEB / relative).read_text()
         if branch['kind'] == 'region':
             local = [b for b in branches if b['kind'] == 'place' and branch['id'] in b['topic_ids']]
             section = f'<section><h2>{LOCAL_STUDY_HEADING}</h2>' + cards(local) + '</section>' if local else ''
             page = re.sub(LOCAL_STUDY_SECTION_RE, lambda _: section, page, count=1, flags=re.S)
+            page = county_navigation(page, branch['id'], branches)
         else:
             page = re.sub(BRANCH_NAV_RE, lambda _: branch_navigation(branch, branches, hubs), page, count=1, flags=re.S)
         update(relative, page, changed)
+    if branch_ids is not None:
+        return
     update('assets/research/branches.json', json.dumps(branches, ensure_ascii=False, separators=(',', ':')) + '\n', changed)
     directory_path = WEB / 'assets/research/branches-directory.json'
     directory = json.loads(directory_path.read_text())
@@ -426,6 +441,7 @@ def repair_locality_page(page, branch, people):
 def repair_branches(changed):
     branches = json.loads((WEB / 'assets/research/branches.json').read_text())
     topic_ids = {t[0] for t in TOPICS}
+    studies = [b for b in branches if b.get('curatedResearch')]
     branches = [b for b in branches if b['id'] not in topic_ids and not b.get('curatedResearch')]
     people = {p['slug']: p for p in json.loads((WEB / 'assets/research/registry.json').read_text())}
     for slug, values in LOCALITY_PERSON_OVERRIDES.items():
@@ -444,7 +460,7 @@ def repair_branches(changed):
         person['branches'] = list(dict.fromkeys(assigned))
     curated = {
         'lisnagaver-rasharkin': 'Alexander and Mary Glasgow’s six-child family is documented through baptisms, census and later marriages. The current parentage study compares a Larne origin through older Alexander or younger James, with Adam of Inishrush as a possible collateral relative. The FT20271 connection to James J and the South Carolina household chronology make this a priority reconstruction; the immediate father and joining generation remain unresolved.',
-        'larne-kilwaughter': 'Early Larne and Kilwaughter records lead to the supported Robert–James–Archibald family and its South Carolina migration. Archibald’s missing 1800 boy fits Tennessee Robert, proposed father of James J. Separately, the older Larne ropemaker James is a viable candidate for Adam of Inishrush’s father. These positive family hypotheses require named succession or kinship records before the Irish and American branches can be joined.',
+        'larne-kilwaughter': 'Early Larne and Kilwaughter records lead to the supported Robert–James–Archibald family and its South Carolina migration. Archibald’s missing 1800 boy fits Tennessee Robert, proposed father of James J. Separately, Adam Glascow named at Inishrush in 1772 is the current uncertain working candidate for Adam of Inishrush’s father. The older Larne ropemaker James remains an alternative, not the selected candidate. These positive family hypotheses require named succession or kinship records before the Irish and American branches can be joined.',
         'early-scottish-records': 'Explore the early Scottish bearers through medieval records, Glasgow property transactions and Edinburgh testaments. Read each occurrence in its own setting, then follow the spouses, children and neighbours named by the documents. Shared names alone do not join these households into one pedigree.',
         'family-glasgow-3970': 'Robert Glaskow is documented at Larne in 1653, but no inspected record names his wife or child. This tree group leads into the Kilwaughter households and the later Robert Glasgow and Rachel Wilson family. Its early connecting relationships remain working hypotheses; the original records and current assessments explain where the evidence becomes firmer.',
     }
@@ -515,8 +531,8 @@ def repair_branches(changed):
         page = re.sub(r'/assets/repair/site\.css\?v=3\.1-repair-[12]', '/assets/repair/site.css?v=3.1-repair-1', page, count=1)
         page = re.sub(r'<main\b[\s\S]*?</main>', lambda _: body, page, count=1)
         page = re.sub(r'(<meta\b(?=[^>]*name="description")[^>]*content=")[^"]*', lambda m: m[1] + escape(hub['description'], quote=True), page, count=1)
-        update(f'branches/{hub["id"]}/index.html', page, changed)
-    update('assets/research/branches.json', json.dumps(branches + hubs, ensure_ascii=False, separators=(',', ':')), changed)
+        update(f'branches/{hub["id"]}/index.html', county_navigation(page, hub['id'], studies), changed)
+    update('assets/research/branches.json', json.dumps(branches + hubs + studies, ensure_ascii=False, separators=(',', ':')), changed)
     update('assets/research/registry.json', json.dumps(list(people.values()), ensure_ascii=False, separators=(',', ':')), changed)
     packed_path = WEB / 'assets/v3/registry-packed.json'
     packed = json.loads(packed_path.read_text())

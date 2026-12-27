@@ -136,13 +136,13 @@
     },
     "Glasgow-3897": {
       "current_sha256": "e81357b2dc5df7950f04fe6d2f816c32381d62914062fa89f9e462303aa2bfee",
-      "proposed_sha256": "bf733df01783487dd19091db48891735882bbab523d598a048e83bdbb3e082ae",
+      "proposed_sha256": "53fc5e9cadb5908ee9a3dcdff4453ad568ce09f2255577499444b7969480b6fa",
       "previous_proposed_sha256": "e81357b2dc5df7950f04fe6d2f816c32381d62914062fa89f9e462303aa2bfee",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage9-20261022/previous-proposals/Glasgow-3897.wiki",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-3897/father-confidence-2026-10-22i.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
+      "retained": "Retained the complete first biography, all citations and the additive 22 October father review. Removed only the second copy, which repeated the full earlier proposal without the review.",
       "restored_source_passage_count": 0,
       "reference_repairs": []
     },
@@ -532,7 +532,9 @@
     },
     "Glasgow-1579": {
       "current_sha256": "dc03431a990f89699c807a01a7bb97a267dd0168bb19006a1b057c4881ac0e6b",
-      "proposed_sha256": "6324feba49612fc8b1efe07cfb73d4efcce801a3b4d5f4a90d1f1a3c7c14b45a",
+      "proposed_sha256": "b72f121801b4bac7ccb8ed75dd6ac90205c790ef115d9821339457cbeac5f96d",
+      "replaced_source_keys_sha256": ["8a7d6e5955d52bb2dbc84812a9e41f1c1d6bbb8a76d72fd84a4c8be0e109bbe3"],
+      "citation_review_2026-12-10": "Expired Scotland’s People saved search replaced by a homepage link and source locator. The prior effective proposal was rechecked against the revised text and no substantive passages were removed.",
       "previous_proposed_sha256": "dc03431a990f89699c807a01a7bb97a267dd0168bb19006a1b057c4881ac0e6b",
       "previous_proposed_backup_path": "/Users/m/genealogy/wikitree-api-scrape/tmp/father-coverage9-20261022/previous-proposals/Glasgow-1579.wiki",
       "all_substantive_passages_accounted_for": true,

@@ -11,9 +11,9 @@ Last updated: 2026-11-30
 <!-- site-audit-2026-10-07:overall-conclusion -->
 The original testament places Helen’s death in November 1626. Her latterwill names her husband Peter Broun as sole executor and mentions her son Thomas, whose surname is difficult to read. Her bequests include children of a deceased William; his relationship to Helen and Thomas remains undetermined. The confirmation again calls Helen Peter’s spouse. The testament gives no identification of her parents. [Original manuscript reading](/research/transcriptions/helen-thankertoun-1627/).
 
-## Peter Broun’s original testament — 30 November 2026
+## Peter Broun’s original testament — revised 12 December 2026
 
-Peter Broun’s inventory names **John Broun in Biggar** as a witness and his latterwill refers to his children collectively. The court act records a wife as sole executrix. Her forename appears to be Bessie; her surname remains uncertain. Peter’s manuscript gives a January death date and a February latterwill date, both in 1628. The original identifies a Biggar associate but gives no names for Helen’s children or proof of her parents. [Original testament](/research/transcriptions/peter-broun-thankertoun-1628/).
+Peter Broun appointed his wife Bessie [Lepar?] sole executrix. He directed payment of debts and left a gift to William [Bo…]’s children. John Broun of Biggar witnessed the inventory. A William from Thankerton witnessed, and a William appears as surety. The surnames are unclear, so keep the identification with the children’s father open. The will is dated 1 February 1628. The opening appears to date Peter’s death to 2 February. The court act calls Bessie his wife, distinct from Helen, who died in 1626. See [CC14/5/3, images 3–4](/research/transcriptions/peter-broun-thankertoun-1628/).
 
 ## Source findings — Lanark testament index, 8 January 1627
 
@@ -60,4 +60,4 @@ NRS, Lanark Commissary Court, CC14/5/2, images 965–967, confirmed 8 January 16
 
 ## Thomas’s surname and the Helisgill comparison — 30 November 2026
 
-Image 966 expressly calls Thomas Helen’s son. His surname probably reads Stevin. The 5 November 1630 index entry for Thomas Steven in Helisgill, Lesmahagow, gives a candidate in the same county. An identification needs another link between the households, and the bounded WikiTree search found no supported match. [Thomas’s sourced draft](/research/subjects/lanark-testament-households-1624-1628/#thomas-stevin) · [Lanark testament index, p. 92](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=102).
+Image 966 expressly calls Thomas Helen’s son. Stevin and Spence are competing surname readings. The next bequest appears to be to a daughter Jonet. Her surname is also uncertain. The 5 November 1630 index entry for Thomas Steven in Helisgill, Lesmahagow, gives a candidate in the same county. An identification needs another link between the households, and the bounded WikiTree search found no supported match. [Thomas’s sourced draft](/research/subjects/lanark-testament-households-1624-1628/#thomas-stevin) · [Lanark testament index, p. 92](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=102).

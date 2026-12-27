@@ -1,8 +1,12 @@
 # Findings: [Andrew Glasgow of [Corsoun?] (Glasgow-3163)](https://www.wikitree.com/wiki/Glasgow-3163)
 
-Last updated: 2026-10-17
+Last updated: 26 December 2026
 
 ## Current conclusion
+
+Reviewed: 2026-12-26. The strongest modern identification of Andrew’s indexed Corstoun is **Corston in the Kirknewton district**. A 1632 charter pairs the land with Langtoun in Caldercleir. The 1598 testament remains the direct evidence for Andrew’s wife and children.
+
+**12 December 2026.** The inheritance clause on image 124 of CC8/8/32 names [Robert](/people/glasgow-4006.html), [Marion](/people/glasgow-4095.html), [Jonet](/people/glasgow-3183.html) and [Isobel](/people/glasgow-3336.html). The condition on Robert taking the land gives no birth year for Andrew. The date of the will does not exclude [Jonet Pady](/people/glasgow-3917.html) on age alone. No entry in the Pady title names Andrew.
 
 
 Current father assessment (29 October 2026): **25% (uncertain)** for [Glasgow-1093](https://www.wikitree.com/wiki/Glasgow-1093). See the father review of 29 October 2026 below.
@@ -249,3 +253,13 @@ Sources reused: [Maidment, Analecta Scotica I (1834), art.CXVI pp.395–396,399:
 The supplied CC8/8/32 image 124 continuation was inspected in both held PNG variants, including the lower will, attestation and confirmation. No additional John Glasgow or kin qualifier was securely recovered in this bounded attempt. That is a reading limit, not a statement that the unread words contain no further names. The known Robert and daughter clauses, possible pregnancy, James Stevinsoun adviser and Johne Sandelandis cautioner remain distinct from an identifying father clause.
 
 John Glasgow-1561's proposed father Andrew Glasgow-3163 remains **25% uncertain**. The original is held; it is not missing or awaiting digitisation. The exact tenure wording and several attestation names remain unresolved, and a complete transcription is still unfinished. Reopen this particular test on a deciphered family/tenure clause or an improved source copy, rather than repeating the same full-page inspection as a new search. No parent or vital field is changed. [John's working account](/people/glasgow-1561.html#research-findings) · [Andrew's testament account](/people/glasgow-3163.html#research-findings).
+
+## Corstoun and Langtoun in the same barony — 26 December 2026
+
+[The testament](/research/transcriptions/andrew-1598/) was made on 6 February 1597/8. Andrew died on 7 February and confirmation followed on 10 July 1598. The index reads **Corstoun, parish of Calder-Cleir, sheriffdom of Edinburgh**. [Grant, p. 108 (PDF p. 118)](https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up), indexes that same testament. The manuscript letters read provisionally as Corsoun. The index and original describe one event.
+
+A [royal grant of 17 November 1632](https://archive.org/details/registrummagnisi08scot/page/n718/mode/1up) associates a half share in Corstoun with Langtoun in the **barony of Caldercleir**, sheriffdom of Edinburgh. James Douglas, portioner of Over Gogar, received the grant after resignation by William, Earl of Morton. See *Register of the Great Seal* VIII, no. 2093, p. 711 (PDF p. 719), citing register LIV, fol. 48. [Norman Dixon, *The Placenames of Midlothian*, p. 222 (PDF p. 146)](https://spns.org.uk/wp-content/uploads/2017/11/The_Placenames_of_Midlothian_Norman_Dixon.pdf#page=146), equates this spelling with Corston in his Kirknewton section. He cites the same grant. His [account of the district](https://spns.org.uk/wp-content/uploads/2017/11/The_Placenames_of_Midlothian_Norman_Dixon.pdf#page=142) distinguishes the former East Calder parish from Mid Calder. Neither the farm boundary nor Andrew’s precise place of death is established.
+
+For a tenant trail, start with [James Lawrie in Corstoun, parish of Calder-Cleir, indexed 14 January 1622](https://archive.org/details/scottishrecordso02scotuoft/page/238/mode/1up), Grant, *Edinburgh Testaments* 1601–1700, p. 238 (PDF p. 254). The entry is nearly twenty-four years after Andrew’s will and lies closer to the expected succession than the Douglas grant. Check the testament for former occupiers, neighbours, rent arrears and debts. Compare [David Fairer in Corstoun, parish of Calder, 11 June 1638](https://archive.org/details/scottishrecordso02scotuoft/page/132/mode/1up), p. 132 (PDF p. 148), then [James Lyon in Corstoun, 4 December 1641](https://archive.org/details/scottishrecordso02scotuoft/page/257/mode/1up), p. 257 (PDF p. 273). The Lyon entry omits the parish. None of these names can safely fill a damaged name in Andrew’s will.
+
+The [Morton papers, GD150/740](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD150%2F740), catalogue entry for 3 July 1646 with sasine of 2 June 1648, concern William Douglas as heir of his father James in Corstoun and Langtoun. Only the catalogue description was available. Search the earlier deeds, rentals and tacks for Andrew, Elizat Stevinsoun and Robert. The family’s own succession would require an entry identifying a tenant or predecessor. The distinct Costoun rental in GD119/450 is a weaker lead.

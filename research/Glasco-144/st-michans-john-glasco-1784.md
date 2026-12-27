@@ -1,0 +1,5 @@
+# John Glasco: original St Michan’s baptism, 17 September 1784
+
+St Michan’s Roman Catholic parish, Dublin, baptisms, right-hand page of [IrishGenealogy original image 1032](https://www.irishgenealogy.ie/files/church/st.michans_mf_1726-1830_ba_1032.pdf), [register entry DU-RC-BA-682711](https://www.irishgenealogy.ie/view/?record_id=bc3c26166e-20786), NLI microfilm 08829/08 image 83. Original inspected signed out by the reviewer. John is the child of Thomas Glasco and Eliza Hynes; the sponsors are Philip Glasco and Eleanor Hynes. No occupation, street or kinship for the sponsors is recorded.
+
+The sponsor provides evidence of a Philip after the reported deaths of the two earlier namesakes in 1770 and 1772, conditional on verifying those death identities. Do not assign him to either existing Philip profile. The record independently names Hynes as the mother of this John; it does not alone identify her with the 1779 bride, specify which Thomas is the father, identify John as the Trinity student, or link the Duffy marriage to the Hynes household. No live family edit.

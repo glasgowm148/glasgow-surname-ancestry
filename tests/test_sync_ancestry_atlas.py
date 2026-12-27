@@ -505,6 +505,34 @@ class AtlasWorkingTests(unittest.TestCase):
                          {k: v for k, v in old['people'][1].items() if k != 'childrenRecorded'})
         self.assertCountEqual(reverted['childrenRecorded'], old['people'][1]['childrenRecorded'])
 
+    def test_working_mother_syncs_when_the_layout_uses_a_recorded_father(self):
+        father = dict(id='Father-1', role='father', status='strongly_supported')
+        edge = dict(parent='Father-1', type='recorded', role='father', semantic='parent', status=father['status'])
+        old = {'meta': {}, 'landmarks': [], 'sections': [], 'people': [
+            dict(id='Child-1', kind='person', name='Approved name', parents=[father], edge=edge),
+            dict(id='Father-1', kind='person', childrenRecorded=[{'id': 'Child-1'}]),
+            dict(id='Mother-1', kind='person', childrenRecorded=[{'id': 'Other-1'}])]}
+        fresh = deepcopy(old)
+        fresh['meta'].update(date='2026-12-26', publicFamilyScopeIds=['Child-1'],
+                             workingMotherIds=['Mother-1'], maternalHypotheses=1)
+        mother = dict(id='Mother-1', role='mother', status='probable', hypothesis=True)
+        fresh['people'][0]['name'] = 'Imported name'
+        fresh['people'][0]['parents'].append(mother)
+        fresh['people'][2]['childrenRecorded'].append(dict(id='Child-1', hypothesis=True))
+        result = overlay_model(old, fresh)
+        self.assertEqual(result['people'][0]['edge'], edge)
+        self.assertEqual(result['people'][0]['name'], 'Approved name')
+        self.assertCountEqual(result['people'][0]['parents'], [father, mother])
+        self.assertEqual(result['people'][2]['childrenRecorded'], fresh['people'][2]['childrenRecorded'])
+        self.assertEqual(overlay_model(result, fresh)['people'], result['people'])
+
+        withdrawn = deepcopy(old)
+        withdrawn['meta'].update(date='2026-12-27', publicFamilyScopeIds=['Child-1'],
+                                 workingMotherIds=[], maternalHypotheses=0)
+        reverted = overlay_model(result, withdrawn)
+        self.assertEqual(reverted['people'][0]['parents'], [father])
+        self.assertEqual(reverted['people'][2]['childrenRecorded'], [{'id': 'Other-1'}])
+
     def test_working_mother_is_reciprocal_and_can_be_withdrawn_independently(self):
         old = {'meta': {}, 'landmarks': [], 'sections': [], 'people': [
             {'id': '@root', 'kind': 'group'},

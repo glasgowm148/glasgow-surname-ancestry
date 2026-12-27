@@ -1,14 +1,14 @@
 {
-  "assessment_date": "2026-10-17",
-  "opening": "John Glasgow, born 10 April 1767, is identified with the John Glasco of Inishrush house 2 in 1831 at 94% confidence. Family Bibles, his 1847 letter and the Drimbolg church network support that identity. James Glasgow-1509, the older Larne ropemaker, is selected as a very uncertain working father at 18%, through the possible brotherhood with Adam Glasgow-3902 and Adam’s already uncertain father hypothesis. No mother is selected. The older unnamed Adam/Maria family remains a substantive alternative; Alexander Glasgow-951 is not attached as John’s child.",
+  "assessment_date": "2026-12-13",
+  "opening": "John Glasgow, born 10 April 1767, married Mary Arthur in 1798. In an 1847 letter from Ohio he recalled keeping bees at Inishrush. He was probably the John who sold a share of the Inishrush farm in 1831. John and Mary’s first son was Adam. A deed written in 1772 identifies an Adam Glasgow in that same village. Could he have been John’s father?",
   "position": {
-    "answer": "The Inishrush adult identity is 94%; the selected James father is a separate 18% hypothesis, conditional on the Adam/John family comparison.",
+    "answer": "The identification of the 1831 seller with John of Ohio is strong. The identity of his father is much less certain. The older Adam is the leading candidate. Neither parent is proved.",
     "points": [
       "The family Bible records John's birth, marriage and nine children but names no parents and contains no Alexander.",
       "The 1831 Inishrush household closely fits the surviving Bible family after married or deceased children are accounted for.",
       "A second family Bible and John's 1847 letter independently connect this family to Inishrush and the Drimbolg Reformed Presbyterian network.",
       "The 1830 Ohio census household is not this John: its head was aged 40–49, while John was 63.",
-      "The 18% James father is a new working connection from existing evidence. Adam’s 27% James father and the proposed brotherhood are correlated assumptions; no parent is named in John’s Bible."
+      "The first son’s name fits the earlier Adam. This is a naming clue. The 1831 document names a grandfather for the other farmer only."
     ]
   },
   "record_rows": [
@@ -17,7 +17,7 @@
       "association": "John and Mary Glasgow family Bible",
       "date": "1797–1886 annotations",
       "place": "Family register",
-      "source_url": "https://hiltner.com/mckeown/getperson.php?personID=I368&tree=tree1",
+      "source_url": "https://hiltner.com/mckeown/histories/8479.jpeg",
       "status": "Original family register images inspected",
       "note": "Records John's birth on 10 April 1767, marriage to Mary on 21 May 1798 and nine children. It names no parents and contains no Alexander.",
       "role": "Subject and father"
@@ -48,8 +48,8 @@
       "date": "20 March 1847",
       "place": "Transatlantic family correspondence",
       "source_url": "https://www.hiltner.com/mckeown/documents/John%20Glasgow%20letter%20to%20Jane%20Glasgow%20Gray%203-20-1847.pdf",
-      "status": "Original letter transcript inspected",
-      "note": "John recalled family beekeeping at Inishrush and relayed news from the local Glasgow–Mulhollan–Barkly network.",
+      "status": "Original letter inspected",
+      "note": "John compared the larger number of bees in Ohio with those he remembered at Inishrush. The letter also reports local news from the Glasgow, Mulhollan and Barkly families.",
       "role": "Writer"
     },
     {
@@ -71,6 +71,36 @@
       "status": "Full-view original volume searched; bounded negative",
       "note": "Pages 375–379 and the volume search contain no John Glasgow obituary. The final obituary group names four other people.",
       "role": "Post-death obituary search"
+    },
+    {
+      "record_id": "census-ohio-guernsey-1850-arthur",
+      "association": "Arthur Glasgow’s household, 1850 census, p. 494, family 1538",
+      "date": "16 October 1850",
+      "place": "Londonderry Township, Guernsey County, Ohio",
+      "source_url": "https://archive.org/details/populationschedu0684unix/page/n742/mode/1up",
+      "status": "Original census image inspected",
+      "note": "Arthur, aged 35, is the farmer with $2,000 of real estate. No occupation is entered for John, aged 83. Mary was recorded as 70.",
+      "role": "Household member"
+    },
+    {
+      "record_id": "innisrush-huey-ellis-1772-192358",
+      "association": "Alexander and Hercules Huey to Henry Ellis",
+      "date": "27 June 1772",
+      "place": "Inishrush, Tamlaght O’Crilly",
+      "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W",
+      "status": "Registered memorial",
+      "note": "The Hueys described Adam Glascow’s farm to their north and his village garden to their east. His age and family are unstated.",
+      "role": "Possible father in the same village"
+    },
+    {
+      "record_id": "innisrush-bay-glasgow-smith-1831-276",
+      "association": "John and Adam Glasgow to Washington Smith",
+      "date": "29 December 1831",
+      "place": "Inishrush, Tamlaght O’Crilly",
+      "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SSN-P",
+      "status": "Registered memorial",
+      "note": "The two farmers had divided the Wilson land. Adam was called grandson and heir of John Wilson. Neither the father nor the relationship between the two men is specified.",
+      "role": "Probable vendor of the Inishrush share"
     }
   ],
   "evidence_questions": [
@@ -91,13 +121,15 @@
     {
       "id": "parents",
       "title": "Do the records identify John's parents or a brother Adam?",
-      "answer": "James Glasgow-1509 is selected as John’s very uncertain father at 18%, conditional on John and Adam being brothers and on Adam’s existing uncertain James father. No record names John’s parents; no mother is selected.",
+      "answer": "The working choice is Adam Glasgow, written Glascow in the 1772 deed, at an uncertain 30%. James of Larne remains an alternative at 18%. The suggestion that James’s reported wife Janet Shutter was John’s mother relied on that family grouping. No mother is selected.",
       "records": [
         "bible-john-mary",
-        "census-inishrush-1831"
+        "census-inishrush-1831",
+        "innisrush-huey-ellis-1772-192358",
+        "innisrush-bay-glasgow-smith-1831-276"
       ],
-      "reasoning": "The two men headed separate Inishrush households and shared a local religious and social network. Naming patterns suggest an older Adam and Maria, but no record supplies a kin term or shared parent. The preferred named James comparison extends the already selected Adam family. John’s Adam–James–John and Rose–Maria child names also favour an unnamed older Adam/Maria alternative, so this remains a weak choice among competing family models.",
-      "limitation": "Naming and the shared local family network support a tentative comparison. They do not establish its degree, and the two conditional assumptions are not independent evidence.",
+      "reasoning": "The two farmers divided the Wilson land and shared a tenant. The older Adam held a farm and village garden in 1772. John and Mary recorded their first son Adam on 7 July 1804. Their third son was John. Both names fit one Scottish naming tradition.",
+      "limitation": "The deed gives no ages or fathers. A boy could have held inherited land. Cousins could have divided property and a first son might have been named for an uncle. The percentages are judgments about competing explanations.",
       "missing": "A church, estate, deed, probate or family record that directly names a parent or sibling."
     },
     {
@@ -110,6 +142,18 @@
       "reasoning": "The full-view volume, its search results and the final obituary pages following John's 23 December 1851 death were inspected.",
       "limitation": "This is a bounded negative for volume 15; it cannot exclude a brief unindexed notice elsewhere in the periodical.",
       "missing": "Guernsey County probate-case indexes and the congregation's underlying admissions or session records."
+    },
+    {
+      "id": "ohio-farmer",
+      "title": "Who was called a farmer in Ohio?",
+      "answer": "The 1850 enumerator entered the occupation against Arthur. John’s occupation was left blank.",
+      "records": [
+        "letter-john-1847",
+        "census-ohio-guernsey-1850-arthur"
+      ],
+      "reasoning": "Three years before the census John wrote about Arthur caring for him and Mary. The three were still together in 1850.",
+      "limitation": "The 1850 household gives no occupation for John in 1796 and no evidence of a flax crop.",
+      "missing": "A named Irish farm or lease connecting this John to the particular award."
     }
   ],
   "record_evidence": {
@@ -130,14 +174,14 @@
         "limitation": "It does not name John's parents."
       },
       "letter-john-1847": {
-        "recorded_statement": "John recalled family life at Inishrush and relayed detailed news from its local network.",
+        "recorded_statement": "John remembered keeping bees at Inishrush. By 1847 the family kept more in Ohio. He reported that Arthur cared for him and Mary.",
         "relevance": "Directly associates the emigrant John with Inishrush.",
         "limitation": "The reported local James remains an identity inference."
       }
     },
     "parents": {
       "bible-john-mary": {
-        "recorded_statement": "The register begins with John and Mary and their children.",
+        "recorded_statement": "After three daughters the first son recorded was Adam, born 7 July 1804. The next sons were James and John.",
         "relevance": "Its child order supports a naming-pattern hypothesis.",
         "limitation": "It names neither spouse's parents."
       },
@@ -145,6 +189,16 @@
         "recorded_statement": "John and Adam headed separate households in the same townland.",
         "relevance": "Supports association and excludes a single household.",
         "limitation": "No kinship is stated."
+      },
+      "innisrush-huey-ellis-1772-192358": {
+        "recorded_statement": "The Hueys described Adam Glascow’s farm to their north and his village garden to their east.",
+        "relevance": "An Adam held property in Inishrush thirty-two years before the first son was born.",
+        "limitation": "His age and family are unstated."
+      },
+      "innisrush-bay-glasgow-smith-1831-276": {
+        "recorded_statement": "The two farmers had divided the Wilson land. Adam was called grandson and heir of John Wilson.",
+        "relevance": "The two men shared a tenant and had a common interest in a village property.",
+        "limitation": "Neither the father nor the relationship between the two men is specified."
       }
     },
     "death-notice": {
@@ -152,6 +206,18 @@
         "recorded_statement": "The final obituary group names Catherine Kennedy, Elizabeth Carson, Hannah Walker and Ebenezer Craig, not John Glasgow.",
         "relevance": "Closes the specifically identified denominational volume as a formal-obituary source.",
         "limitation": "A short unindexed notice elsewhere is not excluded."
+      }
+    },
+    "ohio-farmer": {
+      "letter-john-1847": {
+        "recorded_statement": "John and Mary were cared for by Arthur in Ohio.",
+        "relevance": "Identifies the family relationship before the census.",
+        "limitation": "The letter concerns bees and family news. It does not describe a flax award."
+      },
+      "census-ohio-guernsey-1850-arthur": {
+        "recorded_statement": "Arthur, 35, farmer, real estate $2,000. John, 83, and Mary, 70, in the same household.",
+        "relevance": "Places the older couple with Arthur in 1850.",
+        "limitation": "The census names the occupants without giving their relationships. The blank beside John cannot rule out earlier farming."
       }
     }
   },
@@ -194,6 +260,16 @@
     }
   ],
   "completed_searches": [
+    {
+      "date": "2026-12-13",
+      "search": "Family register and the Inishrush deeds of 1772 and 1831",
+      "result": "The first son’s name coincides with a farmer in the village in 1772. The 1831 deed identifies only the younger Adam as a grandson of Wilson."
+    },
+    {
+      "date": "2026-12-12",
+      "search": "John’s 1847 letter and the 1850 household in Guernsey County",
+      "result": "Compared the direction of the bee reference and read the occupation column on lines 17–25 of p. 494."
+    },
     {
       "date": "2026-09-12",
       "search": "John and Mary Glasgow family Bible images",

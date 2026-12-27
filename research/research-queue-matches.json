@@ -2875,12 +2875,12 @@
     },
     "subject-rathmalton-1673-margaret-glasgow": {
       "id": "subject-rathmalton-1673-margaret-glasgow",
-      "status": "compatible_candidate",
+      "status": "matched",
       "profile_ids": [
-        "Glasgow-3186"
+        "Glasgow-4499"
       ],
-      "assessment": "Betham’s manuscript pedigree of Archibald Glasgow, Rathmalton clerk, whose will was dated April 1673, expressly names Margaret as his only daughter, married to an unnamed Cairns, with son Thomas Cairns. This proves the documentary father–daughter pair. Glasgow-3186, wife of George Lyell in South Leith in 1633, remains a candidate because a later Cairns marriage is possible, but no marriage or household bridge is proved. The Scottish Archibald profile identity remains qualified; no profile father upgrade follows. Glasgow-1523’s cited 1638 baptism names father William Glasgow, a concrete father conflict; its guessed 1642 death is not evidence. Working-model review, 16 October 2026: Select William Glasgow-3075, the Leith mealmaker, as the low-confidence working father of Margaret Glasgow-3186, indexed marrying George Lyell at South Leith on 28 November 1633. William’s household is documented at Leith, with a proposed 10 July 1610 local marriage and a son Archibald baptised in 1618, securely linked to the adult mealmaker by the 1639 apprenticeship and 1647 service of heir. A daughter marrying in 1633 fits that established household generation. Shared surname, the same parish and a coherent marriage/child generation favour this named household over a newly invented father. No source calls Margaret his daughter. Her circa-1610 birth remains an inherited estimate and supplies no independent evidence of William’s paternity. Retain the strongest specific alternative: Betham’s pedigree of Archibald Glasgow, Rathmalton clerk, whose will was dated April 1673, names Margaret as his only daughter, wife of an unnamed Cairns and mother of Thomas Cairns. The documentary father–daughter relationship is explicit, but identifying that Margaret with Glasgow-3186 remains unproved. A first Lyell marriage in 1633 permits a later Cairns marriage. The preferred William placement avoids requiring that unproved Scottish–Irish identity and remarriage. It also avoids tension with the probable identification of Archibald Glasgow-1101 as the child baptised in Glasgow in 1614 and the 1635 graduate: that child would be an implausible father of a 1633 bride. This is a ranking consideration, not an exclusion: the Scottish identity is unproved, and a baptism is not necessarily an infant’s birth. The new uncertain William field must not be used as a concrete father conflict to reject the Rathmalton candidate. A different South Leith Glasgow father also remains possible. No mother is selected: Catherine Fraith/Fraser’s 1610 bride identity and Christian Scot’s separate Glasgow household remain qualified. William’s testament names Archibald as lawful son and sole executor, not only child; omission of Margaret neither excludes her nor proves kinship. Revalidated 17 October 2026 against maintained profile evidence; source readings and earlier search dates are inherited unless an explicit fresh getProfile is listed.",
-      "reviewed_on": "2026-10-17",
+      "assessment": "Betham names Margaret as the only daughter of Archibald of Rathmalton and shows her with her Cairns husband and their son Thomas. The live profile Glasgow-4499 describes this family and links her to Archibald. Nothing yet identifies her with the South Leith bride, Glasgow-3186.",
+      "reviewed_on": "2026-12-13",
       "source_refs": [
         {
           "title": "Archibald Glasgow’s will abstract names his eldest son Thomas",
@@ -3057,14 +3057,23 @@
       "record_mappings": [
         {
           "finding_id": "will-archibald-rathmalton-1673-betham",
-          "status": "compatible_candidate",
+          "status": "matched",
           "profile_ids": [
-            "Glasgow-3186"
+            "Glasgow-4499"
           ],
-          "assessment": "Betham’s manuscript pedigree of Archibald Glasgow, Rathmalton clerk, whose will was dated April 1673, expressly names Margaret as his only daughter, married to an unnamed Cairns, with son Thomas Cairns. This proves the documentary father–daughter pair. Glasgow-3186, wife of George Lyell in South Leith in 1633, remains a candidate because a later Cairns marriage is possible, but no marriage or household bridge is proved. The Scottish Archibald profile identity remains qualified; no profile father upgrade follows. Glasgow-1523’s cited 1638 baptism names father William Glasgow, a concrete father conflict; its guessed 1642 death is not evidence."
+          "assessment": "Betham names Margaret as the only daughter of Archibald of Rathmalton and shows her with her Cairns husband and their son Thomas. The live profile Glasgow-4499 describes this family and links her to Archibald. Nothing yet identifies her with the South Leith bride, Glasgow-3186."
         }
       ],
       "profile_checks": [
+        {
+          "id": "Glasgow-4499",
+          "capture_path": "research/Glasgow-4499/findings.md",
+          "checked_on": "2026-12-13",
+          "capture_kind": "Live WikiTree profile and Betham pedigree",
+          "maintained_dossier": "/people/glasgow-4499.html",
+          "vitals": "Born before April 1673",
+          "family": "Daughter of Archibald, wife of a Cairns, mother of Thomas Cairns."
+        },
         {
           "id": "Glasgow-3186",
           "capture_path": "research/queue-match-audit-2026-09-30/older-drafts.json",
@@ -3227,6 +3236,24 @@
             "research/queue-match-audit-2026-09-30/older-drafts.json",
             "research/queue-resolution-2026-09-30/older-records.json",
             "research/ancestry-connections/stevenston-leith-working-family-2026-10-16.md"
+          ]
+        },
+        {
+          "status": "compatible_candidate",
+          "profile_ids": [
+            "Glasgow-3186"
+          ],
+          "assessment": "Betham’s manuscript pedigree of Archibald Glasgow, Rathmalton clerk, whose will was dated April 1673, expressly names Margaret as his only daughter, married to an unnamed Cairns, with son Thomas Cairns. This proves the documentary father–daughter pair. Glasgow-3186, wife of George Lyell in South Leith in 1633, remains a candidate because a later Cairns marriage is possible, but no marriage or household bridge is proved. The Scottish Archibald profile identity remains qualified; no profile father upgrade follows. Glasgow-1523’s cited 1638 baptism names father William Glasgow, a concrete father conflict; its guessed 1642 death is not evidence. Working-model review, 16 October 2026: Select William Glasgow-3075, the Leith mealmaker, as the low-confidence working father of Margaret Glasgow-3186, indexed marrying George Lyell at South Leith on 28 November 1633. William’s household is documented at Leith, with a proposed 10 July 1610 local marriage and a son Archibald baptised in 1618, securely linked to the adult mealmaker by the 1639 apprenticeship and 1647 service of heir. A daughter marrying in 1633 fits that established household generation. Shared surname, the same parish and a coherent marriage/child generation favour this named household over a newly invented father. No source calls Margaret his daughter. Her circa-1610 birth remains an inherited estimate and supplies no independent evidence of William’s paternity. Retain the strongest specific alternative: Betham’s pedigree of Archibald Glasgow, Rathmalton clerk, whose will was dated April 1673, names Margaret as his only daughter, wife of an unnamed Cairns and mother of Thomas Cairns. The documentary father–daughter relationship is explicit, but identifying that Margaret with Glasgow-3186 remains unproved. A first Lyell marriage in 1633 permits a later Cairns marriage. The preferred William placement avoids requiring that unproved Scottish–Irish identity and remarriage. It also avoids tension with the probable identification of Archibald Glasgow-1101 as the child baptised in Glasgow in 1614 and the 1635 graduate: that child would be an implausible father of a 1633 bride. This is a ranking consideration, not an exclusion: the Scottish identity is unproved, and a baptism is not necessarily an infant’s birth. The new uncertain William field must not be used as a concrete father conflict to reject the Rathmalton candidate. A different South Leith Glasgow father also remains possible. No mother is selected: Catherine Fraith/Fraser’s 1610 bride identity and Christian Scot’s separate Glasgow household remain qualified. William’s testament names Archibald as lawful son and sole executor, not only child; omission of Margaret neither excludes her nor proves kinship. Revalidated 17 October 2026 against maintained profile evidence; source readings and earlier search dates are inherited unless an explicit fresh getProfile is listed.",
+          "reviewed_on": "2026-10-17",
+          "record_mappings": [
+            {
+              "finding_id": "will-archibald-rathmalton-1673-betham",
+              "status": "compatible_candidate",
+              "profile_ids": [
+                "Glasgow-3186"
+              ],
+              "assessment": "Betham’s manuscript pedigree of Archibald Glasgow, Rathmalton clerk, whose will was dated April 1673, expressly names Margaret as his only daughter, married to an unnamed Cairns, with son Thomas Cairns. This proves the documentary father–daughter pair. Glasgow-3186, wife of George Lyell in South Leith in 1633, remains a candidate because a later Cairns marriage is possible, but no marriage or household bridge is proved. The Scottish Archibald profile identity remains qualified; no profile father upgrade follows. Glasgow-1523’s cited 1638 baptism names father William Glasgow, a concrete father conflict; its guessed 1642 death is not evidence."
+            }
           ]
         }
       ]
@@ -43919,11 +43946,11 @@
       ]
     },
     "subject-carnwath-1524-1532-john-quothquan": {
-      "status": "compatible_candidate",
+      "status": "matched",
       "profile_ids": [
-        "Glasgow-1095"
+        "Glasgow-4531"
       ],
-      "assessment": "Select Glasgow-1095 provisionally as the leading existing older-John comparison, using only the Saltmarket record-defined account maintained on its linked free-space page. Its approximate 1475/1480 chronology permits a 1525–1532 tenant career and the later Glasgow title sequence; the current profile is a mixed-generation placeholder, so the identification stays possible. John-1093 is a real rival, married by 1534 with an inferred circa-1510 birth; there is no concrete age exclusion. Hirmanscheillis John-3181 and Corsankell son John-3193 remain weaker long-career alternatives, not excluded merely by their estimates. The current Hirmanscheillis dossier supersedes the input's November death reading with a qualified March reading; no alleged Andrew son is used. Consolidate all Quothquan John entries through October 1532; do not infer kinship with Thomas or a descent to James-3910.",
+      "assessment": "John’s tenancy and the two Upper Quothquan cases are recorded under Glasgow-4531. The older Saltmarket man (Glasgow-1095) remains a possible identity. William’s son (Glasgow-1093) would have been about 15 in 1525 on his estimated dates. No lease, title or named relative establishes a match or a particular degree of kinship.",
       "source_refs": [
         {
           "title": "William Croft Dickinson (ed.), Court Book of the Barony of Carnwath 1523–1542 (1937), printed pp.31–32, 35–36 and Appendix B p.cxix; PDF 160–161",
@@ -43943,6 +43970,7 @@
         }
       ],
       "searches_performed": [
+        "14 December 2026. WikiTree returned no suggested matches at the estimated date. Compared the earlier candidate review and local catalogue. Kept the two Saltmarket comparisons open. Verified Glasgow-4531 after creation.",
         "Revalidated maintained documentary account and actual public candidate dossiers on 17 October 2026; prior searches below are inherited, not new live searches.",
         "Reviewed the local public people index for early and undated John, Robert, William and Thomas candidates; no existing Carnwath documentary draft was found.",
         "Live WikiTree searchPerson, all result pages, 15 October 2026: John + Glasgow 446 matches; Jhone 0; Thomas 125; Robert 209; William 301. These totals include unavailable/private or different-surname results, which are not a claim of public historical biographies reviewed. Only public non-living historical candidates were assessed.",
@@ -43953,33 +43981,33 @@
         {
           "record": "14 March 1524/25: Jhon of Glesquho is among men fined for failure to appear at the head court. On 15 March [1525/26], Jhon Glesquho is explicitly included among all the tenants of Quodquen, again for nonappearance. The latter heading omits the year; the bracketed year follows Appendix B.",
           "profile_ids": [
-            "Glasgow-1095"
+            "Glasgow-4531"
           ],
-          "status": "compatible_candidate",
+          "status": "matched",
           "qualification": "Printed transcription visually checked 15 October 2026; original manuscript not inspected. Court years are read with Dickinson’s cautious Appendix B schedule, not inferred solely from page order."
         },
         {
           "record": "6 February 1531/32: Costin Thomsone stands surety for Jhone Glasgw’s goods. The same court names Jhone of Glasgw among Upper Quothquan tenants who forcibly recovered seized property from the barony officer after he reached Libberton. After their nonappearance and witness evidence, the court decreed forfeiture of their tenancies, holdings and movable goods on the lord’s lands, with imprisonment for a year at his will. This records a decree, not proof that imprisonment was carried out.",
           "profile_ids": [
-            "Glasgow-1095"
+            "Glasgow-4531"
           ],
-          "status": "compatible_candidate",
+          "status": "matched",
           "qualification": "Printed transcription visually checked 15 October 2026; original manuscript not inspected. Court years are read with Dickinson’s cautious Appendix B schedule, not inferred solely from page order."
         },
         {
           "record": "8 October 1532: Jhone Glasgw appears with the Upper Quothquan group in a judgment for breaking an arrestment on malt belonging to James Atzesone, held in Robert Cowan’s barn at Libberton.",
           "profile_ids": [
-            "Glasgow-1095"
+            "Glasgow-4531"
           ],
-          "status": "compatible_candidate",
+          "status": "matched",
           "qualification": "Printed transcription visually checked 15 October 2026; original manuscript not inspected. Court years are read with Dickinson’s cautious Appendix B schedule, not inferred solely from page order."
         },
         {
-          "record": "The remaining indexed John passages include tenant nonappearance on May 1526 (day unresolved) and 22 January 1526/27, followed by a claim against Jhone Kello on 13 October 1530, deferred to the next court. The last record gives an adversary, not a relative. The recurring tenant names support the consolidated local identity but do not prove an inherited tenancy. The May header prints 15 May while Appendix B lists 26 May; no exact day is adopted.",
+          "record": "John missed court on 15 May 1526 and 22 January 1526/27. On 13 October 1530 his claim against Jhone Kello was deferred to the next court. The last record gives an adversary, not a relative. The recurring tenant names support the consolidated local identity but do not prove an inherited tenancy. The heading on p. 40 dates the sitting to 15 May 1526. John is named on p. 41. The order concerning work at Newmains and payment of rent follows on p. 42. The separate sitting of 26 May begins on p. 43. Appendix B lists both dates.",
           "profile_ids": [
-            "Glasgow-1095"
+            "Glasgow-4531"
           ],
-          "status": "compatible_candidate",
+          "status": "matched",
           "qualification": "Printed name-bearing passages and relevant continuations visually checked 15 October 2026; original manuscript uninspected. Dates follow Dickinson’s cautious Appendix B. Repeated entries for one court are not separate events."
         }
       ],
@@ -43987,9 +44015,10 @@
         "Glasgow-1095",
         "Glasgow-1093",
         "Glasgow-3181",
-        "Glasgow-3193"
+        "Glasgow-3193",
+        "Glasgow-4531"
       ],
-      "reviewed_on": "2026-10-17",
+      "reviewed_on": "2026-12-14",
       "review_report": "research/queue-review-2026-10-17/early-families.json",
       "canonical_groups": [
         "identity:carnwath-1524-1532:subject-carnwath-1524-1532-john-quothquan"
@@ -44132,9 +44161,11 @@
       ]
     },
     "subject-carnwath-1524-1532-thomas-quothquan": {
-      "status": "no_compatible_profile",
-      "profile_ids": [],
-      "assessment": "No compatible early Thomas profile was found in the inherited complete Thomas+Glasgow result review. The actual dossiers for Thomas-3943 (Dublin death 1725) and Thomas-3176 (Calton death 1886) cannot represent a living adult in 1528; no unsupported estimated birthday is needed for those exclusions. Consolidate the five dated court meetings and repeated entries as one Quothquan tenant, not one person per page. A full sourced draft is supplied from the visually verified printed court book; John is a possible local relative with no chosen degree, and no descent to the seventeenth-century Quothquan weaver is asserted.",
+      "status": "matched",
+      "profile_ids": [
+        "Glasgow-4528"
+      ],
+      "assessment": "The name Thomas Gleschow, the Quothquan tenancy and all five hearings match Glasgow-4528. The Thomas mentioned in the 1650 inventory belongs to a later generation.",
       "source_refs": [
         {
           "title": "William Croft Dickinson (ed.), Court Book of the Barony of Carnwath 1523–1542 (1937), printed pp.64–65, index p.217; Appendix B p.cxx; PDF 193–194",
@@ -44146,6 +44177,7 @@
         }
       ],
       "searches_performed": [
+        "Compared the live profile and the printed court book on 14 December 2026. Verified the saved biography and map.",
         "Revalidated maintained documentary account and actual public candidate dossiers on 17 October 2026; prior searches below are inherited, not new live searches.",
         "Reviewed the local public people index for early and undated John, Robert, William and Thomas candidates; no existing Carnwath documentary draft was found.",
         "Live WikiTree searchPerson, all result pages, 15 October 2026: John + Glasgow 446 matches; Jhone 0; Thomas 125; Robert 209; William 301. These totals include unavailable/private or different-surname results, which are not a claim of public historical biographies reviewed. Only public non-living historical candidates were assessed.",
@@ -44154,24 +44186,29 @@
       "canonical_group": "identity:carnwath-1524-1532:subject-carnwath-1524-1532-thomas-quothquan",
       "record_mappings": [
         {
-          "record": "7 February 1527/28: Thomas Gleschow is listed with Quothquan tenants fined for nonappearance in a case concerning breach of the lord’s judicial prohibition (called his “fence” in the text). The heading says 1527; Dickinson’s Appendix B assigns the court to 1527/28.",
-          "profile_ids": [],
-          "status": "no_compatible_profile",
+          "record": "On 7 February 1528 the Carnwath court fined Thomas Gleschow and other Quothquan tenants for missing a hearing. Lord Somerville had forbidden farming Newmains without his consent and ordered the tenants to hold back rent until he was paid.",
+          "profile_ids": [
+            "Glasgow-4528"
+          ],
+          "status": "matched",
           "qualification": "Printed transcription visually checked 15 October 2026; original manuscript not inspected. Court years are read with Dickinson’s cautious Appendix B schedule, not inferred solely from page order."
         },
         {
-          "record": "The remaining Thomas passages belong to five court meetings in all: 7 and 23 February 1527/28, 10 March 1527/28, 27 March 1528 and 20 May 1528. The February and 10 March meetings are entered twice. At the 27 March court Thomas is included in the tenant group adjudged to have broken two judicial prohibitions: cultivating Newmains while restricted and paying rents out despite an arrestment. Fines and imprisonment for a year at the lord’s will were decreed; actual imprisonment is not established. These proceedings name no Glasgow relative.",
-          "profile_ids": [],
-          "status": "no_compatible_profile",
+          "record": "After hearings on 7 and 23 February and 10 March, the jury found on 27 March that the tenants had ploughed, harrowed and sown Newmains and paid out their rent. Each faced a fine and a year in prison at the lord’s discretion. The book does not say whether Thomas served time. On 20 May the court met by Cowthally Wood and again listed Thomas among the absent tenants.",
+          "profile_ids": [
+            "Glasgow-4528"
+          ],
+          "status": "matched",
           "qualification": "Printed name-bearing passages and relevant continuations visually checked 15 October 2026; original manuscript uninspected. Dates follow Dickinson’s cautious Appendix B. Repeated entries for one court are not separate events."
         }
       ],
       "candidate_profiles_read": [
         "Glasgow-3943",
-        "Glasgow-3176"
+        "Glasgow-3176",
+        "Glasgow-4528"
       ],
-      "draft_path": "research/queue-review-2026-10-17/drafts/early-families/1528_Scotland_Quothquan_Thomas_Glasgow.md",
-      "reviewed_on": "2026-10-17",
+      "draft_path": "research/Glasgow-4528/court-and-map-2026-12-14.wiki",
+      "reviewed_on": "2026-12-14",
       "review_report": "research/queue-review-2026-10-17/early-families.json",
       "canonical_groups": [
         "identity:carnwath-1524-1532:subject-carnwath-1524-1532-thomas-quothquan"

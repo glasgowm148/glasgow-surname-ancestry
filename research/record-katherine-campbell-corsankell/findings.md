@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+On 14 December 2026 the WikiTree profiles were checked together. [Katherine Campbell](/people/campbell-84306.html) is linked as wife of [James elder](/people/glasgow-1168.html) and as the uncertain mother of [James younger](/people/glasgow-3921.html). The record does not establish John’s or Matthew’s mother. See the [Corsankell household study](/branches/research-corsankell-household/#chapter-katie-campbell-household).
+
 Katherine Campbell, called Katie in the historical study, shared a Corsankell holding with James Glasgow elder. Cross identifies her as his wife and describes the younger James as their son. The spouse relationship is strongly supported at 93%; maternity of James younger is probable at 86%, pending the original account’s precise wording.
 
 ## Katie Campbell’s household — 12 November 2026
@@ -12,7 +14,7 @@ The historical study describes James Glasgow younger as the son of James elder a
 
 The publisher’s full historical section was read on 12 November 2026; the underlying TD77/135 folio 6r and NRS GD103/2/22 transcription were not inspected. The archival list is dated 1561–1563 in this study, whereas Sanderson’s printed appendix is labelled 1559–1560; overlapping teind accounts must not be counted as independent family witnesses. The study’s wording could summarize or infer biological maternity, and Katie could instead have been a stepmother. Exact percentages are subjective judgments. Christian Campbell of 1571 remains distinct unless further evidence identifies her. No mother is selected for John-3193, and James elder’s possible William-1098 father at 38% and both sons’ existing father assessments are unchanged.
 
-Source: [Atkinson, Brown, Cross, Taylor and Franklin, A late medieval farmstead at Corsankell, Scottish Archaeological Journal 36–37 (2014–15), 197–215, Historical Evidence section by Morag Cross](https://www.euppublishing.com/doi/full/10.3366/saj.2014.0056), Historical Evidence. [Katherine’s complete account](/people/record-katherine-campbell-corsankell.html).
+Source: [Atkinson, Brown, Cross, Taylor and Franklin, A late medieval farmstead at Corsankell, Scottish Archaeological Journal 36–37 (2014–15), 197–215, Historical Evidence section by Morag Cross](https://www.euppublishing.com/doi/full/10.3366/saj.2014.0056), Historical Evidence. [Katherine’s complete account](/people/campbell-84306.html).
 
 ### Next source test
 

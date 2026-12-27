@@ -35,6 +35,10 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+if __name__ == "__main__" and str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from tools.public_archive_links import stable_archive_links
+
 DOSSIER_EVIDENCE = re.compile(r"E-[0-9a-f]{12}")
 YEAR = re.compile(r"(?<!\d)(1[0-9]{3}|20[0-9]{2})(?!\d)")
 BASIS_URL, BASIS_TEXT = "exact source URL", "citation text within this dossier"
@@ -59,13 +63,13 @@ def carry_date_correction(fresh: dict, old: dict | None) -> dict:
 
 def group_key(source: dict, person: str) -> tuple:
     url = (source or {}).get("url")
-    return ("url", url) if url else ("text", person, (source or {}).get("title") or "")
+    return ("url", stable_archive_links(url)) if url else ("text", person, (source or {}).get("title") or "")
 
 
 def document_key(doc: dict) -> tuple | None:
     cited = [c for c in doc.get("citations", []) if DOSSIER_EVIDENCE.fullmatch(str(c.get("evidence_id")))]
     if doc.get("grouping_basis") == BASIS_URL and doc.get("url"):
-        return ("url", doc["url"])
+        return group_key(doc, "")
     if doc.get("grouping_basis") == BASIS_TEXT and cited:
         return group_key(cited[0].get("source"), cited[0].get("person"))
     return None
@@ -79,11 +83,11 @@ def privacy_policy():
     return from_sources(all_exports=True) if (ROOT / "data").is_dir() else None
 
 
-def dossier_citations(web: Path, policy=None) -> dict[tuple, list[dict]]:
+def dossier_citations(web: Path, policy=None, *, only=None) -> dict[tuple, list[dict]]:
     """Citations from every dossier, leaving out anyone the privacy policy withholds."""
     groups: dict[tuple, list[dict]] = defaultdict(list)
     for path in sorted((web / "people").glob("*.json")):
-        if path.name.endswith(".network.json"):
+        if path.name.endswith(".network.json") or (only is not None and path.stem not in only):
             continue
         try:
             dossier = json.loads(path.read_text(encoding="utf-8"))
@@ -97,8 +101,11 @@ def dossier_citations(web: Path, policy=None) -> dict[tuple, list[dict]]:
         claims = {claim.get("id"): claim for claim in dossier.get("claims") or [] if isinstance(claim, dict)}
         for evidence in dossier.get("evidence") or []:
             if DOSSIER_EVIDENCE.fullmatch(str(evidence.get("id"))):
-                groups[group_key(evidence.get("source"), person)].append(
-                    citation(person, dossier.get("name"), evidence, claims))
+                key = group_key(evidence.get("source"), person)
+                item = citation(person, dossier.get("name"), evidence, claims)
+                if key[0] == "url":
+                    item["source"] = {**item["source"], "url": key[1]}
+                groups[key].append(item)
     return groups
 
 
@@ -129,22 +136,33 @@ def index_row(doc: dict, previous: dict | None, changed: bool) -> dict:
             "basis": doc.get("grouping_basis"), "date_basis": doc.get("date_basis") or DATE_BASIS}
 
 
-def build(web: Path, policy=None) -> tuple[dict[str, dict], list[dict], Counter]:
+def build(web: Path, policy=None, *, only=None) -> tuple[dict[str, dict], list[dict], Counter]:
     """Return (documents to write, the new index, counts); writes nothing."""
     sources = web / "assets/v3/sources"
     index = json.loads((web / "assets/v3/source-index.json").read_text(encoding="utf-8"))
     previous = {row["id"]: row for row in index}
     docs = {path.stem: json.loads(path.read_text(encoding="utf-8")) for path in sorted(sources.glob("s-*.json"))}
-    by_key = {key: sid for sid, doc in docs.items() if (key := document_key(doc))}
-    current = dossier_citations(web, policy)
+    by_key = defaultdict(list)
+    for sid, doc in docs.items():
+        if key := document_key(doc):
+            by_key[key].append(sid)
+    current = dossier_citations(web, policy, only=only)
     counts: Counter = Counter()
     changed: dict[str, dict] = {}
+    wanted = defaultdict(list)
     for key, cited in current.items():
-        sid = by_key.get(key)
-        if sid is None:
-            sid = "s-" + sha256(json.dumps(key, ensure_ascii=False).encode()).hexdigest()[:16]
+        sid = "s-" + sha256(json.dumps(key, ensure_ascii=False).encode()).hexdigest()[:16]
+        matches = by_key[key]
+        if not matches and sid in docs and key[0] == "text":
+            # A previously emptied text document has lost the person part of
+            # its key. Require both its original deterministic ID and title.
+            prior = docs[sid]
+            if (prior.get("grouping_basis") == BASIS_TEXT and not prior.get("citations")
+                    and not prior.get("url") and prior.get("title") == " ".join((key[2] or "Source item").split())):
+                matches.append(sid)
+        if not matches:
             if sid in docs:
-                raise ValueError(f"source id collision for {key!r}")
+                raise ValueError(f"source id collision for {sid}")
             source = cited[0].get("source") or {}
             title = " ".join(str(source.get("title") or "Source item").split())
             docs[sid] = {"id": sid, "title": title, "display_title": title, "url": source.get("url") or "",
@@ -153,32 +171,58 @@ def build(web: Path, policy=None) -> tuple[dict[str, dict], list[dict], Counter]
                          "citations": [], "records": [], "events": [], "annotations": {},
                          "annotation_status": "No line-to-image annotation supplied", "date_basis": DATE_BASIS,
                          "image": None, "transcription": "[]", "is_collection": False}
-            by_key[key] = sid
+            matches.append(sid)
             counts["new sources"] += 1
-    wanted = {sid: current.get(key, []) for key, sid in by_key.items()}
+        # Removing session tokens can leave multiple established documents
+        # for one image. Keep citations on their original pages and give
+        # genuinely new citations a deterministic home.
+        default = sid if sid in matches else matches[0]
+        if len(matches) == 1:
+            wanted[default] = cited
+            continue
+        owners = {}
+        for match in matches:
+            for item in docs[match].get("citations", []):
+                owners.setdefault((item.get("person"), item.get("evidence_id")), match)
+        for item in cited:
+            owner = owners.get((item["person"], item["evidence_id"]), default)
+            wanted[owner].append(item)
     for sid, doc in docs.items():
-        kept = [c for c in doc.get("citations", []) if not DOSSIER_EVIDENCE.fullmatch(str(c.get("evidence_id")))]
         fresh = wanted.get(sid, [])
         old = {(c.get("person"), c.get("evidence_id")): c for c in doc.get("citations", [])
-               if DOSSIER_EVIDENCE.fullmatch(str(c.get("evidence_id")))}
-        order = [k for k in old if k in {(c["person"], c["evidence_id"]) for c in fresh}]
-        order += [(c["person"], c["evidence_id"]) for c in fresh if (c["person"], c["evidence_id"]) not in old]
+               if DOSSIER_EVIDENCE.fullmatch(str(c.get("evidence_id"))) and (only is None or c.get("person") in only)}
+        if not old and not fresh:
+            continue
         by_id = {(c["person"], c["evidence_id"]): carry_date_correction(c, old.get((c["person"], c["evidence_id"])))
                  for c in fresh}
-        citations = [by_id[k] for k in order] + kept
+        # Preserve the order and exact contents of contributions outside the
+        # selected dossiers, including any record citations interleaved here.
+        citations = []
+        for item in doc.get("citations", []):
+            key = (item.get("person"), item.get("evidence_id"))
+            if key not in old:
+                citations.append(item)
+            elif key in by_id:
+                citations.append(by_id[key])
+        added = [value for key, value in by_id.items() if key not in old]
+        at = next((i for i, c in enumerate(citations)
+                   if not DOSSIER_EVIDENCE.fullmatch(str(c.get("evidence_id")))), len(citations))
+        citations[at:at] = added
         if citations == doc.get("citations", []):
             continue
         dropped = len(old) - len(set(old) & set(by_id))
         counts["stale dossier citations dropped"] += dropped
-        members = [m for m in doc.get("members", []) if m in {c.get("person") for c in citations}
+        members = [m for m in doc.get("members", []) if (only is not None and m not in only)
+                   or m in {c.get("person") for c in citations}
                    or m in {r.get("person_id") or r.get("catalogue_id") for r in doc.get("records", []) if isinstance(r, dict)}]
-        members += [c["person"] for c in citations if c.get("person") and c["person"] not in members]
+        members += list(dict.fromkeys(c["person"] for c in citations if c.get("person") and c["person"] not in members))
         updated = {**doc, "citations": citations, "members": members, "citation_count": len(citations),
                    "record_count": len(doc.get("records", []))}
         changed[sid] = updated
         counts["documents updated"] += 1
-    rows = [index_row(changed.get(row["id"], docs[row["id"]]), row, row["id"] in changed) for row in index
-            if row["id"] in docs]
+    rows = [row if only is not None and row["id"] not in changed
+            else index_row(changed.get(row["id"], docs[row["id"]]), row, row["id"] in changed)
+            for row in index if only is not None or row["id"] in docs]
     rows += [index_row(changed[sid], None, True) for sid in changed if sid not in previous]
     return changed, rows, counts
 
@@ -212,8 +256,9 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--web", type=Path, default=ROOT / "www")
     parser.add_argument("--check", action="store_true", help="report what would change; write nothing")
+    parser.add_argument("--only", nargs="+", metavar="SLUG", help="refresh citations from just these catalogue people")
     args = parser.parse_args(argv)
-    changed, rows, counts = build(args.web, privacy_policy())
+    changed, rows, counts = build(args.web, privacy_policy(), only={s.casefold() for s in args.only} if args.only else None)
     if not args.check and changed:
         counts["source pages created"] = len(write(args.web, changed, rows))
     print(json.dumps({"written": not args.check, **dict(sorted(counts.items())), "index rows": len(rows)}))

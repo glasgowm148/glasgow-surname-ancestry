@@ -5,19 +5,29 @@
   "findings": [],
   "research_state": {
     "disposition": "awaiting_source",
-    "reviewed": "2026-10-27",
-    "last_test": "Reviewed the held upstream family account and public PRONI Name Search route; no individual John Glasgow/Larne detail or original parent clause was recovered.",
-    "next_test": "Inspect specific Larne Name Search details and MIC/1B/6 or D2977/3A/4/81/72A originals for a named link to John Glasgow-4179.",
-    "resume_when": "An individual index detail or original entry naming kin becomes inspectable. Downstream Lisnagaver kinship alone does not reopen the upstream proposition.",
-    "review_conclusion": "Retain 37% possible. Public search-interface discovery is not a completed search of the underlying probate or church records.",
+    "reviewed": "2026-12-12",
+    "last_test": "Compared the 1769 Larne chronology, the new reading of memorial 63221, the 1846 marriage, the 1851 census and Samuel’s 1875 death. Tested the two-generation interval against Antrim household returns and compared the competing Bann families. Compared the 1740 entries and the 1772 declaration against the reported three brothers. Inspected the eight Lisnagaver memorials, including the lease to McAuley recited in 1817.",
+    "next_test": "Locate the farmer through a tenant succession or church transfer. Check the Killoquin rent roll D3209/1, the Drimbolg session book MIC1C/15 and the end of MIC1B/6 for a named son or an identifying residence. Test John and Robert, the brothers reported in the Portglenone account, independently.",
+    "resume_when": "A record or new source route can distinguish the groom or another man by naming a child, farm, church transfer, heir or linked witness.",
+    "review_conclusion": "Father unidentified. John of Larne is assessed at 15% uncertain, down from 37%. The brothers John and Robert of the family history are separate unselected alternatives, 10% uncertain each. Keep the uncertain WikiTree link. The remaining 65% includes all other men if these candidates are distinct.",
     "source_locators": [
-      "research/Glasgow-4090/findings.md",
-      "https://apps.proni.gov.uk/ProniNames_IE/SearchPage.aspx"
+      "research/Glasgow-4090/irish-father-audit-2026-12-12.md",
+      "research/Glasgow-4090/father-research-2026-12-12.md",
+      "research/Glasgow-4090/lissan-and-larne-2026-12-12.md",
+      "https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html",
+      "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf",
+      "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true",
+      "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1875/20616/7233288.pdf",
+      "https://durrushistory.com/wp-content/uploads/2012/10/1851irishcensusreturnscommadelimitedtextfilejul24_071.pdf",
+      "https://www.wikitree.com/photo.php/0/0a/Glasgow-590.pdf",
+      "https://www.virtualtreasury.ie/item/PRONI-T808-15258",
+      "https://arborealis.ca/records/newspapers/kilrea-news/1770-1779/#17720414",
+      "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-3Q9M-W"
     ],
-    "scope": "Bounded held-source review or access test only; no new original inspection and no relationship reassessment.",
+    "scope": "Individual father assessment of the farmer. The identity of the flax grower and each of the farmer’s children are separate claims.",
     "father_id": "Glasgow-4179"
   },
-  "last_test": "Reviewed the held upstream family account and public PRONI Name Search route; no individual John Glasgow/Larne detail or original parent clause was recovered.",
-  "next_test": "Inspect specific Larne Name Search details and MIC/1B/6 or D2977/3A/4/81/72A originals for a named link to John Glasgow-4179.",
-  "resume_when": "An individual index detail or original entry naming kin becomes inspectable. Downstream Lisnagaver kinship alone does not reopen the upstream proposition."
+  "last_test": "Compared the 1769 Larne chronology, the new reading of memorial 63221, the 1846 marriage, the 1851 census and Samuel’s 1875 death. Tested the two-generation interval against Antrim household returns and compared the competing Bann families. Compared the 1740 entries and the 1772 declaration against the reported three brothers. Inspected the eight Lisnagaver memorials, including the lease to McAuley recited in 1817.",
+  "next_test": "Locate the farmer through a tenant succession or church transfer. Check the Killoquin rent roll D3209/1, the Drimbolg session book MIC1C/15 and the end of MIC1B/6 for a named son or an identifying residence. Test John and Robert, the brothers reported in the Portglenone account, independently.",
+  "resume_when": "A record or new source route can distinguish the groom or another man by naming a child, farm, church transfer, heir or linked witness."
 }

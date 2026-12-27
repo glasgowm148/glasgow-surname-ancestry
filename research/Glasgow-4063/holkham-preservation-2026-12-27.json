@@ -1,0 +1,20 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Holkham surname comparison on a profile already created for the exact Findmypast entry.",
+  "profiles": {
+    "Glasgow-4063": {
+      "current_sha256": "688b5d1441b339b172971e8953048afcb1250098870e5cc690fad8e6c00b3ed2",
+      "proposed_sha256": "1c553f3904539f3d2f415c23d4f085c6c25439a2a4a9ce47a681c8f75492b3ef",
+      "public_read_sha256": "688b5d1441b339b172971e8953048afcb1250098870e5cc690fad8e6c00b3ed2",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-4063/holkham-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "The biography, Latin reading, date explanation, earlier surname assessment, family limits and full Findmypast citation are retained. The name study category and comparison in Research Notes are added.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 2
+    }
+  }
+}

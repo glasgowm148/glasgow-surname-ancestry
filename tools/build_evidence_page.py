@@ -19,6 +19,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import evidence_labels as ev  # noqa: E402
 from repair_primary_navigation import render_breadcrumbs  # noqa: E402
 from site_identity import SITE_NAME, page_title  # noqa: E402
+from publish_clean_urls import with_page_metadata  # noqa: E402
 
 WEB = ROOT / "www"
 TEMPLATE = WEB / "about/index.html"
@@ -128,10 +129,9 @@ def main_html() -> str:
         '<main class="ev-page">'
         '<header class="g-editorial-hero"><p class="g-eyebrow">Evidence and confidence</p>'
         f'<h1>{escape(ev.GUIDE_LABEL)}</h1>'
-        '<p class="ev-intro">Every relationship, date and place on this site carries a label saying how well the records support it. '
-        'The same words are used on person pages, family studies, place pages and the people catalogue. '
-        'Select any label on the site to come back to its entry here. '
-        'The labels describe evidence; they are not a verdict on anyone’s family tradition.</p></header>'
+        '<p class="ev-intro">Evidence labels explain how well the records support a particular relationship, date or place. '
+        'Select a linked label to read its meaning here. Where a detail has no label, '
+        'check the cited record and research notes before relying on it.</p></header>'
         '<nav class="ev-section ev-contents" aria-labelledby="ev-glance-title"><h2 id="ev-glance-title">The labels at a glance</h2>'
         '<p>From strongest to weakest, then conflicts:</p>'
         f'{_ladder(research)}'
@@ -142,20 +142,20 @@ def main_html() -> str:
         '<section class="ev-section" id="relationship-labels" aria-labelledby="relationship-labels-title">'
         '<h2 id="relationship-labels-title">Labels for facts and relationships</h2>'
         '<h3 id="relationship-probability">Father–child probability estimates</h3>'
-        '<p>Confident: 90–99%; probable: 60–89%; possible: 30–59%; speculative or uncertain: 1–29%. '
-        'Each reviewed father link has an individual percentage estimate, based on its evidence, identity match and alternatives. '
-        'The categories are guides; the percentage is a judgment of belief, not a measured frequency. '
-        'Unassessed and conflicting links remain unrated. No relationship is assigned 100%. '
-        'A documented relationship can apply only to the person in a particular record: a separate uncertain identity stays uncertain. '
-        'WikiTree contributor marks alone do not receive a percentage. '
-        'The individual estimate and its reasoning are retained with the relationship data.</p>'
-        '<p>These labels come from this project’s own review of the records. '
-        '“Documented” is used only when a cited record states the relationship or fact directly.</p>'
+        '<p>Where a percentage appears, it gives the project’s judgement about one specific father and child. '
+        'It weighs the records, the identification of each person and any plausible alternatives. '
+        'The bands are confident (90–99%), probable (60–89%), possible (30–59%) and speculative or uncertain (1–29%). '
+        'An estimate is not a measured frequency. A blank rating does not mean 0%.</p>'
+        '<p>A baptism may name the father as John Glasgow. That can document the father’s name '
+        'while leaving open which John Glasgow he was. Check which claim the label or percentage describes.</p>'
+        '<p>“Documented” means a cited record states the fact directly and the project has checked the identification. '
+        '“Uncertain” can come from the project or a WikiTree contributor. A contributor’s mark alone '
+        'does not supply a percentage.</p>'
         f'<div class="ev-entries">{_state_entries(research)}</div></section>'
         '<section class="ev-section" id="tree-marks" aria-labelledby="tree-marks-title">'
         '<h2 id="tree-marks-title">Marks copied from the family tree</h2>'
-        '<p>Many links come from WikiTree profiles. When a contributor has marked a parent link, the mark is shown with the word “Tree” so that it is not mistaken for this project’s assessment. '
-        'A link with no mark is called unassessed.</p>'
+        '<p>“Tree-marked” identifies a WikiTree contributor’s assessment. Check the notes for the source of an '
+        '“Uncertain” label. An unassessed tree link has no contributor rating.</p>'
         f'<div class="ev-entries">{_state_entries(tree)}</div></section>'
         '<section class="ev-section" id="record-links" aria-labelledby="record-links-title">'
         '<h2 id="record-links-title">How a record is linked to a person</h2>'
@@ -190,8 +190,8 @@ def main_html() -> str:
         f'<dl class="ev-dl">{questions}</dl></section>'
         '<section class="ev-section" id="corrections" aria-labelledby="corrections-title">'
         '<h2 id="corrections-title">If a label looks wrong</h2>'
-        '<p>Send the profile, the detail to correct and the record that bears on it through the <a href="/feedback/">correction form</a>. '
-        'A label changes only when the evidence does.</p>'
+        '<p>To <a href="/feedback/">report a correction</a>, include the profile, the detail to check '
+        'and the record or family account that supports the change.</p>'
         f'<p>Machine-readable vocabulary: <a href="/assets/research/evidence-labels.json">evidence-labels.json</a>.</p></section>'
         '</main>'
     )
@@ -200,8 +200,7 @@ def main_html() -> str:
 def render(template: str) -> str:
     page = template
     page = re.sub(r"<title>.*?</title>", lambda _: f"<title>{escape(TITLE)}</title>", page, count=1, flags=re.S)
-    page = re.sub(r'<meta name="description" content="[^"]*">',
-                  lambda _: f'<meta name="description" content="{escape(DESCRIPTION, quote=True)}">', page, count=1)
+    page = with_page_metadata(page, '/evidence/', DESCRIPTION)
     page = page.replace('data-g-path="/about/index.html"', 'data-g-path="/evidence/index.html"', 1)
     page = page.replace("g-kind-about", "g-kind-evidence", 1)
     # One breadcrumb (Home / About / How to read the evidence), whatever root

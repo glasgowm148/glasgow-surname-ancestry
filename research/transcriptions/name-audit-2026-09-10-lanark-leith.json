@@ -6,7 +6,7 @@
     "william-1673",
     "quothquan-1685"
   ],
-  "summary": "Five canonical testament cases were reread from every supplied original page. William-lanark-1673 is a duplicate alias of william-1673, not a sixth case. The strongest direct family evidence is Bessie Glasgow as the 1650 John's sister and Agnes Watson plus the three lawful sons of the 1662 Leith maltman. The genuinely new correction is Alexander Broun, not George Broun, as William Glasgow's 1673 co-executor. Thomas Glasgow in the 1662 John entry remains a named administrator-context participant without proved sonship. Jonet [Kinnie?] remains the probable widow's name in 1685.",
+  "summary": "The 1650 John names his sister Bessie. In 1662 the deceased John’s lawful son John acted as executor and James appears as his brother and surety. In Leith, Archibald’s widow Agnes Watson and three sons form a separate family. In 1673 Alexander Broun is the likely son-in-law. In 1685 Jonet [Kinnie?] is John’s widow. The second William file duplicates the 1673 testament.",
   "findings": [
     {
       "case_id": "john-lanark-1650",
@@ -36,9 +36,9 @@
       "case_id": "john-lanark-1650",
       "location": "image 66, security and closing clauses",
       "previous": "Cautioner and procurator names unread",
-      "reading": "[cautioner name illegible]; [closing procurator name illegible]",
+      "reading": "[Johne Muire of Annestoun?], cautioner. Closing procurator uncertain.",
       "status": "unresolved",
-      "basis": "The damaged/tightly written names do not support complete letterforms.",
+      "basis": "Image 66 suggests this reading in the lower caution clause. Check the place against another hand.",
       "relationship_effect": "No family connection may be drawn from the offices.",
       "source_files": [
         "testaments/ScotlandsPeople_CC001400005-00005-00066-.jpg"
@@ -59,23 +59,23 @@
     {
       "case_id": "john-lanark-1662",
       "location": "image 138, opening",
-      "previous": "Giver-up/executor name wholly unresolved",
-      "reading": "Thomas Glasgow [descriptor unresolved], in the giver-up/executor-dative context",
-      "status": "probable",
-      "basis": "Thomas Glasgow can be followed in the enlarged ink; the following words and exact capacity cannot.",
-      "relationship_effect": "Adds a named associate/administrator-context person, not a proved son.",
+      "previous": "Thomas Glasgow [descriptor unresolved], in the giver-up/executor-dative context",
+      "reading": "Johne / Glasgow Law[fu]ll sone and ex[ecuto]r dative",
+      "status": "confirmed",
+      "basis": "The forename ends one line. Glasgow and the relationship begin the next. The act on image 139 repeats the father wording.",
+      "relationship_effect": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father.",
       "source_files": [
         "testaments/ScotlandsPeople_CC001400005-00006-00138-.jpg"
       ]
     },
     {
       "case_id": "john-lanark-1662",
-      "location": "images 138-139, page-break confirmation",
-      "previous": "Earlier proposed 'lawfull sone' rejected",
-      "reading": "Descriptor after Thomas and the grammatical connection around John Glasgow remain unreadable; 'lawfull sone' excluded",
-      "status": "excluded",
-      "basis": "Neither the required letter sequence nor an unambiguous subject survives across the crowded continuation.",
-      "relationship_effect": "No parent-child edge is supported.",
+      "location": "image 139, confirmation and court act",
+      "previous": "Descriptor after Thomas and the grammatical connection around John Glasgow remain unreadable; 'lawfull sone' excluded",
+      "reading": "The late John Glasgow, his father",
+      "status": "confirmed",
+      "basis": "The confirmation and the dated inventory act both refer to the father of the acting John.",
+      "relationship_effect": "The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates.",
       "source_files": [
         "testaments/ScotlandsPeople_CC001400005-00006-00138-.jpg",
         "testaments/ScotlandsPeople_CC001400005-00006-00139-.jpg"
@@ -107,12 +107,12 @@
     },
     {
       "case_id": "john-lanark-1662",
-      "location": "images 138-139, inventory/security",
-      "previous": "Most goods, account names, and caution remained unread",
-      "reading": "[debtors, creditors, cautioner, and closing names illegible]",
-      "status": "unresolved",
-      "basis": "Fading, show-through, and compressed writing prevent defensible names.",
-      "relationship_effect": "No additional family member can be placed.",
+      "location": "image 139, caution in the court act of 13 January",
+      "previous": "[debtors, creditors, cautioner, and closing names illegible]",
+      "reading": "James Glasgow his broy[r]",
+      "status": "probable",
+      "basis": "The court act continues beneath the date. John gives James as cautioner after swearing to the inventory.",
+      "relationship_effect": "James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
       "source_files": [
         "testaments/ScotlandsPeople_CC001400005-00006-00138-.jpg",
         "testaments/ScotlandsPeople_CC001400005-00006-00139-.jpg"
@@ -145,11 +145,11 @@
     {
       "case_id": "archibald-1662",
       "location": "image 692, oversight clause",
-      "previous": "Captain George Cocke and Thomas Glasgow read as overseers",
-      "reading": "Captain George Cocke, burgess in Edinburgh, and Thomas Glasgow, weaver in Edinburgh, as overseers",
-      "status": "confirmed",
-      "basis": "Names, designations, and plural role are legible.",
-      "relationship_effect": "Neither overseer is stated to be kin; Thomas remains an associate/possible relative only.",
+      "previous": "Captain George Cocke, burgess in Edinburgh, and Thomas Glasgow, weaver in Edinburgh, as overseers",
+      "reading": "Captain George [Lawtie?] and Thomas Glasgow, wryt in Edinburgh, overseers",
+      "status": "probable",
+      "basis": "Both appearances on 692 have a tall looped initial and a medial t. Lawtie or Lowtie is a closer fit than Cocke. Thomas’s description recurs in the closing clauses.",
+      "relationship_effect": "The overseers assist the family. Their kinship remains open.",
       "source_files": [
         "testaments/Edinburgh/1662_Archibald.pdf"
       ]
@@ -157,11 +157,11 @@
     {
       "case_id": "archibald-1662",
       "location": "images 692-693, writing and caution",
-      "previous": "Thomas Glasgow also writer and named in caution procedure",
-      "reading": "Thomas Glasgow, weaver in Edinburgh, wrote the will and appears in the caution/confirmation procedure",
+      "previous": "Thomas Glasgow, weaver in Edinburgh, wrote the will and appears in the caution/confirmation procedure",
+      "reading": "Thomas Glasgow, wryt in Edinburgh, wrote the will and gave security",
       "status": "confirmed",
-      "basis": "The name and occupation recur in the closing and court text.",
-      "relationship_effect": "Repeated legal involvement does not prove brotherhood or another family relationship.",
+      "basis": "The designation repeats on images 692–693. Compare William’s distinct weaver designation.",
+      "relationship_effect": "William in Leith is the weaver and creditor.",
       "source_files": [
         "testaments/Edinburgh/1662_Archibald.pdf"
       ]
@@ -245,7 +245,7 @@
       "reading": "Alexr Broun (Alexander Brown), executor dative",
       "status": "confirmed",
       "basis": "The abbreviated forename repeats with the same letterforms on two pages and reads Alexr, not George.",
-      "relationship_effect": "Genuinely new correction to an administrator's identity; no kinship to William Glasgow is stated.",
+      "relationship_effect": "The first executor probably matches the son-in-law of West Town of Biggar on image 24.",
       "source_files": [
         "testaments/Edinburgh/1673_William.pdf",
         "testaments/ScotlandsPeople_CC001400005-00009-00024-.pdf"
@@ -294,10 +294,10 @@
       "case_id": "william-1673",
       "location": "image 24, initial appointment formula",
       "previous": "William [Menzies?] and John [Fleischer?] proposed in procedural text",
-      "reading": "[official/appointment names and capacities illegible]",
-      "status": "unresolved",
-      "basis": "Gutter loss and compressed script prevent safe full names or roles.",
-      "relationship_effect": "No kinship or administrator identity should be built from the tentative readings.",
+      "reading": "[Alexr Broun?] at West Town of Biggar, son-in-law",
+      "status": "probable",
+      "basis": "The place and relationship survive. The name is damaged in the gutter. Compare the order of the two executors on images 25 and 26.",
+      "relationship_effect": "The son-in-law implies an unnamed daughter of William. The identification with Alexander remains probable.",
       "source_files": [
         "testaments/Edinburgh/1673_William.pdf",
         "testaments/ScotlandsPeople_CC001400005-00009-00024-.pdf"
@@ -355,12 +355,12 @@
     },
     {
       "case_id": "quothquan-1685",
-      "location": "image 67, fiscal request",
-      "previous": "William Wilkie read as procurator fiscal",
-      "reading": "William Wilkie, procurator fiscall of this court",
-      "status": "confirmed",
-      "basis": "Name and office are legible in the large request clause.",
-      "relationship_effect": "Court officer only; no kinship.",
+      "location": "image 67, heading of confirmation",
+      "previous": "William Wilkie, procurator fiscall of this court",
+      "reading": "William Wilkie of [Probane?], apparently commissary",
+      "status": "probable",
+      "basis": "The place follows the surname. The formula for confirmation follows across the line. A separate fiscal reference does not settle his title.",
+      "relationship_effect": "Court role only.",
       "source_files": [
         "testaments/Glasgow/Lanark/1685_John_Lanark.pdf"
       ]
@@ -368,11 +368,11 @@
     {
       "case_id": "quothquan-1685",
       "location": "image 68, court opening",
-      "previous": "Commissary present but not emphasized in the audit",
-      "reading": "John Wyllie of [place unresolved], Commissar of Lanark",
-      "status": "confirmed",
-      "basis": "Name and office are readable; the intervening place is not.",
-      "relationship_effect": "Court officer only; no kinship.",
+      "previous": "John Wyllie of [place unresolved], Commissar of Lanark",
+      "reading": "[Wm?] Wilkie of [Probane?], commissary of Lanark",
+      "status": "probable",
+      "basis": "Compare the short forename with Wm Watson below it. The repeated designation favours the same official as on 67.",
+      "relationship_effect": "Court role only.",
       "source_files": [
         "testaments/Glasgow/Lanark/1685_John_Lanark.pdf"
       ]
@@ -418,18 +418,18 @@
   ],
   "unresolved": [
     "1650: full transcription of supplied opening image 65 and the continuing accounts; cautioner/procurator names remain unresolved",
-    "1662 John: death month, Thomas Glasgow's descriptor/exact capacity, account names, and any kinship",
+    "1662 John, death month, deputy, account names, brother reading and profile identities",
     "1662 Archibald: servant surnames, remaining account names/sums, exact will day, Thomas/William Glasgow kinship, and the maltman-versus-shoemaker identity seam",
-    "1673 William: index confirms Quodquen; manuscript locality strokes/death wording, initial procedural names, account parties, and all family relationships remain unresolved",
-    "1685 John: Jonet's surname, John Wyllie's and William Watson's place designations, damaged financial detail, and any child/parent bridge"
+    "1673 William, initial forename at the gutter, daughter’s name and account parties.",
+    "1685 John: Jonet's surname, the court officers’ and William Watson's place designations, damaged financial detail, and any child/parent bridge"
   ],
   "connections": [
     "1650 directly proves John Glasgow and Bessie Glasgow were siblings at Quothquan.",
     "1662 Archibald directly proves a Leith maltman household: wife Agnes Watson and lawful sons Archibald, George, and William Glasgow.",
     "The 1662 maltman may be associated with Glasgow-3078, but the testament does not bridge him to the independently documented Leith shoemaker; keep the occupation conflict visible.",
-    "The 1662 John names Thomas Glasgow in an administrative context but does not prove Thomas was his son.",
-    "The 1673 record supplies administrators Alexander Brown and John Neilson and cautioner William Neilson, not relatives of William Glasgow on the visible wording.",
-    "The 1685 record proves Jonet was John's widow; William Wilkie, John Wyllie, and William Watson are officials/surety, not kin.",
+    "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
+    "In 1673 Alexander Broun was probably the son-in-law. John Neilson was co-executor and William Neilson gave security.",
+    "In 1685 Jonet was John’s widow. William Watson stood surety. Compare the Wilkie designations before assigning the offices.",
     "The 1650, 1661/1662, and 1685 Johns are three separate record-defined Quothquan people until a separate source proves identity or descent."
   ],
   "sources": [

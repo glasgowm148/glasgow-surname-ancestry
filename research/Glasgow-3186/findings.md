@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+**The Rathmalton family.** The [daughter of Archibald Glasgow](/people/glasgow-4499.html) appears with a Cairns husband in [Betham’s pedigree](https://catalogue.nli.ie/Record/vtls000540633), p. 90, image 97. Her identification with this South Leith bride remains unproved.
+
+**12 December 2026.** The copied [Scotland’s People](https://www.scotlandspeople.gov.uk/) reference for Margaret and Georg Lyell is South Leith OPR 692/2, 90/264, FR3038, 28 November 1633. Check the surname against the original line before deciding which family she belonged to. No age is given in the index.
+
 Reviewed: 2026-10-16
 
 **Selected working families, 16 October 2026:** Matthew of Pyperheugh is placed under John Glasgow and Jonet Mathie, both uncertain and jointly very tentative. Margaret, the South Leith Lyell bride, is placed under William the Leith mealmaker, uncertain; her mother remains unknown and the Rathmalton daughter remains a compatible identity alternative. [Evidence and alternatives](/branches/early-scottish-records/#stevenston-leith-working-family).

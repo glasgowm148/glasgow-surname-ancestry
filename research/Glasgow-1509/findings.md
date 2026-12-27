@@ -1,18 +1,24 @@
 # Findings: [James Glasgow (Glasgow-1509), 1737–1802, Larne](https://www.wikitree.com/wiki/Glasgow-1509)
 
-Last updated: 2026-10-18
+Last updated: 2026-12-13
 
 ## Current conclusion
 
-Reviewed: 2026-10-18. **Hugh Glasgow-1499 is now the selected possible father,52%, replacing William-1505 locally. William remains an uncertain alternative,27%. The repeated James forename is a substantial caution, not proof of an infant death; no mother or vital field changes.**
+**13 December 2026.** The [1772 description of Adam Glascow’s property](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W) gives the Inishrush family a named local candidate. James is now an alternative as father of [Adam who married Rose](/people/glasgow-3902.html) at 27% and [John who moved to Ohio](/people/glasgow-822.html) at 18%. The [1831 deed](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SSN-P) and [Bible births](https://hiltner.com/mckeown/histories/8479.jpeg) identify no father. The separate assessment of [Alexander](/people/glasgow-3904.html) is unchanged. Neither the [new diagram](/free-space/five-glasgow-families-in-ulster-y-dna-and-the-paper-trail-7f035d/) nor the name of a later child proves which man was the father.
+
+[Janet Shutter](/people/shutter-46.html) is no longer the working mother for either Inishrush man. The former 43% suggestions depended on the assumption that James was their father. The reported marriage in 1762 also falls after Adam’s estimated birth. The [1831 sale](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SSN-P) identifies a grandfather for Adam only. The [family register](https://hiltner.com/mckeown/histories/8479.jpeg) names no mother for John.
+
+**12 December 2026.** The [opening of memorial 148470, p. 332](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8) dates the Gardenmore lease to **10 October 1760**. The month is abbreviated in the registered copy. The later registration of the assignment matters for identifying the witness. The ropemaker and his namesake have separate roles.
+
+Reviewed: 2026-10-18. **Hugh Glasgow (52%) remains the leading candidate for the ropemaker’s father. William (27%) is an alternative. The two sons called James require investigation. The shared forename does not prove that either died in infancy.**
 
 Reviewed: 2026-10-17
 
-**Family review, 17 October 2026:** John Glasgow-822 is selected as a very uncertain additional son, **18%**, through the unproved Adam/John brother model and Adam’s uncertain James father. Janet Shutter is not assigned as John’s mother. The following dated accounts retain the earlier family assessment; the new reciprocal reasoning appears below.
+**Earlier family review, 17 October 2026.** John Glasgow-822 was then selected as a very uncertain additional son, **18%**, through the unproved Adam/John brother model and Adam’s uncertain James father. Janet Shutter is not assigned as John’s mother. The following dated accounts retain the earlier family assessment; the new reciprocal reasoning appears below.
 
 Reviewed: 2026-10-16
 
-**Selected Larne/Inishrush family, 16 October 2026:** The older Larne ropemaker Glasgow-1509 is the uncertain working father of Adam Glasgow-3902 and older Alexander Glasgow-3904. The possible-brother route is preferred to the compressed Adam-to-Alexander generation; no mother or parent of younger Glasgow-951 is selected. [Evidence and alternatives](/branches/larne-kilwaughter/#larne-inishrush-working-family).
+**Earlier Larne and Inishrush review, 16 October 2026.** The older Larne ropemaker Glasgow-1509 was then the uncertain working father of Adam Glasgow-3902 and older Alexander Glasgow-3904. The possible-brother route is preferred to the compressed Adam-to-Alexander generation; no mother or parent of younger Glasgow-951 is selected. [Evidence and alternatives](/branches/larne-kilwaughter/#larne-inishrush-working-family).
 
 [Compare the Larne, Inishrush and American family reconstruction](/people/glasgow-951.html#larne-reconstruction), including the alternative immediate-parent routes and their source tests.
 
@@ -26,8 +32,8 @@ The 1803 Connor probate is a plausible match to a James reportedly commemorated
 as 1737-1802 with Janet Shutter, but neither the complete monument nor probate
 contents has been recovered.
 
-The 20 August deed reconstruction separates this ropemaker from the contemporary
-Larne tanner: the 1768 ropewalk assignment names both men. The 1778 affidavit
+The ropemaker assigned the lease in 1768 and another James witnessed the
+assignment. The re-registration complicates the witness’s identity. The 1778 affidavit
 and 1786 Blackcave tanner lease therefore do not evidence this profile. The
 1784 lease, sworn and registered in 1790, also calls its witnessing James
 Glasgow a **tanner**; it belongs in that separate sequence, not this ropemaker's.
@@ -148,11 +154,11 @@ They must not be combined merely because both were named James Glasgow.
 
 The record-defined ropemaker is the strongest match for this profile:
 
-- A [lease dated 10 September 1760 and registered 24 November 1763](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8) calls James Glasgow of Belfast a ropemaker and leases him a marked-out ropewalk at Gardenmore in Larne for 31 years from 1 November 1760. He agreed to build a house at the south end of the ropewalk. William Glasgow of Larne, merchant, and James Baggs, shoemaker, witnessed the lease.
+- A [lease dated 10 October 1760 and registered 24 November 1763](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8) calls James Glasgow of Belfast a ropemaker and leases him a marked-out ropewalk at Gardenmore in Larne for 31 years from 1 November 1760. He agreed to build a house at the south end of the ropewalk. William Glasgow of Larne, merchant, and James Baggs, shoemaker, witnessed the lease.
 - A [28 March 1768 assignment](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW) calls the leaseholder James Glasgow of the Old Town of Larne, **ropemaker**, and assigns the plot, workhouse and remainder of the same 31-year term to John Hill for £50. The matching commencement date and rent identify it as the 1760 ropewalk lease.
-- The 1768 deed was witnessed by a **different** James Glasgow, explicitly described as a tanner. That witness is treated under `Glasgow-3991`.
+- A different James Glasgow witnessed the deed. For the conflicting descriptions of his occupation see the two registrations below.
 - In the [1773 memorial and affidavit](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M72W-M), Mr James Glasgow of Larne, gentleman, stated that he was aged upwards of thirty. This excludes `Glasgow-3991`, born about 1747–1748, and is compatible with the older ropemaker.
-- Alexander Holmes's 1799 will later calls a Larne occupant James Glasgow a roper. The occupational continuity makes this profile the best match.
+- [Alexander Holmes’s will, 5 June 1799, vol. 527, pp. 136–137](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33XZ-2) left the ground rent on the Old Town house of James Glasgow, roper, to Holmes’s daughter Mary. Another clause gave Jane a field held with a James Glasgow. This clause gives no trade. The Old Town address and occupation make the roper a strong match.
 
 The 1778 tanner affidavit and 1786 Blackcave tanner lease should no longer be used as evidence for this profile. They form a separate occupational sequence that most probably belongs to `Glasgow-3991`.
 
@@ -176,14 +182,17 @@ The [1795 Larne merchant](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-
 
 The original recital in an [indenture of 25 March 1874](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS54-77Q4-H), registered 24 August 1874, traces James Glasgow's 2 October 1779 Newtown lease to a 25 February 1832 renewal to Anne Glasgow and Jane Glasgow. The 24-foot north-side tenement was formerly John English's and bounded by Hugh Glasgow's former tenement on the west. This is direct title succession, not a stated descent. Neither the 1779 James nor the women's identities are securely assigned. James-3991's wife Jane died 1820 and cannot automatically be the 1832 Jane; Ann-3992 is only a candidate for Anne. Inspect the 1832 renewal for relationship wording and intervening assignments.
 
-## Two distinct assignments — 21 September 2026
+## The two assignments and the repeat registration
 
-Two assignments by James Glasgow, ropemaker, to John Hill share the date **28 March 1768** and registration date **2 November 1768**, but concern different leases:
+Rechecked 12 December 2026. The ropemaker conveyed two properties to John Hill, farmer of Templepatrick, on **28 March 1768**. There are three registrations. The two property descriptions distinguish them.
 
-- [Memorial 173104, p. 510, image 258](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW) assigns the ropewalk plot and workhouse, held for 31 years from 1 November 1760 at £1 14s 1½d yearly. The witness James Glasgow is explicitly **Tanner**, both in the witness clause and the affidavit; John Houston, merchant, is the other witness. This remains valid evidence for the separate tanner sequence, probably James Glasgow-3991.
-- [Memorial 173108, opening, image 259](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDD6), with [continuation p. 513, image 260](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDDL), concerns a messuage held on a 60-year lease at £5 2s 6d yearly. Its witness James Glasgow is explicitly **Farmer**, repeated in the affidavit; John Houston, merchant, also witnesses this instrument.
+| Registration | Property | Description of the witness James Glasgow |
+|---|---|---|
+| [259/510/173104, 2 November 1768](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW) | Plot and workhouse for £50. The 31-year term from 1 November 1760 and rent of £1 14s 1½d match the [Gardenmore lease](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8). | The witness clause calls him “Taner”. The affidavit does not repeat a trade. |
+| [264/424/174178, February 1769](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-M9MG-8) | The **same** plot and workhouse, same date, parties, term, rent and price. | Farmer of Newtown of Larne. John Houston is again the other deed witness. The witness to the memorial itself changes from John Lyle to Hugh Reed. |
+| [259/512/173108, 2 November 1768](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDD6), [continuation on p. 513](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDDL) | Different house and land. The term reads **sixty one** years and the rent £5 2s 6d. | Farmer. John Houston is the other witness. |
 
-Both original occupation readings were independently checked. The Farmer wording does not overturn the Tanner reading in the other deed. Whether the two witnesses were the same man with different descriptions or namesakes remains unresolved. The farmer is not assigned to the tanner or to the South Carolina settler from this record alone; neither assignment supplies kinship.
+Only one registration describes a tanner. The two descriptions of the same deed witness make it unsafe to count this as an independent identification of [the tanner](../Glasgow-3991/findings.md). One man may have had both occupations, or one description may be a copying error. The assignor was a [ropemaker](../Glasgow-1509/findings.md). None of the three records gives his relationship to the witness.
 
 <!-- larne-kilwaughter-audit-2026-10-06:vitals -->
 ## Recommended correction — vital dates, 6 October 2026
@@ -227,7 +236,7 @@ Two named father hypotheses are selected from existing research, with low/very l
 [Complete comparison and source limits](/branches/larne-kilwaughter/#larne-inishrush-working-family).
 
 - [Tamlaght gravestone: Adam died 30 June 1844 aged 86; Rose died 31 July 1833 aged 66; photograph and transcription](https://www.oneirishrover.com/tamlaght-graveyard/)
-- [Registry of Deeds, ropewalk lease 10 September 1760, registered 24 November 1763: Belfast ropemaker taking Gardenmore, Larne](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
+- [Registry of Deeds, ropewalk lease 10 October 1760, registered 24 November 1763: Belfast ropemaker taking Gardenmore, Larne](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
 - [Registry of Deeds, assignment 28 March 1768: matching Larne ropewalk and lease term](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW)
 - [Registry memorial 204122, 14 May 1766: James Glasgow, Larne ropemaker, witness](https://www.irishdeedsindex.net/mem.php?memorial=204122)
 - [Registry affidavit sworn 27 October 1773, registered 15 November: Larne gentleman aged upwards of thirty](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M72W-M)
@@ -269,8 +278,14 @@ The next discriminators are the original1737 entry,1762 marriage, full James/Jan
 
 - [Donna Jean Glasgow, Life’s Weaving, archived Kilwaughter/Larne chronology, 1737 and1762 entries; reread18 October2026; derivative reconstruction, original register and reported stone not inspected](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
 - [Registry of Deeds memorial97407, mortgage6 November1749, FamilySearch image449; original reading of21 September2026 reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-7XCG)
-- [Registry of Deeds,10 September1760 Gardenmore ropewalk lease, registered24 November1763; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
+- [Registry of Deeds,10 October 1760 Gardenmore ropewalk lease, registered24 November1763; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
 - [Registry affidavit27 October1773, registered15 November: James of Larne aged upwards of thirty; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M72W-M)
 - [Bigger and Hughes, Larne churchyard inscriptions, Ulster Journal of Archaeology, second series6, pp.47–48; previously inspected published monument transcription reused](https://archive.org/details/ulsterjournalofa06ulstiala/page/47/mode/1up)
 
 [Complete family comparison](/branches/larne-kilwaughter/#chapter-larne-ropemaker-preferred-father).
+
+## 13 December 2026, 19:54 UTC — 1737 event-level source correction
+
+[Archived Donna Jean Glasgow, Kilwaughter Timeline, 1731–37 entries](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html) expressly labels the 1737 son of Hugh Glasgow of New Town, Larne, as a **birth**, immediately followed by its evaluation of the St Cedma’s stone. The separate 1731 child James, son of Robert and Rachel Willson, is described as a baptism. This is a derivative chronology, not an independently inspected original 1737 register or separate confirmation of the stone’s identification. The naming of Hugh is still a lead; no evidence-based upgrade or merger with the 1731 candidate Glasgow-1144 follows. No live change from this source-only clarification.
+
+**13 December 2026.** Replaced the generic probate search on the live profile with the [original Diocese of Connor wills index, image 305](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246596_00305&c19=true), Belfast District Registry, film 100913, DGS 007246596, left page, third Glasgow entry. It lists James Glasgow of Larne with 1803 in its Year of Probate column. This does not identify his trade or any relative. The will was not seen and the index does not prove the identification with the ropemaker. Reopened the sole-managed profile and verified the updated wording, citation and unchanged vital and family fields.

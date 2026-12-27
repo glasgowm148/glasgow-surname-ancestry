@@ -33,8 +33,8 @@ The **Ballymoney Reformed Presbyterian family register, CR5/32/1/1/1–2, 1804�
 
 | Record | Recorded observation | Interpretation and limit |
 | --- | --- | --- |
-| [Mary Glasgow death return, entry 234, 1892, Dervock district, Ballymoney union](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1892/06049/4723532.pdf) | Mary Glasgow, widow, housewife, aged 89, Gortahar; daughter Mary Elder present. | The named daughter provides the identity bridge. No husband or maiden surname is stated. The age implies about 1802–1803 and conflicts with the retained c.1811 birth estimate; it is not proof of an exact birth date. |
-| [Mary Glasgow–Robert Elder marriage, 14 June 1871](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1871/11341/8162804.pdf) | Bride Mary Glasgow, 28, of Lisnagaver; father Alexander Glasgow, farmer; husband Robert Elder. | Identifies the daughter linking the death to the Lisnagaver family. The bride's mother is not named. |
+| [Mary Glasgow death return, p. 143, entry 234, 1892, Dirraw district, Ballymoney union](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1892/06049/4723532.pdf) | Mary Glasgow, widow, housewife, aged 89, Gortahar; daughter Mary Elder present. | The named daughter is a strong candidate for an identity bridge, not a direct identification of the deceased as Alexander’s wife. No husband or maiden surname is stated. The age implies about 1802–1803 and conflicts with the retained c.1811 birth estimate; it is not proof of an exact birth date. |
+| [Mary Glasgow–Robert Elder marriage, 14 June 1871](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1871/11341/8162804.pdf) | Bride Mary Glasgow, 28, of Lisnagaver; father Alexander Glasgow, farmer; husband Robert Elder. | Identifies a plausible daughter linking the death to the Lisnagaver family; the bride’s mother is not named and the two Mary Elders are not independently identified as one person. |
 
 ## Death-date correction
 
@@ -117,3 +117,8 @@ The WikiTree biography distinguishes this Mary from a same-name contemporary: a 
 Seen only as the biography's text and its two FamilySearch index citations; the passenger and census entries were not opened, and the biography cites nothing for the Dublin birth, the 1840 marriage or Hugh's parentage. Use it only to keep those two North American records off this profile, not as evidence about this Mary's own parents. The same biography's account of her father is not adopted here (see the relationship assessment above).
 
 Recorded in `chatgpt_dump/Pasted markdown(3).md` (undated export of the WikiTree biography, saved 10 September 2026); carried into this file on 7 October 2026.
+
+
+### Independent return and census recheck, 14 December 2026
+
+The signed-out 1892 civil return names registration district Dirraw, not Dervock. The [1851 Lisnagaver household 35 original, image 175](https://api-census.nationalarchives.ie/census/image_c19/007246523_00175.pdf) records Mary and Alexander both aged 40, married in 1836, and does not give her maiden name. The later [1888 Gortahar death, no. 348](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1888/06179/4766466.pdf) names a married labourer Alexander, 84, with daughter Mary recorded as Glasgow, not Elder; no wife name. The 1888 male and 1892 widow have similar implied births circa 1803–04, but those ages differ by 7–8 years from the 1851 estimates, and the daughter name is inconsistent across the death cards. Retain the proposed identity with the conflicts documented; neither death return explicitly connects the couple. No live edit.

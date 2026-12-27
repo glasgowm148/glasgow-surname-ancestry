@@ -1,12 +1,12 @@
 # Findings: Glasgow-1367
 
-Last updated: 2026-10-23
+Last updated: 2026-12-14
 
 ## Current conclusion
 
 **Reviewed 23 October 2026:** [John Glasgow-1022](/people/glasgow-1022.html) is now the selected **possible working father, 38%**, for the man recorded at Glenleslie in 1851. Previously John was an unselected 18% comparison and an unnamed uncertain scaffold occupied the father field. The original marriage heading weakens the express-first-marriage objection; compatible generation and neighbouring Antrim farming households support the selection. Only 1791 is reported and no parent statement joins the men, so the link remains weak. Unknown Glasgow-3905 is retained as an unselected uncertain alternative. No mother is assigned and the unresolved Lisnagaver identity is not adopted.
 
-Hugh Glasgow-3956 remains a probable brother at 74%, with the niece/bride identity limitation; this does not automatically establish his father. Robert’s will still proves daughter Margaret-3955 and her children James and Mary Young, supports death about1852 and probate13February1854, and supplies no father for the Young children. Those established family findings and the alternative identities are retained below.
+Hugh Glasgow-3956 remains a probable brother at 74%, with the niece/bride identity limitation; this does not automatically establish his father. Robert’s will still proves daughter Margaret-3955 and her children James and Mary Young, records death 25 May 1853 and probate 8 February 1854, and supplies no father for the Young children. Those established family findings and the alternative identities are retained below.
 
 [Current shared comparison](/branches/lisnagaver-rasharkin/#chapter-glenleslie-john-robert-father-test).
 
@@ -334,45 +334,15 @@ The original Griffith map, sheet 26, confirms that the later Glasgow holdings
 Glasgow (24), Alexander Glasgow (25) and Thomas Glasgow (26), all under Robert
 Harvey. Together they measured 63 statute acres, 0 roods and 10 perches.
 
-The apparent numerical match with the 64 acres held by Alexander and Robert in
-the 1834 tithe is invalid. Tithe Applotment acreage was generally recorded in
-Irish or Plantation measure, while Griffith used statute measure. Sixty-four
-Plantation acres would be about 103.7 statute acres. The tithe also normally
-measured tithable productive land rather than necessarily reproducing the later
-valuation boundaries.
+**Correction, 14 December 2026:** The held Rasharkin tithe certificate, PRONI FIN/5/A/236 fol. 1 (PDF image 2), signed 17 September 1834, specifies statute measure. The two occupier entries at fol. 17 (image 19), nos. 254–255, report 29 and 35 titheable acres; that spread gives no different unit. Do not use the old Plantation conversions or the resulting Robert-to-John-and-Thomas split as evidence. The later lots nearly match the combined figure, but neither document maps the intervening transfers. See [the certificate review](../Glasgow-951/findings.md#13-december-2026-the-rasharkin-tithes-stated-acreage-measure).
 
-It is not proof of succession. The tithe gives no parcel numbers or map, and no
-located lease, rental or assignment names the people who replaced the 1834
-occupiers. The map proves only that the later three Glasgow holdings formed one
-contiguous block. It does not strengthen the identification of the 1834
-Lisnagaver Robert with the later Doonbought-Glenleslie Robert. No split should
-be made unless an overlapping record or incompatible family event is found.
+The similar total is worth testing, but the two surveys measure different things and the tithe record gives no mapped boundaries. The 1836 house section names a dwelling for Robert; the land section does not name occupiers. No lease, rental or assignment ties Robert to lots 24 or 26 or identifies the Lisnagaver man with the later Doonbought/Glenleslie Robert.
 
-Full land assessment: [sources/lisnagaver_land_sequence_2026-08-24.md](sources/lisnagaver_land_sequence_2026-08-24.md).
+Later valuation records establish different continuities: John to James Garvin on lot 24, Alexander to Robert Elder on lot 25, and Thomas to Mary Ann and probable son Daniel on lot 26. These do not identify the first tenants or establish freehold inheritance. See [the corrected field-book note](sources/lisnagaver_field_book_1836.md).
 
-## 24 August 2026: likely fate of the 1834 Lisnagaver holding
-
-The 35 acres attributed to Robert in the tithe book were Plantation acres,
-equivalent to approximately 56.7 statute acres. None of the later valuation
-lots is a direct acreage match. John and Thomas's lots together total 54.5
-statute acres, making them the best geographical candidates for land derived
-from Robert's former holding, but no record calls either man Robert's heir.
-
-The later succession records instead prove separate family continuities: John
-to son James Garvin on lot 24, Alexander to son-in-law Robert Elder on lot 25,
-and Thomas to widow Mary Ann and probable son Daniel on lot 26. These were
-Harvey estate tenancies, not demonstrated freehold inheritances. Robert's 1834
-holding was most likely subdivided, reduced or partly re-let outside the
-surname before Griffith's Valuation. See
-[the full succession assessment](sources/lisnagaver_succession_assessment_2026-08-24.md).
-## 2026-08-24: likely origins of the later Lisnagaver plots
-
-The 1836 valuation field book names Robert Glasgow as the only Glasgow with a dwelling at Lisnagaver. Its land section does not name parcel occupiers. After converting the 1834 Plantation-acre tithe figures to statute acres, Robert's approximately 56.70 statute acres correspond closely to John Glasgow's later lot 24 plus Thomas Glasgow's lot 26, which total 54.50 statute acres. The strongest current land-continuity hypothesis is therefore that John and Thomas's farms were chiefly carved from Robert's earlier tenancy.
-
-Alexander's later lot 25 probably represents a reduced continuation of the earlier Alexander holding, although the 1834 Alexander may have been an older namesake. Thomas deriving from that Alexander holding remains a competing hypothesis because of the later Alexander-and-Rosanna family tradition.
-
-No record yet proves inheritance or identifies the relationships. The likely legal mechanism was subdivision and regrant by the Harvey estate. See `sources/lisnagaver_field_book_1836.md`.
 ## 2026-08-24: Harvey estate provenance
+
+**Land review, 12 December 2026.** The [three farms advertised in 1768](https://www.kinsleuth.com/belnews/1760-1769.htm) covered about 397 statute acres including bog. The tenants named were two McNeills and John Taylor, each with unnamed partners. I checked eight registered memorials for the estate. The [1817 assignment](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-3Q9M-W) names the McAuley tenant under a lease of 1792. No deed identifies a Glasgow successor. The 1834 tithe book still names Charles Taylor among joint occupiers at entry 272. See [the farm comparison and eight register entries](../Glasgow-4090/father-research-2026-12-12.md#before-the-glasgow-farms).
 
 Robert Harvey is not merely a valuation-era name. Lisnagaver formed part of the
 Killoquin estate, derived from the 1760 fee-farm grant by the Earl of Antrim to
@@ -395,7 +365,7 @@ held by Archibald McNeill and partners (70a 1r 34p), James McNeill and partners
 (106a 0r 12p plus 2a 2r bog), and John Taylor and partners (107a 0r 20p plus
 21a 1r 35p bog). No Glasgow was named as a principal tenant.
 
-The term expired about November 1789. PRONI `D3209/1`, the Killoquin rent roll
+If granted as advertised, the term would have expired in November 1789. PRONI `D3209/1`, the Killoquin rent roll
 and arrears account for 1788–1789, is therefore a priority source for when the
 Glasgow tenancy began. Direct acreage matching is unsafe without the rent roll
 and maps because Cunningham and statute measure differ and the 1834 tithe did
@@ -421,7 +391,7 @@ Findmypast's *Ireland Diocesan and Prerogative Wills & Administrations Indexes* 
 
 The Robert Glasgow aged 71 in the 1868 Ballymoney death index (table above) has been read from the GRONI register image (D/1868/27/1005/2/324, Ballymoney entry 324; [index](https://www.familysearch.org/ark:/61903/1:1:QP7B-B6H4)), viewed on 23 September 2026. He **died on 31 March 1868 in Ballymoney Workhouse**, a married labourer aged 71, of cancer of a year's standing; the informant was John Stewart, workhouse officer. The entry has its own profile, [Glasgow-3449](https://www.wikitree.com/wiki/Glasgow-3449).
 
-He is not this Robert, whose will was proved on 13 February 1854 and who died in or about 1852 (see the current conclusion). The note above that no original image identifies the 1868 man is superseded. Whether he was the separate Robert of the 1834 Lisnagaver tithe remains open: `research/Glasgow-3449/findings.md` calls the entry a weak fit for that farmer, neither confirming nor excluding him.
+He is not this Robert, whose will was proved on 8 February 1854 and who died on 25 May 1853 (see the current conclusion). The note above that no original image identifies the 1868 man is superseded. Whether he was the separate Robert of the 1834 Lisnagaver tithe remains open: `research/Glasgow-3449/findings.md` calls the entry a weak fit for that farmer, neither confirming nor excluding him.
 
 Recorded in `research/Glasgow-3449/findings.md` (23 September 2026); carried into this file on 7 October 2026.
 
@@ -488,7 +458,7 @@ The original 1851 Glenleslie household 21 return records John Glasgow as 100, Ro
 
 ### Earlier overall conclusion retained as history
 
-The following was the earlier overall conclusion. The new original reading and selected hypothesis above supersede its first-marriage premise and any instruction to leave Robert’s father unselected; other established facts and open identity questions remain.
+The following was the earlier overall conclusion. Its 1852 death and 13 February 1854 grant readings are superseded by the 14 December register correction below. The new original reading and selected hypothesis above supersede its first-marriage premise and any instruction to leave Robert’s father unselected; other established facts and open identity questions remain.
 
 Reviewed 22 October 2026. The Glenleslie John–Robert father comparison is individually assessed at **18%, uncertain and unselected**. The census transcription’s first-marriage field is a substantive counterweight. [Current comparison](/branches/lisnagaver-rasharkin/#chapter-glenleslie-john-robert-father-test).
 
@@ -515,3 +485,9 @@ proved 13 February 1854, National Archives of Ireland copy, FamilySearch image
 
 The live profile now gives Robert's documented County Antrim birthplace and an
 estimated death about 1852. His parents remain unproved.
+
+### Death, probate and witness correction from the Connor will register, 14 December 2026
+
+Inspected the signed-out [National Archives of Ireland, Diocese of Connor will register copy, DGS 007246586, image 231, no. 8247](https://api-census.nationalarchives.ie/census/image_c19/007246586_00231.pdf), lower left and top right. Robert Glasgow of Glenleslie made the will on 3 February 1851; the margin says he died **25 May 1853** and probate was granted to the executors **8 February 1854**. The earlier reported dates, about 1852 and 13 February 1854, are in the margin of the next entry, no. 8248, for Robert Davison. The register preserves the daughter Margaret and children James and Mary Young, confirms Andrew McCaughey and John Kirk as executors, and shows Robert's name surrounding the testator's mark, not among the separate witnesses. This removes the supposed same-name witness as support for the Donbought relationship; it does not disprove that relationship. The register does not give a death place and is not the loose original will. The findings relate to Glenleslie, not a proved identity with the Lisnagaver occupier.
+
+Updated the sole Mark-managed live Glasgow-1367, replacing the estimated death with the documented date, correcting the biography and supplying the exact signed-out image. Reopened the canonical profile and verified the saved date, source, explanations, and unchanged other vitals, relatives and certainty.

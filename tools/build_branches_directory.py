@@ -2,6 +2,7 @@
 """Build the no-JavaScript branches directory and its map data."""
 from collections import Counter, defaultdict
 from datetime import date
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import csv
@@ -12,6 +13,10 @@ import runpy
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "www"
+REGION_COUNT_NOTE = (
+    "Counts refer to catalogue entries. A person can appear in several regions. "
+    "An earlier profile and its replacement can both have records, so the totals do not count distinct people."
+)
 HUB_BBOXES = {
     "early-ireland": [51.3, -10.8, 55.5, -5.2],
     "scottish-families": [54.4, -8.7, 60.9, -0.5],
@@ -302,8 +307,8 @@ def _evidence_line(m):
     return escape(f'{m["dossiers"]} people with research notes · {m["sourced"]} records and saved source material · {people}')
 
 
-DEFAULT_MAP_INTRO = ('The highlighted areas are the main study areas, numbered by how much research is recorded for them: research notes, sources and people recorded there. '
-                     'Hover or tap an area to see its studies; select it to open the leading study. Scroll or pinch to zoom, and drag to move the map.')
+DEFAULT_MAP_INTRO = ('Numbers rank areas by the amount of research, the sources collected and the number of people documented there. '
+                     'Select an area to open its main study. Scroll or pinch to zoom and drag to move the map.')
 DEFAULT_MAP_ATTRIBUTION = ('Civil-parish outlines mark representative study areas, not proved family lands. Boundaries: '
                            '<a href="https://www.townlands.ie/">Townlands.ie</a> and <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL); '
                            '<a href="https://www.nrscotland.gov.uk/">National Records of Scotland</a> civil parishes (Open Government Licence); '
@@ -345,7 +350,8 @@ def render_study_map(groups, territories, counties, *, bbox=MAP_BBOX, label='Ire
         badge = (f'<g class="bd-badge-g" data-x="{ax:.1f}" data-y="{ay:.1f}" data-ox="{x - ax:.1f}" data-oy="{y - ay:.1f}" transform="translate({x:.1f} {y:.1f})">'
                  f'<circle class="bd-badge" r="13"/><text>{t["priority"]}</text></g>')
         shape_label = f'{t["priority"]}. {t["label"]}: {primary["label"]}'
-        shapes.append(f'<a class="bd-territory bd-{t["country"]}" href="{escape(primary["url"], quote=True)}" data-territory="{tid}" aria-label="{escape(shape_label, quote=True)}">'
+        layer = ' bd-study-county' if 'study_count' in t else ''
+        shapes.append(f'<a class="bd-territory bd-{t["country"]}{layer}" href="{escape(primary["url"], quote=True)}" data-territory="{tid}" aria-label="{escape(shape_label, quote=True)}">'
                       f'<path d="{_path(feature["geometry"], bbox=bbox)}"/>{leader}{badge}</a>')
         study_links = ''.join(
             f'<li><a href="{escape(s["url"], quote=True)}">{escape(s["label"])}</a> <span class="bd-status">{escape(s["status"])}</span></li>'
@@ -360,9 +366,11 @@ def render_study_map(groups, territories, counties, *, bbox=MAP_BBOX, label='Ire
                    f'<ul class="bd-priority-studies">{study_links}</ul>')
         if region_id:
             people = metrics.get('people', 0)
+            summary = (f'{t["study_count"]:,} profiles in the study' if 'study_count' in t
+                       else f'{people:,} people recorded')
             items.append(f'<li class="bd-priority-item" data-territory="{tid}"><details class="bd-area-details" open>'
                          f'<summary><h3><span class="bd-rank">{t["priority"]}</span><span class="bd-area-heading">'
-                         f'<span class="bd-area-name">{escape(t["label"])}</span><small>{people:,} people recorded</small></span></h3></summary>'
+                         f'<span class="bd-area-name">{escape(t["label"])}</span><small>{summary}</small></span></h3></summary>'
                          f'<div class="bd-area-content">{content}</div></details></li>')
         else:
             items.append(f'<li class="bd-priority-item" data-territory="{tid}"><span class="bd-rank">{t["priority"]}</span><div>'
@@ -377,8 +385,8 @@ def render_study_map(groups, territories, counties, *, bbox=MAP_BBOX, label='Ire
     if bbox == MAP_BBOX and label == 'Ireland and Scotland':
         country_words = (_fixed(*_project(-7.2, 54.55, bbox=bbox), '<text>IRELAND</text>', 'bd-country')
                          + _fixed(*_project(-3.4, 56.12, bbox=bbox), '<text>SCOTLAND</text>', 'bd-country'))
-    return (f'<section id="study-map" class="bd-studymap{regional_class}" aria-labelledby="study-map-title"><div class="bd-studymap-head"><span class="r-kicker">Priority studies</span>'
-            f'<h2 id="study-map-title">Where the research is concentrated</h2><p>{escape(intro)}</p></div>'
+    return (f'<section id="study-map" class="bd-studymap{regional_class}" aria-labelledby="study-map-title"><div class="bd-studymap-head">'
+            f'<h2 id="study-map-title">Study areas in {escape(label)}</h2><p>{escape(intro)}</p></div>'
             f'<div class="bd-studymap-body"><figure class="bd-studymap-figure"><svg class="bd-svg{regional_svg}" viewBox="0 0 {width:.0f} {height:.0f}" role="group" aria-label="Map of priority research areas in {escape(label, quote=True)}">'
             + basemap_paths(counties, bbox=bbox)
             + county_labels(counties, bbox=bbox)
@@ -398,6 +406,14 @@ def study_map(groups):
     return render_study_map(groups, territories, counties)
 
 
+def study_grid(groups, region):
+    """Each local or research study has one searchable card in its home region."""
+    studies = [group for group in groups if group["kind"] in {"research", "place"}
+               and group["region"] == region]
+    ordered = sorted(studies, key=lambda item: (item["from"] if item["from"] is not None else 9999, item["label"]))
+    return '<div class="bd-study-grid">' + ''.join(card(item) for item in ordered) + '</div>'
+
+
 def static_main(directory):
     regions = directory["regions"]
     groups = directory["groups"]
@@ -405,17 +421,8 @@ def static_main(directory):
     options = ''.join(f'<option value="{escape(group["id"], quote=True)}">{escape(group["label"])}</option>' for group in regions)
     status_options = ''.join(f'<option value="{escape(value, quote=True)}">{escape(value)}</option>' for value in statuses)
     region_cards = ''.join(
-        f'<a class="bd-region-card" href="{escape(region["url"], quote=True)}"><strong>{escape(region["label"])}</strong><small>{region["people"]:,} people</small></a>'
+        f'<a class="bd-region-card" href="{escape(region["url"], quote=True)}"><strong>{escape(region["label"])}</strong><small>{region["people"]:,} catalogue entries</small></a>'
         for region in regions)
-    studies = [group for group in groups if group["kind"] == "research"]
-    scottish = [group for group in studies if group["region"] == "scottish-families"]
-    irish = [group for group in groups if group["kind"] in {"research", "place"} and "early-ireland" in group["regions"]]
-    def grouped_cards(items):
-        # Most studies name a unique locality, so sub-headings per area would
-        # produce one card per heading; order chronologically instead.
-        ordered = sorted(items, key=lambda item: (item["from"] if item["from"] is not None else 9999, item["label"]))
-        return '<div class="bd-study-grid">' + ''.join(card(item) for item in ordered) + '</div>'
-
     family_sections = []
     for region in regions:
         families = [group for group in groups if group["kind"] == "family" and region["id"] in group["regions"]]
@@ -424,22 +431,27 @@ def static_main(directory):
     return f'''<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">Families &amp; places</span><h1>Families and places</h1><p class="r-lead">Choose a place or family to read its history, see the records and find the questions still open.</p></header>
 {study_map(groups)}
 <section id="bd-find" class="bd-find" hidden><label for="bd-q">Find a study or family</label><input id="bd-q" type="search" placeholder="A person, family or place" autocomplete="off"><p id="bd-count" role="status"></p></section>
-<section id="experience-regions"><span class="r-kicker">Browse by place</span><h2>Start with a region</h2><p class="bd-region-note">A person with records in more than one region is counted in each, so these numbers add up to more than the number of people on the site.</p><div class="bd-region-grid">{region_cards}</div></section>
+<section id="experience-regions"><span class="r-kicker">Browse by place</span><h2>Start with a region</h2><p class="bd-region-note">{REGION_COUNT_NOTE}</p><div class="bd-region-grid">{region_cards}</div></section>
 <section id="places-link"><span class="r-kicker">Browse by place</span><h2>Places A–Z</h2><p>Every town, parish and townland where someone in the catalogue is recorded has its own page, with the family studies that include people recorded there. <a href="/places/">Browse all places →</a></p></section>
-<section id="research-studies"><span class="r-kicker">Family and place studies</span><h2>Scotland studies</h2>{grouped_cards(scottish)}</section>
-<section id="irish-research-studies"><span class="r-kicker">Family and place studies</span><h2>Ireland &amp; Ulster studies</h2>{grouped_cards(irish)}</section>
+<section id="research-studies"><span class="r-kicker">Family and place studies</span><h2>Scotland studies</h2>{study_grid(groups, "scottish-families")}</section>
+<section id="irish-research-studies"><span class="r-kicker">Family and place studies</span><h2>Ireland &amp; Ulster studies</h2>{study_grid(groups, "early-ireland")}</section>
 <section id="connected-families"><span class="r-kicker">From the WikiTree family tree</span><h2>WikiTree tree groups</h2><p>These groups follow links in the WikiTree family tree. They are not studies, and many of their links have not been checked against records. See each person’s research notes before relying on a relationship.</p>{''.join(family_sections)}<p><a href="/branches/browse/">Browse all WikiTree tree groups</a></p></section></main>'''
 
 
-def repair():
+def install_directory_assets(web):
     changed = Counter()
     for name in ('css', 'js'):
         asset = ROOT / f'tools/branches_directory.{name}'
-        destination = WEB / f'assets/research/branches-directory.{name}'
+        destination = web / f'assets/research/branches-directory.{name}'
         if asset.exists() and (not destination.exists() or destination.read_text() != asset.read_text()):
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_text(asset.read_text())
             changed['branches_directory_assets'] += 1
+    return changed
+
+
+def repair():
+    changed = install_directory_assets(WEB)
     branches = json.loads((WEB / "assets/research/branches.json").read_text(encoding="utf-8"))
     palette = json.loads((WEB / "assets/research/palette.json").read_text(encoding="utf-8"))
     data = runpy.run_path(str(ROOT / "tools/repair_research_groups.py"))
@@ -492,23 +504,40 @@ def repair():
         changed["branches_directory"] += 1
     page = WEB / "branches/index.html"
     text = page.read_text(encoding="utf-8")
-    css = '<link rel="stylesheet" href="/assets/research/branches-directory.css?v=14">'
-    text = re.sub(r'<link rel="stylesheet" href="/assets/research/branches-directory\.css\?v=\d+">', "", text)
-    text = text.replace("</head>", css + "</head>", 1)
-    script = '<script defer src="/assets/research/branches-directory.js?v=7"></script>'
-    text = re.sub(r'<script defer src="/assets/research/branches-(?:map|directory)\.js\?v=\d+"></script>', "", text)
-    core = re.search(r'(<script defer src="/assets/research/core\.js\?v=[^"]+"></script>)', text)
-    text = text[:core.end()] + script + text[core.end():] if core else text.replace("</body>", script + "</body>", 1)
+    text = directory_assets(text, after_core=True)
     text = re.sub(r'<main\b[^>]*>.*?</main>', static_main(directory), text, count=1, flags=re.S)
     if text != page.read_text(encoding="utf-8"):
         page.write_text(text, encoding="utf-8")
         changed["branches_directory"] += 1
-    changed["home_study_map"] += _home_study_map(directory["groups"], css, script)
+    changed["home_study_map"] += _home_study_map(directory["groups"])
     changed.update(runpy.run_path(str(ROOT / 'tools/build_regional_study_maps.py'))['repair'](directory, renderer=render_study_map))
     return changed
 
 
-def _home_study_map(groups, css: str, script: str) -> int:
+def directory_assets(page: str, *, after_core=False) -> str:
+    """Replace legacy, numbered or hash-stamped map assets exactly once."""
+    base = "/assets/research/branches-directory"
+    def versioned(ext):
+        path = f"{base}.{ext}"
+        digest = sha256((WEB / path.lstrip("/")).read_bytes()).hexdigest()[:10]
+        return f"{path}?v={digest}"
+
+    page = re.sub(r'<link\b[^>]*href="/assets/research/branches-directory\.css(?:\?[^"]*)?"[^>]*>', '', page)
+    page = re.sub(r'<script\b[^>]*src="/assets/research/branches-(?:map|directory)\.js(?:\?[^"]*)?"[^>]*>\s*</script>', '', page)
+    css = f'<link rel="stylesheet" href="{versioned("css")}">'
+    script = f'<script defer src="{versioned("js")}"></script>'
+    # Keep the reader stylesheet last when the two builders run in either order.
+    anchor = re.search(r'<link\b[^>]*href="/assets/repair/reader-guidance\.css[^"]*"[^>]*>|</head>', page)
+    if anchor:
+        page = page[:anchor.start()] + css + page[anchor.start():]
+    if after_core:
+        core = re.search(r'<script\b[^>]*src="/assets/research/core\.js(?:\?[^"]*)?"[^>]*></script>', page)
+        if core:
+            return page[:core.end()] + script + page[core.end():]
+    return page.replace("</body>", script + "</body>", 1)
+
+
+def _home_study_map(groups) -> int:
     """Show the priority-study map immediately after the homepage opening."""
     page = WEB / "index.html"
     original = page.read_text(encoding="utf-8")
@@ -519,14 +548,11 @@ def _home_study_map(groups, css: str, script: str) -> int:
     anchor = re.search(r'<section class="(?:reader-intro|v3-home-hero)"[^>]*>.*?</section>', text, flags=re.S)
     if not anchor:
         raise ValueError("homepage opening section not found")
-    # Keep the reader guide ("How to use this site") directly under the opening.
+    # Keep the reader guide directly under the opening.
     guide = re.match(r'\s*<aside class="reader-start"[^>]*>.*?</aside>', text[anchor.end():], flags=re.S)
     end = anchor.end() + (guide.end() if guide else 0)
     text = text[:end] + section + text[end:]
-    text = re.sub(r'<link rel="stylesheet" href="/assets/research/branches-directory\.css\?v=\d+">', "", text)
-    text = text.replace("</head>", css + "</head>", 1)
-    text = re.sub(r'<script defer src="/assets/research/branches-(?:map|directory)\.js\?v=\d+"></script>', "", text)
-    text = text.replace("</body>", script + "</body>", 1)
+    text = directory_assets(text)
     if text == original:
         return 0
     page.write_text(text, encoding="utf-8")

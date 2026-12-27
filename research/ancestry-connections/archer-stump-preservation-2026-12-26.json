@@ -1,0 +1,49 @@
+{
+  "reviewed": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "scope": "Compared both Archer identities and the Perry Point succession against the Open biographies. Kept the prior text and sources and added the evidence and qualifications for each relationship.",
+  "profiles": {
+    "Archer-5506": {
+      "current_sha256": "859fefcb09a3dcad1040be3a18ef93639be26f81d2eaf1abb6025490ac1f13d2",
+      "proposed_sha256": "3cf1158b99c5cecb3d11e359f9785abce5d44174920c6486eecb17b4e5003ea2",
+      "public_read_sha256": "859fefcb09a3dcad1040be3a18ef93639be26f81d2eaf1abb6025490ac1f13d2",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Archer-5506/archer-stump-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Distinguish the Churchville doctor from the Robert born in 1820. Preserve his dates, cemetery and memorial. Add the licence, son and church evidence.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 9,
+      "previous_draft_sha256": "859fefcb09a3dcad1040be3a18ef93639be26f81d2eaf1abb6025490ac1f13d2"
+    },
+    "Stump-2022": {
+      "current_sha256": "6708fb9fee427ce558506b1531c3c7c502c722853729d00562a970ca6b6a1b6d",
+      "proposed_sha256": "0371429d7397814bbe85d3237e9f053deec3c6e192a67321730fb83e8a9be151",
+      "public_read_sha256": "6708fb9fee427ce558506b1531c3c7c502c722853729d00562a970ca6b6a1b6d",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Stump-2022/archer-stump-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Retain the parents, dates, cemetery and memorial. Identify her father’s two bequests, compare the marriage licence with the probate papers and distinguish a named daughter from a probable son.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 8,
+      "previous_draft_sha256": "6708fb9fee427ce558506b1531c3c7c502c722853729d00562a970ca6b6a1b6d"
+    },
+    "Stump-831": {
+      "current_sha256": "6db6a465e7b8ec75d2024454d8d6ecd50db22859012d44f1eb50ca5d003c33ac",
+      "proposed_sha256": "737285eeb35411adc81bd9030ecebeb5ef3e8078b34acb12951fabe8dec663a2",
+      "public_read_sha256": "6db6a465e7b8ec75d2024454d8d6ecd50db22859012d44f1eb50ca5d003c33ac",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Stump-831/archer-stump-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Keep the original account of the Perry Point purchase, war, mansion and later generations, including all citations. Add the will, codicil, terms of succession and probate.",
+      "capture_sources": 2,
+      "checked_public_sources": 2,
+      "proposed_sources": 6,
+      "previous_draft_sha256": "6db6a465e7b8ec75d2024454d8d6ecd50db22859012d44f1eb50ca5d003c33ac"
+    }
+  }
+}

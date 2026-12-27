@@ -1,0 +1,32 @@
+# Findings for Margaret Hunter
+
+Last updated: 2026-12-27
+
+## Current conclusion
+
+Reviewed: 2026-12-27
+
+Margaret, wife of [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1549) of Antis, survived to be provided for in his will of January 1825. He made arrangements for her rooms and supplies as the home farm passed to James and Taylor.
+
+George Glasgow’s account gives the wife’s surname as Hunter. The will names her only as Margaret. Neither record settles which of the children she bore. The woman aged 70–79 in Taylor’s household in 1830 is unnamed. No death in 1825 can be established from these records.
+
+## Family evidence
+
+The percentages describe individual relationships. A first rating of an existing attachment records the first review.
+
+- Spouse [John Glasgow of Antis](https://www.wikitree.com/wiki/Glasgow-1549) · **Previously ungraded → 95%**. The Antis testator calls his wife Margaret. George’s family account gives Hunter as the surname of the woman who married his immigrant great-grandfather near Bellwood. The two other branches agree on the family of that grandfather.
+- Child [John Glasgow of Cambria](https://www.wikitree.com/wiki/Glasgow-664) · **New proposal → 91%**. George’s account takes his grandfather John through the pioneer couple near Bellwood and gives the wife’s surname as Hunter. The will and the history of the McVeytown family independently anchor that identification.
+- Child [James Glasgow of Antis](https://www.wikitree.com/wiki/Glasgow-2577) · **New proposal → 80%**. James was one of the two sons who took the farm subject to Margaret’s support. The joint assessment and the remembered pair of brothers secure his place in the Bellwood family. The Cambria account gives the immigrant wife’s surname.
+- Child [Taylor Wilson Glasgow](https://www.wikitree.com/wiki/Glasgow-36) · **50% → 87%**. Taylor was one of the two devisees responsible for Margaret’s support. George’s account names the immigrant wife as a Hunter. Taylor’s distinctive name, farm and brother James recur in the account of Matthew’s family.
+- Child [Matthew Glasgow](https://www.wikitree.com/wiki/Glasgow-1553) · **50% → 80%**. Matthew’s family gives the same Bellwood brothers and Cambria uncle as the testator’s family. Another of that uncle’s descendants names the immigrant’s wife as Hunter.
+- Child [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1552) · **50% → 86%**. The account of Andrew’s father William places his birth during the crossing by John and his wife. The unusual birthplace recurs in the census. That wife fits Margaret under the will and Miss Hunter in the collateral account.
+- Child [Richard Glasgow](https://www.wikitree.com/wiki/Glasgow-1551) · **50% → 76%**. The Antis will and McVeytown account identify Richard among the brothers. Margaret’s life interest and the surname in the Cambria branch make her the leading candidate.
+- Child [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1984) · **New proposal → 73%**. The son remembered at Three Springs matches the Samuel in the Antis will, whose father provided for Margaret. The Cambria branch identifies the wife of the head of this family as a Hunter.
+
+## Source comparisons
+
+- [Huntingdon County, Pennsylvania, Wills 1822–1847, volumes 3–4, register pp. 139–140, John Glasgow of Antis Township, will 21 January 1825, proved 12 March 1825, FamilySearch, Pennsylvania Probate Records, image 103 of 607](https://familysearch.org/ark:/61903/3:1:3QS7-L99B-T8NH?cc=1999196&wc=9PM6-7MN%3A268496101%2C268530601). John made his will on 21 January 1825. James and Taylor were his sons, joint executors and equal devisees of the home property, about 322 acres and 72 perches. Margaret retained rooms, provisions and use of household property. The remaining payments fell due in stages. Hannah and Jane each had $200, as did Mathew, John, William and Richard. Samuel had $50. The residue provision counted nine children. Probate followed on 12 March.
+- [1830 United States census, Antis Township, Huntingdon County, p. 61, Taylor and James Glasgo and vicinity, NARA M19, roll 166](https://archive.org/details/populationsc18300166unit/page/n123/mode/1up). The households include a man of 20–29 with Taylor and one of 30–39 with James. A woman of 70–79 appears with Taylor. A separate page has adjacent entries for Richard and Mary.
+- [1850 United States census, Beccaria Township, Clearfield County, family 1314, last three lines and continuation on the next leaf, lines 1–3, NARA M432, roll 768](https://archive.org/details/populationschedu0768unix/page/n189/mode/1up). The corrected township heading reads Beccaria. William Glasgo, a farmer, has the birthplace “on the ocean”. Mary is 44. The end of the page is dark, but Andrew, about 20, can be read there. The next sheet continues with George W., 19, Elizabeth J., 14, and Martha, 11. All four appear among the children identified in Andrew’s family account.
+- [Biographical and Portrait Cyclopedia of Cambria County, Pennsylvania (Philadelphia, Union Publishing Co., 1896), G. L. Glasgow, pp. 279–280](https://archive.org/details/biographicalport00unio/page/280/mode/1up). George L. was born on the family farm on 8 October 1844 to John and Sarah Leamer. His grandfather John, husband of a Bell, settled near the later village of Glasgow about 1818 and died in 1845. The account names four married daughters, Eliza Noble, Jane Smiley, Hannah Shoff and Mary Ann Calderwood, and sons John and James. It takes this family back to a John near Bellwood who married a Hunter. George’s father John was born 12 January 1817 and died 12 January 1881. Among George’s siblings, Catherine Bell is identified as the wife of Joel A. Gates.
+- [Commemorative Biographical Record of Central Pennsylvania, part 2 (Chicago, J. H. Beers, 1898), A. J. Glasgow, p. 596](https://archive.org/details/commemorativebio02jhbe_0/page/596/mode/1up). Andrew’s grandfather John and his wife reportedly left Ireland in 1781. Their son William was born during the crossing, married Mary Femalman, lived at Wooster and later farmed near the county line. William died 7 February 1853 and Mary on 17 April 1893. Their children were Thomas, Margaret, A. J., George W., Sarah, Elizabeth, Martha and Anthony. Margaret was born 15 August 1827 and went to Missouri with Jackson Wilson. Andrew was born 15 September 1829 and stayed on the farm with Martha Spangler. Elizabeth, born in Cambria, married Sebastian Clow. Martha married William Charlston. George married Margaret Shaw.

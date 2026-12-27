@@ -1,0 +1,7 @@
+# David Glasco: St Michan’s baptism and repeated Hynes sponsor
+
+St Michan’s Roman Catholic parish, Dublin, baptisms, 5 March 1780 (DU-RC-BA-680732), right-hand page of [original image 1003](https://www.irishgenealogy.ie/files/church/st.michans_mf_1726-1830_ba_1003.pdf), between Bridget’s entry on the 3rd and Thomas’s entry on the 8th. Original inspected signed out. Names David of Thos and Eliz Glascow, sponsors Elenor Hynes and William Doyle. Elizabeth’s maiden name is not recorded separately here.
+
+The shared parents’ given names, unusual surname, same parish and repeat sponsor Eleanor/Elenor Hynes strongly support David and [John in 1784](https://www.irishgenealogy.ie/files/church/st.michans_mf_1726-1830_ba_1032.pdf) being siblings. [Mary’s 5 December 1781 baptism](https://www.irishgenealogy.ie/files/church/st.michans_mf_1726-1830_ba_1013.pdf) names Thomas and Elizabeth Glasco with different sponsors, Francis Disney and Eleanor Ryan; likely but weaker same-household evidence. No occupation or street in any of these, so the father’s identity with the watchmaker remains open.
+
+The 1784 sponsor Philip could be [the child baptised in 1762](https://www.wikitree.com/wiki/Glasco-150) or [the child baptised in 1769](https://www.wikitree.com/wiki/Glasco-174), if either survived; neither candidate is independently placed at the baptism. Check for a burial or a later witness record that gives a surname variant, trade or address. No live edit or family attachment made.

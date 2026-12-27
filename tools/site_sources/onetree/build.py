@@ -337,14 +337,27 @@ def apply_working_mothers(people: list[dict], assessments: list[dict], site_root
                 and set(review['source_ids']) <= set(alternative.get('source_ids', []))
                 and any(h.get('tree_status') == 'confident' and str(h.get('saved_flag')) == '20'
                         for h in alternative.get('assessment_history', [])))
-            if (len(existing) != 1 or existing[0].get('id') != prior or prior == mother
+            # A reviewed source-conflict correction excludes an inherited
+            # parent whose role the cited source assigns elsewhere. In that
+            # case the prior incoming claim is not a retained alternate
+            # hypothesis, so no alternative_assertion_id is expected.
+            source_conflict = (
+                replacement.get('previous_parent_disposition') == 'rejected_source_conflicting_role'
+                and replacement.get('previous_parent_working_selection') is False
+                and not replacement.get('alternative_assertion_id'))
+            if not source_conflict and (
+                    len(existing) != 1 or existing[0].get('id') != prior or prior == mother
                     or (existing[0].get('status') not in {'uncertain', 'unmarked', 'unknown'} and not reviewed_tree_flag)
                     or not prior or existing[0].get('withheld') or not replacement.get('reason')
                     or set(alternative.get('people', [])) != {child, prior}
                     or alternative.get('lifecycle') != 'alternative'
                     or alternative.get('status') != 'uncertain' or not alternative.get('source_ids')
                     or alternative.get('perspectives', {}).get(child, {}).get('relationship') != 'mother'):
-                raise ValueError('Working mother replacement requires the captured mother and a retained uncertain alternative')
+                raise ValueError(f'Working mother replacement requires the captured mother and a retained uncertain alternative ({a.get("assertion_id")}, child={child}, prior={prior})')
+            if source_conflict and (
+                    len(existing) != 1 or existing[0].get('id') != prior or prior == mother
+                    or not prior or existing[0].get('withheld') or not replacement.get('reason')):
+                raise ValueError(f'Working mother source-conflict replacement requires the captured mother ({a.get("assertion_id")}, child={child}, prior={prior})')
         if existing and not replacement and not projected:
             recorded = {r.get('id') for r in existing if not r.get('withheld') and r.get('id')}
             public = published_mothers(child)
@@ -625,6 +638,68 @@ def approved_record_parent_nodes(nodes, cohort, site_root, assessments):
     return added
 
 
+def reviewed_catalogue_fathers(by_id, nodes, site_root, assessments, cutoff):
+    """Include assessed fathers of existing historical relatives outside the surname graph."""
+    candidates = {}
+    for assessment in assessments or []:
+        if (assessment.get('publication_status') != 'approved'
+                or assessment.get('status') not in {'proved', 'confident', 'strongly_supported'}
+                or not assessment.get('source_ids') or not assessment.get('assertion_id')
+                or not (assessment.get('probability') or {}).get('value')
+                or assessment.get('display') != 'current' or assessment.get('lifecycle') != 'current'):
+            continue
+        for child, view in assessment.get('perspectives', {}).items():
+            if (child in nodes or child not in by_id or view.get('relationship') != 'father'
+                    or not re.fullmatch(r'[A-Za-z0-9_]+-\d+', child)):
+                continue
+            candidates.setdefault(child, {})[assessment['assertion_id']] = assessment
+    if not candidates:
+        return {}
+    path = site_root / 'data/people-index.json'
+    if not path.is_file():
+        return {}
+    result = {}
+    for row in json.loads(path.read_text()):
+        child = row.get('id')
+        if child not in candidates:
+            continue
+        person = by_id[child]
+        year = person.get('born') or year_of(person.get('birthDisplay'))
+        route = '/people/' + child.lower()
+        file = site_root / (route[1:] + '.json')
+        if (not year or year > cutoff or year >= date.today().year - 120
+                or row.get('json_url') != route + '.json' or row.get('html_url') != route + '.html'
+                or not file.is_file() or file.is_symlink()):
+            continue
+        dossier = json.loads(file.read_text())
+        if (dossier.get('id') != child or any(item.get(flag) for item in (row, dossier, person)
+                for flag in ('withheld', 'private', 'living', 'likely_living'))):
+            continue
+        fathers = [r for r in (dossier.get('relationships') or {}).get('parents', [])
+                   if r.get('relationship') == 'father' and r.get('current') is not False
+                   and r.get('display') not in {'alternative', 'historical', 'superseded'}
+                   and r.get('lifecycle') in (None, 'current')]
+        if len(fathers) != 1 or fathers[0].get('withheld'):
+            continue
+        father = fathers[0]
+        claim = candidates[child].get(father.get('assertion_id'))
+        if (not claim or father.get('publication_status') != 'approved'
+                or father.get('status') != claim['status'] or not father.get('id')
+                or set(claim.get('people', [])) != {child, father['id']} or father['id'] == child):
+            continue
+        # A grade can refine an existing attachment. Only an explicit selection
+        # may fill an empty field, and this path must never replace a father.
+        prior = [r for r in person.get('parents', []) if r.get('role') == 'father']
+        if prior:
+            if len(prior) != 1 or prior[0].get('id') != father['id'] or prior[0].get('withheld'):
+                continue
+        elif (claim.get('working_selection') is not True or claim.get('allow_new_relationship') is not True
+              or father['id'] not in by_id):
+            continue
+        result[child] = {'url': row['html_url']}
+    return result
+
+
 def apply_public_families(people: list[dict], site_root: Path, cutoff: int = 1850,
                           assessments: list[dict] | None = None, *, add_only: bool = False) -> dict:
     """Reconcile historical fathers and explicitly reviewed maternal claims.
@@ -654,8 +729,12 @@ def apply_public_families(people: list[dict], site_root: Path, cutoff: int = 185
                         if view.get('relationship') == 'father' and ident in nodes)
     cohort = set(cohort) | reviewed
     cohort |= approved_record_parent_nodes(nodes, cohort, site_root, assessments)
-    cohort = sorted(cohort)
     by_id = {p['id']: p for p in people}
+    if not add_only:
+        relatives = reviewed_catalogue_fathers(by_id, nodes, site_root, assessments, cutoff)
+        nodes.update(relatives)
+        cohort.update(relatives)
+    cohort = sorted(cohort)
     changed, related, added, held = set(), set(), set(), set()
     ambiguous = set(quality['multiple_fathers'])
     record_scopes = {a['assertion_id']: a['record_scope'] for a in assessments or []

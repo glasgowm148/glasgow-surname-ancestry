@@ -2,6 +2,20 @@
 
 ## Current conclusion
 
+**27 December 2026.** The strip marked 396A supplied with John Glasgow’s testament carries a separate confirmation heading for Andro Huchesoun. Grant lists John at Hirmenschelis on 4 May 1577. He lists an Andro Huchesoune, maker of horse fittings and burgess of Edinburgh, on 8 July in the same register period. The Hammermen record the death of Andro Huthsoun, a lorimer, in April 1577. The matching trade, town and dates make the July estate a good candidate for the strip. Its full entry and the register sequence still need to be compared. The word bairnis on the strip cannot supply John with more children. The main testament identifies Katherine and Marjory. There is no secure basis for using the strip to rename their mother or add a son.
+
+[Edinburgh Commissary Court, CC8/8/5, John Glasgow, 4 May 1577, images 276–277 and the separate strip marked 396A](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills) · [Francis J. Grant, Edinburgh testaments I, p. 108, Glasgow](https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up) · [Francis J. Grant, Edinburgh testaments I, p. 139, Andro Huchesoune](https://archive.org/details/scottishrecordso01scotuoft/page/139/mode/1up) · [Edinburgh Hammermen, p. 175, April 1577](https://archive.org/details/hammermenofedinb00edinuoft/page/175/mode/1up)
+
+In 1565 the two names appear in reverse order. On 3 December John Sandelandis of Calder directed a precept to James Stensoun of Heidmontschelis. The record of possession on 6 December names Corswoid Burne, also called Estir Corswoid, and the tower at Corswoidhill. Joanna Flemyng had the life interest and her son James Sandelandis the underlying title. A second deed, dated 10 May 1564, puts James Stensoun of Hirdmontscheles alongside Adam Murray, servant to the laird of Calder. The 1575/76 testament index names Margaret Douglas as the wife of James Stevinston of Hirmenschels. In 1577 John Glasgow owed rent to a James whose surname is difficult to read. The same holding connects Elizabeth to an official with a name and territorial designation close to those of John’s possible landlord. The identification of James remains open. The two Glasgow households cannot be joined on that evidence.
+
+[Thomas Johnsoun, Linlithgow protocols, no. 479, p. 96](https://archive.org/details/scottishrecordso39scotuoft/page/96/mode/1up) · [Thomas Johnsoun, Linlithgow protocols, no. 698, p. 140](https://archive.org/details/scottishrecordso39scotuoft/page/140/mode/1up) · [Francis J. Grant, Edinburgh testaments I, p. 80, Margaret Douglas](https://archive.org/details/scottishrecordso01scotuoft/page/80/mode/1up) · [Register of the Great Seal IV, no. 739, p. 165](https://archive.org/details/registrummagnisi04scot/page/165/mode/1up)
+
+[Full comparison](../ancestry-connections/calder-corswood-croftmalloch-2026-12-27.md) · [Historical additions](calder-corswood-croftmalloch-2026-12-27.wiki)
+
+**26 December 2026.** **James Stevinston of Hirmenschels** is independently recorded close to the date of John’s inventory. That strengthens the proposed reading of the rent clause. The accepted children remain [Katherine](/people/glasgow-3590.html) and [Marjory](/people/glasgow-3589.html).
+
+**12 December 2026.** A new check of the sibling clause on image 144 of CC9/7/9 confirms the chronological exclusion. [Ninian](/people/glasgow-3188.html) made his bequest to a brother John in January 1613, over 36 years after the Hirmanscheillis death. Neither the day nor a particular garment is needed for the identification.
+
 Current father assessment (22 October 2026): **58% (possible)** for [Glasgow-1093](https://www.wikitree.com/wiki/Glasgow-1093). The father–son wording is explicit for the burgh Johns; identifying that son with the Hirmanscheillis husband of Margaret Hoghame remains a possible inference, without an estate or residence bridge. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 **Current reading cross-check, 28 September 2026:** the accepted human reading is **Katherine and Marjory**, not Katherine and Androw/Andrew; see the [maintained illustrated reading](/research/transcriptions/john-1577/#passage-john-widow-children). References below to an Andrew child or an Andrew-3163 candidate preserve an earlier, superseded reading. They do not establish a son Andrew or a connection to Corsoun. The father link to John Glasgow-1093 remains uncertain.
@@ -9,19 +23,9 @@ Current father assessment (22 October 2026): **58% (possible)** for [Glasgow-109
 [John Glasgow (Glasgow-3181)](https://www.wikitree.com/wiki/Glasgow-3181)
 is the unique WikiTree match for the man indexed as John Glasgow in
 Hirmenschelis whose testament dative is in National Records of Scotland
-reference `CC8/8/5`. A higher-resolution reading changes the family
-reconstruction substantially:
+reference `CC8/8/5`. The opening on image 276 and the court entry secure his death before 4 May 1577. The live reading is November 1576. The earlier transcription read March with the year uncertain. The ending of the month in the opening is consistent with an abbreviated November, but an independent reading of the complete year is still desirable.
 
-- John died in **March**, not November. The following year is not secure in the
-  manuscript; he was certainly dead by the court/index date, 4 May 1577.
-- Margaret, his widow, has a Cochrane-like surname, probably **Cochrane**. It is
-  not securely Hoghame, Hochaine or Hutcheson.
-- his lawful children and executors-dative were **Katherine Glasgow** and a
-  second child provisionally read **Androw/Andrew Glasgow**, not Marjorie;
-- the record directly identifies John as the children's father. The pronoun
-  before “lawful bairns” is unresolved, so it does not independently prove
-  Margaret was their mother or identify her with the attached
-  [Margaret Hutcheson (Hutcheson-1656)](https://www.wikitree.com/wiki/Hutcheson-1656).
+The accepted reading identifies [Katherine](/people/glasgow-3590.html) and [Marjory](/people/glasgow-3589.html) as his lawful children and executors-dative. Margaret, his widow and their presumed mother, acted for them. Her surname and the proposed identification with [Margaret Hutcheson](https://www.wikitree.com/wiki/Hutcheson-1656) remain uncertain.
 
 John's attached father,
 [John Glasgow (Glasgow-1093)](https://www.wikitree.com/wiki/Glasgow-1093),
@@ -37,7 +41,7 @@ is chronologically impossible because Ninian named a living brother John in
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| National Records of Scotland, Edinburgh Commissary Court, `CC8/8/5`, images 276–277, testament dative and inventory of Johne Glasgw; [published testament index, p. 109](https://archive.org/details/commissariotreco16scot/page/n117/mode/2up?q=Glasgow) | The entry is for the late John Glasgow; its death clause reads March, with the year difficult. Margaret, whose surname is Cochrane-like, probably Cochrane, submitted the inventory for Katherine and Androw/Andrew Glasgow, lawful children and executors-dative to John, their father. The pronoun before “lawful bairns” is unresolved. The court/index date is 4 May 1577. | Direct evidence for John, his widow, the two children and the father-child relationships. It does not independently prove Margaret's maternity. The exact death year, Margaret's surname and Andrew's forename remain palaeographically qualified. |
+| National Records of Scotland, Edinburgh Commissary Court, `CC8/8/5`, images 276–277, testament dative and inventory of Johne Glasgw; [published testament index, p. 108](https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up) | Margaret, widow of John, submitted the inventory for Katherine and Marjory. John was dead by the court date of 4 May 1577. | Direct evidence of the father and children. Margaret’s surname and the wording about maternity remain less secure. |
 | [Findmypast transcript, `SCOT/WILLS/057444`](https://www.findmypast.co.uk/transcript?id=SCOT%2FWILLS%2F057444&tab=this) | Indexes John Glasgow “in Hirmenschelis” on 4 May 1577. | Derivative identity and place evidence. The date is the register/index date, not John's death date. |
 | Robert Renwick, ed., *Abstracts of Protocols of the Town Clerks of Glasgow*, vol. 3, protocol 748, [13 May 1563](https://archive.org/details/abstractsprotoc06scogoog/page/n52/mode/2up), and vol. 6, protocol 1722, [8 January 1570/71](https://archive.org/details/abstractsprotoc05scogoog/page/n58/mode/2up) | The first record calls John Glasgow junior a son of John Glasgow senior; the second names “John Glasgw, younger son of John Glasgw.” | Direct proof that Glasgow-1093 had a son John of the right generation, but neither record identifies him with the Hirmenschelis testator. |
 | Anderson, ed., *Burgesses & Guild Brethren of Glasgow, 1573–1750*, [p. 24](https://archive.org/details/scottishrecordso43scotuoft/page/24/mode/2up), 23 October 1596; NRS `CC9/7/9`, testament of Ninian Glasgow, January 1613 (day unread) | Ninian was the second son of Robert Glasgow, fisher and burgess. Ninian's testament names his brother John, then alive. | Excludes Glasgow-3181 as Ninian's brother and Robert-1096's son. |
@@ -56,22 +60,15 @@ and protocol 2189 (17 June 1575) identifies Stephen Glasgow as the son of the
 late John and Jonet Spreull. Protocol 2002 (19 December 1573) places two
 fishers, Robert and John Glasgow, at the same Bridgegate transaction. These
 entries define the burgh family and a likely later appearance of its son John,
-but none mentions Hirmenschelis, Margaret, Katherine or Andrew.
+but none mentions Hirmenschelis, Margaret, Katherine or Marjory.
 
 ## Relationship and identity assessment
 
-- **Proved:** John was father of Katherine and the child provisionally read
-  Androw/Andrew.
-- **Not proved:** Margaret was the children's mother. Her presentation of the
-  inventory on their behalf is consistent with maternity but does not establish
-  it because the relevant pronoun is unresolved.
+- **Proved:** John was the father of Katherine and Marjory.
+
+- **Presumed mother** Margaret, John’s widow, acted for both daughters. The unresolved question is her surname and identification with Hutcheson-1656.
 - **Possible:** Glasgow-1093 was John's father. Keep the attachment uncertain.
-- **Excluded:** Robert-1096 was this John's father and Ninian-3188 was this
-  John's brother.
-- **Possible candidate only:** Glasgow-3163 was John's son Andrew. Do not attach
-  or merge without a record connecting the two Calder households.
-- **Not supported:** [Marjorie Glasgow (Glasgow-3589)](https://www.wikitree.com/wiki/Glasgow-3589)
-  was the second child named in this testament.
+- **Excluded:** the man who died by 1577 cannot be the legatee named as Ninian’s brother in 1613. The earlier Andrew comparison falls away under the Marjory reading.
 
 ## Duplicate audit — 8 September 2026
 
@@ -89,29 +86,11 @@ but none mentions Hirmenschelis, Margaret, Katherine or Andrew.
 The six relevant live profiles checked on 8 September 2026 had not changed
 since their cached captures.
 
-## Recommended WikiTree amendments
-
-1. Replace the present biography with the complete draft in `Glasgow-3181.md`.
-2. Change the structured death from November 1576 to **before 4 May 1577,
-   uncertain**. State in the biography that the month reads March but the year
-   is unresolved.
-3. Retain Glasgow-1093 only as an uncertain father.
-4. Retain Hutcheson-1656 as the attached wife only as an uncertain identity for
-   the record's Margaret; do not change her LNAB to Cochrane on this record
-   alone.
-5. Keep Glasgow-3590 as John's proved daughter. Treat her attached mother as
-   uncertain: neither maternity nor the Hutcheson-1656 identity is proved.
-6. Mark both parent links on Glasgow-3589 uncertain and add
-   `{{Uncertain Existence}}`; the profile is not supported by this testament.
-7. Hold Glasgow-3163 as the leading Andrew candidate; do not create a duplicate
-   Andrew or attach him to John yet.
-
 ## Unresolved priorities
 
-- Obtain an independent reading of the death-year numerals, Margaret's
-  surname, and the second child's forename.
-- Search Calder property, rental, kirk and court material for a bridge between
-  Hirmenschelis, John, Katherine, Andrew and the later Glasgow-3163 household.
+- Seek a further reading of the death-year numerals and Margaret’s surname in CC8/8/5.
+- Look for Katherine and Marjory in Calder records alongside their mother or their father’s holding.
+
 - Determine whether the wage creditor Katherin Glasgow can be independently
   identified as John's daughter.
 
@@ -174,8 +153,8 @@ Recorded in `research/Glasgow-3181/Glasgow-3181.md` (8 September 2026), checked 
 <!-- findmypast-studies-sweep-2026-10-07 pre1600-pass3 -->
 ## Third pre-1610 pass (2026-10-08)
 
-- The printed *Commissariot of Edinburgh Testaments 1514–1600* index (p.108) gives "John … in Hirmenschelis, 24 May 1577" as the testator.
-- Corpus labels that call this the "Andrew" testament should be checked; Andrew appears to be the child named in it.
+- The printed *Commissariot of Edinburgh Testaments 1514–1600* index (p.108) gives "John … in Hirmenschelis, 4 May 1577" as the testator.
+- The earlier suggestion that Andrew was a child of this testator is withdrawn. The two executors are Katherine and Marjory.
 - George Glasgw in Mureistoun (Murieston, Mid Calder) is on the 1586 Calder wappinschaw roll (*Analecta Scotica* I p.399). See [[Glasgow-3163]].
 
 ## Correction to the dated index note — 17 October 2026
@@ -195,3 +174,9 @@ Next useful test: Compare protocol property names with Hirmanscheillis testament
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Robert Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, vol. 3, protocol 748, 13 May 1563, scan (https://archive.org/details/abstractsprotoc06scogoog/page/n52/mode/2up); vol. 6, protocol 1722, 8 January 1570/71, scan (https://archive.org/details/abstractsprotoc05scogoog/page/n58/mode/2up).](https://archive.org/details/abstractsprotoc06scogoog/page/n52/mode/2up); [National Records of Scotland, John Glasgow testament dative, CC8/8/5 images 276-277: John Glasgow](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills)
+
+## A contemporary name for the Hirmenschelis rent creditor — 26 December 2026
+
+Francis J. Grant, *Register of Testaments, Edinburgh 1514–1600* (1898), [p. 80](https://archive.org/details/scottishrecordso01scotuoft/page/80/mode/1up), lists Margaret Douglas, sometime spouse of James Stevinston of Hirmenschels, on 21 February 1575/76. The [Stevinson cross-reference on p. 261](https://archive.org/details/scottishrecordso01scotuoft/page/261/mode/1up) refers to the same testament. [John’s entry is on p. 108](https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up), dated 4 May 1577.
+
+The surname and estate independently support the reading of the rent creditor in John’s inventory, CC8/8/5, image 276. They do not settle the handwriting or establish kinship. Margaret Douglas must be distinguished from John’s own widow. The original Douglas inventory and the rental might identify the tenants, the property and any other connections to the burgh.

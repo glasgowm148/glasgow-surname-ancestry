@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+Reviewed 2026-12-14. The two copies of the [21 January 1734 baptism](https://www.ancestry.co.uk/search/collections/60143/records/1654548) belong to this Margaret. Margaret Glasgow married Andrew Smith of Todholes on 20 March 1764. Paterson describes her as the youngest daughter of Dr Robert Glasgow of Puddockholm, favouring the Kilbirnie baptism of 21 August 1743. The two index entries dated 21 January 1734 describe one earlier baptism to the same parents. They belong to the older Margaret. The later reuse of the name suggests an early death, but the baptism dates alone cannot date that death. See [the younger Margaret](/people/glasgow-3878.html) for the account of her marriage.
+
+## Earlier interpretation, superseded for this identification
+
 Current father assessment (22 October 2026): **93% (proved)** for [Glasgow-1075](https://www.wikitree.com/wiki/Glasgow-1075). Robert/Allan fatherhood is strong if either cited daughter event is this account; the 1734 versus 1743 child identity is unresolved. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The held NRS citation says Margarat, daughter of Robert Glasgow and Margarat Allan,21 August 1743, matching the surgeon’s established family. A separate 1734 FamilySearch citation and child boundary conflict materially on event identity, so certainty is lower than siblings. Robert/Allan fatherhood is strong if either cited daughter event is this account; the 1734 versus 1743 child identity is unresolved.

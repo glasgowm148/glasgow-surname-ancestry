@@ -64,6 +64,14 @@ class SourceCollectionIndexTest(unittest.TestCase):
         self.assertIsNone(item["year"])
         self.assertEqual(item["countries"], [])
 
+    def test_country_uses_the_whole_record_place(self):
+        for place, country in (('Glasgow, Kentucky, United States', 'United States'),
+                               ('Londonderry, New South Wales, Australia', 'Australia'),
+                               ('Victoria, British Columbia, Canada', 'Canada')):
+            with self.subTest(place=place):
+                root = fixture({'title': 'Family notes', 'records': [{'place': place}]})
+                self.assertEqual(build_index(root)[0]['countries'], [country])
+
     def test_signed_url_is_rejected(self):
         root = fixture({"title": "Newspaper record", "url": "https://example.org/a?signature=secret"})
         item = build_index(root)[0]

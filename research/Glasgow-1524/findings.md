@@ -6,6 +6,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**12 December 2026.** The [Scotland’s People](https://www.scotlandspeople.gov.uk/) Glasgow OPR entries for daughters called Margaret of the same named couple are 644/1, 30/198 on 15 February 1638 and 30/360 on 16 November 1643. The latter date is also attached to a [proposed Inveresk child](/people/glasgow-3050.html), but the parents in the record are William Glasgow and Bessie Howie. The shared date provides no independent reason to merge the two profiles.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-992](https://www.wikitree.com/wiki/Glasgow-992). Confident for the recorded child and couple; sharing the date with Margaret-3050 does not establish two identical people or prove a merge. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->

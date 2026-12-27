@@ -78,3 +78,7 @@ Scope: Existing father hypothesis21%, not a newly discovered son. The1733 Killro
 Next useful test: Identify the1733 administration subject/kin before treating the inferred younger John as a proved generation.
 
 This is a first numerical review of an existing attachment, not a new father, new branch connection or original-source discovery. The prior contributor mark is retained in the structured assessment history.
+
+### Direct image of the 1733 Connor index, 14 December 2026
+
+The signed-out [handwritten Connor administration-bond index](https://api-census.nationalarchives.ie/census/image_c19/007246605_00065.pdf), vol. 7, R.B. 882, film 100960, DGS 007246605, image 65, right page third row, records John Glasgow, Killroot, with a ditto under 1733. The manuscript index was inspected; it confirms the previously indexed entry, not the original bond, an exact death date, descendants, or the identity of the younger Kilwaughter namesake. Added the exact stable image citation to the sole Mark-managed WikiTree profile and reopened it to verify the link and unchanged vital fields and uncertain connections to Glasgow-3913 and Glasgow-3959.

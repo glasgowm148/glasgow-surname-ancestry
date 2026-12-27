@@ -26,3 +26,5 @@ profile now carries the exact death date and uncertain registration district.
   2004.
 - [1901 census, Lisnagaver house 33](http://www.census.nationalarchives.ie/pages/1901/Antrim/Killoquin_Lower/Lisnagaver/946378/),
   James Garvin Glasgow and Eliza A. Glasgow only.
+
+**13 December 2026.** The [original civil death return, Dirraw district, Ballymoney Union, County Antrim, p. 106 no. 245](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1887/06199/4772943.pdf), opens signed out and plainly records John Glasgow’s death at Lisnagaver on 18 October 1887, aged 15 days. The infant was a farmer’s son; his father James Glasgow of Lisnagaver was present and registered the death on 7 November. The birth return and family gravestone corroborate the identity. Corrected the owned live profile’s uncertain Ballymoney death place to Lisnagaver, Rasharkin, County Antrim, Ireland, with certainty from the original, and added the precise age and source in the biography. Reopened to verify the structured place, date, rendered source and family context. No relatives were changed.

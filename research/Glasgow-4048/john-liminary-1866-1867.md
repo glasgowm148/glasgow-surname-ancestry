@@ -1,0 +1,5 @@
+# John Glasgow of Liminary, 1866–1867
+
+GRO Ireland, Ballymena registration district, Glenwhirry, births, 1866 p. 159 no. 431: [original](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1866/03545/2304750.pdf). John was born on 20 February 1866 at Liminary, Ballyclug, to Hugh Glasgow, weaver, and Anne Glasgow, formerly Cushe[n]n (spelling abbreviated or difficult); Hugh signed by mark and is expressly described as father. This fits Hugh Glasgow-4048 and Anne Cushnehan, subject to a duplicate-profile and household review.
+
+Glenwhirry deaths 1867 p. 101 no. 290: [original](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1867/20919/7336928.pdf), John Glasgow died 23 March at Liminary, age 1, a weaver’s child; Hugh Glasgow of Liminary was present and signed by mark. The return does not explicitly call him father. Name, age, locality, occupation and informant together strongly identify the child. Not [John Glasgow-4262](https://www.wikitree.com/wiki/Glasgow-4262), born at Cross to John Glasgow, farmer, and Rachael Gray (birth no. 390). Originals inspected signed out by reviewer; no live edit yet.

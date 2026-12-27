@@ -10,12 +10,28 @@
   const scriptUrl=document.currentScript&&document.currentScript.src;
   const indexUrl=new URL('../data/catalogue-search-fast.json?v=1',scriptUrl||window.location.href);
   const advancedUrl=new URL('../data/catalogue-search-advanced.json?v=1',scriptUrl||window.location.href);
+  const mapPeopleUrl=new URL('../data/catalogue-map-people.json?v=1',scriptUrl||window.location.href);
+  const areaUrl=new URL('../data/catalogue-areas.json?v=1',scriptUrl||window.location.href);
   const workerUrl=new URL('catalogue-worker.js?v=1',scriptUrl||window.location.href);
+  // Geographic filters need the atlas. Plain location search remains available without it.
+  const placeField=document.getElementById('catalogue-location');
+  placeField.closest('label').insertAdjacentHTML('afterend',`
+    <label><span>Match location</span><select id="catalogue-radius">
+      <option value="">Text contains</option><option value="5">Within 5 km</option>
+      <option value="10">Within 10 km</option><option value="25">Within 25 km</option><option value="50">Within 50 km</option>
+    </select></label>
+    <label><span>County / region</span><select id="catalogue-county"><option value="">Any county</option></select></label>
+    <label><span>Civil parish</span><select id="catalogue-parish"><option value="">Any parish</option></select></label>
+    <datalist id="catalogue-nearby-places"></datalist>`);
+  const placeList=document.getElementById('catalogue-nearby-places');
+  const placeNote=placeField.closest('.catalogue-filter-panel').querySelector('.catalogue-panel-note');
+  const areaHint='Scotland and Ireland · Choose a mapped county or parish, or enter a mapped place and choose a distance. Distances use approximate points. Geography uses recorded places, not biography text.';
+  placeNote.textContent=areaHint+' Separate excluded places with commas.';
   const ids={
     query:'catalogue-query',exact:'catalogue-exact-name',name:'catalogue-name',first:'catalogue-first-name',last:'catalogue-last-name',sibling:'catalogue-sibling-name',child:'catalogue-child-name',
     dateType:'catalogue-date-type',from:'catalogue-date-from',to:'catalogue-date-to',spouse:'catalogue-spouse-name',
     father:'catalogue-father-name',mother:'catalogue-mother-name',location:'catalogue-location',
-    locationType:'catalogue-location-type',
+    locationType:'catalogue-location-type',county:'catalogue-county',parish:'catalogue-parish',radius:'catalogue-radius',
     excludeDeath:'catalogue-death-exclude',region:'catalogue-region',cluster:'catalogue-cluster',
     recordType:'catalogue-record-type',sourceQuality:'catalogue-source-quality',
     changeRelationship:'catalogue-change-relationship',changeAction:'catalogue-change-action',changeConfidence:'catalogue-change-confidence',
@@ -25,17 +41,23 @@
   };
   const controls=Object.fromEntries(Object.entries(ids).map(([key,id])=>[key,document.getElementById(id)]));
   const lastScope=document.getElementById('catalogue-last-scope');
-  const totalLabel=document.getElementById('catalogue-total');
   const legacyGender=controls.males;
   let genderInputs=[...form.querySelectorAll('input[name="catalogue-gender"]')];
   if(legacyGender){const label=legacyGender.closest('label');if(label) label.outerHTML='<div class="catalogue-gender-toggle" aria-label="Gender" role="group"><span>Gender</span><label><input name="catalogue-gender" type="radio" value="male"><span>Male</span></label><label><input name="catalogue-gender" type="radio" value="female"><span>Female</span></label><label><input checked name="catalogue-gender" type="radio" value="both"><span>Both</span></label></div>';genderInputs=[...form.querySelectorAll('input[name="catalogue-gender"]')];}
   const selectedGender=()=>genderInputs.find(input=>input.checked)?.value||'both';
   const controlValue=control=>control?String(control.value||''):'';
-  const textParams={q:'query',name:'name',first:'first',last:'last',sibling:'sibling',child:'child',dateType:'dateType',from:'from',to:'to',spouse:'spouse',father:'father',mother:'mother',locationType:'locationType',location:'location',excludeLocation:'excludeDeath',region:'region',cluster:'cluster',recordType:'recordType',quality:'sourceQuality',changeRelationship:'changeRelationship',changeAction:'changeAction',changeConfidence:'changeConfidence'};
+  const textParams={q:'query',name:'name',first:'first',last:'last',sibling:'sibling',child:'child',dateType:'dateType',from:'from',to:'to',spouse:'spouse',father:'father',mother:'mother',locationType:'locationType',location:'location',county:'county',parish:'parish',radius:'radius',excludeLocation:'excludeDeath',region:'region',cluster:'cluster',recordType:'recordType',quality:'sourceQuality',changeRelationship:'changeRelationship',changeAction:'changeAction',changeConfidence:'changeConfidence'};
   const flagParams={exact:'exact',missingFather:'missingFather',missingMother:'missingMother',missingProfile:'missingProfile',needsUpdate:'needsUpdate',descendants:'descendants',wives:'wives',glasgowBirth:'glasgowBirth',suffix:'suffix'};
   // Search filters start expanded on desktop and mobile; visitors can collapse them.
   const normaliseLiteral=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim();
   const normalise=value=>normaliseLiteral(value).replace(/\b(?:glasco|glascow|glasgo|glascoe|glassco|glassgow|glasow|glasoe|glassgo|glasko)\b/g,'glasgow');
+  function catalogueQuery(value,exact){
+    // A copied profile ID is literal. A space-separated surname and year remain free text.
+    const raw=value.trim();
+    const profileId=/^\p{L}[\p{L}\p{M}.'’_-]*-\d+$/u.test(raw)?raw.toLowerCase():'';
+    const phrase=(exact?normaliseLiteral:normalise)(raw);
+    return {profileId,phrase,exact,query:profileId?[]:phrase.split(' ').filter(Boolean)};
+  }
   const canonicalMarriageSurname=value=>{
     const surname=normaliseLiteral(value),key=surname.replace(/[^a-z]/g,'');
     if(new Set(['unknown','notknown','detailswithheld','withheld','private','living']).has(key)) return '';
@@ -122,7 +144,7 @@
   let groupLocations=false;
   let groupFamilies=false;
   let groupOneTree=false;
-  let resultView='table';
+  let mapExpanded=false,mapSplit='parish',mapRegion='';
   let showProfiles=false;
   let birthSurnameOnly='',marriageSurnameOnly='';
   let locationGroupSort='geography';
@@ -164,13 +186,139 @@
     count.textContent=text;
     count.dataset.state=state;
   }
+  // Keep the year controls mounted while filtering replaces the map and table.
+  const resultsArea=document.createElement('div');
+  resultsArea.className='catalogue-results-area';
+  out.before(resultsArea);
+  resultsArea.innerHTML=`<div class="catalogue-years" role="group" aria-label="Year range">
+    <select aria-label="Year range applies to"><option value="birth">Birth years</option><option value="death">Death years</option><option value="">Any record</option></select>
+    <div class="catalogue-year-track">
+      <div class="catalogue-year-rail" aria-hidden="true"></div>
+      <div class="catalogue-year-grip">
+        <input type="range" aria-label="Earliest year">
+        <span>From</span><input type="number" aria-label="Start year" placeholder="Any" inputmode="numeric">
+      </div>
+      <div class="catalogue-year-grip">
+        <input type="range" aria-label="Latest year">
+        <span>To</span><input type="number" aria-label="End year" placeholder="Any" inputmode="numeric">
+      </div>
+    </div>
+    <button type="button" aria-label="Reset year range">Reset</button>
+  </div>`;
+  resultsArea.append(out);
+  const yearsBar=resultsArea.firstElementChild,yearScope=yearsBar.querySelector('select');
+  const track=yearsBar.querySelector('.catalogue-year-track');
+  const grips=[...track.querySelectorAll('.catalogue-year-grip')];
+  const handles=[...track.querySelectorAll('input[type=range]')],years=[...yearsBar.querySelectorAll('input[type=number]')];
+  const dateFields=[controls.from,controls.to];
+  const resetYears=yearsBar.querySelector('button');
+  for(const field of years){field.min=controls.from.min;field.max=controls.to.max}
+  function syncYears(){
+    let [start,end]=dateFields.map(field=>field.valueAsNumber);
+    if(start>end)[start,end]=[end,start];
+    const empty=!Number.isFinite(start)&&!Number.isFinite(end);
+    yearScope.value=controls.dateType.value||(empty?'birth':'');
+    resetYears.disabled=empty;
+    // Include dates typed outside the usual catalogue span.
+    const min=Math.min(1200,start||1200),max=Math.max(2050,end||2050);
+    handles.forEach((handle,i)=>{
+      handle.min=min;handle.max=max;
+      showYear(i,i?end:start);
+    });
+  }
+  function showYear(i,value){
+    const handle=handles[i],bounded=Number.isFinite(value);
+    handle.value=bounded?value:i?handle.max:handle.min;
+    handle.setAttribute('aria-valuetext',bounded?String(value):i?'No end year':'No start year');
+    years[i].value=bounded?value:'';
+    const fraction=(handle.valueAsNumber-handle.min)/(handle.max-handle.min);
+    track.style.setProperty(i?'--end':'--start',100*fraction+'%');
+  }
+  function keepMapRegion(){
+    // A slider change should also retain the region initially chosen by the map.
+    if(mapExpanded&&!mapRegion)mapRegion=out.querySelector('[data-region][aria-pressed=true]')?.dataset.region||'';
+  }
+  function applyYears(){
+    keepMapRegion();
+    controls.dateType.value=yearScope.value;
+    controls.from.value=years[0].value;
+    controls.to.value=years[1].value;
+    schedule();
+  }
+  function limitYear(i,value){
+    const other=handles[1-i].valueAsNumber;
+    return i?Math.max(other,value):Math.min(other,value);
+  }
+  handles.forEach((handle,i)=>{
+    handle.addEventListener('input',()=>{
+      showYear(i,limitYear(i,handle.valueAsNumber));
+      applyYears();
+    });
+    const field=years[i];
+    field.addEventListener('change',()=>{
+      if(!field.checkValidity()){syncYears();return}
+      if(field.value)showYear(i,limitYear(i,field.valueAsNumber));
+      applyYears();
+    });
+    field.addEventListener('keydown',e=>{if(e.key==='Enter')field.blur()});
+  });
+  // The entire labelled grip is draggable. A tap on the number edits it.
+  // Update the labels while dragging and refilter once on release.
+  let drag=null;
+  track.addEventListener('pointerdown',e=>{
+    if(drag||e.button!==0)return;
+    const i=grips.indexOf(e.target.closest('.catalogue-year-grip'));
+    if(i<0||e.target===document.activeElement&&e.target===years[i])return;
+    e.preventDefault();
+    if(document.activeElement!==document.body)document.activeElement.blur();
+    const handle=handles[i];
+    drag={id:e.pointerId,i,x:e.clientX,value:handle.valueAsNumber,
+      ratio:(handle.max-handle.min)/track.clientWidth,edit:e.target===years[i]};
+    track.setPointerCapture(e.pointerId);
+  });
+  track.addEventListener('pointermove',e=>{
+    if(!drag||e.pointerId!==drag.id)return;
+    if(e.buttons===0){endDrag(e);return}
+    const {i,x,value,ratio}=drag;
+    if(!drag.moved&&Math.abs(e.clientX-x)<3)return;
+    drag.moved=true;
+    grips[i].classList.add('dragging');
+    const next=Math.round(value+(e.clientX-x)*ratio);
+    const handle=handles[i];
+    showYear(i,limitYear(i,Math.max(handle.min,Math.min(handle.max,next))));
+  });
+  function endDrag(e){
+    if(!drag||drag.id!==e.pointerId)return;
+    const {i,moved,edit}=drag;
+    drag=null;
+    grips[i].classList.remove('dragging');
+    if(e.type==='pointercancel'){syncYears();return}
+    // Capture may end before pointerup, especially when released outside the grip.
+    if(moved)applyYears();
+    else if(edit){years[i].focus({preventScroll:true});years[i].select()}
+    else handles[i].focus({preventScroll:true});
+  }
+  track.addEventListener('pointerup',endDrag);
+  track.addEventListener('lostpointercapture',endDrag);
+  track.addEventListener('pointercancel',endDrag);
+  yearScope.addEventListener('change',applyYears);
+  resetYears.addEventListener('click',()=>{
+    keepMapRegion();
+    controls.dateType.value=controls.from.value=controls.to.value='';
+    schedule();
+  });
   function hasActiveFilter(){
     return legacyNameFilter||legacyFirstFilter||legacyLastFilter||birthSurnameOnly||marriageSurnameOnly||selectedGender()!=='both'||Object.entries(controls).some(([key,control])=>control&&key!=='males'&&(control.type==='checkbox'?control.checked:Boolean(control.value.trim())));
   }
   function updateClear(){
+    syncYears();
+    if(controls.radius.value)placeField.setAttribute('list',placeList.id);
+    else placeField.removeAttribute('list');
     clear.disabled=!hasActiveFilter();
     refreshFilterUi();
   }
+  // Keep the initial filters and the detail-file order in lockstep.
+  const defaultBirthYear=1451;
   function prepare(source){
     const parentGroups=new Map();
     source.forEach(person=>{
@@ -218,32 +366,112 @@
   }
   let searchWorker=null,workerSequence=0;
   const workerJobs=new Map(),detailCache=new Map();
+  let workerPeople,treeData;
+  function stopWorker(){
+    searchWorker?.terminate();
+    searchWorker=null;
+    if(workerPeople){
+      // The worker sends lightweight rows that cannot run the fallback predicate.
+      workerPeople=treeData=loadPromise=null;
+    }
+    for(const job of workerJobs.values()){
+      clearTimeout(job.timer);
+      job.reject(Error('Search worker unavailable'));
+    }
+    workerJobs.clear();
+  }
   function workerRequest(type,payload={}){
     return new Promise((resolve,reject)=>{
-      try{
-        if(!searchWorker){searchWorker=new Worker(workerUrl);searchWorker.onmessage=({data})=>{const job=workerJobs.get(data.id);if(!job)return;clearTimeout(job.timer);workerJobs.delete(data.id);data.error?job.reject(Error(data.error)):job.resolve(data.result)};searchWorker.onerror=()=>{for(const job of workerJobs.values()){clearTimeout(job.timer);job.reject(Error('Search worker unavailable'))}workerJobs.clear();searchWorker.terminate();searchWorker=null}};
-        const id=++workerSequence,timer=setTimeout(()=>{workerJobs.delete(id);reject(Error('Search timed out. Please retry.'))},15000);workerJobs.set(id,{resolve,reject,timer});searchWorker.postMessage({id,type,...payload});
-      }catch(error){reject(error)}
+      if(!searchWorker){
+        searchWorker=new Worker(workerUrl);
+        searchWorker.onmessage=({data})=>{
+          const job=workerJobs.get(data.id);
+          if(!job)return;
+          clearTimeout(job.timer);
+          workerJobs.delete(data.id);
+          if(data.error)job.reject(Error(data.error));
+          else job.resolve(data.result);
+        };
+        searchWorker.onerror=stopWorker;
+      }
+      const id=++workerSequence;
+      const timer=setTimeout(()=>{
+        workerJobs.delete(id);
+        reject(Error('Search timed out. Please retry.'));
+      },15000);
+      workerJobs.set(id,{resolve,reject,timer});
+      try{searchWorker.postMessage({id,type,...payload})}
+      catch(error){clearTimeout(timer);workerJobs.delete(id);reject(error)}
     });
   }
   function unpackSearch(value,strings){if(typeof value==='number'&&value<0)return strings[-value-1];if(Array.isArray(value))return value.map(x=>unpackSearch(x,strings));if(value&&typeof value==='object'){if('number'in value)return value.number;return Object.fromEntries(Object.entries(value).map(([k,v])=>[k,unpackSearch(v,strings)]))}return value}
   async function preparedPeople(useWorker=true){
-    if(useWorker&&typeof Worker!=='undefined')try{return await workerRequest('load',{url:indexUrl.href,advancedUrl:advancedUrl.href})}catch(error){searchWorker?.terminate();searchWorker=null;}
+    if(useWorker&&typeof Worker!=='undefined'){
+      try{return await workerRequest('load',{url:indexUrl.href,advancedUrl:advancedUrl.href})}
+      catch{stopWorker()}
+    }
     const response=await fetch(indexUrl);if(!response.ok)throw Error(`Search index returned ${response.status}`);
     const payload=await response.json();if(payload.schema_version!==1||!Array.isArray(payload.rows))throw Error('Invalid search index');
     const records=payload.rows.map(row=>{const p=Object.fromEntries(payload.fields.map((k,i)=>[k,unpackSearch(row[i],payload.strings)]));p._identityExactTokens=new Set(p._identityExactTokens);p._sortValues=Object.fromEntries(payload.sort_keys.map((k,i)=>[k,p._sortValues[i]]));p._search='';return p});
     for(const [word,deltas]of Object.entries(payload.search)){let i=0;for(const delta of deltas){i+=delta;records[i]._search+=word+' '}}
     const extra=await fetch(advancedUrl);if(!extra.ok)throw Error('Advanced search unavailable');(await extra.json()).forEach((row,i)=>Object.assign(records[i],row));return records;
   }
-  async function hydrateDetails(rows){
-    const urls=[...new Set(rows.filter(p=>p._detailShard&&!p._hydrated).map(p=>p._detailShard))];
-    await Promise.all(urls.map(async url=>{
-      if(!detailCache.has(url))detailCache.set(url,fetch(url).then(r=>{if(!r.ok)throw Error('Person details unavailable');return r.json()}).catch(e=>{detailCache.delete(url);throw e}));
-      const details=await detailCache.get(url);const byId=new Map(details.map(p=>[p.id,p]));
-      for(const p of rows)if(p._detailShard===url&&byId.has(p.id)){Object.assign(p,byId.get(p.id));p._hydrated=true}
-    }));
+  async function fetchDetails(url){
+    const response=await fetch(url);
+    if(!response.ok)throw Error('Person details unavailable');
+    const rows=await response.json();
+    return new Map(rows.map(row=>[row.id,row]));
   }
-  function loadPeople(){
+  function detailsFor(url){
+    if(!detailCache.has(url)){
+      detailCache.set(url,fetchDetails(url).catch(error=>{detailCache.delete(url);throw error}));
+    }
+    return detailCache.get(url);
+  }
+  async function hydrateDetails(rows,stillNeeded){
+    const pending=new Map();
+    for(const row of rows){
+      if(!row._detailShard||row._hydrated)continue;
+      if(!pending.has(row._detailShard))pending.set(row._detailShard,[]);
+      pending.get(row._detailShard).push(row);
+    }
+    // A whole-tree view can span every file. Limit simultaneous requests.
+    const files=pending.entries();
+    async function hydrateNext(){
+      for(const [url,people] of files){
+        // Let shared in-flight requests finish, but stop fetching for superseded views.
+        if(!stillNeeded())return;
+        const details=await detailsFor(url);
+        for(const person of people){
+          const data=details.get(person.id);
+          if(!data)throw Error('Missing person details');
+          Object.assign(person,data);
+          person._hydrated=true;
+        }
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(6,pending.size)},hydrateNext));
+  }
+  async function geographicRows(rows,url,stillNeeded){
+    // The geographic files cost about 10–15 ordinary detail files. Reuse cached details
+    // for small searches and keep partial map data out of the full profile cache.
+    const missing=new Set();
+    for(const row of rows){
+      if(!row._hydrated&&row._detailShard&&!detailCache.has(row._detailShard))missing.add(row._detailShard);
+    }
+    if(detailCache.has(url)||missing.size>15){
+      try{
+        const index=await detailsFor(url);
+        const selected=rows.map(row=>index.get(row.id));
+        if(selected.every(Boolean))return selected;
+      }catch{
+        // A previous release can still supply the full detail files.
+      }
+    }
+    await hydrateDetails(rows,stillNeeded);
+    return rows;
+  }
+  function loadPeople(useWorker=true){
     if(loadPromise) return loadPromise;
     setStatus('Loading searchable index…','busy');
     panel.setAttribute('aria-busy','true');
@@ -251,15 +479,11 @@
     loadPromise=(async()=>{
       const embedded=Array.isArray(window.glasgowPeopleIndex)?window.glasgowPeopleIndex:null;
       if(embedded) return prepare(embedded);
-      return preparedPeople();
+      return preparedPeople(useWorker);
     })().then(data=>{
       people=data;
-      if(totalLabel){
-        // The header total comes from the loaded index, so it always matches what is searchable.
-        totalLabel.textContent=data.length.toLocaleString();
-        const lede=totalLabel.closest('.catalogue-hero')?.querySelector('.lede');
-        if(lede) lede.textContent=lede.textContent.replace(/Search [\d,]+ historical/,`Search ${data.length.toLocaleString()} historical`);
-      }
+      workerPeople=searchWorker?new Map(data.map(p=>[p.id,p])):null;
+      treeData=null;
       panel.setAttribute('aria-busy','false');
       form.classList.remove('is-loading');
       return data;
@@ -278,10 +502,8 @@
     if(!Number.isFinite(from)) from=null;
     if(!Number.isFinite(to)) to=null;
     if(from!==null&&to!==null&&from>to) [from,to]=[to,from];
-    const queryNormaliser=controls.exact.checked?normaliseLiteral:normalise;
     return {
-      query:queryNormaliser(controls.query.value).split(' ').filter(Boolean),
-      phrase:queryNormaliser(controls.query.value),exact:controls.exact.checked,
+      ...catalogueQuery(controls.query.value,controls.exact.checked),
       name:normalise(controlValue(controls.name)||legacyNameFilter),first:normalise(controlValue(controls.first)||legacyFirstFilter),last:normalise(controlValue(controls.last)||legacyLastFilter),lastScope:lastScope?lastScope.value:'',sibling:normalise(controlValue(controls.sibling)),child:normalise(controlValue(controls.child)),
       birthSurname:normalise(birthSurnameOnly),
       spouse:marriageSurnameOnly?'':normalise(controls.spouse.value),marriageSurname:canonicalMarriageSurname(marriageSurnameOnly),father:normalise(controls.father.value),mother:normalise(controls.mother.value),
@@ -293,6 +515,8 @@
     };
   }
   function matches(person,filters){
+    if(filters.profileId&&person.id.toLowerCase()!==filters.profileId&&
+        !(person.profile_ids||[]).some(id=>id.toLowerCase()===filters.profileId))return false;
     if((filters.changeRelationship||filters.changeAction||filters.changeConfidence)&&!relationshipChanges(person).some(c=>(!filters.changeRelationship||c.relationship===filters.changeRelationship)&&(!filters.changeAction||(filters.changeAction==='topology'?['add','replace'].includes(c.action):c.action===filters.changeAction))&&(!filters.changeConfidence||c.confidence_band===filters.changeConfidence))) return false;
     if(filters.exact){
       if(filters.query.some(term=>!person._identityExactTokens.has(term))) return false;
@@ -333,6 +557,9 @@
   }
   function relevance(person,filters){
     if(!filters.query.length) return 0;
+    let scores=relevanceScores.get(filters);
+    if(!scores)relevanceScores.set(filters,scores=new Map());
+    if(scores.has(person))return scores.get(person);
     let score=0;
     const profileIds=(filters.exact?normaliseLiteral:normalise)((person.profile_ids||[]).join(' '));
     if(profileIds===filters.phrase) score+=180;
@@ -359,6 +586,7 @@
     score+=Math.min(Number(person.record_count)||0,6);
     if(person.has_original_record) score+=4;
     if(person.has_profile) score+=1;
+    scores.set(person,score);
     return score;
   }
   function relationSurname(relations){
@@ -389,20 +617,23 @@
     if(key==='significance') return String(Number(person.wikitree_update_significance)||0).padStart(3,'0');
     return '';
   }
+  // Scores belong to one query. An expired filter must not retain its result set.
+  const relevanceScores=new WeakMap();
+  const naturalOrder=new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
   function comparePeople(a,b,filters){
     if(sortMode==='relevance'){
       const order=relevance(b,filters)-relevance(a,filters);
       if(order) return order;
       const records=(Number(b.record_count)||0)-(Number(a.record_count)||0);
       if(records) return records;
-      return a._name.localeCompare(b._name,undefined,{numeric:true,sensitivity:'base'});
+      return naturalOrder.compare(a._name,b._name);
     }
     const [key,direction]=sortMode.split(':');
     const left=sortValue(a,key),right=sortValue(b,key);
     if(!left&&!right) return a._name.localeCompare(b._name);
     if(!left) return 1;
     if(!right) return -1;
-    const order=left.localeCompare(right,undefined,{numeric:true,sensitivity:'base'});
+    const order=naturalOrder.compare(left,right);
     return (direction==='desc'?-order:order)||a._name.localeCompare(b._name);
   }
   function sortHeader(key,label){
@@ -411,8 +642,7 @@
     const arrow=active?(sortMode.endsWith(':asc')?'↑':'↓'):'↕';
     return `<th aria-sort="${direction}"><button class="catalogue-sort" type="button" data-sort="${key}">${label}<span aria-hidden="true">${arrow}</span></button></th>`;
   }
-  function updateUrl(){
-    if(location.protocol==='file:') return;
+  function filterParams(){
     const params=new URLSearchParams();
     Object.entries(textParams).forEach(([param,key])=>{const control=controls[key];if(control&&control.value.trim()) params.set(param,control.value.trim());});
     if(lastScope&&lastScope.value&&controlValue(controls.last).trim()) params.set('lastScope',lastScope.value);
@@ -437,7 +667,11 @@
     if(groupOneTree&&treeParentPreference!=='strongest') params.set('treeParent',treeParentPreference);
     if(groupOneTree&&treeOverlay!=='none') params.set('treeOverlay',treeOverlay);
     if(groupOneTree&&treeTimeline) params.set('treeTimeline','1');
-    if(resultView==='map') params.set('view','map');
+    if(mapExpanded){
+      params.set('view','map');
+      if(mapSplit==='county')params.set('mapSplit','county');
+      if(mapRegion)params.set('mapRegion',mapRegion);
+    }
     if(groupOneTree&&expandedTreePeople.size) params.set('treeExpanded',[...expandedTreePeople].slice(0,40).join(','));
     if(groupOneTree&&collapsedTreePeople.size) params.set('treeCollapsed',[...collapsedTreePeople].slice(0,40).join(','));
     if(groupLocations&&locationGroupSort!=='geography') params.set('locationSort',locationGroupSort);
@@ -446,6 +680,11 @@
     if(page>1) params.set('page',String(page));
     if(perPage!==50) params.set('perPage',String(perPage));
     if(autoBrowseSort) params.delete('sort');
+    return params;
+  }
+  function updateUrl(){
+    if(location.protocol==='file:')return;
+    const params=filterParams();
     // A bare URL opens the default research cohort, so bookmark the unfiltered view explicitly.
     const query=params.toString()||'all=1';
     const next=`${location.pathname}?${query}${location.hash}`;
@@ -454,16 +693,13 @@
     pendingPush=false;
     dispatchEvent(new Event('catalogue:filters-changed'));
   }
+  const defaultFilters={glasgowBirth:'1',dateType:'birth',from:String(defaultBirthYear),sort:'birth:asc'};
   function restoreUrl(){
-    const params=new URLSearchParams(location.search);
-    // Start ordinary visits with the research cohort; explicit links keep their own scope.
-    if(!params.size){
-      params.set('glasgowBirth','1');
-      params.set('dateType','birth');
-      params.set('from','1451');
-      params.set('sort','birth:asc');
-    }
-    Object.entries(textParams).forEach(([param,key])=>{const control=controls[key];if(!control) return;const value=params.get(param);if(value!==null) control.value=value;});
+    const params=new URLSearchParams(location.search||defaultFilters);
+    Object.entries(textParams).forEach(([param,key])=>{const control=controls[key];if(!control) return;const value=params.get(param);if(value!==null){
+      if((key==='county'||key==='parish')&&![...control.options].some(o=>o.value===value))control.add(new Option(value,value));
+      control.value=value;
+    }});
     // Restore older death-exclusion bookmarks using their original scope.
     if(params.has('excludeDeath')&&!params.has('excludeLocation')){controls.excludeDeath.value=params.get('excludeDeath');if(!params.has('locationType')) controls.locationType.value='death';}
     if(!controls.name&&params.get('name')&&!params.has('first')&&!params.has('last')) legacyNameFilter=normalise(params.get('name')||'');
@@ -487,7 +723,9 @@
     groupLocations=/^(?:1|true|yes)$/i.test(params.get('groupLocation')||'');
     groupFamilies=groupFamilies||/^(?:1|true|yes)$/i.test(params.get('groupFamily')||'');
     groupOneTree=/^(?:1|true|yes)$/i.test(params.get('groupTree')||'');
-    resultView=params.get('view')==='map'?'map':'table';
+    mapSplit=params.get('mapSplit')==='county'?'county':'parish';
+    mapExpanded=params.get('view')==='map';
+    mapRegion=['ie','sct','all'].includes(params.get('mapRegion'))?params.get('mapRegion'):'';
     if(groupOneTree){groupLocations=false;groupFamilies=false;}
     else if(groupFamilies) groupLocations=false;
     if(['geography','name:asc','name:desc','count:desc','count:asc'].includes(params.get('locationSort'))) locationGroupSort=params.get('locationSort');
@@ -505,6 +743,9 @@
     treeTimeline=/^(?:1|true|yes)$/i.test(params.get('treeTimeline')||'');
     String(params.get('treeExpanded')||'').split(',').filter(Boolean).slice(0,40).forEach(id=>expandedTreePeople.add(id));
     String(params.get('treeCollapsed')||'').split(',').filter(Boolean).slice(0,40).forEach(id=>collapsedTreePeople.add(id));
+  }
+  function resultSort(label){
+    return `<label>${label} <select id="catalogue-result-sort">${sortOptions()}</select></label>`;
   }
   function sortOptions(){
     const options=[['relevance','Best match'],['updatePriority:desc','Update priority: new fathers first'],['significance:desc','Update significance'],['fatherConfidence:desc','Father changes: highest confidence'],['changeConfidence:desc','Relationship changes: highest confidence'],['changeConfidence:asc','Relationship changes: lowest confidence'],['name:asc','Name A–Z'],['birth:asc','Birth: oldest first'],['birth:desc','Birth: newest first'],['death:asc','Death: oldest first'],['death:desc','Death: newest first']];
@@ -1056,7 +1297,8 @@
     const legend='<details class="catalogue-tree-help"><summary>Legend</summary><div class="catalogue-tree-legend"><span class="direct">Name match</span><span class="related">Related match</span><span class="context">Family context</span><span class="uncertain">Uncertain link</span><span class="parent-high">Documented or tree-marked confident</span><span class="parent-caution">Probable or uncertain</span><span class="parent-disputed">Disputed or contradicted</span><span class="parent-unassessed">Unassessed, non-biological, or root</span><small>Row colour describes the displayed parent link, not overall confidence in the person.</small></div></details>';
     const navigation=pinnedBar||history||minimap?`<details class="catalogue-tree-navigation"><summary>Branch navigation</summary><div>${pinnedBar}${history}${minimap}</div></details>`:'';
     const moreTools=`<details class="catalogue-tree-more"><summary>More</summary><div><button type="button" data-tree-action="previous-match">Previous match</button><button type="button" data-tree-action="next-match">Next match</button><label class="catalogue-tree-compact"><input id="catalogue-tree-compact" type="checkbox"${treeCompact?' checked':''}> Hide details</label><details class="catalogue-tree-export"><summary>Share / export</summary><div><button type="button" data-tree-export="share">Copy view link</button><button type="button" data-tree-export="html">HTML</button><button type="button" data-tree-export="svg">SVG</button><button type="button" data-tree-export="gedcom">GEDCOM</button><button type="button" data-tree-export="print">Print / PDF</button></div></details></div></details>`;
-    return {tree:`<section class="catalogue-one-tree${treeCompact?' is-compact':''}${treeTimeline?' is-timeline':''}" data-tree-people="${source.length}" data-tree-nodes="${visibleNodes}" data-folded-spouses="${folded}" aria-label="Nested family tree"><div class="catalogue-one-tree-summary"><div><strong>${treePathMode?'Connecting paths':'One tree'}</strong><span>${visibleNodes.toLocaleString()} people · ${roots.length.toLocaleString()} root${roots.length===1?'':'s'}${folded?` · ${folded.toLocaleString()} partner${folded===1?'':'s'} inline`:''}</span></div><div class="catalogue-tree-breadcrumb" aria-live="polite">Select a person to see their branch path</div></div><div id="catalogue-tree-announcer" class="catalogue-sr-only" aria-live="polite">Tree rendered with ${domRendered} visible people</div><div class="catalogue-tree-tools"><button type="button" data-tree-action="expand-all">Expand</button><button type="button" data-tree-action="collapse-all">Collapse</button><label>Levels <select id="catalogue-tree-expand-depth">${treeDepthOptions(treeExpansionDepth,'Roots only')}</select></label><label class="catalogue-tree-jump">Find <input id="catalogue-tree-jump" type="search" placeholder="Person name"></label>${moreTools}${focusLabel}</div>${navigation}${timeline}${legend}<ol class="catalogue-tree-roots" role="tree">${tree}</ol>${virtual}</section>`};
+    const treeContextControls=`<div class="catalogue-tree-context-controls catalogue-group-settings" role="group" aria-label="One tree options">${resultSort('Sort each generation')}<label>Ancestors <select id="catalogue-tree-ancestors"${treePathMode?' disabled':''}>${treeDepthOptions(treeAncestorDepth)}</select></label><label>Descendants <select id="catalogue-tree-descendants"${treePathMode?' disabled':''}>${treeDepthOptions(treeDescendantDepth)}</select></label><label>Evidence <select id="catalogue-tree-evidence">${treeEvidenceOptions()}</select></label><details class="catalogue-tree-display-options"><summary>Display options</summary><div><label>Primary parent <select id="catalogue-tree-parent"><option value="strongest"${treeParentPreference==='strongest'?' selected':''}>Strongest evidence</option><option value="father"${treeParentPreference==='father'?' selected':''}>Father first</option><option value="mother"${treeParentPreference==='mother'?' selected':''}>Mother first</option></select></label><label>Research overlay <select id="catalogue-tree-overlay"><option value="none"${treeOverlay==='none'?' selected':''}>None</option><option value="sourced"${treeOverlay==='sourced'?' selected':''}>Sourced</option><option value="unsourced"${treeOverlay==='unsourced'?' selected':''}>No original source</option><option value="questions"${treeOverlay==='questions'?' selected':''}>Open questions</option><option value="missing-parent"${treeOverlay==='missing-parent'?' selected':''}>Missing parents</option><option value="uncertain"${treeOverlay==='uncertain'?' selected':''}>Uncertain identity</option><option value="update"${treeOverlay==='update'?' selected':''}>WikiTree update</option></select></label><label class="catalogue-group-toggle"><input id="catalogue-tree-paths" type="checkbox"${treePathMode?' checked':''}> Connecting paths</label><label class="catalogue-group-toggle"><input id="catalogue-tree-timeline" type="checkbox"${treeTimeline?' checked':''}> Timeline</label></div></details></div>`;
+    return {tree:`<section class="catalogue-one-tree${treeCompact?' is-compact':''}${treeTimeline?' is-timeline':''}" data-tree-people="${source.length}" data-tree-nodes="${visibleNodes}" data-folded-spouses="${folded}" aria-label="Nested family tree">${treeContextControls}<div class="catalogue-one-tree-summary"><div><strong>${treePathMode?'Connecting paths':'One tree'}</strong><span>${visibleNodes.toLocaleString()} people · ${roots.length.toLocaleString()} root${roots.length===1?'':'s'}${folded?` · ${folded.toLocaleString()} partner${folded===1?'':'s'} inline`:''}</span></div><div class="catalogue-tree-breadcrumb" aria-live="polite">Select a person to see their branch path</div></div><div id="catalogue-tree-announcer" class="catalogue-sr-only" aria-live="polite">Tree rendered with ${domRendered} visible people</div><div class="catalogue-tree-tools"><button type="button" data-tree-action="expand-all">Expand</button><button type="button" data-tree-action="collapse-all">Collapse</button><label>Levels <select id="catalogue-tree-expand-depth">${treeDepthOptions(treeExpansionDepth,'Roots only')}</select></label><label class="catalogue-tree-jump">Find <input id="catalogue-tree-jump" type="search" placeholder="Person name"></label>${moreTools}${focusLabel}</div>${navigation}${timeline}${legend}<ol class="catalogue-tree-roots" role="tree">${tree}</ol>${virtual}</section>`};
   }
   function treeViewUrl(personId=''){
     const url=new URL(location.href),params=url.searchParams;
@@ -1127,6 +1369,245 @@
       downloadTreeFile('glasgow-tree.svg','image/svg+xml;charset=utf-8',`<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="${height}" viewBox="0 0 1400 ${height}"><rect width="100%" height="100%" fill="#07100e"/><text x="20" y="20" fill="#d4af37" font-family="serif" font-size="16">Glasgow family tree</text>${rows}</svg>`);
     }
   }
+  // Project once. The same paths provide parish containment, outlines and hit tests.
+  function mapPoint(lat,lon){
+    const sin=Math.sin(Math.max(-85,Math.min(85,lat))*Math.PI/180);
+    return {x:(lon+180)/360,y:.5-Math.log((1+sin)/(1-sin))/(4*Math.PI)};
+  }
+  function decodeCatalogueAtlas(layers){
+    const shapes=[];
+    for(const {transform,arcs,shapes:features} of layers){
+      const lines=arcs.map(arc=>{
+        let x=0,y=0;
+        return arc.map(([dx,dy])=>mapPoint((y+=dy)*transform.scale[1]+transform.translate[1],
+                                          (x+=dx)*transform.scale[0]+transform.translate[0]));
+      });
+      for(const feature of features){
+        if(!feature.arcs)continue;
+        const polygons=feature.type==='Polygon'?[feature.arcs]:feature.arcs;
+        const path=new Path2D();
+        let left=1,top=1,right=0,bottom=0;
+        for(const polygon of polygons)for(const ring of polygon){
+          let first=true;
+          for(const id of ring){
+            const line=lines[id<0?~id:id];
+            for(let i=0;i<line.length;i++){
+              const {x,y}=line[id<0?line.length-i-1:i];
+              left=Math.min(x,left);right=Math.max(x,right);top=Math.min(y,top);bottom=Math.max(y,bottom);
+              if(first)path.moveTo(x,y);else path.lineTo(x,y);
+              first=false;
+            }
+          }
+          path.closePath();
+        }
+        shapes.push({...feature.properties,path,left,top,right,bottom});
+      }
+    }
+    return shapes;
+  }
+  // Log spacing keeps differences among small groups visible alongside large ones.
+  function mapAreaColour(count,maximum){
+    const t=maximum>1?Math.log(count)/Math.log(maximum):0;
+    return 'rgb('+[201,234,214].map((v,i)=>Math.round(v+([24,112,80][i]-v)*t)).join(',')+')';
+  }
+  // Search a small cached county silhouette for an uninterrupted label-sized
+  // rectangle. Transparent cells include water, holes and gaps between islands.
+  function countyLabelBox(shape,w,h,scale,project,free){
+    const size=160,unit=Math.max(shape.right-shape.left,shape.bottom-shape.top)/size;
+    const step=unit*scale;
+    if((shape.right-shape.left)*scale<w+4||(shape.bottom-shape.top)*scale<h+4)return null;
+    if(!shape.mask){
+      const canvas=document.createElement('canvas');
+      canvas.width=canvas.height=size;
+      const ctx=canvas.getContext('2d');
+      ctx.setTransform(1/unit,0,0,1/unit,-shape.left/unit,-shape.top/unit);
+      ctx.fill(shape.path,'evenodd');
+      const pixels=ctx.getImageData(0,0,size,size).data;
+      shape.mask=new Uint8Array(size*size);
+      for(let i=0;i<shape.mask.length;i++)shape.mask[i]=pixels[i*4+3]===255;
+    }
+    const origin=project({x:shape.left,y:shape.top});
+    const heights=new Uint8Array(size);
+    const rows=Math.ceil((h+4)/step),cols=Math.ceil((w+4)/step);
+    let best=null,score=-Infinity;
+    for(let y=0;y<size;y++){
+      let run=0;
+      for(let x=0;x<size;x++){
+        heights[x]=shape.mask[y*size+x]?heights[x]+1:0;
+        run=heights[x]>=rows?run+1:0;
+        if(run<cols||x+1<size&&shape.mask[y*size+x+1]&&heights[x+1]>=rows-1)continue;
+        const cx=(x+1-run/2)*step,cy=(y+1-rows/2)*step;
+        const rank=run*step-Math.hypot(cx-(shape.right-shape.left)*scale/2,cy-(shape.bottom-shape.top)*scale/2);
+        const box={x:origin.x+cx-w/2,y:origin.y+cy-h/2,w,h};
+        if(rank>score&&free(box)){best=box;score=rank}
+      }
+    }
+    return best;
+  }
+  function mapGroups(markers,shapes,contains,split='parish'){
+    const groups=new Map();
+    for(const marker of markers){
+      const {x,y}=mapPoint(marker.lat,marker.lon);
+      const region={ireland:'ie',scotland:'sct'}[marker.country];
+      // Some legacy county and country centroids are tagged as localities.
+      const wider=marker.broad||marker.level!=='locality'||
+        /^(?:County [^,]+, Ireland|Northern Ireland,|Scotland,|England, United Kingdom|[^,]+shire, Scotland,|Outer Hebrides,|Ulster —)/i.test(marker.name)||
+        /county-level|regional|electoral-division|province-level|inferred|profile-associated|holding point|fallback/i.test(marker.precision);
+      const kind=split==='county'?'county':region;
+      // County-only records can match a named boundary without relying on a centroid.
+      let boundary;
+      if(split==='county'&&wider&&!marker.broad){
+        const explicit=marker.name.match(/^(?:County ([^,]+), Ireland|([^,]+shire), (?:Scotland|England|Wales))(?:, United Kingdom)?$/i);
+        const countyOnly=/^County-level representative point/i.test(marker.precision)&&
+          marker.name.match(/^(?:County )?(.+?) — exact locality unproved/);
+        const names=countyOnly?countyOnly[1].split(' / '):explicit?[explicit[1]||explicit[2]]:[];
+        if(names.length)boundary=shapes.find(s=>s.kind==='county'&&names.includes(s.name));
+      }else if(kind&&!wider){
+        // A uniquely named parish outranks an approximate locality pin near a border.
+        const explicit=split==='parish'&&marker.name.match(/(?:^|, | — )([^,·—]+?) (?:civil )?parish\b/i);
+        if(explicit){
+          const named=shapes.filter(s=>s.kind===kind&&s.name.toLowerCase()===explicit[1].trim().toLowerCase());
+          if(named.length===1)boundary=named[0];
+        }
+        if(!boundary)boundary=shapes.find(s=>s.kind===kind&&x>=s.left&&x<=s.right&&y>=s.top&&y<=s.bottom&&contains(s,x,y));
+      }
+      const key=boundary||marker;
+      if(!groups.has(key))groups.set(key,{boundary,region,wider:wider&&!boundary,name:boundary?boundary.name:marker.name,places:[],people:new Set()});
+      const group=groups.get(key);
+      group.places.push({...marker,x,y});
+      marker.people.forEach((_,id)=>group.people.add(id));
+    }
+    const rows=[...groups.values()];
+    for(const row of rows){
+      row.places.sort((a,b)=>b.people.size-a.people.size);
+      // Keep the label anchored at a supplied point even in a concave area.
+      const {x,y}=row.places[0];
+      Object.assign(row,{x,y});
+    }
+    return rows.sort((a,b)=>Number(a.wider)-Number(b.wider)||Number(!!b.boundary)-Number(!!a.boundary)||b.people.size-a.people.size||a.name.localeCompare(b.name));
+  }
+  function distanceKm(a,b){
+    const rad=Math.PI/180;
+    const h=Math.sin((b.lat-a.lat)*rad/2)**2+
+      Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin((b.lon-a.lon)*rad/2)**2;
+    return 12742*Math.asin(Math.sqrt(Math.min(1,h)));
+  }
+  function placeIndex(data,contains){
+    const markers=data.points.filter(p=>['ireland','scotland'].includes(p.country)&&
+      !p.broad&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)).map((p,i)=>({...p,people:new Map([[i,true]])}));
+    const areas=markers.map(p=>({point:p,country:p.country}));
+    for(const split of ['county','parish']){
+      for(const group of mapGroups(markers,data.atlas,contains,split)){
+        for(const i of group.people){
+          if(group.boundary)areas[i][split]=group.boundary.name;
+          if(group.wider)areas[i].broad=true;
+        }
+      }
+    }
+    const names=new Map(),links=new Map(),labels=new Map();
+    function add(map,key,value){
+      if(!map.has(key))map.set(key,new Set());
+      map.get(key).add(value);
+    }
+    const countyNames=new Map(),parishNames=new Map();
+    for(const area of areas){
+      const {point,country,county,parish}=area;
+      if(county)countyNames.set(normaliseLiteral(county),{county,country});
+      if(parish)add(parishNames,normaliseLiteral(parish).replace(/ civil parish$/,''),parishLabel(area));
+      if(!county&&!parish)continue;
+      for(const [,id] of point.items||[])add(links,id,area);
+      if(area.broad)continue;
+      for(const label of [point.name,...(point.source_places||[])]){
+        const name=label.split(/,| — | · /)[0].replace(/ (?:civil parish|townland|parish)$/i,'');
+        if(!name||/^(Ireland|Scotland|Northern Ireland)$/i.test(name))continue;
+        add(names,normaliseLiteral(name),area);
+        labels.set(normaliseLiteral(name),name);
+      }
+    }
+    // Resolve complete place components, never arbitrary fragments or biography text.
+    const cache=new Map();
+    function resolve(text){
+      if(cache.has(text))return cache.get(text);
+      const parts=text.split(/,| — | · /).map(normaliseLiteral);
+      const country=parts.includes('scotland')?'scotland':parts.some(p=>p==='ireland'||p==='northern ireland')?'ireland':'';
+      const named=parts.map(p=>countyNames.get(p.replace(/^county /,''))).find(a=>a&&(!country||a.country===country));
+      const results=[];
+      if(country||named){
+        const compatible=a=>(!country||country===a.country)&&(!named||a.county===named.county);
+        for(const part of parts){
+          if(part.startsWith('county '))continue;
+          const name=part.replace(/ (?:civil parish|townland|parish)$/,'');
+          const options=[...(names.get(name)||[])].filter(compatible);
+          if(options.length===1){results.push(options[0]);break}
+          // A named parish alone supplies no centrepoint for radius searches.
+          const labels=parishNames.get(name);
+          if(labels){
+            const candidates=areas.filter(a=>compatible(a)&&labels.has(parishLabel(a)));
+            if(new Set(candidates.map(parishLabel)).size===1){
+              const {county,country,parish}=candidates[0];
+              results.push({county,country,parish});break;
+            }
+          }
+        }
+        if(!results.length&&named)results.push(named);
+      }
+      cache.set(text,results);
+      return results;
+    }
+    function associations(person,scope){
+      const births=[person.birth_location],deaths=[person.death_location];
+      const marriages=[...(person.marriage_locations||[]),...(person.spouses||[]).map(s=>s.marriage_location)];
+      const locations=({birth:births,death:deaths,marriage:marriages,record:person.locations||[]})[scope]||
+        [...births,...deaths,...marriages,...(person.locations||[])];
+      const matches=locations.filter(Boolean).flatMap(resolve);
+      if(!scope||scope==='record')for(const g of person.location_groups||[]){
+        const country=g.country?.toLowerCase();
+        if(country==='scotland'||country==='ireland'){
+          const named=countyNames.get(normaliseLiteral(g.area).replace(/^county /,''));
+          if(named?.country===country)matches.push(named);
+        }
+      }
+      if(!scope||scope==='record')matches.push(...(links.get(person.id)||[]));
+      return matches;
+    }
+    return {areas,names,labels,associations};
+  }
+  let placeIndexPromise;
+  function loadPlaceIndex(){
+    if(!placeIndexPromise)placeIndexPromise=loadCatalogueMapData().then(data=>{
+      const ctx=document.createElement('canvas').getContext('2d');
+      const index=placeIndex(data,(s,x,y)=>ctx.isPointInPath(s.path,x,y,'evenodd'));
+      placeList.replaceChildren(...[...index.labels.values()].sort().map(name=>new Option(name,name)));
+      return index;
+    }).catch(error=>{placeIndexPromise=null;throw error});
+    return placeIndexPromise;
+  }
+  function countyLabel(area){
+    return area.county?area.county+', '+(area.country==='ireland'?'Ireland':'Scotland'):'';
+  }
+  function parishLabel(area){
+    return area.parish?[area.parish,countyLabel(area)].filter(Boolean).join(', '):'';
+  }
+  function showAreas(index){
+    const region=controls.region.value.toLowerCase();
+    const areas=index.areas.filter(a=>!['ireland','scotland'].includes(region)||a.country===region);
+    function options(select,first,values){
+      const selected=select.value;
+      const sorted=[...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+      select.replaceChildren(new Option(first,''),...sorted.map(name=>new Option(name,name)));
+      if(selected&&!sorted.includes(selected))select.add(new Option(selected,selected));
+      select.value=selected;
+    }
+    options(controls.county,'Any county',areas.map(countyLabel));
+    options(controls.parish,'Any parish',areas.filter(a=>!controls.county.value||countyLabel(a)===controls.county.value).map(parishLabel));
+  }
+  function geographicTest(index,scope,county,parish,centre,radius){
+    const near=radius?[...(index.names.get(normaliseLiteral(centre))||[])]:[];
+    if(radius&&near.length!==1)throw Error('Choose a single mapped location from the suggestions for a distance search.');
+    return person=>index.associations(person,scope).some(area=>
+      (!county||countyLabel(area)===county)&&(!parish||parishLabel(area)===parish)&&
+      (!radius||area.point&&!area.broad&&distanceKm(near[0].point,area.point)<=radius));
+  }
   function loadCatalogueMapData(){
     if(catalogueMapDataPromise) return catalogueMapDataPromise;
     const base=scriptUrl||window.location.href;
@@ -1134,8 +1615,14 @@
     catalogueMapDataPromise=Promise.all([
       fetch(asset('../assets/research/map-points.json'),{headers:{Accept:'application/json'}}).then(response=>{if(!response.ok) throw new Error(`Map points returned ${response.status}`);return response.json();}),
       fetch(asset('../assets/v3/map-country-associations.json'),{headers:{Accept:'application/json'}}).then(response=>response.ok?response.json():[]).catch(()=>[]),
-      fetch(asset('../assets/research/world.json'),{headers:{Accept:'application/json'}}).then(response=>response.ok?response.json():[]).catch(()=>[])
-    ]).then(([points,broad,world])=>({points:[...(Array.isArray(points)?points:[]),...(Array.isArray(broad)?broad.map(point=>({...point,broad:true})):[])],world:Array.isArray(world)?world:[]}));
+      fetch(asset('catalogue-atlas.json?v=1')).then(response=>{
+        if(!response.ok)throw new Error('Map boundaries unavailable');
+        return response.json();
+      })
+    ]).then(([points,broad,atlas])=>({
+      points:[...points,...broad.map(point=>({...point,broad:true}))],
+      atlas:decodeCatalogueAtlas(atlas)
+    })).catch(error=>{catalogueMapDataPromise=null;throw error});
     return catalogueMapDataPromise;
   }
   async function catalogueMapModel(source,dataOverride=null){
@@ -1147,50 +1634,600 @@
       const matches=new Map();
       (point.items||[]).forEach(item=>{const person=byId.get(String(Array.isArray(item)?item[1]:'') );if(person) matches.set(person.id,person);});
       if(!matches.size) return;
-      const key=[lat,lon,point.name||'',point.precision||''].join('|');
+      const key=[lat,lon,point.name||'',point.precision||'',point.country,point.level,!!point.broad].join('|');
       const suppliedPrecision=String(point.precision||'').trim();
       const precision=point.broad&&!/fallback|approximate|representative|country[- ]?level/i.test(suppliedPrecision)
         ?`Approximate country-level representative point · ${suppliedPrecision||'country association'}`
         :(suppliedPrecision||'Supplied representative point');
-      if(!markers.has(key)) markers.set(key,{lat,lon,name:point.name||'Supplied location',precision,people:new Map(),broad:Boolean(point.broad)});
+      if(!markers.has(key)) markers.set(key,{lat,lon,country:point.country,level:point.level,name:point.name||'Supplied location',precision,people:new Map(),broad:Boolean(point.broad)});
       const marker=markers.get(key);matches.forEach((person,id)=>{marker.people.set(id,person);mappedPeople.add(id);});
     });
     const rows=[...markers.values()].sort((a,b)=>a.name.localeCompare(b.name,undefined,{sensitivity:'base'}));
-    return {world:data.world,markers:rows,mappedPeople,unmapped:source.length-mappedPeople.size,total:source.length};
+    return {atlas:data.atlas,markers:rows,mappedPeople,unmapped:source.length-mappedPeople.size,total:source.length};
+  }
+  // Build a forest from this area's filtered people only. Prefer the strongest
+  // recorded link when both parents are visible, so every person appears once.
+  function mapFamilies(people){
+    const nodes=[...people.values()].map(person=>({person,children:[]}));
+    nodes.sort((a,b)=>(a.person.birth_year||Infinity)-(b.person.birth_year||Infinity)||
+      a.person.name.localeCompare(b.person.name));
+    const lookup=new Map();
+    for(const node of nodes){
+      for(const id of [node.person.id,...(node.person.profile_ids||[])]){
+        if(id)lookup.set(normaliseLiteral(id),node);
+      }
+    }
+    for(const node of nodes){
+      const links=[...(node.person.father||[]),...(node.person.mother||[])]
+        .filter(link=>link.id&&!link.outside_export&&treeConfidenceRank(link)>0&&relationConfidence(link).key!=='non_biological')
+        .sort((a,b)=>treeConfidenceRank(b)-treeConfidenceRank(a));
+      for(const link of links){
+        const parent=lookup.get(normaliseLiteral(link.id));
+        if(!parent)continue;
+        let ancestor=parent;
+        while(ancestor&&ancestor!==node)ancestor=ancestor.parent;
+        if(ancestor)continue;
+        node.parent=parent;
+        node.evidence=relationConfidence(link);
+        parent.children.push(node);
+        break;
+      }
+    }
+    return nodes.filter(node=>!node.parent);
+  }
+  function mapPeopleList(people,locations=null,compact=false){
+    const year=date=>String(date||'').replace(/(\d{4})-\d\d-\d\d/g,'$1')
+      .replace('before ','bef. ').replace('after ','aft. ');
+    const render=nodes=>`<ul class="atlas-people">${nodes.map(({person,evidence,children})=>{
+      const years=[person.birth,person.death].filter(Boolean).join(' – ');
+      const places=locations?.get(person.id);
+      const note=evidence&&!['proved','dna_confirmed'].includes(evidence.key)?evidence.label:'';
+      const birth=year(person.birth||person.birth_year);
+      const death=year(person.death||person.death_year);
+      const date=birth||(death?'d. '+death:'year unknown');
+      const title=[person.name,years,note].filter(Boolean).join(' · ');
+      const detail=[person.birth!==birth&&person.birth,person.death&&(birth||person.death!==death)?'d. '+person.death:'',note,places?.join(', ')].filter(Boolean).join(' · ');
+      return `<li><a href="${esc(personUrl(person))}" title="${esc(title)}"${compact?' style="display:flex;gap:3px"':''}>${compact?`<b style="font-weight:inherit;overflow:hidden;text-overflow:ellipsis">${esc(person.name)}</b>`:esc(person.name)} <span style="flex:none;white-space:nowrap">(${esc(date)})${compact&&note?' ?':''}</span></a>${compact||!detail?'':`
+        <small>${esc(detail)}</small>`}
+        ${children.length?render(children):''}</li>`;
+    }).join('')}</ul>`;
+    return render(mapFamilies(people));
   }
   function catalogueMapMarkup(model){
-    const mapped=model.mappedPeople.size,locations=model.markers.length;
-    const summary=`${mapped.toLocaleString()} of ${model.total.toLocaleString()} filtered people have supplied map points · ${model.unmapped.toLocaleString()} unmapped · ${locations.toLocaleString()} locations`;
-    const rows=model.markers.map((marker,index)=>`<button type="button" class="catalogue-map-location" data-catalogue-map-marker="${index}"><strong>${esc(marker.name)}</strong><small>${marker.people.size.toLocaleString()} filtered ${marker.people.size===1?'person':'people'} · ${esc(marker.precision)}</small></button>`).join('');
-    return `<section class="catalogue-map-view" aria-label="Map of filtered people"><div class="catalogue-map-summary"><strong>${summary}</strong><span>Coordinates and precision are inherited from the maintained research map; no locations are inferred here.</span></div><div class="catalogue-map-layout"><div class="catalogue-map-stage"><canvas class="catalogue-map-canvas" id="catalogue-map-canvas" tabindex="0" role="img" aria-label="Interactive map of supplied locations"></canvas><div class="catalogue-map-tooltip" id="catalogue-map-tooltip" hidden></div><div class="catalogue-map-controls" role="group" aria-label="Map controls"><button type="button" data-catalogue-map-action="zoom-in" aria-label="Zoom in">+</button><button type="button" data-catalogue-map-action="zoom-out" aria-label="Zoom out">−</button><button type="button" data-catalogue-map-action="fit">Fit</button></div><p class="catalogue-map-boot" id="catalogue-map-boot">${locations?'Loading map…':'No supplied coordinates match these filtered people.'}</p></div><aside class="catalogue-map-sidebar" aria-label="Mapped locations"><h3>Locations in this result</h3><p>${locations.toLocaleString()} supplied location${locations===1?'':'s'} · select a marker for filtered profiles.</p><div class="catalogue-map-location-list">${rows||'<p class="notice">No supplied coordinates are available for this filtered set.</p>'}</div></aside></div><div class="catalogue-map-popup" id="catalogue-map-popup" hidden></div></section>`;
+    const summary=`All regions · ${model.mappedPeople.size.toLocaleString()} of ${model.total.toLocaleString()} people mapped · ${model.unmapped.toLocaleString()} unmapped`;
+    return `<section class="catalogue-map-view" aria-label="Map of filtered people">
+      <div class="catalogue-map-summary">
+        <div class="atlas-regions" role="group" aria-label="Map region">
+          <button type="button" data-region="ie">Ireland</button><button type="button" data-region="sct">Scotland</button><button type="button" data-region="all">Worldwide</button>
+        </div>
+        <div class="atlas-regions" role="group" aria-label="Split map by">
+          <button type="button" data-split="parish">Parish</button><button type="button" data-split="county">County / Region</button>
+        </div>
+        <strong>${summary}</strong>
+      </div>
+      <div class="catalogue-map-layout">
+        <div class="catalogue-map-stage">
+          <canvas class="catalogue-map-canvas" id="catalogue-map-canvas" tabindex="0" role="img" aria-label="Mapped places. Use arrow keys to pan, plus and minus to zoom, or choose a place in the list."></canvas>
+          <div class="atlas-labels"></div>
+          <div class="catalogue-map-tooltip" hidden></div>
+          <div class="catalogue-map-controls" role="group" aria-label="Map controls">
+            <button type="button" data-action="plus" aria-label="Zoom in">+</button><button type="button" data-action="minus" aria-label="Zoom out">−</button><button type="button" data-action="fit" aria-label="Fit current view">Fit</button><button type="button" data-action="overview" hidden>‹ All results</button>
+          </div>
+          <div class="atlas-key" style="display:grid;gap:5px">
+            <div style="display:flex;align-items:center;gap:8px"><span>Civil parish</span><span>Place</span><span>Broad or uncertain</span></div>
+            <div data-colour-key></div>
+          </div>
+          <p class="catalogue-map-boot" hidden>No mapped places in this selection.</p>
+        </div>
+        <aside class="catalogue-map-sidebar" aria-label="Mapped locations">
+          <input type="search" aria-label="Find a parish or place" placeholder="Find a parish or place">
+          <div class="atlas-directory"></div>
+        </aside>
+      </div>
+      <div class="atlas-notes">Darker greens show more distinct people on a logarithmic scale. The scale covers the filtered region. Indented names are children of the person above. For links marked ?, see the evidence rating in the list. Choose civil parishes in Scotland and Ireland or historic counties in Britain and Ireland. Places outside these boundaries stay separate. Coordinates and precision are inherited from the research map. A point may be approximate and does not establish residence.
+        <details><summary>Map sources</summary>Irish boundaries and water © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), via Townlands.ie and Geofabrik.
+        Scottish civil parishes (1930) © Crown copyright, National Records of Scotland, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL</a>.
+        British counties from the Historic County Borders Project. World outlines from Natural Earth.
+        <a href="${esc(new URL('catalogue-atlas.json',scriptUrl).href)}">Download boundary data</a>.</details>
+      </div></section>`;
   }
-  function installCatalogueMap(model){
-    const canvas=out.querySelector('#catalogue-map-canvas'),stage=out.querySelector('.catalogue-map-stage'),popup=out.querySelector('#catalogue-map-popup'),tooltip=out.querySelector('#catalogue-map-tooltip');
-    if(!canvas||!stage) return;
-    const ctx=canvas.getContext('2d'),world=model.world||[];let width=900,height=520,dpr=1,pending=false,pointer=null,dragged=false,clusters=[];
-    let camera={x:.5,y:.36,z:1.45};
-    const merc=(lat,lon)=>{const s=Math.sin(Math.max(-85,Math.min(85,lat))*Math.PI/180);return {x:(lon+180)/360,y:.5-Math.log((1+s)/(1-s))/(4*Math.PI)}};
-    const project=point=>{const scale=256*2**camera.z,m=merc(point.lat,point.lon);return {x:width/2+(m.x-camera.x)*scale,y:height/2+(m.y-camera.y)*scale}};
-    const constrain=()=>{camera.z=Math.max(.25,Math.min(12,camera.z));camera.x=Math.max(0,Math.min(1,camera.x));camera.y=Math.max(0,Math.min(1,camera.y));};
-    const queue=()=>{if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;draw()})};
-    const fit=()=>{if(!model.markers.length){queue();return;}const points=model.markers.map(marker=>merc(marker.lat,marker.lon)),xs=points.map(point=>point.x),ys=points.map(point=>point.y),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);camera.x=(minX+maxX)/2;camera.y=(minY+maxY)/2;camera.z=Math.min(5.8,Math.log2(Math.min((width-80)/(256*Math.max(maxX-minX,.002)),(height-80)/(256*Math.max(maxY-minY,.002)))));constrain();queue()};
-    const drawLand=()=>{const scale=256*2**camera.z;ctx.fillStyle='#e6ecdf';ctx.strokeStyle='#c3d0bf';ctx.lineWidth=.7;for(const polygons of world){if(!Array.isArray(polygons))continue;for(const rings of polygons){if(!Array.isArray(rings))continue;ctx.beginPath();for(const ring of rings||[]){if(!Array.isArray(ring))continue;ring.forEach(([lon,lat],index)=>{const point=merc(lat,lon),x=width/2+(point.x-camera.x)*scale,y=height/2+(point.y-camera.y)*scale;index?ctx.lineTo(x,y):ctx.moveTo(x,y)});}ctx.closePath();ctx.fill('evenodd');ctx.stroke();}}};
-    const precisionIsBroad=marker=>marker.broad||/fallback|approximate|representative|inferred|unproved|holding point/i.test(marker.precision);
-    const draw=()=>{if(!width||!height)return;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,width,height);ctx.fillStyle='#f5f7f1';ctx.fillRect(0,0,width,height);drawLand();const grid=new Map(),cell=camera.z>7?22:34;for(const marker of model.markers){const point=project(marker);if(point.x<-30||point.y<-30||point.x>width+30||point.y>height+30)continue;const key=`${Math.floor(point.x/cell)}:${Math.floor(point.y/cell)}`;let cluster=grid.get(key);if(!cluster){cluster={x:0,y:0,markers:[]};grid.set(key,cluster)}cluster.x+=point.x;cluster.y+=point.y;cluster.markers.push(marker)}clusters=[...grid.values()];for(const cluster of clusters){cluster.x/=cluster.markers.length;cluster.y/=cluster.markers.length;cluster.people=new Set(cluster.markers.flatMap(marker=>[...marker.people.keys()]));cluster.r=Math.min(25,7+Math.log2(cluster.people.size+1)*2.2);const broad=cluster.markers.every(precisionIsBroad);ctx.fillStyle=broad?'#d9b978':'#2b6750';ctx.beginPath();ctx.arc(cluster.x,cluster.y,cluster.r,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fffdf4';ctx.lineWidth=1.5;ctx.stroke();if(broad){ctx.setLineDash([3,3]);ctx.strokeStyle='#765d32';ctx.stroke();ctx.setLineDash([])}if(cluster.people.size>1){ctx.fillStyle='#fffdf4';ctx.font='600 11px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(cluster.people.size.toLocaleString(),cluster.x,cluster.y)}}};
-    const popupFor=marker=>{if(!marker)return;const people=[...marker.people.values()].sort((a,b)=>a.name.localeCompare(b.name,undefined,{sensitivity:'base'}));popup.innerHTML=`<button type="button" class="catalogue-map-popup-close" aria-label="Close location">×</button><h3>${esc(marker.name)}</h3><p class="catalogue-map-precision">${esc(marker.precision)}</p><p class="catalogue-map-coordinate">Supplied representative point: ${marker.lat.toFixed(4)}, ${marker.lon.toFixed(4)}</p><ul>${people.map(person=>`<li><a href="${esc(personUrl(person))}">${esc(person.name)}</a>${person.birth||person.death?` <small>${esc(person.birth||'')} ${person.death?`– ${esc(person.death)}`:''}</small>`:''}</li>`).join('')}</ul>`;popup.hidden=false;popup.querySelector('.catalogue-map-popup-close').onclick=()=>{popup.hidden=true};};
-    const choose=cluster=>{if(!cluster)return;if(cluster.markers.length>1){const points=cluster.markers.map(marker=>merc(marker.lat,marker.lon));const xs=points.map(point=>point.x),ys=points.map(point=>point.y);camera.x=(Math.min(...xs)+Math.max(...xs))/2;camera.y=(Math.min(...ys)+Math.max(...ys))/2;camera.z=Math.min(10,camera.z+.8);constrain();queue();return;}popupFor(cluster.markers[0]);};
-    const resize=()=>{const box=canvas.getBoundingClientRect();width=Math.max(280,box.width);height=Math.max(320,box.height);dpr=Math.min(devicePixelRatio||1,2);canvas.width=width*dpr;canvas.height=height*dpr;queue()};
-    const showTooltip=(event)=>{const rect=canvas.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,cluster=clusters.find(item=>Math.hypot(item.x-x,item.y-y)<item.r+7);tooltip.hidden=!cluster;if(cluster){tooltip.textContent=`${cluster.people.size.toLocaleString()} filtered ${cluster.people.size===1?'person':'people'} · ${cluster.markers.length.toLocaleString()} supplied location${cluster.markers.length===1?'':'s'}`;tooltip.style.left=`${Math.min(width-240,Math.max(8,x+12))}px`;tooltip.style.top=`${Math.max(8,y-34)}px`;canvas.style.cursor='pointer'}else canvas.style.cursor='grab'};
-    canvas.addEventListener('wheel',event=>{event.preventDefault();camera.z+=event.deltaY<0?.35:-.35;constrain();queue()},{passive:false});
-    canvas.addEventListener('pointerdown',event=>{canvas.setPointerCapture(event.pointerId);pointer={x:event.clientX,y:event.clientY,cx:camera.x,cy:camera.y};dragged=false;tooltip.hidden=true});
-    canvas.addEventListener('pointermove',event=>{if(pointer){const dx=event.clientX-pointer.x,dy=event.clientY-pointer.y;if(Math.abs(dx)+Math.abs(dy)>4)dragged=true;const scale=256*2**camera.z;camera.x=pointer.cx-dx/scale;camera.y=pointer.cy-dy/scale;constrain();queue();return}showTooltip(event)});
-    canvas.addEventListener('pointerup',event=>{const moved=dragged;pointer=null;if(moved)return;const rect=canvas.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top;choose(clusters.find(item=>Math.hypot(item.x-x,item.y-y)<item.r+7))});
+  function installCatalogueMap(model,browsing){
+    const root=out.querySelector('.catalogue-map-view'),canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d');
+    const sidebar=root.querySelector('aside'),directory=sidebar.querySelector('.atlas-directory'),search=sidebar.querySelector('input');
+    const tooltip=root.querySelector('.catalogue-map-tooltip'),empty=root.querySelector('.catalogue-map-boot');
+    const labelsLayer=root.querySelector('.atlas-labels'),cards=new WeakMap();
+    const shapes=model.atlas;
+    const regroup=()=>mapGroups(model.markers,shapes,(s,x,y)=>ctx.isPointInPath(s.path,x,y,'evenodd'),mapSplit);
+    let groups=regroup();
+    const available=code=>groups.some(group=>group.region===code);
+    // A single overseas association shouldn't pull a local search out to world scale.
+    const dominant=['ie','sct'].filter(code=>{
+      const ids=new Set(groups.filter(g=>g.region===code).flatMap(g=>[...g.people]));
+      return ids.size&&ids.size>=model.mappedPeople.size*.8;
+    });
+    let region=mapRegion||(browsing&&available('ie')?'ie':dominant.length===1?dominant[0]:'all');
+    const overviewButton=root.querySelector('[data-action="overview"]');
+    let neighbours=[],areaColours=new Map();
+    let visible=[],selected=null,place=null,hits=[],pointer=null,pending=false;
+    let width,height,dpr,cx,cy,scale;
+    const shortName=name=>name.split(/,| · | — | (?:civil parish|townland|County)\b/i)[0];
+    const queue=()=>{
+      if(pending)return;
+      pending=true;
+      requestAnimationFrame(()=>{pending=false;if(canvas.isConnected)draw()});
+    };
+    const project=({x,y})=>({x:width/2+(x-cx)*scale,y:height/2+(y-cy)*scale});
+    function zoom(factor,x=width/2,y=height/2){
+      const next=Math.max(230,Math.min(8000000,scale*factor));
+      cx+=(x-width/2)*(1/scale-1/next);cy+=(y-height/2)*(1/scale-1/next);
+      scale=next;
+      tooltip.hidden=true;queue();
+    }
+    function fit(){
+      let points=visible.flatMap(g=>g.places);
+      const filtered=search.value||(!browsing&&visible.length<=15);
+      if(filtered&&region!=='all'&&visible.some(g=>g.boundary)){
+        points=visible.filter(g=>!g.wider).flatMap(g=>g.places);
+      }
+      if(filtered)for(const {boundary:s} of visible){
+        if(s)points.push({x:s.left,y:s.top},{x:s.right,y:s.bottom});
+      }
+      const focus=selected||(filtered&&visible.length===1?visible[0]:null);
+      if(focus){
+        const s=focus.boundary;
+        points=s?[{x:s.left,y:s.top},{x:s.right,y:s.bottom}]:focus.places;
+      }else if((!filtered||!points.length)&&region==='ie')points=[mapPoint(55.5,-10.65),mapPoint(51.38,-5.4)];
+      else if((!filtered||!points.length)&&region==='sct')points=[mapPoint(60.9,-8.65),mapPoint(54.6,-.7)];
+      if(!points.length)points=[mapPoint(65,-145),mapPoint(-48,175)];
+      const xs=points.map(p=>p.x),ys=points.map(p=>p.y);
+      const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+      cx=(left+right)/2;cy=(top+bottom)/2;
+      scale=Math.min(focus?.wider?36000:1700000,(width-68)/Math.max(right-left,.00001),(height-82)/Math.max(bottom-top,.00001));
+      zoom(1);
+    }
+    let expandedPoints=null,returnView=null;
+    function list(){
+      expandedPoints=null;
+      const term=normaliseLiteral(search.value);
+      visible=groups.filter(g=>(region==='all'||g.region===region)&&(!term||
+        [g.name,...g.places.map(p=>p.name)].some(name=>normaliseLiteral(name).includes(term))));
+      const hint=mapSplit==='county'?'Find a county, region or place':'Find a parish or place';
+      search.placeholder=hint;
+      search.setAttribute('aria-label',hint);
+      root.querySelector('.atlas-key span').textContent=mapSplit==='county'?'County / Region':'Civil parish';
+      root.querySelectorAll('[data-split]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.split===mapSplit)));
+      neighbours=selected?groups.filter(g=>g!==selected&&(region==='all'||g.region===region)):[];
+      // Base the scale on the filtered region, independent of camera and drill-down.
+      const areas=groups.filter(g=>g.boundary&&(region==='all'||g.region===region));
+      const maximum=areas.reduce((n,g)=>Math.max(n,g.people.size),0);
+      areaColours=new Map(areas.map(g=>[g.boundary,mapAreaColour(g.people.size,maximum)]));
+      const key=root.querySelector('[data-colour-key]');
+      key.hidden=!maximum;
+      const ramp=maximum>1?'linear-gradient(to right,'+mapAreaColour(1,maximum)+','+mapAreaColour(maximum,maximum)+')':mapAreaColour(1,1);
+      key.innerHTML=`<div style="display:flex;align-items:center;gap:6px">People · 1
+        <i style="flex:1;height:9px;border-radius:3px;background:${ramp}"></i>
+        ${maximum>1?maximum.toLocaleString():''}</div>`;
+      overviewButton.hidden=!selected;
+      search.hidden=!!selected;
+      empty.hidden=!!visible.length;
+      if(!visible.length)empty.textContent=search.value?'No places match this map search.':
+        region==='all'?'No mapped places in this selection.':`No mapped places in ${region==='ie'?'Ireland':'Scotland'} for these filters.`;
+      renderDirectory(visible,false);
+      root.querySelectorAll('[data-region]').forEach(button=>{
+        button.disabled=button.dataset.region!==region&&button.dataset.region!=='all'&&!available(button.dataset.region);
+        button.setAttribute('aria-pressed',String(button.dataset.region===region));
+      });
+      fit();
+    }
+    // Camera updates must never refit the map or replace a focused list on
+    // every animation frame. Update only when the visible set changes.
+    function followMap(points){
+      if(points===expandedPoints||points&&expandedPoints&&points.length===expandedPoints.length&&
+        points.every((p,i)=>p===expandedPoints[i]))return;
+      expandedPoints=points;
+      if(!points){renderDirectory(visible,false);return}
+      const inView=new Set(points);
+      const areas=[];
+      for(const group of visible){
+        const places=group.places.filter(p=>inView.has(p));
+        if(!places.length)continue;
+        const people=new Map(),locations=new Map();
+        for(const point of places)for(const [id,person] of point.people){
+          people.set(id,person);
+          if(!locations.has(id))locations.set(id,[]);
+          locations.get(id).push(shortName(point.name));
+        }
+        areas.push({...group,places,people,locations,group});
+      }
+      renderDirectory(areas,true);
+    }
+    function renderDirectory(areas,expanded){
+      const count=areas.filter(g=>g.boundary).length;
+      const peopleHere=new Set(areas.flatMap(g=>[...g.people.keys()])).size;
+      const totalPlaces=areas.reduce((n,g)=>n+g.places.length,0);
+      const heading=selected?`<button class="atlas-back" type="button" data-back>‹ ${place&&selected.boundary?esc(selected.name):'All results'}</button>`:
+        `<h3>${expanded?'In view':count?count+(mapSplit==='county'?(count===1?' county':' counties'):(count===1?' civil parish':' civil parishes')):'Locations'}</h3><p>${totalPlaces} location${totalPlaces===1?'':'s'} · ${peopleHere.toLocaleString()} ${peopleHere===1?'person':'people'}</p>`;
+      let body='';
+      if(place){
+        body=`<h3>${esc(place.name)}</h3><p>${esc(place.precision)}<br>${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}</p>
+          ${mapPeopleList(place.people)}`;
+      }else{
+        if(selected)body=`<h3>${esc(selected.name)}</h3><p>${mapSplit==='county'?'County / Region':'Civil parish'} · ${selected.people.size.toLocaleString()} ${selected.people.size===1?'person':'people'}</p>`;
+        const rows=selected?selected.places:areas;
+        if(expanded&&!rows.length)body='<p>Pan or zoom out to find mapped places.</p>';
+        body+='<div class="catalogue-map-location-list">'+rows.map((row,i)=>{
+          const detail=row.boundary?row.places.map(m=>shortName(m.name)).join(', '):row.precision||row.places[0].precision;
+          const section=selected||row.boundary?'':row.wider?'Broad or uncertain':'Other places';
+          const first=section&&(!i||rows[i-1].boundary||rows[i-1].wider!==row.wider);
+          const index=expanded?visible.indexOf(row.group):i;
+          const names=expanded||selected?mapPeopleList(row.people,row.places?.length>1?row.locations:null):'';
+          return `${first?`<h3>${section}</h3>`:''}<button type="button" class="catalogue-map-location" data-item="${index}"><strong>${esc(row.name)}</strong><small>${esc(detail)}</small><b>${row.people.size.toLocaleString()}</b></button>${names}`;
+        }).join('')+'</div>';
+      }
+      directory.innerHTML=heading+body;
+      sidebar.scrollTop=0;
+    }
+    function select(row,fromMap=false){
+      if(!row)return;
+      if(!selected)returnView={cx,cy,scale};
+      if(row.places&&!visible.includes(row)){
+        search.value='';
+        returnView=null;
+      }
+      if(row.places){
+        selected=row;place=row.boundary?null:row.places[0];
+      }else{
+        if(!selected)selected=visible.find(group=>group.places.includes(row));
+        place=row;
+      }
+      list();
+      const back=directory.querySelector('[data-back]');
+      back.focus({preventScroll:true});
+      if(fromMap&&sidebar.getBoundingClientRect().top>innerHeight-180)sidebar.scrollIntoView({block:'nearest'});
+    }
+    function overviewMap(){
+      selected=place=null;
+      tooltip.hidden=true;
+      list();
+      if(returnView){
+        ({cx,cy,scale}=returnView);returnView=null;queue();
+      }
+      canvas.focus({preventScroll:true});
+    }
+    root.addEventListener('click',e=>{
+      const button=e.target.closest('button');
+      if(!button)return;
+      const data=button.dataset;
+      if(data.split&&data.split!==mapSplit){
+        mapSplit=data.split;
+        root.closest('.catalogue-map-panel').dataset.split=mapSplit;
+        groups=regroup();
+        selected=place=returnView=null;
+        search.value='';
+        list();
+        updateUrl();
+      }
+      if(data.region){
+        mapRegion=region=data.region;
+        root.closest('.catalogue-map-panel').dataset.regionChoice=region;
+        selected=place=returnView=null;search.value='';
+        list();updateUrl();
+      }
+      if(data.action==='plus')zoom(1.6);
+      if(data.action==='minus')zoom(1/1.6);
+      if(data.action==='fit')fit();
+      if(data.action==='overview')overviewMap();
+      if('item' in data)select((selected?selected.places:visible)[Number(data.item)]);
+      if('back' in data){
+        if(!place||!selected.boundary)overviewMap();
+        else{place=null;list()}
+        (selected?directory.querySelector('[data-back]'):search).focus({preventScroll:true});
+      }
+    });
+    search.addEventListener('input',list);
+    function nameCard(row,people){
+      if(!cards.has(row)){
+        const el=document.createElement('div');
+        el.className='atlas-names';
+        el.setAttribute('role','group');el.setAttribute('aria-label',row.name);
+        el.innerHTML=mapPeopleList(people,null,true);
+        // Measure once, including indentation and any dates for namesakes.
+        labelsLayer.append(el);
+        cards.set(row,{el,width:el.offsetWidth+2,height:el.offsetHeight});
+        el.remove();
+      }
+      return cards.get(row);
+    }
+    function draw(){
+      const water='#d5e9eb',land='#faf6e8';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.fillStyle=water;ctx.fillRect(0,0,width,height);
+      const onScreen=s=>s.right>=cx-width/2/scale&&s.left<=cx+width/2/scale&&s.bottom>=cy-height/2/scale&&s.top<=cy+height/2/scale;
+      const layers=shapes.filter(onScreen);
+      const showPlaces=mapSplit==='parish'&&scale>115000&&!selected;
+      const rows=selected?[...selected.places,...neighbours.filter(g=>!g.boundary)]:showPlaces?visible.flatMap(g=>g.boundary?g.places:[g]):visible;
+      const boundaries=new Set((selected?[selected,...neighbours]:visible).map(g=>g.boundary).filter(Boolean));
+      ctx.save();ctx.translate(width/2,height/2);ctx.scale(scale,scale);ctx.translate(-cx,-cy);
+      ctx.lineJoin='round';
+      function paint(s,fill,line,weight){
+        if(fill){ctx.fillStyle=fill;ctx.fill(s.path,'evenodd')}
+        if(line){ctx.strokeStyle=line;ctx.lineWidth=weight/scale;ctx.stroke(s.path)}
+      }
+      for(const s of layers)if(s.kind==='world')paint(s,land,'#adbdb1',.7);
+      const counties=layers.filter(s=>s.kind==='county');
+      for(const s of counties)paint(s,null,'#b6d5d8',5);
+      for(const s of counties)paint(s,land,'#a9b7a6',.8);
+      for(const s of layers){
+        if(mapSplit==='parish'&&(s.kind==='ie'||s.kind==='sct')&&scale>14000)
+          paint(s,null,scale>42000?'#bec9b7':'#dedfcd',scale>42000 ? .7 : .45);
+        if(boundaries.has(s)){
+          paint(s,areaColours.get(s),null,0);
+        }
+      }
+      // A light seam separates adjacent dark fills with similar totals.
+      for(const s of layers)if(boundaries.has(s))paint(s,null,'#edf8ef',2.5);
+      for(const s of layers)if(boundaries.has(s))paint(s,null,'#367b68',.8);
+      if(selected?.boundary){
+        paint(selected.boundary,null,'#fff',5);
+        paint(selected.boundary,null,'#103f34',2.5);
+      }
+      for(const s of layers)if(s.kind==='lake')paint(s,water,'#99bec2',.8);
+      ctx.restore();
+
+      hits=[];
+      const used=[{x:0,y:0,w:selected?220:132,h:58},{x:0,y:height-70,w:285,h:70},{x:width-82,y:height-44,w:82,h:44}];
+      const free=box=>box.x>4&&box.y>4&&box.x+box.w<width-4&&box.y+box.h<height-4&&
+        !used.some(b=>box.x<b.x+b.w+4&&box.x+box.w+4>b.x&&box.y<b.y+b.h+4&&box.y+box.h+4>b.y);
+      const pins=rows.map(row=>({row,...project(row)})).filter(p=>p.x>=0&&p.y>=0&&p.x<=width&&p.y<=height);
+      followMap(showPlaces?pins.map(({row})=>row.places?.[0]||row):null);
+      const labels=[];
+      const overview=!selected&&pins.length>15;
+      const labelOrder=scale<4500?[...pins].sort((a,b)=>b.row.people.size-a.row.people.size):pins;
+      ctx.textBaseline='middle';ctx.textAlign='left';ctx.font='600 12px system-ui';
+      // Reserve interior labels before placing callouts for smaller counties.
+      const inside=new Set();
+      if(mapSplit==='county'&&!selected)for(const pin of labelOrder){
+        const {row}=pin;
+        if(!row.boundary)continue;
+        const name=row.name,count=row.people.size.toLocaleString();
+        const badge=Math.max(20,ctx.measureText(count).width+10);
+        const w=Math.ceil(ctx.measureText(name).width)+badge+14;
+        const box=countyLabelBox(row.boundary,w,24,scale,project,free);
+        if(!box)continue;
+        inside.add(row);
+        used.push(box);
+        labels.push({pin,box,name,count,badge});
+        hits.push({...box,row});
+      }
+      // Keep small counties' callouts clear of neighbouring highlighted areas.
+      function overlapsNeighbour(box,row){
+        if(mapSplit!=='county'||!row.boundary)return false;
+        const y=cy+(box.y+box.h/2-height/2)/scale;
+        for(const s of boundaries){
+          if(s===row.boundary||y<s.top||y>s.bottom)continue;
+          for(const offset of [6,box.w/2,box.w-6]){
+            const x=cx+(box.x+offset-width/2)/scale;
+            if(x>=s.left&&x<=s.right&&ctx.isPointInPath(s.path,x,y,'evenodd'))return true;
+          }
+        }
+        return false;
+      }
+      // Prefer large groups. Move only the label, keeping each pin on its point.
+      for(const pin of labelOrder){
+        if(inside.has(pin.row))continue;
+        const {row,x,y}=pin;
+        const name=shortName(row.name);
+        if(overview&&!showPlaces){
+          if(name==='Country-level location')continue;
+          const near=labels.filter(l=>Math.hypot(l.pin.x-x,l.pin.y-y)<(width<480?41:49));
+          if(near.length>=(width<480?1:2)||labels.length>=(width<480?10:20))continue;
+        }
+        const count=row.people.size.toLocaleString();
+        const badge=Math.max(20,ctx.measureText(count).width+10);
+        const headingWidth=Math.ceil(ctx.measureText(name).width)+badge+14;
+        const people=row.places?row.places[0].people:row.people;
+        // Reserve a collision-free rectangle for the whole list. At crowded
+        // points fall back to the label; the directory always has every name.
+        const preview=(showPlaces||selected&&!row.places)&&people.size*20<height*.45?nameCard(row,people):null;
+        const offsets=overview?[0,-35,35,-70,70]:[0,-29,29,-58,58,-87,87];
+        let box=null,card=null;
+        for(const rich of preview?[true,false]:[false]){
+          const w=rich?Math.max(headingWidth,preview.width):headingWidth;
+          const h=24+(rich?preview.height:0);
+          placement:for(const extra of rich?[0,32,64,96]:[0])for(const dy of offsets){
+            const gap=(overview?15:9)+Math.abs(dy)*.5+extra;
+            const choices=[x+gap,x-gap-w];
+            if(x<width/2)choices.reverse();
+            if(!extra&&Math.abs(dy)>h/2+6)choices.push(x-w/2);
+            box=choices.map(left=>({x:left,y:y+dy-h/2,w,h})).find(b=>free(b)&&!overlapsNeighbour(b,row)&&
+              (!(rich||overview&&labels.length>=2)||!pins.some(p=>p.x>b.x-3&&p.x<b.x+b.w+3&&p.y>b.y-3&&p.y<b.y+b.h+3)));
+            if(box)break placement;
+          }
+          if(!box)continue;
+          if(rich){
+            card=preview.el;
+            card.style.cssText=`left:${box.x}px;top:${box.y+24}px;width:${w}px`;
+          }
+          used.push({x:box.x-4,y:box.y-3,w:w+8,h:h+6});
+          labels.push({pin,box,name,count,badge,card});hits.push({...box,row});
+          break;
+        }
+      }
+      const active=new Set(labels.map(l=>l.card).filter(Boolean));
+      for(const el of [...labelsLayer.children])if(!active.has(el))el.remove();
+      for(const el of active)if(!el.isConnected)labelsLayer.append(el);
+      function context(text,point,color,font){
+        ctx.font=font;
+        const w=ctx.measureText(text).width;
+        const box={x:point.x-w/2,y:point.y-8,w,h:16};
+        if(free(box)){ctx.fillStyle=color;ctx.fillText(text,box.x,point.y);used.push(box)}
+      }
+      if(scale>13000){
+        for(const [name,lat,lon] of [['Atlantic Ocean',53.8,-11.6],['Irish Sea',53.6,-4.95],['North Channel',55.15,-5.5],['North Sea',57,-1],['Celtic Sea',51.55,-6.9]]){
+          context(name,project(mapPoint(lat,lon)),'#497b86','italic 15px Georgia');
+        }
+        for(const s of counties){
+          if(boundaries.has(s)||(s.right-s.left)*scale<65)continue;
+          const x=(s.left+s.right)/2,y=(s.top+s.bottom)/2;
+          const point=project({x,y});
+          if(ctx.isPointInPath(s.path,x,y,'evenodd')&&!pins.some(p=>Math.abs(p.x-point.x)<36&&Math.abs(p.y-point.y)<12))
+            context(s.name.toUpperCase(),point,'#798475','500 10px system-ui');
+        }
+      }
+      if(mapSplit==='parish'&&scale>150000){
+        for(const s of layers){
+          if(!['ie','sct'].includes(s.kind)||boundaries.has(s)||(s.right-s.left)*scale<85)continue;
+          const x=(s.left+s.right)/2,y=(s.top+s.bottom)/2;
+          if(ctx.isPointInPath(s.path,x,y,'evenodd'))context(s.name,project({x,y}),'#687c69','italic 14px Georgia');
+        }
+      }
+      const color=row=>row.wider?'#975718':row.boundary?'#125f50':'#275a85';
+      ctx.lineWidth=1;
+      for(const {pin,box} of labels){
+        if(inside.has(pin.row))continue;
+        ctx.strokeStyle=color(pin.row);ctx.beginPath();ctx.moveTo(pin.x,pin.y);
+        ctx.lineTo(Math.max(box.x,Math.min(pin.x,box.x+box.w)),box.y+box.h/2);ctx.stroke();
+      }
+      for(const {row,x,y} of pins.reverse()){
+        if(inside.has(row))continue;
+        ctx.fillStyle=color(row);ctx.strokeStyle='#fff';ctx.lineWidth=1.5;
+        ctx.beginPath();ctx.arc(x,y,row===place?7:overview?3.5:4.5,0,2*Math.PI);ctx.fill();ctx.stroke();
+        hits.push({row,x:x-6,y:y-6,w:12,h:12});
+      }
+      for(const {pin,box:{x,y,w},name,count,badge,card} of labels){
+        const h=24;
+        const ink=color(pin.row);
+        ctx.fillStyle='#fffffc';ctx.strokeStyle='#99b4aa';ctx.lineWidth=.7;
+        ctx.shadowColor='#183c3528';ctx.shadowBlur=4;ctx.shadowOffsetY=1;
+        ctx.beginPath();ctx.roundRect(x,y,w,h,card?[6,6,0,0]:6);ctx.fill();ctx.shadowColor='transparent';ctx.stroke();
+        ctx.fillStyle=ink;ctx.beginPath();ctx.roundRect(x+w-badge,y,badge,h,[0,6,card?0:6,0]);ctx.fill();
+        ctx.font='600 12px system-ui';ctx.fillText(name,x+7,y+h/2);
+        ctx.fillStyle='white';ctx.textAlign='center';ctx.fillText(count,x+w-badge/2,y+h/2);ctx.textAlign='left';
+      }
+      const pixelsPerKm=scale*Math.cosh((.5-cy)*2*Math.PI)/40075;
+      const km=[.1,.2,.5,1,2,5,10,20,50,100,200,500,1000,2000,5000].filter(n=>n*pixelsPerKm<65).pop();
+      if(km&&width>340){
+        ctx.textAlign='right';ctx.fillStyle='#254c52';ctx.font='600 11px system-ui';
+        ctx.fillText(km+' km',width-15,height-25);ctx.fillRect(width-15-km*pixelsPerKm,height-16,km*pixelsPerKm,2);
+      }
+    }
+    const local=e=>{const rect=canvas.getBoundingClientRect();return {x:e.clientX-rect.left,y:e.clientY-rect.top}};
+    function hit({x,y}){
+      const pin=hits.find(b=>x>=b.x&&x<=b.x+b.w&&y>=b.y&&y<=b.y+b.h);
+      if(pin)return pin.row;
+      const px=cx+(x-width/2)/scale,py=cy+(y-height/2)/scale;
+      return (selected?neighbours:visible).find(({boundary:s})=>s&&px>=s.left&&px<=s.right&&py>=s.top&&py<=s.bottom&&ctx.isPointInPath(s.path,px,py,'evenodd'));
+    }
+    canvas.parentElement.addEventListener('wheel',e=>{
+      e.preventDefault();const {x,y}=local(e);zoom(e.deltaY<0?1.24:1/1.24,x,y);
+    },{passive:false});
+    canvas.addEventListener('pointerdown',e=>{
+      canvas.setPointerCapture(e.pointerId);pointer={...local(e),cx,cy};tooltip.hidden=true;
+    });
+    canvas.addEventListener('pointermove',e=>{
+      const {x,y}=local(e);
+      if(pointer){
+        const dx=x-pointer.x,dy=y-pointer.y;
+        if(Math.abs(dx)+Math.abs(dy)>4)pointer.dragged=true;
+        if(pointer.dragged){cx=pointer.cx-dx/scale;cy=pointer.cy-dy/scale;queue()}
+        return;
+      }
+      const row=hit({x,y});
+      canvas.style.cursor=row?'pointer':'grab';tooltip.hidden=!row;
+      if(row){
+        tooltip.textContent=row.name+' · '+row.people.size.toLocaleString()+(row.people.size===1?' person':' people');
+        if(row.boundary)tooltip.textContent+=' · '+row.places.map(p=>shortName(p.name)).slice(0,3).join(', ');
+        tooltip.style.left=Math.max(6,Math.min(width-240,x+10))+'px';
+        tooltip.style.top=Math.max(6,y-54)+'px';
+      }
+    });
+    canvas.addEventListener('pointerup',e=>{
+      if(pointer&&!pointer.dragged){
+        const row=hit(local(e));
+        if(row)select(row,true);
+        else if(selected)overviewMap();
+      }
+      pointer=null;
+    });
+    canvas.addEventListener('pointercancel',()=>{pointer=null});
     canvas.addEventListener('pointerleave',()=>{tooltip.hidden=true});
-    canvas.addEventListener('keydown',event=>{if(['+','=','-','ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].includes(event.key))event.preventDefault();if(event.key==='+'||event.key==='=')camera.z+=.5;if(event.key==='-')camera.z-=.5;if(event.key==='Home')fit();const scale=256*2**camera.z;if(event.key==='ArrowLeft')camera.x-=70/scale;if(event.key==='ArrowRight')camera.x+=70/scale;if(event.key==='ArrowUp')camera.y-=70/scale;if(event.key==='ArrowDown')camera.y+=70/scale;constrain();queue()});
-    out.querySelectorAll('[data-catalogue-map-action]').forEach(button=>button.addEventListener('click',()=>{const action=button.dataset.catalogueMapAction;if(action==='zoom-in')camera.z+=.7;if(action==='zoom-out')camera.z-=.7;if(action==='fit')fit();constrain();queue()}));
-    out.querySelectorAll('[data-catalogue-map-marker]').forEach(button=>button.addEventListener('click',()=>popupFor(model.markers[Number(button.dataset.catalogueMapMarker)])));
+    root.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&selected){e.preventDefault();overviewMap()}
+    });
+    canvas.addEventListener('keydown',e=>{
+      const keys={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};
+      if(keys[e.key]){cx+=keys[e.key][0]*70/scale;cy+=keys[e.key][1]*70/scale;queue()}
+      else if(e.key==='Home')fit();
+      else if(['+','=','-'].includes(e.key))zoom(e.key==='-'?1/1.6:1.6);
+      else return;
+      e.preventDefault();
+    });
+    function resize(){
+      const rect=canvas.getBoundingClientRect();
+      width=rect.width;height=rect.height;dpr=Math.min(devicePixelRatio||1,2);
+      canvas.width=width*dpr;canvas.height=height*dpr;
+      fit();
+    }
     disconnectCatalogueMap();
-    catalogueMapResizeObserver=new ResizeObserver(resize);catalogueMapResizeObserver.observe(stage);resize();fit();out.querySelector('#catalogue-map-boot').hidden=true;
+    catalogueMapResizeObserver=new ResizeObserver(resize);
+    catalogueMapResizeObserver.observe(canvas);resize();list();
+  }
+  // Keep the map and its camera intact when only the table order or page changes.
+  function prepareResults(found,browsing){
+    const previous=out.querySelector('.catalogue-map-panel');
+    if(previous?.matchesResults(found,browsing))return previous.nextElementSibling;
+    disconnectCatalogueMap();
+    out.innerHTML=`<div class="catalogue-map-panel">
+      <button type="button" class="catalogue-map-toggle" aria-controls="catalogue-map-body">
+        <svg viewBox="0 0 48 36" width="48" height="36" fill="none" aria-hidden="true">
+          <path d="M2 8l14-5 16 5 14-5v25l-14 5-16-5-14 5Z" fill="#cde6d7" stroke="currentColor" stroke-linejoin="round"/>
+          <path d="M16 3v25l16 5V8Z" fill="#f6f3dc" stroke="currentColor"/>
+          <path d="M24 25s8-8 8-14a8 8 0 0 0-16 0c0 6 8 14 8 14Z" fill="currentColor" stroke="white"/>
+          <circle cx="24" cy="11" r="3" fill="white"/>
+        </svg>
+        <strong>Map of results</strong><span></span>
+      </button>
+      <div id="catalogue-map-body" hidden></div>
+    </div><div class="catalogue-table-results"></div>`;
+    const panel=out.firstElementChild,button=panel.querySelector('button'),body=panel.lastElementChild;
+    const ids=found&&new Set(found.map(p=>p.id));
+    panel.matchesResults=(rows,all)=>ids&&rows&&all===browsing&&button.getAttribute('aria-expanded')===String(mapExpanded)&&
+      panel.dataset.split===mapSplit&&panel.dataset.regionChoice===mapRegion&&rows.length===ids.size&&rows.every(p=>ids.has(p.id));
+    async function display(){
+      resultsArea.classList.toggle('map-open',mapExpanded);
+      panel.dataset.split=mapSplit;
+      panel.dataset.regionChoice=mapRegion;
+      button.setAttribute('aria-expanded',String(mapExpanded));
+      button.querySelector('span').textContent=mapExpanded?'Collapse map':'Expand map';
+      body.hidden=!mapExpanded;
+      if(!mapExpanded){
+        disconnectCatalogueMap();
+        body.replaceChildren();
+        return;
+      }
+      const loading=document.createElement('p');
+      loading.textContent='Loading map…';
+      loading.setAttribute('role','status');
+      body.replaceChildren(loading);
+      try{
+        const mapRows=await geographicRows(found,mapPeopleUrl,()=>loading.isConnected);
+        if(!loading.isConnected)return;
+        const model=await catalogueMapModel(mapRows);
+        if(!loading.isConnected)return;
+        body.innerHTML=catalogueMapMarkup(model);
+        installCatalogueMap(model,browsing);
+      }catch(error){
+        if(body.isConnected&&!body.hidden)body.innerHTML='<p class="notice">The map could not load. Collapse and expand to retry.</p>';
+      }
+    }
+    button.addEventListener('click',()=>{
+      mapExpanded=!mapExpanded;
+      if(!found){render();return} // Load all matches before mapping a partial page.
+      updateUrl();
+      display();
+    });
+    display();
+    return panel.nextElementSibling;
   }
   function paginationHtml(total,start,count,pageCount){
     const pages=[];
@@ -1206,24 +2243,80 @@
     const nav=pageCount>1?`<nav class="catalogue-pagination-pages" aria-label="Result pages"><button type="button" class="catalogue-page" data-page="${page-1}"${page<=1?' disabled':''} aria-label="Previous page">‹</button>${buttons.join('')}<button type="button" class="catalogue-page" data-page="${page+1}"${page>=pageCount?' disabled':''} aria-label="Next page">›</button></nav>`:'<span></span>';
     return `<div class="catalogue-pagination">${nav}<div class="catalogue-pagination-meta"><label>Show <select id="catalogue-per-page">${sizes}</select> per page</label><span>${total?`${(start+1).toLocaleString()}–${(start+count).toLocaleString()} of ${total.toLocaleString()}`:'0 results'}</span></div></div>`;
   }
+  async function openingPage(current){
+    if(typeof Worker==='undefined'||Array.isArray(window.glasgowPeopleIndex))return null;
+    const params=filterParams();
+    if(params.size!==Object.keys(defaultFilters).length||
+       !Object.entries(defaultFilters).every(([key,value])=>params.get(key)===value))return null;
+    try{
+      const first=await workerRequest('first');
+      if(current!==renderNumber||!first?.matches||first.version!==indexUrl.searchParams.get('v'))return null;
+      const details=await detailsFor(first.url);
+      const shown=[...details.values()].slice(0,first.matches);
+      if(shown.length!==Math.min(first.matches,perPage))return null;
+      return {shown,total:first.matches,population:first.total};
+    }catch{
+      // Older or unavailable workers use the complete search path.
+      return null;
+    }
+  }
   async function render(options={}){
     const current=++renderNumber;
-    disconnectCatalogueMap();
     updateClear();
     // With no filters the whole catalogue is browsable, oldest births first.
     const browsing=!hasActiveFilter();
     if(!browsing&&autoBrowseSort){sortMode='relevance';autoBrowseSort=false;}
     setStatus('Searching…','busy');
+    if(current===1){
+      const first=await openingPage(current);
+      if(current!==renderNumber)return;
+      if(first)return renderMatches({current,options,browsing,filters:criteria(),...first});
+    }
     let source;
     try{source=await loadPeople();}catch(_error){return;}
     if(current!==renderNumber) return;
     const filters=criteria();
+    const {county,parish,radius,locationType}=controls;
+    const areaActive=county.value||parish.value||radius.value;
+    const centre=controls.location.value.trim();
+    if(radius.value)filters.location='';
     if(browsing&&sortMode==='relevance'){sortMode='birth:asc';autoBrowseSort=true;}
     if(!filters.query.length&&sortMode==='relevance') sortMode=controls.needsUpdate.checked?'updatePriority:desc':'birth:asc';
     let matchesSource,workerSorted=false;
-    if(searchWorker){try{const flags=Object.fromEntries(Object.entries(controls).map(([key,c])=>[key,Boolean(c?.checked)]));const ids=await workerRequest('filter',{filters:{...filters,gender:selectedGender(),flags},sortMode});const byId=new Map(source.map(p=>[p.id,p]));matchesSource=ids.map(id=>byId.get(id));workerSorted=true}catch(error){searchWorker?.terminate();searchWorker=null;source=people=await preparedPeople(false);matchesSource=source.filter(p=>matches(p,filters))}}
-    else matchesSource=source.filter(p=>matches(p,filters));
+    if(searchWorker){
+      try{
+        const flags=Object.fromEntries(Object.entries(controls).map(([key,c])=>[key,Boolean(c?.checked)]));
+        const ids=await workerRequest('filter',{filters:{...filters,gender:selectedGender(),flags},sortMode});
+        matchesSource=ids.map(id=>workerPeople.get(id));
+        workerSorted=true;
+      }catch(error){
+        if(current!==renderNumber)return;
+        stopWorker();
+        try{source=await loadPeople(false)}catch{return}
+        if(current!==renderNumber)return;
+        matchesSource=source.filter(p=>matches(p,filters));
+      }
+    }else matchesSource=source.filter(p=>matches(p,filters));
     if(current!==renderNumber)return;
+    if(areaActive){
+      try{
+        if(locationType.value==='bio')throw Error('Choose a recorded location type to filter by area.');
+        const index=await loadPlaceIndex();
+        if(current!==renderNumber)return;
+        showAreas(index);
+        const test=geographicTest(index,locationType.value,county.value,parish.value,centre,Number(radius.value));
+        const areaRows=await geographicRows(matchesSource,areaUrl,()=>current===renderNumber);
+        if(current!==renderNumber)return;
+        matchesSource=matchesSource.filter((_,i)=>test(areaRows[i]));
+      }catch(error){
+        if(current!==renderNumber)return;
+        disconnectCatalogueMap();
+        updateUrl();
+        setStatus(error.message,'error');
+        out.innerHTML=`<p class="notice">${esc(error.message)}</p>`;
+        return;
+      }
+    }
     const found=workerSorted?matchesSource:matchesSource.sort((a,b)=>comparePeople(a,b,filters));
     const groupedMode=groupLocations||groupFamilies||groupOneTree;
     // Grouping must use the complete filtered population, so only ungrouped
@@ -1232,16 +2325,37 @@
     if(page>pageCount) page=pageCount;
     const start=(page-1)*perPage;
     const shown=groupedMode?found:found.slice(start,start+perPage);
-    if(groupOneTree&&searchWorker){const all=await workerRequest('all');const byId=new Map(all.map(p=>[p.id,p]));for(const p of source)Object.assign(p,byId.get(p.id));}
-    try{await hydrateDetails(groupOneTree?source:groupedMode||resultView==='map'?found:shown)}catch(error){setStatus('Details unavailable — retry search','error');out.innerHTML='<p class="notice">The result details could not load. Search again to retry.</p>';return;}
+    try{
+      if(groupOneTree&&searchWorker){
+        treeData??=workerRequest('all').then(all=>{
+          for(const person of all)Object.assign(workerPeople.get(person.id),person);
+        }).catch(error=>{treeData=null;throw error});
+        await treeData;
+        if(current!==renderNumber)return;
+      }
+      await hydrateDetails(groupOneTree?source:shown,()=>current===renderNumber);
+    }catch(error){
+      if(current!==renderNumber)return;
+      setStatus('Details unavailable — retry search','error');
+      out.innerHTML='<p class="notice">The result details could not load. Search again to retry.</p>';
+      return;
+    }
     if(current!==renderNumber)return;
-    window.GlasgowSearchMetrics={readyMs:performance.now(),people:source.length};
+    return renderMatches({current,options,browsing,filters,found,source,shown,start,
+                          total:found.length,population:source.length});
+  }
+  async function renderMatches({current,options,browsing,filters,found=null,source=[],shown,start=0,total,population}){
+    const groupedMode=groupLocations||groupFamilies||groupOneTree;
+    const pageCount=Math.max(1,Math.ceil(total/perPage));
+    window.GlasgowSearchMetrics={readyMs:performance.now(),people:population};
     document.dispatchEvent(new CustomEvent('catalogue:ready',{detail:window.GlasgowSearchMetrics}));
-    const range=!groupedMode&&found.length>shown.length?` · ${(start+1).toLocaleString()}–${(start+shown.length).toLocaleString()} shown`:'';
-    setStatus(browsing?`Browsing all ${found.length.toLocaleString()} people${range}`:`${found.length.toLocaleString()} individual${found.length===1?'':'s'}${range}`,'ready');
-    viewResults.hidden=!found.length;
+    const range=!groupedMode&&total>shown.length?` · ${(start+1).toLocaleString()}–${(start+shown.length).toLocaleString()} shown`:'';
+    setStatus(browsing?`Browsing all ${total.toLocaleString()} people${range}`:`${total.toLocaleString()} individual${total===1?'':'s'}${range}`,'ready');
+    viewResults.hidden=!total;
     updateUrl();
-    if(!found.length){
+    if(!total){
+      resultsArea.classList.remove('map-open');
+      disconnectCatalogueMap();
       const term=controlValue(controls.query).trim() || controlValue(controls.name).trim()
         || [controlValue(controls.first),controlValue(controls.last)].join(' ').trim() || controlValue(controls.location).trim();
       const sourceHref=term?'/sources/?q='+encodeURIComponent(term)+'#source-list':'/sources/#source-list';
@@ -1252,20 +2366,32 @@
     }
     const pathIds=groupOneTree&&treePathMode?await connectedTreePathIds(shown,source,filters):null;
     if(current!==renderNumber) return;
-    let mapModel=null;
-    if(resultView==='map'){
-      try{mapModel=await catalogueMapModel(found);}catch(error){out.innerHTML=`<p class="notice"><strong>The catalogue map could not load.</strong><br>${esc(error.message)}. Return to the table to keep browsing the filtered people.</p>`;return;}
-      if(current!==renderNumber) return;
-    }
     const grouped=groupLocations?groupedResults(shown):(groupFamilies?groupedFamilyResults(shown):(groupOneTree?oneTreeResults(shown,source,filters,pathIds):null));
     const rows=grouped?grouped.rows:shown.map(person=>resultRow(person)).join('');
-    const groupSortLabel=groupLocations?'Sort locations':'Sort branches';
-    const groupSortChoices=groupLocations?locationSortOptions():familySortOptions();
-    const resultViews=resultView==='map'?catalogueMapMarkup(mapModel):(groupOneTree?grouped.tree:`<div class="table-wrap catalogue-result-table-wrap"><table class="catalogue-results-table${showProfiles?'':' catalogue-profiles-collapsed'}"><thead><tr>${sortHeader('name','Individual')}<th scope="col" class="catalogue-profiles-heading"${showProfiles?'':' hidden'}>Profiles &amp; updates</th>${sortHeader('birth','Birth')}${sortHeader('birthLocation','Birth location')}${sortHeader('death','Death')}${sortHeader('deathLocation','Death location')}${sortHeader('spouse','Spouse(s)')}${sortHeader('father','Father')}${sortHeader('mother','Mother')}</tr></thead><tbody>${rows}</tbody></table></div>`);
-    const treeContextControls=groupOneTree?`<div class="catalogue-tree-context-controls"><label>Ancestors <select id="catalogue-tree-ancestors"${treePathMode?' disabled':''}>${treeDepthOptions(treeAncestorDepth)}</select></label><label>Descendants <select id="catalogue-tree-descendants"${treePathMode?' disabled':''}>${treeDepthOptions(treeDescendantDepth)}</select></label><label>Evidence <select id="catalogue-tree-evidence">${treeEvidenceOptions()}</select></label><details class="catalogue-tree-display-options"><summary>Display options</summary><div><label>Primary parent <select id="catalogue-tree-parent"><option value="strongest"${treeParentPreference==='strongest'?' selected':''}>Strongest evidence</option><option value="father"${treeParentPreference==='father'?' selected':''}>Father first</option><option value="mother"${treeParentPreference==='mother'?' selected':''}>Mother first</option></select></label><label>Research overlay <select id="catalogue-tree-overlay"><option value="none"${treeOverlay==='none'?' selected':''}>None</option><option value="sourced"${treeOverlay==='sourced'?' selected':''}>Sourced</option><option value="unsourced"${treeOverlay==='unsourced'?' selected':''}>No original source</option><option value="questions"${treeOverlay==='questions'?' selected':''}>Open questions</option><option value="missing-parent"${treeOverlay==='missing-parent'?' selected':''}>Missing parents</option><option value="uncertain"${treeOverlay==='uncertain'?' selected':''}>Uncertain identity</option><option value="update"${treeOverlay==='update'?' selected':''}>WikiTree update</option></select></label><label class="catalogue-group-toggle"><input id="catalogue-tree-paths" type="checkbox"${treePathMode?' checked':''}> Connecting paths</label><label class="catalogue-group-toggle"><input id="catalogue-tree-timeline" type="checkbox"${treeTimeline?' checked':''}> Timeline</label></div></details></div>`:'';
-    const pagination=resultView==='map'||groupedMode?'':paginationHtml(found.length,start,shown.length,pageCount);
-    out.innerHTML=`<div class="catalogue-result-toolbar"><strong>${browsing?`All ${found.length.toLocaleString()} people`:`${found.length.toLocaleString()} result${found.length===1?'':'s'}`}</strong><div class="catalogue-result-view-tabs" role="tablist" aria-label="Catalogue result view"><button type="button" data-catalogue-view="table" role="tab" aria-selected="${resultView==='table'}">Table</button><button type="button" data-catalogue-view="map" role="tab" aria-selected="${resultView==='map'}">Map</button></div><div class="catalogue-result-options">${resultView==='table'&&!groupOneTree?`<button type="button" class="catalogue-profiles-toggle" data-toggle-profiles aria-expanded="${showProfiles}">${showProfiles?'Hide':'Show'} profiles &amp; updates</button>`:''}<div class="catalogue-group-controls" role="group" aria-label="Group results"><span>Group</span><label class="catalogue-group-toggle"><input id="catalogue-group-locations" type="checkbox"${groupLocations?' checked':''}> Location</label><label class="catalogue-group-toggle"><input id="catalogue-group-families" type="checkbox"${groupFamilies?' checked':''}> Family branch</label><label class="catalogue-group-toggle"><input id="catalogue-group-tree" type="checkbox"${groupOneTree?' checked':''}> One tree</label></div>${treeContextControls}<label${groupLocations?'':' hidden'}>Location detail <select id="catalogue-location-level"${groupLocations?'':' disabled'}><option value="1"${locationLevel==='1'?' selected':''}>Country</option><option value="2"${locationLevel==='2'?' selected':''}>County / area</option><option value="3"${locationLevel==='3'?' selected':''}>Townland / locality</option></select></label><label${groupedMode&&!groupOneTree?'':' hidden'}>${groupSortLabel} <select id="catalogue-group-sort"${groupedMode&&!groupOneTree?'':' disabled'}>${groupSortChoices}</select></label><label>${groupOneTree?'Sort each generation':groupedMode?'Sort within groups':'Sort results'} <select id="catalogue-result-sort">${sortOptions()}</select></label></div></div>${fatherWorkSummary(source)}${resultViews}${pagination}`;
-    if(resultView==='map') installCatalogueMap(mapModel);
+    const locationDetail=groupLocations?`<label>Location detail
+      <select id="catalogue-location-level">
+        <option value="1"${locationLevel==='1'?' selected':''}>Country</option>
+        <option value="2"${locationLevel==='2'?' selected':''}>County / area</option>
+        <option value="3"${locationLevel==='3'?' selected':''}>Townland / locality</option>
+      </select></label>`:'';
+    const groupOrder=groupLocations||groupFamilies?`<label>${groupLocations?'Sort locations':'Sort branches'}
+      <select id="catalogue-group-sort">${groupLocations?locationSortOptions():familySortOptions()}</select>
+    </label>`:'';
+    const tableSettings=groupOneTree?'':`<caption>
+      <div class="catalogue-group-settings" role="group" aria-label="Table options">
+        ${locationDetail}${groupOrder}
+        ${resultSort(groupedMode?'Sort within groups':'Sort results')}
+      </div>
+    </caption>`;
+    const resultViews=groupOneTree?grouped.tree:`<div class="table-wrap catalogue-result-table-wrap"><table class="catalogue-results-table${showProfiles?'':' catalogue-profiles-collapsed'}">${tableSettings}<thead><tr>${sortHeader('name','Individual')}<th scope="col" class="catalogue-profiles-heading"${showProfiles?'':' hidden'}>Profiles &amp; updates</th>${sortHeader('birth','Birth')}${sortHeader('birthLocation','Birth location')}${sortHeader('death','Death')}${sortHeader('deathLocation','Death location')}${sortHeader('spouse','Spouse(s)')}${sortHeader('father','Father')}${sortHeader('mother','Mother')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+    const pagination=groupedMode?'':paginationHtml(total,start,shown.length,pageCount);
+    const table=prepareResults(found,browsing);
+    table.innerHTML=`<div class="catalogue-result-toolbar"><strong>${browsing?`All ${total.toLocaleString()} people`:`${total.toLocaleString()} result${total===1?'':'s'}`}</strong><div class="catalogue-result-options">${!groupOneTree?`<button type="button" class="catalogue-profiles-toggle" data-toggle-profiles aria-expanded="${showProfiles}">${showProfiles?'Hide':'Show'} profiles &amp; updates</button>`:''}<label>Group by <select id="catalogue-group-by">
+      <option value="none">None</option>
+      <option value="location"${groupLocations?' selected':''}>Location</option>
+      <option value="family"${groupFamilies?' selected':''}>Family branch</option>
+      <option value="tree"${groupOneTree?' selected':''}>One tree</option>
+    </select></label></div></div>${fatherWorkSummary(source)}${resultViews}${pagination}`;
     if(restoreResultsAnchor){restoreResultsAnchor=false;requestAnimationFrame(()=>out.scrollIntoView({block:'start'}));}
     if(options.scroll&&window.matchMedia('(max-width: 800px)').matches){
       if(advanced) advanced.open=false;
@@ -1273,9 +2399,14 @@
       out.scrollIntoView({behavior:'smooth',block:'start'});
     }
   }
-  const schedule=()=>{clearTimeout(timer);page=1;updateClear();setStatus('Searching…','busy');timer=setTimeout(()=>render(),160);};
+  const schedule=()=>{clearTimeout(timer);renderNumber++;page=1;updateClear();setStatus('Searching…','busy');timer=setTimeout(()=>render(),160);};
   form.addEventListener('submit',event=>{event.preventDefault();closeFilterPanel();clearTimeout(timer);sortMode='relevance';autoBrowseSort=false;page=1;pendingPush=true;render({scroll:true});});
   form.querySelectorAll('input,select').forEach(input=>input.addEventListener(input.type==='checkbox'||input.tagName==='SELECT'?'change':'input',()=>{
+    if(input===controls.county||input===controls.region){
+      controls.parish.value='';
+      if(input===controls.region)controls.county.value='';
+      loadPlaceIndex().then(showAreas).catch(()=>{placeNote.textContent='Area data unavailable. Try text search.'});
+    }
     if(input===controls.name||input===controls.first||input===controls.last||input===controls.query){legacyNameFilter='';legacyFirstFilter='';legacyLastFilter='';}
     if(input===controls.name||input===controls.first||input===controls.last) birthSurnameOnly='';
     if(input===controls.spouse) marriageSurnameOnly='';
@@ -1301,17 +2432,10 @@
   });
   viewResults.addEventListener('click',()=>out.scrollIntoView({behavior:'smooth',block:'start'}));
   out.addEventListener('change',event=>{
-    if(event.target.id==='catalogue-group-locations'){
-      groupLocations=event.target.checked;
-      if(groupLocations){groupFamilies=false;groupOneTree=false;}
-    }
-    else if(event.target.id==='catalogue-group-families'){
-      groupFamilies=event.target.checked;
-      if(groupFamilies){groupLocations=false;groupOneTree=false;}
-    }
-    else if(event.target.id==='catalogue-group-tree'){
-      groupOneTree=event.target.checked;
-      if(groupOneTree){groupLocations=false;groupFamilies=false;}
+    if(event.target.id==='catalogue-group-by'){
+      groupLocations=event.target.value==='location';
+      groupFamilies=event.target.value==='family';
+      groupOneTree=event.target.value==='tree';
     }
     else if(event.target.id==='catalogue-tree-ancestors') treeAncestorDepth=event.target.value;
     else if(event.target.id==='catalogue-tree-descendants') treeDescendantDepth=event.target.value;
@@ -1336,16 +2460,13 @@
     else return;
     page=1;
     pendingPush=true;
-    render();
+    const focusId=event.target.closest('.catalogue-group-settings select, #catalogue-group-by')?.id;
+    render().then(()=>{
+      if(focusId)document.getElementById(focusId)?.focus({preventScroll:true});
+    });
   });
   out.addEventListener('click',event=>{
     if(event.target.closest('[data-toggle-profiles]')){showProfiles=!showProfiles;render().then(()=>out.querySelector('[data-toggle-profiles]')?.focus({preventScroll:true}));return;}
-    const viewButton=event.target.closest('button[data-catalogue-view]');
-    if(viewButton){
-      const nextView=viewButton.dataset.catalogueView==='map'?'map':'table';
-      if(resultView!==nextView){resultView=nextView;pendingPush=true;page=1;render({scroll:true});}
-      return;
-    }
     const treeToggle=event.target.closest('button[data-tree-toggle]');
     if(treeToggle){
       const item=treeToggle.closest('[data-tree-person]'),personId=item&&item.dataset.treePerson;
@@ -1413,7 +2534,7 @@
     const pageButton=event.target.closest('button[data-page]');
     if(pageButton){
       page=Number(pageButton.dataset.page)||1;pendingPush=true;
-      render().then(()=>{out.scrollIntoView({block:'start'});out.querySelector('.catalogue-page.is-current')?.focus({preventScroll:true});});
+      render().then(()=>{out.querySelector('.catalogue-result-toolbar')?.scrollIntoView({block:'start'});out.querySelector('.catalogue-page.is-current')?.focus({preventScroll:true});});
       return;
     }
     const button=event.target.closest('button[data-sort]');
@@ -1486,6 +2607,7 @@
     if(options.focus) toggle.focus();
   }
   function openFilterPanel(key){
+    if(key==='places')loadPlaceIndex().then(showAreas).catch(()=>{placeNote.textContent='Area data unavailable. Try text search.'});
     const body=panelBody(key),toggle=panelToggle(key);
     if(!body||!toggle) return;
     if(openPanelKey!==key){
@@ -1561,7 +2683,10 @@
     }
     if(text(controls.location)){
       const scope=({birth:'Birth location',death:'Death location',marriage:'Marriage location',bio:'Bio',record:'Record location'})[controls.locationType.value]||'Any location';
-      add('location','places',`${scope}: ${text(controls.location)}`,()=>{controls.location.value='';if(!controlValue(controls.excludeDeath).trim()) controls.locationType.value='';});
+      add('location','places',`${scope}: ${text(controls.location)}`,()=>{controls.location.value=controls.radius.value='';if(!controls.county.value&&!controls.parish.value&&!controlValue(controls.excludeDeath).trim())controls.locationType.value='';});
+    }
+    for(const [key,label] of [['county','County'],['parish','Parish'],['radius','Distance']]){
+      if(text(controls[key]))add(key,'places',label+': '+optionText(controls[key]),resetControls(key));
     }
     if(text(controls.region)) add('region','places',`Country or region: ${optionText(controls.region)}`,resetControls('region'));
     if(text(controls.excludeDeath)) add('excludeDeath','places',`Exclude location: ${text(controls.excludeDeath)}`,resetControls('excludeDeath'));

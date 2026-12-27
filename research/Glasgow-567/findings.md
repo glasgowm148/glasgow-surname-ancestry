@@ -4,6 +4,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**14 December 2026.** The [Edinburgh baptism index](https://www.familysearch.org/ark:/61903/1:1:VQ4N-CDX) and the two parent entries in Ancestry collection 60143 ([16189100](https://www.ancestry.co.uk/search/collections/60143/records/16189100) and [6534447](https://www.ancestry.co.uk/search/collections/60143/records/6534447)) identify [Catharine Little](/people/little-6307.html), born 9 September and baptised 29 September 1611, as the daughter of [Johne Little](/people/little-6308.html) and [Barbara Glasgow](/people/glasgow-567.html). The November review missed both names. Each parent link rises from 20% uncertain to **98% confident**. The extracts describe one baptism. The parents’ marriage and Barbara’s possible identity with the Johnstoun bride remain open.
+
 Current father assessment (22 October 2026): **24% (uncertain)** for [Glasgow-3522](https://www.wikitree.com/wiki/Glasgow-3522). The saved confident father flag exceeds the held evidence. This is an uncertain retained placement, without excluding William merely because George was son and heir. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Barbara is directly documented as the mother of Catharine Little, born 9
@@ -68,11 +70,11 @@ are resolved.
 
 | Record | Index link | Bearing on Glasgow-567 |
 | --- | --- | --- |
-| Barbara Glasgow married George Johnstoun, cordiner, Edinburgh, 21 November 1616 | [FamilySearch XYMH-HZJ](https://familysearch.org/ark:/61903/1:1:XYMH-HZJ) | Represented by [Glasgow-3302](https://www.wikitree.com/wiki/Glasgow-3302); possible later identity of this Barbara, unproved. The children's baptism links and the FamilySearch tree caution are in Glasgow-3302's findings. |
-| Barbara Glasgow and John Wilson, South Leith, 26 November 1611 | [FamilySearch XYML-ZBB](https://familysearch.org/ark:/61903/1:1:XYML-ZBB) | Represented by [Glasgow-3182](https://www.wikitree.com/wiki/Glasgow-3182). A South Leith entry dated 20 September 1611 also exists; the original entries are needed. |
-| Barbara Glasgow, daughter of George Glasgow and Margaret Steuart, 1617 | [FamilySearch VQC9-JYX](https://familysearch.org/ark:/61903/1:1:VQC9-JYX) | [Glasgow-1102](https://www.wikitree.com/wiki/Glasgow-1102), excluded as the 1611 mother by age. The index gives 29 June 1617 at Edinburgh; Glasgow-1102's findings prefer a Glasgow High Kirk transcription of 21 October 1617. |
+| Barbara Glasgow married George Johnstoun, cordiner, Edinburgh, 21 November 1616 | [FamilySearch XYMH-HZJ](https://www.familysearch.org/ark:/61903/1:1:XYMH-HZJ) | Represented by [Glasgow-3302](https://www.wikitree.com/wiki/Glasgow-3302); possible later identity of this Barbara, unproved. The children's baptism links and the FamilySearch tree caution are in Glasgow-3302's findings. |
+| Barbara Glascow and Johne Wilsoune, South Leith, 20 September 1611 | OPR 692/2 90/219, FR2993 | [Glasgow-3182](https://www.wikitree.com/wiki/Glasgow-3182). A reported 26 November date remains unverified. FamilySearch XYML-ZBB returned no record on 12 December 2026. |
+| Barbara Glasgow, daughter of George Glasgow and Margaret Stewart | Glasgow, 21 October 1617, OPR 644/1 10/220 | [Glasgow-1102](https://www.wikitree.com/wiki/Glasgow-1102) was a child in 1617. The earlier citation VQC9-JYX leads to the baptism of Robert Howison in Edinburgh in 1687. |
 
-All three were seen as FamilySearch index entries cited in the profile draft. The 1586 protocols naming William Glasgow and Margaret Herbesoun as George's parents are Renwick, *Abstracts of Protocols of the Town Clerks of Glasgow*, vol. 9, [protocol 2903, p. 103, 15 July 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/2up) and [protocol 2916, p. 107, 1 September 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/2up); neither names Barbara.
+The 1586 protocols naming William Glasgow and Margaret Herbesoun as George's parents are Renwick, *Abstracts of Protocols of the Town Clerks of Glasgow*, vol. 9, [protocol 2903, p. 103, 15 July 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/2up) and [protocol 2916, p. 107, 1 September 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/2up); neither names Barbara.
 
 Recorded in `research/Glasgow-567/Glasgow-567.md` (1 October 2026); carried into this file on 7 October 2026.
 

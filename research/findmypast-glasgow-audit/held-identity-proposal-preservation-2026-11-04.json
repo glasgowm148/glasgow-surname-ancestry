@@ -74,17 +74,21 @@
     },
     "Glasgow-1336": {
       "current_sha256": "131402ca282cc73fa50081ebd38fdce401b12ce527cdaeade637410ac9990a2a",
-      "proposed_sha256": "f8ef8584870738102824057ddb7f56c4b0967ed49d1e66bec53e05a6b6f933f2",
-      "previous_proposed_sha256": "a76ec838c3ab5ad9a723f5770e4f077f0f88f04090c3e209917137c785d2332c",
+      "proposed_sha256": "85d70c7a9675399719bff0d4501f4cbf4b9cb303c966f961854e0ce1e1b8cfd0",
+      "previous_proposed_sha256": "f8ef8584870738102824057ddb7f56c4b0967ed49d1e66bec53e05a6b6f933f2",
       "draft_path": "research/Glasgow-1336/parish-household-review-2026-10-23.wiki",
       "all_substantive_passages_accounted_for": true,
-      "retained": "Complete prior effective proposal or full capture retained, including distinct sources, family narrative, prior hypotheses and qualifications. This batch adds held-record comparisons, without assigning their events or changing dates, relatives or confidence. Previously reviewed reductions are unchanged.",
+      "retained": "Complete prior effective proposal or full capture retained, including distinct sources, family narrative, prior hypotheses and qualifications. This batch adds held-record comparisons, without assigning their events or changing dates, relatives or confidence. Previously reviewed reductions are unchanged. The 15 December review inserts the separately sourced 1750 documented adult role into that prior proposal. Earlier narrative, sources and grades are retained.",
       "superseded_passages": "William-1320 opening now separates the recorded Andrew/Isobell couple from probable adult identification. Distinct old1239 attribution remains in Research Notes; the saved family field already names1336, so no family attachment changes. William-4139 only-record wording now distinguishes assigned baptism from an unassigned possible later entry. Other substantive passages are retained. Andrew-1336 opening now gives the held19November1714christening rather than an unsupported exact birth interpretation; original11Novemberclaim and partial11field retained in Research Notes. No model vital adopted.",
-      "reviewed_on": "2026-11-04"
+      "reviewed_on": "2026-12-15"
     },
     "Glasgow-3646": {
       "current_sha256": "255a2ad0bd7c44302791c48d791ec31c57e3e6f435ea91159d8c6020fb2e29ea",
-      "proposed_sha256": "65a27929f9ed76cf533f19340d5ace1a0d3376bc9c5889e14321da684df1cff1",
+      "proposed_sha256": "1a48ae6f73bc118c23efe753aec8e9615aa21b89e68efa35a0d4ee21db41f89c",
+      "replaced_source_keys_sha256": [
+        "8c938045316e0a7494abc3ee80dd9b7e4347ef93fab3726b808438c794f356c2"
+      ],
+      "citation_review_2026-12-10": "Expired Scotland’s People saved search replaced by a homepage link and source locator. The prior effective proposal was rechecked against the revised text and no substantive passages were removed.",
       "previous_proposed_sha256": "255a2ad0bd7c44302791c48d791ec31c57e3e6f435ea91159d8c6020fb2e29ea",
       "draft_path": "research/Glasgow-3646/findmypast-held-comparisons-2026-11-04.wiki",
       "all_substantive_passages_accounted_for": true,
@@ -94,7 +98,11 @@
     },
     "Glasgow-3647": {
       "current_sha256": "662e885694b642775d98e911ba3647f0056efd3e15efbbd32ab1d09538d50057",
-      "proposed_sha256": "818494457f0533ebc387ce393797053ce2c19c7decd6d86e995aacd579a1b191",
+      "proposed_sha256": "54171c07865c914cfb4e2d1cf04a1771c60149b65a56430823f8df86af3c4494",
+      "replaced_source_keys_sha256": [
+        "8c938045316e0a7494abc3ee80dd9b7e4347ef93fab3726b808438c794f356c2"
+      ],
+      "citation_review_2026-12-10": "Expired Scotland’s People saved search replaced by a homepage link and source locator. The prior effective proposal was rechecked against the revised text and no substantive passages were removed.",
       "previous_proposed_sha256": "662e885694b642775d98e911ba3647f0056efd3e15efbbd32ab1d09538d50057",
       "draft_path": "research/Glasgow-3647/findmypast-held-comparisons-2026-11-04.wiki",
       "all_substantive_passages_accounted_for": true,

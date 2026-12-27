@@ -1,6 +1,6 @@
 # Findings: [James Glasgow (Glasgow-1024)](https://www.wikitree.com/wiki/Glasgow-1024)
 
-Last updated: 2026-10-17
+Last updated: 2026-12-13
 
 ## Live WikiTree editing hold
 
@@ -30,6 +30,8 @@ The 1766 return for Moneymore and Ballygrooby contains no Glasgow or Harkness ho
 The working conclusion is that `Glasgow-1024` is a composite of a late father tradition, a 1995 pedigree, early Augusta/Cecil records, an 1804 Pennsylvania naturalisation applicant and the unrelated 1831 Cookstown burial.
 
 ## Current conclusion
+
+**13 December 2026.** [Faris’s chart, printed p. 11](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-H9FN-6), shows a dotted connection. The [Chester County release of 1873](https://portal.laserfiche.com/Portal/DocView.aspx?id=772046&page=198&repo=r-24f48cc6) now lets us test it against the [nine nephews of Samuel Glasgow](/research/subjects/chester-glasgow-nephews/). If the West Fallowfield testator was the emigrant Samuel in the family recollection and his brother James was the father of the Ohio and Virginia brothers, why is Joseph missing? Joseph made his will on 2 April 1831, after the 1830 sale and the February 1831 account. Neither Robert in the release is described as living in Ohio. The nine are the men entitled to proceeds. The list challenges the combined reconstruction without identifying which link needs revision. A contemporary distribution schedule or correspondence could explain an omitted, assigned or separately settled share. See [Joseph’s will, transcription](https://swvirginians.wordpress.com/2014/12/12/joseph-glasgow-pulaski-co-va-will-of-1831/), [administration of the Tyrone Robert](https://portal.laserfiche.com/Portal/DocView.aspx?id=832393&page=415&repo=r-24f48cc6), [the Londonderry Robert](https://portal.laserfiche.com/Portal/DocView.aspx?id=832393&page=418&repo=r-24f48cc6) and [Samuel’s estate](/people/glasgow-2872.html). No individual parent assignment follows.
 
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 

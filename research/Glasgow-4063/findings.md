@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+Reviewed: 2026-12-27
+
+**The surname needs a fresh reading.** [FreeREG’s parish register transcript](https://www.freereg.org.uk/search_records/6847b5458655745405dcb653/robertus-stephens-burial-norfolk-holkham-1560-03-23) gives **Robertus Stephens** on 23 March 1559/60 at St Withburga, Holkham. The [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=GBPRS%2FNORFOLK%2FBUR%2F004320950&tab=this) gives **Robert Glasgow** on the same day. We cannot tell from the indexes whether there were two Roberts or two readings of one entry. Keep the existing profile under Glasgow pending inspection of the complete page. This evidence supplies no alternative surname for the person and supports no new family link.
+
 The live [Robert Glasgow profile](https://www.wikitree.com/wiki/Glasgow-4063)
 has **no birth year or known relatives**. Its biography reports a reading of
 the Norfolk Record Office Holkham register, PD 608/1, as `Robertus Glasgow[e]
@@ -14,15 +18,17 @@ catalogue estimate of birth about 1541 came from treating a death-only record
 as proof of adult age and must not be used. No Scottish family connection is
 established by this Norfolk entry.
 
+## The register sequence
+
+[The FreeREG register description](https://www.freereg.org.uk/freereg_contents/562f8404f493fd75f50001b8/register) identifies parish register material. Stuart Tokely’s transcription gives [Curtasse](https://www.freereg.org.uk/search_records/6847b5458655745405dcb64e/robertus-curtasse-burial-norfolk-holkham-1560-03-08) on 8 March at file line 41, Stephens on 23 March at 43 and [Tailbus](https://www.freereg.org.uk/search_records/6847b5458655745405dcb656/margareta-tailbus-burial-norfolk-holkham-1560-03-24) and [Pamppe](https://www.freereg.org.uk/search_records/6847b5468655745405dcb657/thomas-pamppe-burial-norfolk-holkham-1560-03-24) on 24 March at 44 and 45. Line 42 remains unchecked. These numbers refer to the transcription file. The [Norfolk Record Office list](https://www.archives.norfolk.gov.uk/media/14758/Parish-Registers-And-Transcripts-Summary/pdf/8kparish-registers-and-transcripts-summary.pdf?m=1701429456843#page=112) gives 1600 as the start of the surviving Holkham transcripts sent to church authorities.
+
 ## Source findings
 
 - [Norfolk Record Office, Holkham parish register PD 608/1](https://www.findmypast.co.uk/transcript?id=GBPRS%2FNORFOLK%2FBUR%2F004320950&tab=this), 23 March 1559 Old Style: indexed as a burial of Robert Glasgow; the [live profile](https://www.wikitree.com/wiki/Glasgow-4063) reports the original entry's death wording and explains the 1560 modern-year conversion. Original image reading not independently repeated here.
 
 ## Next records
 
-Inspect the register image afresh and seek Norfolk parish, probate or land
-records naming Robert's age, relatives or origin before attaching him to any
-other Glasgow line.
+Inspect [PD 608/1, image 01702](https://search.findmypast.co.uk/record?id=GBPRS%2FNORFOLK%2FPD_608-1%2F01702&parentid=GBPRS%2FNORFOLK%2FBUR%2F004320950) from the entries on 24 March backwards. Count the entries for 23 March. Compare the clerk’s handwriting and record the Latin verb independently of the surname. Seek a named relative or place of origin in parish, probate or land records before attaching a family.
 
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-50e16607a480 -->
 ## Current conclusion — Findmypast Glasgow surname evidence fmp-glasgow-50e16607a480

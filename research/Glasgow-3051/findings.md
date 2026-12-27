@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+The [1827 Chelsea admission and 1854 return](https://www.ancestry.co.uk/search/collections/62604/records/302370) are probably the same John Glasgow as the [1851 Kilmarnock weaver and Chelsea Pensioner](https://www.ancestry.co.uk/discoveryui-content/view/1657334:1076). Kilmarnock birth and residence, close ages and an explicit Chelsea-pensioner census occupation make the 1851 weaver with Janet Gemmill the probable match to the same-name 21st Foot sergeant. The returns do not name his wife or address. The 1854 age implies about 1789, whereas the existing birth is 1791. The date of death is sourced for the pensioner and the structured profile death remains open.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-3298](https://www.wikitree.com/wiki/Glasgow-3298). Recorded 1791 child and Wyllie household; the older John’s 1755 childhood and the child’s later soldier/pensioner identity remain separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The retained Kilmarnock child citation places John, born24 January and christened27 January 1791, in John Glasgow and Margaret Wyllie’s family. John-3298 represents this particular couple, married in 1788 with an ordered local child sequence, strongly identifying the recorded father. Recorded 1791 child and Wyllie household; the older John’s 1755 childhood and the child’s later soldier/pensioner identity remain separate.

@@ -1,5 +1,11 @@
 # Findings: [Glasgow-4340](https://www.wikitree.com/wiki/Glasgow-4340)
 
+## Current conclusion
+
+Benjamin Glasgow’s birth is estimated as **before 1851**, with **Drapersfield, Cookstown, County Tyrone, Ireland** as an uncertain birthplace inferred from his documented adult association with Drapersfield. He told the court in 1858 that he had managed his late father’s mill from 1850. The January 1864 Drapersfield Mills notice names Benjamin and William Glasgow. The February marriage notice names Benjamin of Drapersfield and Wilhelmina Pike and matches the 16 February 1864 Dungannon civil index (M/1864/T1/1447/2/35). Together these support the identification and the earlier birth bound. Neither a birth date nor a natal place is stated in the sources. The qualified date, place and paragraph were saved and verified on WikiTree on 10 December 2026. Existing family links were not changed.
+
+Sources: [Belfast News-Letter, 22 July 1858, p. 3, mill watercourse case](https://www.newspapers.com/image/390574459/) · [19 January 1864, p. 2, Drapersfield Mills](https://www.newspapers.com/image/387805714/) · [18 February 1864, p. 2, Glasgow–Pike marriage](https://www.newspapers.com/image/387828785/).
+
 <!-- nir-2026-10-06-ireland-1800-1829+ireland-1830-1839+ireland-1840-1849+ireland-1850-on+ireland-to-1799+us-to-1784 -->
 ## Current conclusion — newspaper identity review, 6 October 2026
 

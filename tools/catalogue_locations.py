@@ -281,7 +281,7 @@ def association_html(person):
     return '<section id="location-associations" class="research-callout"><h2>Reviewed location associations</h2><p>Places supported by held records or family context. These associations do not establish a birthplace or residence. Original event locations remain unchanged.</p><ul>'+''.join(items)+'</ul></section>'
 
 
-def region_pages(people, location_to_slug, root=ROOT, web=None):
+def region_pages(people, location_to_slug, root=ROOT, web=None, *, keep_layout=False):
     from html import escape
     from tools.build_research_catalog import _page,_slug,_count_words
     web=Path(web) if web is not None else Path(root)/'www'
@@ -295,6 +295,16 @@ def region_pages(people, location_to_slug, root=ROOT, web=None):
             loc=r.get('record_location') or 'Location not specified'
             by_region[reg][loc][p['catalogue_id']]=p
     cards=[]
+    template = None
+    if keep_layout:
+        # The full build adds the reader navigation after creating these pages.
+        # A targeted update must keep that navigation on both new and old pages.
+        for page in sorted((web / 'people/locations').glob('*.html')):
+            text = page.read_text(encoding='utf-8')
+            heading = re.search(r'<main><p class="kicker">Browse by location</p><h1>([^<]+)</h1>', text)
+            if heading and 'g-unified' in text:
+                template = text, heading[1], '/' + page.relative_to(web).as_posix()
+                break
     for reg,locations in sorted(by_region.items()):
         members={key:p for rows in locations.values() for key,p in rows.items()}
         sections=[]
@@ -307,7 +317,18 @@ def region_pages(people, location_to_slug, root=ROOT, web=None):
         body='<p class="kicker">Browse by location</p><h1>'+escape(reg)+'</h1><p class="lede">'+_count_words(len(members),'person','people')+' across '+_count_words(len(locations),'associated place','associated places')+'. Includes reviewed uncertain associations from held records and direct family context. Open a person for the evidence; these are not necessarily birthplaces.</p>'+''.join(sections)
         path=web/route.lstrip('/')
         path.parent.mkdir(parents=True,exist_ok=True)
-        path.write_text(_page('People associated with '+reg,'People grouped by associated location.',body,route))
+        original = path.read_text(encoding='utf-8') if keep_layout and path.exists() else ''
+        shell = original
+        if not shell and template:
+            shell, old_name, old_route = template
+            shell = shell.replace(old_route, route).replace('People associated with ' + old_name,
+                                                         'People associated with ' + escape(reg))
+        if shell and '<main>' in shell and '</main>' in shell:
+            html = shell.split('<main>', 1)[0] + '<main>' + body + '</main>' + shell.split('</main>', 1)[1]
+        else:
+            html = _page('People associated with '+reg,'People grouped by associated location.',body,route)
+        if html != original:
+            path.write_text(html, encoding='utf-8')
         cards.append('<a class="browse-card" href="'+route+'"><strong>'+escape(reg)+'</strong><span>'+_count_words(len(members),'individual','individuals')+' · '+_count_words(len(locations),'location','locations')+'</span></a>')
     return by_region,cards
 
@@ -407,7 +428,8 @@ def sync(root=ROOT):
     from tools.build_statistics_page import repair
     repair()
     search_result=refresh(web)
-    outputs=[web/'data/people.json',web/'data/people.csv',web/'data/records.csv',web/'data/catalogue-search-index.json',web/'data/people-index.json',web/'data/people-index.js',web/'assets/research/search-people.json',artifact,web/'statistics/index.html',web/'data/catalogue-search-fast.json',web/'data/catalogue-search-advanced.json']
+    outputs=[web/'data/people.json',web/'data/people.csv',web/'data/records.csv',web/'data/catalogue-search-index.json',web/'data/people-index.json',web/'data/people-index.js',web/'assets/research/search-people.json',artifact,web/'statistics/index.html',web/'data/catalogue-search-fast.json',web/'data/catalogue-search-advanced.json',
+             web/'data/catalogue-map-people.json',web/'data/catalogue-areas.json']
     outputs.extend(web/relative for key in changed for relative in (f'people/{key}.json',f'people/{key}.html',f'assets/research/people/{key}.json'))
     outputs.extend((web/'people/locations').glob('*.html'))
     assets=register_outputs(root,outputs)

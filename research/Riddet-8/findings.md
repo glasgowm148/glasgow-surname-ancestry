@@ -25,3 +25,6 @@ Scotland’s People indexes **Marion Barclay** and **Marion Riddet** under the s
 ## Original Schoolwynd Street return
 
 The household of [Robert Glasgow](/people/glasgow-3309.html) and [Janet Riddet](/people/riddet-8.html) is schedule 126 on Schoolwynd Street in the original 1861 return. [Original 1861 Kilbirnie census, 596/5/27, schedule 126](https://www.scotlandspeople.gov.uk/search-records/census-returns/census).
+
+### 2026-12-11 14:40 GMT: 1880 death indexed under Jessie
+A death record in the right place, age and maternal surname could distinguish the reported death from an invented or misassigned one. Search Glasgow surname and Jess* for 1879–81 returned Jessie Glasgow, age 51, mother's maiden surname Barclay, Paisley 1880, Statutory Registers of Deaths, Scotland’s People, ref. 573/824. Index inspected, original not read. Janet was 51 on the reported day (2 July) and her mother's surname was Barclay. Independent 1881 census transcript strongly identifies Robert as a widower in Paisley. The exact day, address, parents and spouse should be checked in the original. Saved full textual citation and reasoning live on Riddet-8 and verified rendered; no dates/places edited. Next seek the original or a dated 1880 Paisley burial notice. No purchase.

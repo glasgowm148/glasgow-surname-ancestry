@@ -1,0 +1,63 @@
+{
+  "reviewed": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "scope": "Compared the stored capture and public text read on 26 December with the existing proposal and complete revised draft. The current family accounts, quotations, competing identities and all sources from both biographies are retained. Earlier proposals and their supporting research remain separately available.",
+  "profiles": {
+    "Glasgow-991": {
+      "current_sha256": "59e041356968cefb62ad617bc4646a5a513230f1df7737df015b1a9ae560efce",
+      "proposed_sha256": "0615572d1675d9c0a0de572b34f6e2fb6546b99f6f2c34adb06bb307ed00b7dd",
+      "public_read_sha256": "59e041356968cefb62ad617bc4646a5a513230f1df7737df015b1a9ae560efce",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Glasgow-991/calder-evidence-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Compare probable William Smyt with the Harwod name in 1586. George of Mureistoun remains the probable father. Keep the merchant, Fisherrow and Easter Newtoun identities separate pending a direct link.",
+      "capture_sources": 17,
+      "checked_public_sources": 17,
+      "proposed_sources": 21,
+      "previous_draft_sha256": "9bede0fd2c08b6368a52fb8c9853a0bceb4cd69dbc1e374360892a8d8f05e44a"
+    },
+    "Glasgow-1082": {
+      "current_sha256": "8ee9a906b048f4d344e613e0b169f36a55536d362b58afaf2d5f3a1c5bda5b4a",
+      "proposed_sha256": "3c583ca518e83f3296243d9b052135f91562ef6491b25b3c29b8e890dee90d0c",
+      "public_read_sha256": "8ee9a906b048f4d344e613e0b169f36a55536d362b58afaf2d5f3a1c5bda5b4a",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Glasgow-1082/calder-evidence-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Add the original baptism and the proposed reading William Smyt. James is the recorded father. The older George’s relationship and the last witness remain open.",
+      "capture_sources": 3,
+      "checked_public_sources": 3,
+      "proposed_sources": 7,
+      "previous_draft_sha256": "08a38e55aa65e58c52c4329a357fe63ebb7b1bc364c7da5cd1a7d1d92a2ac063"
+    },
+    "Glasgow-3163": {
+      "current_sha256": "d19f84afd6ec69d3c62ca04efbc495826f6a222d9fb9b292b3ee3cbb4232295c",
+      "proposed_sha256": "cb2ce5857ceacb521cc8f36022dacb541ae035b110b01fee8780fcd06b9bf472",
+      "public_read_sha256": "d19f84afd6ec69d3c62ca04efbc495826f6a222d9fb9b292b3ee3cbb4232295c",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Glasgow-3163/calder-evidence-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Trace indexed Corstoun to Corston in the Kirknewton district using the grant of 1632. Keep the manuscript reading qualified and separate Robert’s later identity from the testament family.",
+      "capture_sources": 4,
+      "checked_public_sources": 4,
+      "proposed_sources": 8,
+      "previous_draft_sha256": "5138a1fba0b238e25b8774f98f182ebf25ff2318a9a47292ad8fbfabfcec0311"
+    },
+    "Glasgow-4006": {
+      "current_sha256": "c1de877755089bceb3c092510b68dfcffa267d107db172ec889a7ec19df56b38",
+      "proposed_sha256": "11d5dc65b1f41899cf996291ccf7309c02dfcf128ffbba8dd23d864d2fd4977e",
+      "public_read_sha256": "51c6e8ec300e8882a2fd6159f89d54dceb062960d4851fb18f4aa01fc5a333eb",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-26",
+      "draft_path": "research/Glasgow-4006/calder-evidence-2026-12-26.wiki",
+      "private_comparison": false,
+      "retained": "Identify where to look for Robert’s promised holding. Compare Corstoun tenants after 1598 without inferring a succession or a Duddingston identity.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 5,
+      "previous_draft_sha256": "c680dc100da97b40980f392eaee5b6604e15b9f5125a7cae82d32e56046c00ba"
+    }
+  }
+}

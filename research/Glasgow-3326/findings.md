@@ -156,3 +156,6 @@ Next useful test: Inspect MIC/1B/6 baptism; use the actual St Cedma’s inscript
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: ["Chronology of the Glasgow Family in Northern Ireland in Historical Context" (https://web.archive.org/web/20101124184247/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html), 1730 household entry and distinct-person list.](https://web.archive.org/web/20101124184247/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
+
+### Paired Miller leases and repaired index link, 13 December 2026
+James Faries swore to the 12 May 1772 lease; the registration in 1784 does not establish the survival of Glasgow. The adjacent holding appears in the 14 May lease, memorial 202089, vol. 304, pp. 349–350, FamilySearch DGS 008093378. Neither deed can yet be assigned. Corrected the public Emerald Ancestors index citation to Glasgow, which lists William in Antrim in 1730. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-3326&diff=259350411).

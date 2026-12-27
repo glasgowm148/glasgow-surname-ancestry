@@ -2,6 +2,12 @@
 
 ## Current conclusion
 
+Reviewed 2026-12-14.
+
+The [parish index for 1800](https://www.ancestry.co.uk/search/collections/60143/records/9064288) gives **21 May 1800** as Thomas’s birth and **8 June** as his baptism at Kirknewton and East Calder. Both dates are explicit. His parents, [Thomas Glasgow](/people/glasgow-1620.html) and [Margaret Chapman](/people/chapman-28491.html), also had an [earlier Thomas](/people/glasgow-4524.html) [born on 3 July 1796](https://www.ancestry.co.uk/search/collections/60143/records/22181388). The two birth dates distinguish the brothers. The 1799 funeral payment for an unnamed child cannot establish which child died. The original registers should be checked for both households’ details.
+
+## Earlier assessments superseded by the explicit birth dates, 14 December 2026
+
 Reviewed 30 October 2026: Thomas, father Thomas/Thos and mother Margaret/Margt Chapman, baptised 17 July 1796 Kirknewton and East Calder. OPR page 13 gives birth 3 July, Clifton, father plowman; page 15 gives partial July birth, Clotton, father servant. Preserve both register-entry readings; companions are not independent witnesses. Held OPR 4478159 already gave birth 3 July. Glasgow-3347 has an 1800 christening, not a proven 1800 birthday: retain candidate identity, no inferred brothers, death or merge. Inspected provider derivative; original record/image uninspected. Companion entries are not independent witnesses. No new person, family attachment or relationship assessment change. Earlier search-only/deferred-field statements are superseded for these exact IDs; other holds and prior family assessments remain.
 
 

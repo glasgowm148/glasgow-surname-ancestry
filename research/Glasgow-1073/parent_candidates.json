@@ -1,0 +1,232 @@
+[
+  {
+    "id": "glasgow-1604",
+    "candidate": "John Glasgow of Kilwinning",
+    "father_profile_id": "Glasgow-1604",
+    "person_ids": [
+      "Glasgow-1604"
+    ],
+    "state": "working",
+    "assessment": "The Kilwinning family falls in the right generation and district. The proposed birth about 1626 and death about 1664 come from a family tree. A tenancy, testament or university entry must first identify the man and connect his family to the minister.",
+    "supports": [
+      "The Kilwinning family falls in the right generation and district. The proposed birth about 1626 and death about 1664 come from a family tree."
+    ],
+    "objections": [
+      "A tenancy, testament or university entry must first identify the man and connect his family to the minister."
+    ],
+    "source_links": [
+      {
+        "href": "https://archive.org/details/munimentaalmeuni03mait/page/40/mode/2up",
+        "label": "University of Glasgow, degree roll, 16 July 1674"
+      },
+      {
+        "href": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-197-2/GAZ00122?image_number=15",
+        "label": "Irvine Presbytery, ordination minute, p. 15"
+      },
+      {
+        "href": "https://glasgow.phenotype.dev/branches/research-kilbirnie-minister/",
+        "label": "Regional study of the minister’s origins"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-1604",
+    "verdict_label": "Working hypothesis · 26%",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "glasgow-4453",
+    "candidate": "John Glasgow of Boog, Stevenston",
+    "father_profile_id": "Glasgow-4453",
+    "person_ids": [
+      "Glasgow-4453"
+    ],
+    "state": "open",
+    "assessment": "His 1685 testament calls George his second lawful son. It implies an elder lawful son and gives the laird of Auchinharvie as landlord. The elder son’s name, survival and occupation are unknown. Compare the 1688 Auchenharvie estate particulars with the testament.",
+    "supports": [
+      "His 1685 testament calls George his second lawful son. It implies an elder lawful son and gives the laird of Auchinharvie as landlord."
+    ],
+    "objections": [
+      "The elder son’s name, survival and occupation are unknown. Compare the 1688 Auchenharvie estate particulars with the testament."
+    ],
+    "source_links": [
+      {
+        "href": "https://glasgow.phenotype.dev/research/transcriptions/john-boog-1685/",
+        "label": "John of Boog’s testament, CC9/7/47, images 21–23"
+      },
+      {
+        "href": "https://catalogue.ayrshirearchives.org.uk/records/CA/4/1/33",
+        "label": "Ayrshire Archives, Auchenharvie estate particulars, 28 July 1688"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-4453",
+    "verdict_label": "Possible · elder son unnamed",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "glasgow-1078",
+    "candidate": "Robert Glasgow, baptised in Glasgow in 1618",
+    "father_profile_id": "Glasgow-1078",
+    "person_ids": [
+      "Glasgow-1078"
+    ],
+    "state": "open",
+    "assessment": "An age of about 35 would fit. A Robert Glasgow and Jonet Cunningham had a son James in Glasgow in 1645. Two links need evidence. Was the 1618 child the father recorded in 1645, and did this couple also have the minister?",
+    "supports": [
+      "An age of about 35 would fit. A Robert Glasgow and Jonet Cunningham had a son James in Glasgow in 1645."
+    ],
+    "objections": [
+      "Two links need evidence. Was the 1618 child the father recorded in 1645, and did this couple also have the minister?"
+    ],
+    "source_links": [
+      {
+        "href": "https://www.findmypast.co.uk/transcript?id=R_693723911&tab=this",
+        "label": "Glasgow baptism, Robert, 17 November 1618"
+      },
+      {
+        "href": "https://www.familysearch.org/ark:/61903/1:1:VQHK-VMK",
+        "label": "Glasgow baptism, James, 25 November 1645"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-1078",
+    "verdict_label": "Uncertain · linked on WikiTree",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "glasgow-3610",
+    "candidate": "John Glasgow of Easter Newtoun",
+    "father_profile_id": "Glasgow-3610",
+    "person_ids": [
+      "Glasgow-3610"
+    ],
+    "state": "open",
+    "assessment": "The 1649 Kirknewton baptism names him as father of a boy called John. The child’s age fits the 1674 graduate. A John married locally in 1673. The 1694 poll also places a married weaver called John at Leithhead. The baptism has yet to be linked to either adult.",
+    "supports": [
+      "The 1649 Kirknewton baptism names him as father of a boy called John. The child’s age fits the 1674 graduate."
+    ],
+    "objections": [
+      "A John married locally in 1673. The 1694 poll also places a married weaver called John at Leithhead. The baptism has yet to be linked to either adult."
+    ],
+    "source_links": [
+      {
+        "href": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4473470",
+        "label": "Kirknewton baptism, 22 April 1649"
+      },
+      {
+        "href": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-E70-8-11/REX01666?image_number=4",
+        "label": "Kirknewton 1694 poll, entry 64"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-3610",
+    "verdict_label": "Possible through the 1649 child",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "glasgow-3078",
+    "candidate": "Archibald Glasgow of South Leith",
+    "father_profile_id": "Glasgow-3078",
+    "person_ids": [
+      "Glasgow-3078"
+    ],
+    "state": "weak",
+    "assessment": "Archibald Glasgow and Agnes Watson had a son John baptised in 1656. The 1662 family testament provides for three minor sons and omits John. An independent later record of this particular child would matter.",
+    "supports": [
+      "Archibald Glasgow and Agnes Watson had a son John baptised in 1656."
+    ],
+    "objections": [
+      "The 1662 family testament provides for three minor sons and omits John. An independent later record of this particular child would matter."
+    ],
+    "source_links": [
+      {
+        "href": "https://www.familysearch.org/ark:/61903/1:1:XY75-RRX",
+        "label": "South Leith baptism, 27 April 1656"
+      },
+      {
+        "href": "https://glasgow.phenotype.dev/research/transcriptions/archibald-1662/",
+        "label": "Leith testament, CC8/8/70, images 689–693"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-3078",
+    "verdict_label": "Weak · evidence against survival",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "glasgow-3538",
+    "candidate": "Matthew Glasgow of Piperheugh",
+    "father_profile_id": "Glasgow-3538",
+    "person_ids": [
+      "Glasgow-3538"
+    ],
+    "state": "weak",
+    "assessment": "The 1665 testament index identifies Jonet Cowan as Matthew’s wife in this Stevenston household. His age and any son John are unknown. Examine Cowan’s testament for children and the Piperhaugh rent notes for tenants.",
+    "supports": [
+      "The 1665 testament index identifies Jonet Cowan as Matthew’s wife in this Stevenston household."
+    ],
+    "objections": [
+      "His age and any son John are unknown. Examine Cowan’s testament for children and the Piperhaugh rent notes for tenants."
+    ],
+    "source_links": [
+      {
+        "href": "https://archive.org/details/scottishrecordso07scotuoft/page/110/mode/2up",
+        "label": "Jonet Cowan, 24 April 1665, Grant’s index, p. 110"
+      },
+      {
+        "href": "https://catalogue.ayrshirearchives.org.uk/records/CA/1/119",
+        "label": "Ayrshire Archives, Piperhaugh rent notes, CA/1/119"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-3538",
+    "verdict_label": "Local lead only",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "glasgow-1512",
+    "candidate": "Robert Glasgow of Ayr",
+    "father_profile_id": "Glasgow-1512",
+    "person_ids": [
+      "Glasgow-1512"
+    ],
+    "state": "weak",
+    "assessment": "An Ayr baptism records Robert Glasgow and Margaret Donald as parents in 1670. There is no identified child John in the evidence for this household. An earlier family or property record would be needed.",
+    "supports": [
+      "An Ayr baptism records Robert Glasgow and Margaret Donald as parents in 1670."
+    ],
+    "objections": [
+      "There is no identified child John in the evidence for this household. An earlier family or property record would be needed."
+    ],
+    "source_links": [
+      {
+        "href": "https://www.familysearch.org/ark:/61903/1:1:XY8Z-L28",
+        "label": "Ayr baptism of Robert, 1670"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "score_profile_id": "Glasgow-1512",
+    "verdict_label": "Local lead only",
+    "assessment_date": "2026-12-10"
+  },
+  {
+    "id": "irvine-refreshments-1670",
+    "candidate": "John Glasgow in the 1670 Irvine account",
+    "person_ids": [],
+    "state": "comparison",
+    "assessment": "An Ayr baptism records Robert Glasgow and Margaret Donald as parents in 1670.",
+    "source_links": [
+      {
+        "label": "Irvine council refreshments account, 21 July 1670",
+        "href": "https://archive.org/details/cu31924091787642/page/272/mode/2up"
+      },
+      {
+        "label": "Ayrshire Archives, Irvine account, IB/1/D/25",
+        "href": "https://catalogue.ayrshirearchives.org.uk/records/IB/1/D/25"
+      }
+    ],
+    "source_path": "research/Glasgow-1073/findings.md",
+    "verdict_label": "Unidentified local man",
+    "assessment_date": "2026-12-10"
+  }
+]

@@ -1,11 +1,13 @@
 # Findings: [James Glasgow (Glasgow-3124), born 1750, County Leitrim, Ireland](https://www.wikitree.com/wiki/Glasgow-3124)
 
-Last updated: 2026-10-16
+Last updated: 26 December 2026
 
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
+
+**26 December 2026.** The use of the Johnston boys in another lease and of two Frizell brothers across two tenants weakens the kinship inference from the measuring lives. The proposed father [John Glasgow](/people/glasgow-3960.html) remains uncertain at 26%. The separate Montgomery settlement offers a test for [Jemima](/people/glasgow-3958.html).
 
 Current father assessment (22 October 2026): **26% (uncertain)** for [Glasgow-3960](https://www.wikitree.com/wiki/Glasgow-3960). An uncertain retained placement. Deeds naming James’s daughter Jemima prove the later generation, not James’s father. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -110,3 +112,21 @@ Next useful test: Seek a deed succession or lease connecting James directly with
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [WikiTree profile export for Glasgow-3124](https://www.wikitree.com/wiki/Glasgow-3124)
+
+## Why the Johnston brothers recur on different leases — 26 December 2026
+
+The [lease to James Glasgow dated 15 August 1779](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-39B5-N) used James himself and Robert and William, sons of James Johnston of Kinlough, as lives determining the term. The same landlord, Henry Loftus, Earl of Ely, had already used a matching pair in a lease to another tenant.
+
+* [9 May 1778, registered 26 May, Registry of Deeds 322/278/216026](https://irishdeedsindex.net/mem.php?memorial=216026). William Frederick of Camlin leased Corry and Drumavanty in Fermanagh. The other lives were Robert, about eight, and William, about six, eldest and second sons of James Johnston, indexed at Kinloughlin, Leitrim.
+* In [322/279/216027](https://irishdeedsindex.net/mem.php?memorial=216027) and [322/280/216028](https://irishdeedsindex.net/mem.php?memorial=216028), William Dixon and William Frederick appear in adjacent transactions which use the same two younger sons of Richard Frizell, Henry Loftus and Richard. One cannot infer which party chose the boys.
+* [325/50/212797](https://irishdeedsindex.net/mem.php?memorial=212797) places James Johnston at Aghadonvane and Andrew Johnston at Addugold in 1777. [344/293/231567](https://irishdeedsindex.net/mem.php?memorial=231567) gives James Johnson of Aghadunavan and Andrew Johnson of Addergold in 1780. Robert Lyons appears with them again. The repeated names help locate these men. Their identity with the Kinlough father still needs checking.
+
+These are comparisons of public memorial abstracts with a previously inspected lease. A pattern of reusing pairs of brothers across different tenants weakens an inference of blood relationship from the lives alone. The 1728 [witness entry for John](https://irishdeedsindex.net/mem.php?memorial=38213) provides a separate lead. A deed describing James as his heir, son or successor would be material.
+
+### Marriage and property tests
+
+The [Registry of Deeds townland index](https://irishdeedsindex.net/townland/index.php) under Montgomery to Glasgow gives **620/134/424039**. Dromore and Drumancary in the Donegal index (image 45) describe a marriage settlement. The entries include Mount Charles and mills and Monivallagh (image 77), and Knockaraven in Fermanagh (image 76). The last points to volume 620, image 415. The preceding memorial **620/126/424038**, Montgomery to Newcomen Edgeworth and others, covers some of the same property. Compare both with the earlier **596/439/408707** for Knockaraven and Drumancary.
+
+The index gives surnames. It cannot establish that this is [Jemima and James Montgomery’s reported 1806 marriage](https://archive.org/details/debrettsbaroneta25lond/page/n851/mode/2up). Check the spouses, trustees, dates, recitals and any parental consent in the registered text. Land-index image references identify the index pages, except for the specific link to the memorial image.
+
+A second search in the same index, **Clerk to Glasgow, 322/397/219724**, Ballyshannon (image 106), groups the McCaddon and Parke tenements. Both names occur in the [Clarke–Parke agreement, 309/669/209151](https://irishdeedsindex.net/mem.php?memorial=209151), where James Glasgow of Larine is a trustee. This is a specific property comparison. The Clerk and Clarke identities, and the identity of the Glasgow party, require the original. Keep the Harvey holding in **285/210/186928** (Parke to Glasgow and others, image 105) separate.

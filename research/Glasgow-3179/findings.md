@@ -5,6 +5,14 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**27 December 2026.** Geillis Glasgow’s estate at Chapelhill in Ardrossan owed money to a James Glasgow in Stevenston. Farther down image 114, the name of the person providing security appears to read Johne Russell, burgess of Irvine. This is a different role from the one attached to James. Irvine’s burgh accounts identify Johnne Russall as treasurer from Whitsunday 1600 to Whitsunday 1601. The account was presented on 29 July 1601. Entries on 4 September and 16 October give the surname as Russill and Russall. The town, name and dates fit the proposed reading. The testament does not call the man treasurer or a relative. It gives no means of choosing between the two James Glasgows of Corsankell. The surety does not settle the relationship of the Wilson executors either.
+
+In 1559–60 John Russell occurs at Ittington Russell and again at Temple of Kerelaw. Neither entry identifies the later Irvine treasurer. A burgess admission or a separate bond naming him and the Chapelhill household would test the connection.
+
+[Glasgow Commissary Court, CC9/7/3, images 113–114, Geillis Glasgow, 11 May 1603](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills) · [Muniments of the Royal Burgh of Irvine I, p. 239, treasurer’s account](https://archive.org/details/munimentsofroyal01shed/page/239/mode/1up) · [Irvine I, p. 240, September and October 1601](https://archive.org/details/munimentsofroyal01shed/page/240/mode/1up) · [Francis J. Grant, Glasgow testaments, p. 195, Agnes and Geillis Glasgow](https://archive.org/details/scottishrecordso07scotuoft/page/195/mode/1up) · [Margaret Sanderson, The People of Sixteenth-Century Ayrshire, p. 331](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf#page=36)
+
+[Full comparison](../ancestry-connections/stevenston-glen-and-the-logans-2026-12-27.md) · [Biography draft](stevenston-glen-and-the-logans-2026-12-27.wiki)
+
 Current father assessment (22 October 2026): **51% (possible)** for [Glasgow-3921](https://www.wikitree.com/wiki/Glasgow-3921). Possible paternity. The creditor is not expressly called father and may represent James elder or another local James; Geillis’s own child/executor readings are separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 WikiTree parent-status audit, 27 September 2026: the attached mother Margaret Smith (Smith-374110) is now marked uncertain. Geillis’s testament does not identify her parents.

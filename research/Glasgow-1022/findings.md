@@ -1,6 +1,6 @@
 # Findings: Glasgow-1022
 
-Last updated: 2026-10-23
+Last updated: 2026-12-13
 
 ## Live profile correction — 30 August 2026
 
@@ -10,6 +10,12 @@ longer promotes either entry into a specific relationship with Rose. Both
 people and every census detail were retained.
 
 ## Current conclusion
+
+**13 December 2026.** The [Glenleslie return, house 21](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246515_00418&c19=true), gives John an age of 100 and lists only 1791 as his and Rose’s marriage year. John, aged forty, was his nephew. [John the farmer](/people/glasgow-4090.html) already appears to have had a son [Samuel](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true) by about 1790. An earlier child of the older John is conceivable. The return offers no evidence for one, and it supplies no link to [the Adam named at Inishrush in 1772](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W). See [the comparison with the two Hughs](/free-space/five-glasgow-families-in-ulster-y-dna-and-the-paper-trail-7f035d/).
+
+**12 December 2026.** John had a granddaughter named Ann. Neither the [front](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246515_00418&c19=true) nor [back](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246515_00419&c19=true) of his return names her parents. A comparison of the [two Anns](../Glasgow-3168/findings.md) removes the 1869 Russell marriage from this household. [James of Ballycregagh](../Glasgow-2981/findings.md) remains a possible son at **35%**, previously 98%. The reversal concerns the line through Ann. The separate assessments for Andrew and Robert stand.
+
+The last line of the front names a nephew John, age 40, married 1839. The occupation reads “Vagrant”. [John of Lisnagaver’s household 34](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true) records that family separately. The [1846 marriage at Rasharkin](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf) and a second census household make the proposed nephew identification particularly weak. Neither nephew nor granddaughter supplies the missing link to [John the farmer](../Glasgow-4090/findings.md).
 
 **Reviewed 23 October 2026:** John is selected as the **possible working father of [Robert Glasgow-1367](/people/glasgow-1367.html), 38%**, replacing an unselected 18% comparison. The original census records John as 100 and asks for marriage year(s), not expressly a first marriage. Only 1791 is entered, so an earlier union remains unproved and collateral kinship remains a serious alternative. This concerns Robert of Glenleslie, not an established Lisnagaver identity. John’s own selected father remains John-3959 at 27%. Andrew’s explicit son relationship remains 99%; his mother is not identified by the return.
 

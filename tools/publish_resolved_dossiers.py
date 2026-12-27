@@ -342,7 +342,13 @@ def resolve(dossier, assessments, shared_assessments=()):
             # parent-derived family links. Publish it as a research edge,
             # preserving the unmodified imported tree underneath.
             if not assessment.get('allow_new_relationship'):
-                raise ValueError(f"Shared assertion {aid} has no relationship on {dossier['id']}")
+                # The approved assertion can be absent from the imported tree
+                # row: a merged/retired relative ID, or a research-only
+                # possibility assessed against a profile that carries no
+                # matching imported relation. Keep the assertion listed in
+                # shared_relationship_assertions without inventing a
+                # relationship row or aborting the whole catalogue build.
+                continue
             others = [person for person in assessment['people']
                       if person.casefold() != dossier['id'].casefold()]
             if len(others) != 1:
@@ -423,9 +429,12 @@ def observed_attachment_history(assertions, observations):
                     and str(observed_child[field]) == str(observed_parent['Id']))):
             projected.append(assertion)
             continue
+        provenance = assertion.get('provenance') or {}
+        if not isinstance(provenance, dict):
+            provenance = {'original': provenance}
         projected.append(dict(assertion, lifecycle='superseded', display='historical',
                               working_selection=False, provenance={
-                                  **(assertion.get('provenance') or {}),
+                                  **provenance,
                                   'wikitree_attachment_supersession': {
                                       'revision': revision,
                                       'reason': 'A later public WikiTree snapshot no longer uses this exact attachment.',
@@ -663,8 +672,8 @@ def merge_maintained_assessments(registry, maintained):
     return result
 
 
-def repair_external_family_links(dossier, root):
-    """Use the actual WikiTree account when a relative has no local page."""
+def repair_external_family_links(dossier, root, *, merged_names=None):
+    """Resolve missing names for verified merges and link relatives without a local page."""
     for rows in dossier.get('relationships', {}).values():
         for relative in rows:
             pid = relative.get('id')
@@ -672,6 +681,12 @@ def repair_external_family_links(dossier, root):
                 continue
             local = f'/people/{pid.lower()}.html'
             external = f'https://www.wikitree.com/wiki/{pid}'
+            # Keep the original capture intact. Only replace the old
+            # placeholder in displayed family rows with the same surname.
+            if (merged_names and pid in merged_names and not relative.get('withheld')
+                    and relative.get('name') == 'Unknown ' + merged_names[pid][1]
+                    and (root / local.lstrip('/')).is_file()):
+                relative['name'] = ' '.join(merged_names[pid])
             if (pid and not pid.startswith('record-')
                     and relative.get('url') == local
                     and relative.get('wikitree_url') == external
@@ -749,10 +764,18 @@ def publish(root=ROOT / 'www', profile_ids=None):
                                                        if selected_rows(row)]
         project_catalogue_vitals(vital_rows, assessments)
     shared_path = root / 'assets/research/relationship-assessments.json'
+    merged_names = {}
     if root.resolve() == (ROOT / 'www').resolve():
         shared_source = (ROOT / 'research/relationship_assessments.json').read_text()
         if WIKITREE_LIVE_OVERRIDES.is_file():
             observations = json.loads(WIKITREE_LIVE_OVERRIDES.read_text())
+            for pid in set(observations.get('redirects', {}).values()):
+                profile = observations.get('profiles', {}).get(pid, {})
+                first = profile.get('FirstName')
+                last = profile.get('LastNameAtBirth')
+                if (profile.get('Name') == pid and str(profile.get('Privacy')) == '60'
+                        and not profile.get('IsLiving') and first and last and first.casefold() != 'unknown'):
+                    merged_names[pid] = (first, last)
             shared = observed_attachment_history(json.loads(shared_source), observations)
             shared_source = json.dumps(shared, ensure_ascii=False, indent=2) + '\n'
         atomic_write_text(shared_path, shared_source)
@@ -765,7 +788,7 @@ def publish(root=ROOT / 'www', profile_ids=None):
     for path in dossier_paths:
         if path not in selected_paths:
             continue
-        if path.name.endswith('.network.json'):
+        if path.name.endswith('.network.json') or path.name == 'catalogue-atlas.json':
             continue
         original = json.loads(path.read_text())
         # Retired record subjects carry the canonical person's ID but only a
@@ -773,7 +796,7 @@ def publish(root=ROOT / 'www', profile_ids=None):
         if original.get('redirect_to'):
             continue
         resolved = resolve(original, assessments, shared)
-        repair_external_family_links(resolved, root)
+        repair_external_family_links(resolved, root, merged_names=merged_names)
         keys = aliases(original, path.stem) if requested is not None else {resolved['id'].casefold()}
         projected = _export_projection(resolved)
         resolved_dossiers.update({key: projected for key in keys})

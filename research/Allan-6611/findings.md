@@ -23,3 +23,7 @@ The duplicate Rose profiles were merged on 21 September 2026 after removing the 
 ## Next records
 
 Inspect the original marriage and search for Rose’s baptism and parents. The claim of a separate 1748 West Calder Rose is unsupported by the inspected profile sources.
+
+### Reported marriage date, 13 December 2026
+
+The archived Larne–Kilwaughter chronology, summary item 13, reports 1769, without a day, month or citation to a register entry. Its dated timeline's 1769 entry is unrelated. The [PRONI church-record guide, p. 290](https://www.proni.gov.uk/files/proni/2026-01/PRONI%20Guide%20to%20Church%20Records.pdf#page=290) lists Larne and Kilwaughter Non-Subscribing Presbyterian **marriages** 1721–1769 and 1826–1908, and **baptisms** 1720–1769, 1796, 1801–1803 and 1826–1929, MIC1B/6. Check the surviving 1769 marriage pages; do not assume every month survives or infer a son from any marriage. No original marriage entry was inspected. Both live profiles were reopened after retaining the year and marking only the marriage date uncertain. Neither spouse link nor place was changed.

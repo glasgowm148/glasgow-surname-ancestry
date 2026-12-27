@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**13 December 2026.** The [Drummeen tenant](/people/glasgow-4505.html) is now documented separately. His [1831 household](https://api-census.nationalarchives.ie/census/image_c19/007246495_00094.pdf) gives no names beyond John. The [PRONI Armagh Diocesan Administration Bonds](https://apps.proni.gov.uk/ProniNames_IE/SearchPage.aspx) distinguish the Drumeen farmer in 1850 from the Cookstown grocer in 1851. Neither entry identifies the Michigan family. The original bonds do not survive.
+
 **Original deed check — 12 November 2026:** The original memorial, no. 548983, confirms an assignment dated 31 May 1825 naming John Glasgow senior of Gortin, County Tyrone, farmer, and John Glasgow junior of Cookstown, grocer. Its recitals confirm junior’s £50 debt to senior and senior’s security for junior in two bonds totaling £150, secured by the mortgage of 16 March 1824. The final passage is witness testimony, not a father/son statement. The 45% possible-father hypothesis is unchanged: financial support and senior/junior descriptions support a family interpretation, while collateral kin or an unrelated creditor remain possible. The dated 11 November account below records the earlier transcript-only state.
 
 **11 November 2026 comparison:** This man remains a viable junior identity in the 1825 Cookstown deed. His later migration does not exclude an Irish record in 1825. He cannot simultaneously be the older father and retain a c1778 birth estimate. His own family and dates are unchanged.

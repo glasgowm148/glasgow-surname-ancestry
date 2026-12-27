@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from tools.ingest_canonical_records import apply, plan, publish_reviewed
+from tools.ingest_canonical_records import apply, plan, publish_reviewed, reconcile_record_subjects, reviewed_event_rows
 from tools.source_collection_index import build_index
 
 
@@ -347,6 +347,30 @@ class CanonicalRecordIngestTest(unittest.TestCase):
             apply(self.root, ['new-canonical-id'], refresh_sources=False)
         self.assertEqual(path.read_bytes(), before)
 
+    def test_discovery_retired_subject_keeps_corrected_canonical_lookup(self):
+        target = 'Glasgow-32'
+        retired = 'record-prior-naval-person'
+        url = 'https://discovery.nationalarchives.gov.uk/details/r/C10568938'
+        self.canonical.update(source_url=url, retired_catalogue_id=retired,
+                              canonical_profile_id=target, source_quality='derivative')
+        self.source['url'] = url
+        self.put('research/canonical_records.json', [self.canonical])
+        self.put('www/assets/v3/sources/' + self.source['id'] + '.json', self.source)
+        self.put('www/data/records-index.json', [self.unrelated,
+                 {'record_id': 'stable-record', 'source_url': url, 'profile_ids': target}])
+        alias = self.web / 'assets/research/records/new-canonical-id.json'
+        prior = {'record_id': 'new-canonical-id', 'source_url': url, 'profile_ids': retired}
+        self.put(alias.relative_to(self.root), prior)
+        writes = plan(self.root, ['new-canonical-id'])
+        self.assertEqual(writes[alias]['canonical_record_id'], 'stable-record')
+        self.assertEqual(writes[alias]['profile_ids'], target)
+        self.assertEqual(writes[alias]['supporting_source_quality'], 'derivative')
+        self.assertEqual(writes[self.web / 'data/records-index.json'][0], self.unrelated)
+        apply(self.root, ['new-canonical-id'], refresh_sources=False)
+        self.assertEqual(apply(self.root, ['new-canonical-id'], refresh_sources=False)['changed_files'], 0)
+        self.put(alias.relative_to(self.root), {**prior, 'profile_ids': 'different-subject'})
+        self.assertNotIn(alias, plan(self.root, ['new-canonical-id']))
+
     def test_retained_record_identity_replaces_its_earlier_canonical_alias(self):
         url = 'https://example.org/register/page1'
         self.canonical['source_url'] = url
@@ -419,10 +443,43 @@ class CanonicalRecordIngestTest(unittest.TestCase):
         self.assertEqual([r['record_id'] for r in rows], ['other-baptism', 'same-entry', 'third-baptism'])
         self.assertEqual(rows[1]['profile_context'], self.canonical['profiles'])
 
+    def test_index_page_repeated_names_keep_distinct_years_on_replay(self):
+        for kind in ('Tax index', 'Testament index'):
+            with self.subTest(kind=kind):
+                self.use_register_page([])
+                first = dict(self.canonical, record_type=kind)
+                second = dict(first, year='1766', date='25 March 1766', record_id='earlier')
+                self.put('research/canonical_records.json', [first, second])
+                ids = [first['record_id'], second['record_id']]
+                written = plan(self.root, ids)
+                rows = written[self.web / 'data/records-index.json']
+                self.assertEqual([r['record_id'] for r in rows], ids)
+                self.assertEqual(len({r['document_id'] for r in rows}), 1)
+                self.put('www/data/records-index.json', rows)
+                replay = plan(self.root, ids[::-1])[self.web / 'data/records-index.json']
+                self.assertEqual(replay, rows)
+                self.put('research/canonical_records.json', [first, dict(first, record_id='earlier')])
+                with self.assertRaisesRegex(ValueError, 'duplicate selected provider record'):
+                    plan(self.root, ids)
+
     def test_a_new_entry_on_a_known_page_becomes_its_own_record(self):
         self.use_register_page([{'record_id': 'other-baptism', 'profile_ids': 'Glasgow-951'}])
         rows = plan(self.root, ['new-canonical-id'])[self.web / 'data/records-index.json']
         self.assertEqual([r['record_id'] for r in rows], ['other-baptism', 'new-canonical-id'])
+
+    def test_only_a_unique_description_can_identify_an_unnamed_legacy_row(self):
+        self.use_register_page([dict(record_id='old', source_title='Register', association='Second entry')])
+        second = dict(self.canonical, source_title='Register', association='Second entry',
+                      record_id='second', profiles={'Glasgow-33': {'role': 'Subject'}})
+        self.put('research/canonical_records.json', [self.canonical, second])
+        for ids in (['new-canonical-id', 'second'], ['second', 'new-canonical-id']):
+            rows = plan(self.root, ids, defer_unpublished_profiles=True)[self.web / 'data/records-index.json']
+            self.assertEqual([r['record_id'] for r in rows], ['old', 'new-canonical-id'])
+            self.assertEqual(rows[0]['association'], 'Second entry')
+        self.canonical.update(source_title='Register', association='Second entry')
+        self.put('research/canonical_records.json', [self.canonical, second])
+        with self.assertRaisesRegex(ValueError, 'ambiguous unnamed'):
+            plan(self.root, ids, defer_unpublished_profiles=True)
 
     def test_two_existing_rows_for_the_same_entry_still_fail_closed(self):
         self.use_register_page([{'record_id': 'one', 'profile_ids': 'Glasgow-32'},
@@ -442,6 +499,72 @@ class CanonicalRecordIngestTest(unittest.TestCase):
         rows = result[self.web / 'data/records-index.json']
         self.assertEqual([row['record_id'] for row in rows], [first['record_id'], second['record_id']])
         self.assertEqual(len({row['document_id'] for row in rows}), 1)
+
+    def test_shared_image_uses_the_unique_record_owner_for_each_entry(self):
+        url = self.use_register_page([])
+        first = self.canonical
+        second = {**first, 'record_id': 'second-entry', 'profiles': {
+            'Glasgow-33': {'role': 'Second baptism on the same page'}}}
+        self.put('research/canonical_records.json', [first, second])
+        self.put('www/data/catalogue-search-index.json', [
+            {'id': 'glasgow-32', 'name': 'Agnes Glasgow', 'profile_ids': ['Glasgow-32']},
+            {'id': 'glasgow-33', 'name': 'Mary Glasgow', 'profile_ids': ['Glasgow-33']}])
+        self.put('www/people/glasgow-33.html', self.shell)
+        documents = []
+        for i, row in enumerate((first, second, None), 1):
+            sid = f's-{i:016d}'
+            doc = {**self.source, 'id': sid, 'url': url,
+                   'records': [{'id': row['record_id']}] if row else []}
+            documents.append(doc)
+            self.put(f'www/assets/v3/sources/{sid}.json', doc)
+            self.put(f'www/sources/{sid}/index.html', self.shell)
+        self.put('www/assets/v3/source-index.json', documents)
+        result = plan(self.root, [first['record_id'], second['record_id']])
+        rows = result[self.web / 'data/records-index.json']
+        self.assertEqual([row['document_id'] for row in rows], [doc['id'] for doc in documents[:2]])
+        self.assertNotIn(self.web / f"assets/v3/sources/{documents[2]['id']}.json", result)
+        documents[2]['records'] = documents[0]['records']
+        self.put(f"www/assets/v3/sources/{documents[2]['id']}.json", documents[2])
+        with self.assertRaisesRegex(ValueError, 'ambiguous existing exact-URL'):
+            plan(self.root, [first['record_id']])
+
+    def test_general_archive_portal_does_not_join_records_or_claim_an_unrelated_citation(self):
+        urls = ('https://www.scotlandspeople.gov.uk/', 'https://apps.proni.gov.uk/ProniNames_IE/SearchPage.aspx',
+                'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM335-14')
+        for url in urls:
+            with self.subTest(url=url):
+                first = {**self.canonical, 'source_url': url, 'provider_record_id': None}
+                second = {**first, 'record_id': 'second-entry'}
+                self.put('research/canonical_records.json', [first, second])
+                self.put('www/data/records-index.json', [])
+                self.put('www/assets/research/record-index.json', [])
+                old = {**self.source, 'url': url, 'records': [{'id': 'unrelated'}]}
+                self.put('www/assets/v3/source-index.json', [{**old, 'records': 1, 'citations': 0}])
+                self.put(f"www/assets/v3/sources/{old['id']}.json", old)
+                ids = [first['record_id'], second['record_id']]
+                apply(self.root, ids, refresh_sources=False)
+                original = json.loads((self.web / 'data/records-index.json').read_text())
+                self.assertEqual(len({row['document_id'] for row in original}), 2)
+                self.assertNotIn(old['id'], {row['document_id'] for row in original})
+                replay = plan(self.root, ids)
+                self.assertEqual(replay[self.web / 'data/records-index.json'], original)
+                self.assertNotIn(self.web / f"assets/v3/sources/{old['id']}.json", replay)
+
+    def test_maryland_manuscript_item_is_not_a_microfilm_volume(self):
+        url = 'https://guide.msa.maryland.gov/pages/item.aspx?ID=S1005-5-15'
+        first = {**self.canonical, 'source_url': url, 'provider_record_id': None}
+        second = {**first, 'record_id': 'duplicate-answer'}
+        self.put('research/canonical_records.json', [first, second])
+        with self.assertRaisesRegex(ValueError, 'duplicate selected provider record'):
+            plan(self.root, [first['record_id'], second['record_id']])
+
+    def test_newspaper_issue_and_page_keep_the_existing_citation(self):
+        url = 'https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000970%2F18491005&page=3'
+        self.canonical.update(source_url=url, provider_record_id='5 October 1849, p. 3')
+        self.put('research/canonical_records.json', [self.canonical])
+        self.put(f"www/assets/v3/sources/{self.source['id']}.json", {**self.source, 'url': url})
+        result = plan(self.root, [self.canonical['record_id']])
+        self.assertEqual(result[self.web / 'data/records-index.json'][-1]['document_id'], self.source['id'])
 
     def test_a_new_source_page_keeps_the_standard_reader_container(self):
         self.put('www/assets/v3/source-index.json', [])
@@ -561,6 +684,50 @@ class CanonicalRecordIngestTest(unittest.TestCase):
         self.put('research/canonical_records.json', [self.canonical])
         record = plan(self.root, ['new-canonical-id'])[self.web / 'data/records-index.json'][1]
         self.assertEqual(record['country'], 'ireland')
+
+    def test_a_surname_and_a_city_are_not_jurisdictions_or_event_types(self):
+        self.canonical.update(place='', association='John Glasgow, Edinburgh merchant', year='1719')
+        self.put('research/canonical_records.json', [self.canonical])
+        row = plan(self.root, ['new-canonical-id'])[self.web / 'data/records-index.json'][1]
+        self.assertEqual((row['country'], row['record_category'], row['filter_year']), ('other', 'Other records', 1719))
+        for year in ['c. 1719', '1719?', '2999', '0000', '1719.0']:
+            self.put('research/canonical_records.json', [dict(self.canonical, year=year)])
+            with self.assertRaisesRegex(ValueError, 'historical record year'):
+                plan(self.root, ['new-canonical-id'])
+
+    def test_record_replay_only_follows_an_explicit_active_public_merge(self):
+        old, new = 'record-older', 'glasgow-32'
+        full = [{'record_id': 'r', 'catalogue_id': old, 'person_url': f'/people/{old}.html'}]
+        brief = [{'id': 'r', 'p': new, 'native_merge_original_person': old}]
+        public = [{'id': new}]
+        receipt = {'id': old, 'native_merge_redirect': new, 'redirect_to': '/people/unrelated.json'}
+        self.put('www/people/record-older.json', receipt)
+        reconcile_record_subjects(self.web, full, brief, public)
+        self.assertEqual(old, full[0]['catalogue_id'])
+        self.put('www/people/record-older.json', dict(receipt, redirect_to=f'/people/{new}.json'))
+        reconcile_record_subjects(self.web, full, brief, [])
+        self.assertEqual(old, full[0]['catalogue_id'])
+        reconcile_record_subjects(self.web, full, brief, public)
+        self.assertEqual((new, old), (full[0]['catalogue_id'], full[0]['native_merge_original_person']))
+        self.assertEqual(f'/people/{new}.html', full[0]['person_url'])
+        reconcile_record_subjects(self.web, full, brief, [*public, {'id': old}])
+        self.assertEqual([{'record_id': 'r', 'catalogue_id': old, 'person_url': f'/people/{old}.html'}], full)
+        self.assertEqual([{'id': 'r', 'p': old}], brief)
+
+    def test_event_review_requires_the_right_profile_and_an_unambiguous_entry(self):
+        source = dict(self.canonical, event_role='child born (indexed birth)')
+        other = dict(source, record_id='second', profiles={'Glasgow-33': {'role': 'Another child'}})
+        event = dict(source_url=source['source_url'], p='glasgow-32')
+        missing = dict(source, profiles={'Glasgow-32': None})
+        self.assertEqual(reviewed_event_rows([event], [missing]), [event])
+        self.assertEqual(reviewed_event_rows([event], [source, other])[0]['event_type'], 'birth_index')
+        other['profiles'] = source['profiles']
+        self.assertEqual(reviewed_event_rows([event], [source, other]), [event])
+        exact = dict(event, record_id='second')
+        self.assertEqual(reviewed_event_rows([exact], [source, other])[0]['event_type'], 'birth_index')
+        portal = 'https://www.scotlandspeople.gov.uk/'
+        event['source_url'] = portal
+        self.assertEqual(reviewed_event_rows([event], [dict(source, source_url=portal)]), [event])
 
     def test_reviewed_override_can_withhold_structured_year_and_country(self):
         apply(self.root, ['new-canonical-id'], refresh_sources=False)

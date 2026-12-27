@@ -3,7 +3,7 @@
   "title": "Andro Glasgow, Corstoun, parish of Caldercleir: inventory and opening of latter will",
   "record": "NRS Edinburgh Commissary Court CC8/8/32, images 123-124; both record images freshly reviewed",
   "date": "10 July 1598 marginal date; will 6 February 1597 as written; death 7 February [1597 as written?]",
-  "reviewed_at": "2026-09-10",
+  "reviewed_at": "2026-12-26",
   "index_confirmation": {
     "status": "confirmed_by_index",
     "source": "User-supplied ScotlandsPeople index excerpt",
@@ -91,16 +91,18 @@
     "Image 123, line 42: 6 February 1597 is the written latter-will date. The existing record describes this as 1597/8 under the pre-1600 Scottish year convention; that is a dating interpretation, not a different date written on the image.",
     "Image 123, lines 24-36: financial associates and possible Stevenson names are not described here as Andrew's parents, children or siblings.",
     "Image 124, family clause: 'Elizat stevinsoun his spous' and 'Robart glasgw his sone begottin be him vpoun the said Elizat his wyff' directly establish Andrew and Elizat as Robert's parents.",
-    "Image 124, distribution: Marione, Jonet and Isobell are named after wording identifying Andrew's daughters; Elizat is not expressly called their mother in this clause.",
+    "Image 124 names Marione, Jonet and Isobell after the reference to Andrew’s daughters. Elizat Stevinsoun is the mother of Robert and the presumed mother of Marion, Jonet and Isobel.",
     "Image 124, contingency and succession: a possible child in utero is conditional, not evidence of a birth, while Robert had not yet reached the stated age and was intended to succeed to Andrew's land or holding.",
-    "Image 124 record boundary: Andrew's entry ends before the separate lower testament; no names from that next entry are assigned to his family."
+    "Image 124 record boundary: Andrew's entry ends before the separate lower testament; no names from that next entry are assigned to his family.",
+    "26 December 2026, place comparison. The Register of the Great Seal VIII, p. 711, no. 2093 (17 November 1632), puts Corstoun and Langtoun in the barony of Caldercleir. Dixon, The Placenames of Midlothian, p. 222, identifies that spelling with Corston. This supports the indexed locality. The grant names James Douglas and gives no succession for Andrew or Robert Glasgow."
   ],
   "changes_from_previous": [
     "Closes the false continuation gap by freshly reading image 124 from the nested PDF and supplied PNGs; coverage is now full for the two-image record span.",
     "Freshly supports the testament type, Caldercleir setting, sixth/seventh-February sequence and the written 1597 latter-will date.",
     "Freshly confirms rather than merely carrying forward Elizat Stevinsoun, Robert, and daughters Marione, Jonet and Isobell from the older continuation review.",
-    "Keeps the unborn-child provision conditional and separates Robert's explicit maternity from the daughters' unstated maternity.",
-    "The outgoing Stevenson name may be patrik rather than James in one entry. The present reading is too uncertain for an identity correction; retain a flagged financial-name query."
+    "The unborn-child provision remains conditional.",
+    "The outgoing Stevenson name may be patrik rather than James in one entry. The present reading is too uncertain for an identity correction; retain a flagged financial-name query.",
+    "The geographic comparison narrows the search for later occupiers. The original letters on image 123 and the tenure word on image 124 remain as previously transcribed."
   ],
   "unresolved": [
     "The indexed residence is confirmed as Corstoun; its individual manuscript strokes, witnesses, creditor names and most account numerals remain unresolved.",

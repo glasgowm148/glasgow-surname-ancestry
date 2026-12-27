@@ -5,6 +5,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**12 December 2026.** The [Scotland’s People](https://www.scotlandspeople.gov.uk/) Glasgow births and baptisms index distinguishes the William recorded on 24 October 1641 (644/1, 30/298) from [Williame in 1648](/people/glasgow-1521.html) (40/156). The later use of the name suggests an early death but supplies neither a burial nor an age. The estimate before 1647 needs independent evidence.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-992](https://www.wikitree.com/wiki/Glasgow-992). Confident for the 1641 child; another same-name child/event is not automatically merged. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->

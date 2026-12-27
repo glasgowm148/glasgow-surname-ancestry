@@ -658,7 +658,7 @@
       "context": "The daughters' names follow a cancelled daughter-word; the pregnancy provision elsewhere is conditional.",
       "review_status": "source-aligned",
       "locator_note": "Use the selected word before the wider passage. Pixel regions retain full visible strokes. Crossings from neighbouring lines remain contextual; a rectangular focus is retained where further separation would guess.",
-      "conclusion": "Do not infer their mother, count the cancellation as another person, or turn possible pregnancy into a child known to be born.",
+      "conclusion": "Do not count the cancellation as another person, or turn possible pregnancy into a child known to be born.",
       "letters": [
         {
           "id": "andrew-1598-daughters-word-1",
@@ -852,7 +852,7 @@
         },
         {
           "title": "Read the relationship in context",
-          "text": "The daughters' names follow a cancelled daughter-word; the pregnancy provision elsewhere is conditional. Do not infer their mother, count the cancellation as another person, or turn possible pregnancy into a child known to be born.",
+          "text": "The daughters' names follow a cancelled daughter-word; the pregnancy provision elsewhere is conditional. Do not count the cancellation as another person, or turn possible pregnancy into a child known to be born.",
           "region": [
             350,
             392,

@@ -52,15 +52,18 @@
   const sourceResults = document.querySelector('#unified-source-results');
   const moreSources = document.querySelector('#more-source-results');
   let sourceRows, evidenceLabels, sourceError, sourceLimit = 6;
-  let lastSourceFilter = '';
+  let lastSourceFilter, sourceMatches, lastRecordFilter, recordMatches, searchTimer;
 
   async function loadReferences() {
     sourceError = false;
     sourceCount.textContent = 'Loading references…';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
     try {
-      const response = await fetch('/assets/sources/master-index.json', {signal: AbortSignal.timeout(30000)});
+      const response = await fetch('/assets/sources/master-index.json', {signal: controller.signal, cache: 'no-cache'});
       if (!response.ok) throw Error('Reference index unavailable');
       const index = await response.json();
+      lastSourceFilter = null;
       evidenceLabels = index.evidence;
       sourceRows = index.rows.map(row => {
         const people = (row.p || []).map(([name, href]) => [name, href?.split('/').pop()?.replace(/\.html$/, '') || '']);
@@ -75,6 +78,8 @@
       });
     } catch {
       sourceError = true;
+    } finally {
+      clearTimeout(timeout);
     }
     render();
   }
@@ -91,13 +96,16 @@
     if (!sourceRows) return;
     const place = normalise(controls.place.value);
     const filter = JSON.stringify([terms, from, to, place, scopeSerial]);
-    if (filter !== lastSourceFilter) sourceLimit = 6;
-    lastSourceFilter = filter;
-    const matches = sourceRows.filter(row =>
-      terms.every(term => row.text.includes(term)) && row.places.includes(place) &&
-      (!scopeIds || row.ids.some(id => scopeIds.has(id))) &&
-      ((from === null && to === null) || row.years.some(year =>
-        (from === null || year >= from) && (to === null || year <= to))));
+    if (filter !== lastSourceFilter) {
+      sourceLimit = 6;
+      sourceMatches = sourceRows.filter(row =>
+        (!scopeIds || row.ids.some(id => scopeIds.has(id))) &&
+        ((from === null && to === null) || row.years.some(year =>
+          (from === null || year >= from) && (to === null || year <= to))) &&
+        row.places.includes(place) && terms.every(term => row.text.includes(term)));
+      lastSourceFilter = filter;
+    }
+    const matches = sourceMatches;
     sourceCount.textContent = matches.length.toLocaleString();
     sourceResults.innerHTML = matches.length ? '<ul>' + matches.slice(0, sourceLimit).map(row =>
       '<li><a href="' + esc(row.href) + '">' + esc(row.title) + '</a> · ' +
@@ -119,20 +127,38 @@
     let from=parseInt(controls.from.value,10),to=parseInt(controls.to.value,10);
     if(!Number.isFinite(from)) from=null;if(!Number.isFinite(to)) to=null;
     if(from!==null&&to!==null&&from>to){if(sourceResults){sourceResults.replaceChildren();sourceCount.textContent='Check year range';moreSources.hidden=true;}count.textContent='Start year must be before end year.';out.innerHTML='';return;}
-    const found=records.filter(record=>{
-      const text=normalise([record.person,record.profile_ids,record.year,record.region,record.record_location,record.record_category,record.association,record.note,record.evidence,record.source_title,record.supporting_source_title].join(' '));
-      if(terms.some(term=>!text.includes(term))) return false;
-      if(from!==null&&(record.filter_year===null||record.filter_year<from)) return false;
-      if(to!==null&&(record.filter_year===null||record.filter_year>to)) return false;
-      if(controls.region.value&&record.region!==controls.region.value) return false;
-      if(country&&(regions?!regions.includes(record.region):country==='other'&&knownRegions.has(record.region))) return false;
-      if(controls.category.value&&!String(record.record_category||'').includes(controls.category.value)) return false;
-      if(controls.quality.value&&record.supporting_source_quality!==controls.quality.value) return false;
-      if(controls.status.value&&record.supporting_source_status!==controls.status.value) return false;
-      if(!recordMatchesScope(record,scopeIds,canonical)) return false;
-      if(controls.place?.value&&!normalise(record.record_location).includes(normalise(controls.place.value))&&!(record.place_url||'').includes('/places/'+controls.place.value+'.html'))return false;
-      return true;
-    }).sort((a,b)=>{if(controls.sort?.value==='name')return a.person.localeCompare(b.person);const ay=a.filter_year==null?null:Number(a.filter_year),by=b.filter_year==null?null:Number(b.filter_year);if(ay===null||by===null)return ay===by?a.person.localeCompare(b.person):ay===null?1:-1;const date=ay-by;return controls.sort?.value==='date-desc'?-date:date||a.person.localeCompare(b.person);});
+    const place=controls.place?.value||'', placeQuery=normalise(place);
+    const filter=JSON.stringify([terms,from,to,place,scopeSerial,country,controls.region.value,
+      controls.category.value,controls.quality.value,controls.status.value,controls.sort?.value]);
+    if(filter!==lastRecordFilter){
+      recordMatches=records.filter(record=>{
+        if(from!==null&&(record.filter_year===null||record.filter_year<from)) return false;
+        if(to!==null&&(record.filter_year===null||record.filter_year>to)) return false;
+        if(controls.region.value&&record.region!==controls.region.value) return false;
+        if(country&&(regions?!regions.includes(record.region):country==='other'&&knownRegions.has(record.region))) return false;
+        if(controls.category.value&&!String(record.record_category||'').includes(controls.category.value)) return false;
+        if(controls.quality.value&&record.supporting_source_quality!==controls.quality.value) return false;
+        if(controls.status.value&&record.supporting_source_status!==controls.status.value) return false;
+        if(!recordMatchesScope(record,scopeIds,canonical)) return false;
+        if(place){
+          record._place??=normalise(record.record_location);
+          if(!record._place.includes(placeQuery)&&!(record.place_url||'').includes('/places/'+place+'.html'))return false;
+        }
+        if(!terms.length)return true;
+        record._text??=normalise([record.person,record.profile_ids,record.year,record.region,record.record_location,
+          record.record_category,record.association,record.note,record.evidence,record.source_title,
+          record.supporting_source_title].join(' '));
+        return terms.every(term=>record._text.includes(term));
+      }).sort((a,b)=>{
+        if(controls.sort?.value==='name')return a.person.localeCompare(b.person);
+        const ay=a.filter_year,by=b.filter_year;
+        if(ay==null||by==null)return ay==null&&by==null?a.person.localeCompare(b.person):ay==null?1:-1;
+        const date=ay-by;
+        return controls.sort?.value==='date-desc'?-date:date||a.person.localeCompare(b.person);
+      });
+      lastRecordFilter=filter;
+    }
+    const found=recordMatches;
     renderReferences(terms, from, to);
     page=Math.min(page,Math.max(0,Math.ceil(found.length/pageSize)-1));
     const start=found.length?page*pageSize+1:0,end=Math.min((page+1)*pageSize,found.length);
@@ -175,6 +201,7 @@
       const data=await response.json();
       if(!Array.isArray(data))throw Error('Record data is malformed.');
       records=data;
+      lastRecordFilter=null;
       loaded=true;render();
     }catch(error){
       count.textContent='Record search unavailable';
@@ -187,8 +214,16 @@
     const pending=syncScope(),serial=scopeSerial;
     pending.then(()=>{if(serial===scopeSerial)render();}).catch(error=>{if(serial!==scopeSerial)return;count.textContent='Record search unavailable';out.innerHTML=`<p class="notice">${esc(error.message)}</p>`;});
   });
-  Object.values(controls).forEach(control=>control?.addEventListener(control.tagName==='SELECT'?'change':'input',()=>{page=0;render();}));
-  reset?.addEventListener('click',()=>{Object.values(controls).forEach(control=>{if(control)control.value='';});if(controls.sort)controls.sort.value='date-asc';page=0;render();controls.query.focus();});
+  Object.values(controls).forEach(control=>{
+    const select=control?.tagName==='SELECT';
+    control?.addEventListener(select?'change':'input',()=>{
+      clearTimeout(searchTimer);
+      page=0;
+      if(select)render();
+      else searchTimer=setTimeout(render,100);
+    });
+  });
+  reset?.addEventListener('click',()=>{clearTimeout(searchTimer);Object.values(controls).forEach(control=>{if(control)control.value='';});if(controls.sort)controls.sort.value='date-asc';page=0;render();controls.query.focus();});
   if (sourceResults) loadReferences();
   load();
 })();

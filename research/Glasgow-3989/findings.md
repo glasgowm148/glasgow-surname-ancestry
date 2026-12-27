@@ -6,6 +6,8 @@
 
 ## Current conclusion
 
+**15 December 2026.** The [6 May 1843 release](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H) confirms that [the bride](/people/glasgow-4181.html) married John McGavock. Hugh Glasgow’s executors paid the couple £250. No parent is named. The census and the monument give different death years, so the marriage cannot yet be assigned to William’s daughter.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-3324](https://www.wikitree.com/wiki/Glasgow-3324). Selected father-profile identity and paternal relationship; maternal identity is separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Mary, daughter of William Glasgow and Elizabeth, died on 18 October 1844 aged 37 according to the [Larne monument transcription](https://archive.org/details/ulsterjournalofa06ulstiala/page/47/mode/1up), supporting birth about 1807. The earlier after 1783 birth boundary is superseded. Mary Glasgow-4181, the intended bride in 1843, remains a possible duplicate: her probable census match died autumn 1843 aged 37. Resolve the identity and date conflict before merging; retain this Mary’s documented father William.

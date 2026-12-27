@@ -357,3 +357,7 @@ Robert’s already uncertain Scottish parents, possible 1618-child identity and 
 - [Findmypast OPR615/1 transcript: Euphan, James Glasgow and Mary Auld, Stevenston, 10 August1718](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F0369064&tab=this)
 - [James Glasgow-3105: retained Kilwinning/Park household and identity alternative](https://www.wikitree.com/wiki/Glasgow-3105)
 - [Fasti vol.3 p.103: separate minister account and possible Kilwinning identity](https://electricscotland.com/bible/fastiecclesiaesc03scot.pdf)
+
+### A catalogue hit is not another witness, 14 December 2026
+
+The [University of Aberdeen's electronic transcription, John o Sheile item 838153v211](https://1641dep.abdn.ac.uk/items/show/42822.html), TCD MS 838, fols. 153v–154v, contains the endorsement of the joint 21 April 1653 examinations, including “versus Jam: Browne Rob: Glaskow”. John’s own account names James Browne in John McCaule's story, not Robert. The extra catalogue hit is evidence that both men were named on the paperwork, not an additional witness alleging anything about Robert. Neither occupation, kinship nor a separate confirmation of residence follows. Read the repository's transcription signed out; manuscript image not inspected. No live edit.

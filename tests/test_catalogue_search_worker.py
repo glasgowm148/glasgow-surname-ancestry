@@ -13,6 +13,94 @@ ROOT=Path(__file__).parents[1]
 
 
 class CatalogueWorkerParityTests(unittest.TestCase):
+    def test_default_page_uses_one_detail_file_without_reordering_the_index(self):
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / 'data').mkdir()
+            rows = [{'id': f'person-{i}', 'name': f'Name {i}', 'profile_ids': [],
+                     'birth': str(1800 + i // 2) if i < 100 else '', 'birth_year': 1800 + i // 2,
+                     'last_names_at_birth': ['Glasgow' if i % 2 else 'Brown']} for i in range(101)]
+            rows = rows[::2] + rows[1::2]
+            (site / 'data/catalogue-search-index.json').write_text(json.dumps(rows))
+            build(site, familysearch={})
+            packed = json.loads((site / 'data/catalogue-search-fast.json').read_text())
+            def value(row, field):
+                return packed['strings'][-row[packed['fields'].index(field)] - 1]
+            shards = {value(r, 'id'): value(r, '_detailShard') for r in packed['rows']}
+            self.assertEqual(list(shards), [r['id'] for r in rows])
+            self.assertEqual(len({shards[f'person-{i}'] for i in range(1, 100, 2)}), 1)
+            self.assertEqual(len(set(shards.values())), 3)
+
+
+    def test_geographic_indexes_preserve_confidence_and_locations_only(self):
+        person = {
+            'id': 'child', 'name': 'A Glasgow', 'profile_ids': ['Glasgow-1'],
+            'mother': [{'id': 'Smith-2', 'certainty': 'possible', 'name': 'Mary Smith'}],
+            'father': [{'id': 'father', 'data_status': 20}, {'id': 'other', 'outside_export': True}],
+            'birth_year': 1650, 'birth_location': 'Fife', 'death_location': 'Down',
+            'locations': ['Antrim'], 'marriage_locations': ['Leith'],
+            'spouses': [{'marriage_location': 'Leith'}, {'marriage_location': 'Perth'}],
+            'location_groups': [{'country': 'Scotland', 'area': 'Fife', 'extra': 'irrelevant'}],
+            'biography_text': 'A long biography',
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            data = site / 'data'
+            data.mkdir()
+            (data / 'catalogue-search-index.json').write_text(json.dumps([person]))
+            refresh(site, familysearch={})
+            self.assertEqual(json.loads((data / 'catalogue-map-people.json').read_text()), [{
+                'id': 'child', 'name': 'A Glasgow', 'profile_ids': ['Glasgow-1'], 'birth_year': 1650,
+                'father': [{'id': 'father', 'data_status': 20}],
+                'mother': [{'id': 'Smith-2', 'certainty': 'possible'}],
+            }])
+            self.assertEqual(json.loads((data / 'catalogue-areas.json').read_text()), [{
+                'id': 'child', 'birth_location': 'Fife', 'death_location': 'Down', 'locations': ['Antrim'],
+                'marriage_locations': ['Leith', 'Perth'],
+                'location_groups': [{'country': 'Scotland', 'area': 'Fife'}],
+            }])
+
+    def test_opening_page_skips_index_and_checks_version_and_filters(self):
+        rows = [
+            {'id':'late', 'name':'Anne Glasgow','birth':'1800','birth_year':1800,'last_names_at_birth':['Glasgow']},
+            {'id':'other','name':'Anne Brown', 'birth':'1600','birth_year':1600,'last_names_at_birth':['Brown']},
+            {'id':'early','name':'Mary Glasgow','birth':'1700','birth_year':1700,'last_names_at_birth':['Glasgow']},
+        ]
+        program = r'''
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const root=process.argv[1],script=fs.readFileSync(root+'/people/search.js','utf8');
+let reply,details=0;
+const worker={self:{postMessage:msg=>reply=msg},fetch(){throw Error('Index fetched before interaction')}};
+vm.runInNewContext(fs.readFileSync(root+'/people/catalogue-worker.js','utf8'),worker);
+const fastURL=script.match(/catalogue-search-fast\.json\?v=[0-9a-f]+/)[0];
+const params=new URLSearchParams('dateType=birth&from=1451&glasgowBirth=1&sort=birth%3Aasc');
+const view={Worker:class{},window:{},defaultBirthYear:1451,renderNumber:1,perPage:50,
+ indexUrl:new URL('https://fixture.test/'+fastURL),filterParams:()=>params,
+ workerRequest:async type=>{await worker.self.onmessage({data:{type,id:1}});return reply.result},
+ detailsFor:async path=>{details++;return new Map(JSON.parse(fs.readFileSync(root+path)).map(r=>[r.id,r]))}};
+vm.runInNewContext(script.slice(script.indexOf('  const defaultFilters='),script.indexOf('  function restoreUrl('))+
+ script.slice(script.indexOf('  async function openingPage('),script.indexOf('  async function render(options')),view);
+(async()=>{
+ const page=await view.openingPage(1);
+ assert.equal(page.total,2);
+ assert.equal(page.population,3);
+ assert.deepEqual(page.shown.map(r=>r.id).join(','),'early,late');
+ params.set('q','Anne');
+ assert.equal(await view.openingPage(1),null);
+ params.delete('q');
+ assert.equal(await view.openingPage(2),null);
+ view.indexUrl.searchParams.set('v','stale');
+ assert.equal(await view.openingPage(1),null);
+ assert.equal(details,1);
+})().catch(e=>{console.error(e);process.exitCode=1});
+'''
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site/'data').mkdir()
+            (site/'data/catalogue-search-index.json').write_text(json.dumps(rows))
+            refresh(site, familysearch={})
+            subprocess.run(['node','-e',program,str(site)], check=True, timeout=15)
+
     def test_new_fathers_outrank_existing_parent_confidence_changes(self):
         source = (ROOT / 'tools/catalogue_search.js').read_text()
         helper = source[source.index('  const changeBand='):source.index('  const esc=')]
@@ -139,6 +227,33 @@ console.log(JSON.stringify([relationshipUpdateTags(person,['father'],true),other
         self.assertIn('Jannet Clerk', spouse)
         self.assertNotIn('Unassessed', spouse)
 
+    def test_superseded_detail_queue_stops_and_shares_pending_files(self):
+        source = (ROOT/'tools/catalogue_search.js').read_text()
+        loader = source[source.index('  async function fetchDetails('):source.index('  function loadPeople(')]
+        script = loader + r'''
+const assert=require('node:assert/strict');
+const detailCache=new Map(),requests=[],deferred=[];
+const fetch=url=>new Promise(resolve=>{
+ requests.push(url);
+ deferred.push(()=>resolve({ok:true,json:async()=>[{id:url,name:'Ready'}]}));
+});
+(async()=>{
+ const rows=Array.from({length:20},(_,i)=>({id:String(i),_detailShard:String(i)}));
+ let active=true;
+ const prev=hydrateDetails(rows,()=>active);
+ assert.equal(requests.length,6);
+ active=false;
+ const next=hydrateDetails([rows[0],rows[16]],()=>true);
+ assert.deepEqual(requests,['0','1','2','3','4','5','16']);
+ deferred.forEach(done=>done());
+ await Promise.all([prev,next]);
+ assert.equal(requests.length,7);
+ assert.equal(rows[16].name,'Ready');
+ assert.equal(rows[6]._hydrated,undefined);
+})().catch(e=>{console.error(e);process.exitCode=1});
+'''
+        subprocess.run(['node','-e',script],check=True,timeout=10)
+
     def test_generated_worker_preserves_filters_and_sorting(self):
         rows=[]
         for i,(name,gender,place,bio) in enumerate([
@@ -155,6 +270,7 @@ console.log(JSON.stringify([relationshipUpdateTags(person,['father'],true),other
                          'has_profile':True,'record_count':i+1,'has_original_record':i==0,
                          'father':[] if i==2 else [{'id':'Glasgow-900','name':'Father Glasgow','certainty':'uncertain'}],
                          'spouses':[{'id':'Brown-3','name':'Jane Brown','marriage_location':'Antrim'}] if i==0 else []})
+        rows[0]['profile_ids'].append('Mac_Auley-48')
         for row in rows: row['needs_wikitree_update'] = True
         rows[0]['wikitree_update_relationship_changes'] = [{'action':'add','relationship':'father','status':'proved'}]
         rows[1]['wikitree_update_relationship_changes'] = [{'action':'add','relationship':'father','status':'uncertain'}, {'action':'regrade','relationship':'mother','status':'proved'}]
@@ -171,7 +287,9 @@ vm.createContext(worker);vm.runInContext(fs.readFileSync(root+'/people/catalogue
 const original={raw:structuredClone(raw),controls:{},sortMode:'relevance',gender:'both'};
 vm.createContext(original);vm.runInContext(fs.readFileSync(process.argv[2],'utf8')+'; const selectedGender=()=>gender; const source=prepare(raw);',original);
 const defaults={query:[],phrase:'',exact:false,name:'',first:'',last:'',lastScope:'',sibling:'',child:'',birthSurname:'',spouse:'',marriageSurname:'',father:'',mother:'',dateType:'',locationType:'',location:'',region:'',cluster:'',recordType:'',sourceQuality:'',excluded:[],from:null,to:null,gender:'both',flags:{}};
-const cases=[{q:'glasgow'}, {q:'Alice Yorkshire'}, {q:'register'}, {q:'Glasco',exact:true},
+const cases=[{q:'GlAsGoW-1',want:['person-0']},{q:'mac_auley-48',want:['person-0']},
+ {q:'Glasgow-1',gender:'male',want:[]},{q:'Glasgow-9999',want:[]},{q:'Glasgow 1801',want:['person-1']},
+ {q:'glasgow'}, {q:'Alice Yorkshire'}, {q:'register'}, {q:'Glasco',exact:true},
  {gender:'female'}, {sibling:'bob'}, {location:'yorkshire',locationType:'bio'}, {location:'antrim',locationType:'marriage'},
  {excluded:['united states']}, {cluster:'group alpha'}, {flags:{missingFather:true}}, {from:1801,to:1802},
  {father:'father glasgow'}, {last:'glasco',lastScope:'birth'}, {spouse:'jane brown'}, {sourceQuality:'original'}, {changeRelationship:'father',changeConfidence:'confident'}, {changeRelationship:'father',changeAction:'regrade'}, {changeRelationship:'father',changeAction:'topology'}, {changeConfidence:'uncertain'}, {changeRelationship:'mother',changeConfidence:'confident'}];
@@ -182,13 +300,13 @@ const cases=[{q:'glasgow'}, {q:'Alice Yorkshire'}, {q:'register'}, {q:'Glasco',e
  for(const test of cases)for(const mode of ['relevance','name:desc','birth:asc','spouse:asc','significance:desc','updatePriority:desc','fatherConfidence:desc','changeConfidence:asc']){
   const filters={...defaults,...test,flags:{...test.flags}};
   original.input=test.q||'';original.exact=filters.exact;
-  filters.phrase=vm.runInContext('(exact?normaliseLiteral:normalise)(input)',original);
-  filters.query=filters.phrase.split(' ').filter(Boolean);
+  Object.assign(filters,vm.runInContext('catalogueQuery(input,exact)',original));
   original.gender=filters.gender;original.sortMode=mode;original.filters=filters;
   original.controls=Object.fromEntries(['missingFather','missingMother','missingProfile','needsUpdate','descendants','wives','glasgowBirth','suffix'].map(k=>[k,{checked:!!filters.flags[k]}]));
   const expected=vm.runInContext('source.filter(p=>matches(p,filters)).sort((a,b)=>comparePeople(a,b,filters)).map(p=>p.id)',original);
   const id=++checks+1;await worker.self.onmessage({data:{id,type:'filter',filters,sortMode:mode}});
   const got=responses.get(id);if(got.error)throw Error(got.error);
+  if(test.want&&JSON.stringify(test.want)!==JSON.stringify(got.result))throw Error(JSON.stringify({test,actual:got.result}));
   if(test.changeRelationship==='father'&&test.changeConfidence==='confident'&&JSON.stringify(got.result)!==JSON.stringify(['person-0']))throw Error('Cross-relationship confidence mismatch');
   if(JSON.stringify(got.result)!==JSON.stringify(expected))throw Error(JSON.stringify({test,mode,expected,actual:got.result}));
  }
@@ -204,7 +322,7 @@ const cases=[{q:'glasgow'}, {q:'Alice Yorkshire'}, {q:'register'}, {q:'Glasco',e
                            cwd=ROOT,env={**os.environ,'PYTHONHASHSEED':'73'},check=True,capture_output=True)
             self.assertEqual(before,(site/'data/catalogue-search-fast.json').read_bytes(),'Rebuilds must keep content hashes stable across Python processes')
             output=subprocess.check_output(['node','-e',script,str(site),str(baseline_path)],text=True)
-            self.assertEqual(int(output),168)
+            self.assertEqual(int(output),208)
 
 
 if __name__=='__main__':unittest.main()

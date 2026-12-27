@@ -5,6 +5,8 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**12 December 2026.** In South Leith OPR 692/2, 90/219, FR2993, the Wilson entry falls eleven days after Catharine Little’s birth and nine days before her baptism. The dates permit a comparison without identifying the women. The [1613 cordiner admission](https://archive.org/details/scottishrecordso43scotuoft/page/43/mode/1up) leaves the previous burgess unnamed. The [1639 apprenticeship](https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up) identifies the father of the apprentice as [William of Leith](/people/glasgow-3075.html). CC9/7/9, images 143–144, cannot establish him as Ninian’s son. Shared trades support a search for kin without proving the placement.
+
 Father assessment: **father not identified; uncertain**.
 
 Barbara married, or had a marriage/proclamation entry with, Johne Wilsoune at
@@ -20,7 +22,7 @@ records do not prove they were the same woman. Do not merge the profiles.
 | --- | --- | --- |
 | [Captured WikiTree profile and disambiguation notes](https://www.wikitree.com/wiki/Glasgow-3182) | The profile supplies no parentage record and distinguishes several contemporary Barbara Glasgows without assigning this woman to a father. | Negative parentage result. |
 | South Leith OPR reference 692/2 90/219 as transcribed in the [live profile](https://www.wikitree.com/wiki/Glasgow-3182) | “GLASCOW BARBARA” and “JOHNE WILSOUNE” are indexed on 20 September 1611 at South Leith. | Direct couple evidence, but no parents, age or previous history. |
-| FamilySearch marriage index [XYML-ZBB](https://www.familysearch.org/ark:/61903/1:1:XYML-ZBB), as quoted on Glasgow-567 | The same name pair is reported there with a date of 26 November 1611. | Date conflict. Inspect the original OPR page and distinguish proclamation from marriage before changing the live date. |
+| Reported marriage date of 26 November 1611 | The cited FamilySearch identifier XYML-ZBB did not resolve to a record on 12 December 2026. | The September entry remains the supported index date. Establish whether this was a proclamation or marriage from the original register. |
 | Catharine Little's [29 September 1611 baptism index](https://www.familysearch.org/ark:/61903/1:1:VQ4N-CDX) | Barbara Glasgow is named as Catharine's mother at Edinburgh; Johne Little is named as father. | Makes the Wilson bride a possible later identity, but supplies no direct link to her. |
 
 ## Live-profile delta

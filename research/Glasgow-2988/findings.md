@@ -1,8 +1,10 @@
 # Findings: [James Glasgow (Glasgow-2988), born about 1720, Derryloran, County Tyrone, Ireland](https://www.wikitree.com/wiki/Glasgow-2988)
 
-Last updated: 2026-11-12
+Last updated: 2026-12-13
 
 ## Current conclusion
+
+**Corvanaghan.** The [1826 Kildress tithe transcription](https://www.irishgenealogyhub.com/tyrone/tithe-applotment-books/parish-of-kildress.php) lists Glasgow occupiers at Muntober, Whitehill and Oritor. None appears under Corvanaghan. The sixty-year gap from the 1766 return leaves open when the household changed and where its members went.
 
 
 **Cookstown comparison, 17 October 2026:** The existing uncertain older-family placement is extended to the compatible Mitchell-family James-1970. The Corvanaghan, Moneymore and Mitchell accounts remain separate possible identities; no Scottish migration, wife or new proved child is transferred.

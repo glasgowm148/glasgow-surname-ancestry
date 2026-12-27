@@ -93,7 +93,21 @@ def build():
             [pid for pid in candidates if pid not in {str(i).lower() for i in identified}], study_index,
             intro='Studies that include a possible WikiTree match for someone here (not yet confirmed)',
             counted=('possible match', 'possible matches'))
-        content = '<main id="main" class="r-main"><header><p class="r-kicker">People in the records</p><h1>' + escape(group['title']) + '</h1><p>' + escape(group['introduction']) + '</p>' + related + '<p><a href="/latest-findings/">Latest findings</a> · <a href="/catalogue/">People catalogue</a></p><ul>' + ''.join(links) + '</ul></header>' + ''.join(sections) + '</main>'
+        figure = ''
+        if illustration := group.get('map'):
+            source = (ROOT / 'research' / illustration['file']).resolve()
+            if not source.is_relative_to((ROOT / 'research').resolve()) or source.suffix != '.png':
+                raise ValueError('Expected a research PNG map')
+            destination = ROOT / 'www' / url.lstrip('/') / source.name
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            pixels = source.read_bytes()
+            if not destination.exists() or destination.read_bytes() != pixels:
+                destination.write_bytes(pixels)
+            href = escape(url + source.name, quote=True)
+            figure = (f'<figure><a href="{href}"><img src="{href}" style="max-width:100%;height:auto" '
+                      f'width="800" alt="{escape(illustration["alt"], quote=True)}"></a>'
+                      f'<figcaption>{escape(illustration["caption"])}</figcaption></figure>')
+        content = '<main id="main" class="r-main"><header><p class="r-kicker">People in the records</p><h1>' + escape(group['title']) + '</h1><p>' + escape(group['introduction']) + '</p>' + figure + related + '<p><a href="/latest-findings/">Latest findings</a> · <a href="/catalogue/">People catalogue</a></p><ul>' + ''.join(links) + '</ul></header>' + ''.join(sections) + '</main>'
         page = re.sub(r'<main\b[^>]*>.*?</main>', lambda _: content, template, count=1, flags=re.S)
         page = re.sub(r'<title>.*?</title>', lambda _: '<title>' + escape(page_title(group['title'])) + '</title>', page, count=1, flags=re.S)
         page = re.sub(r'<link\b[^>]*rel="canonical"[^>]*>', '<link rel="canonical" href="https://glasgow.phenotype.dev' + url + '">', page, count=1)

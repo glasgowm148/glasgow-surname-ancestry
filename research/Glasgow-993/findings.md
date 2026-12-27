@@ -5,6 +5,8 @@ Last updated: 2026-10-07
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-4938dce42a86 -->
 ## Current conclusion
 
+**12 December 2026.** The [Scotland’s People](https://www.scotlandspeople.gov.uk/) Inveresk and Musselburgh entry, OPR 689, 10/91, gives 22 February 1618 and names James Glasgow. No mother is given. Check the register to distinguish the birth from the baptism.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-991](https://www.wikitree.com/wiki/Glasgow-991). Confident for the indexed child and named father; mother and later identity are independently assessed. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The Inveresk Agnes child entry of 22 February 1618 names James Glasgow as father and omits her mother. The exact Inveresk Agnes event is part of the selected James’s recorded parish family.

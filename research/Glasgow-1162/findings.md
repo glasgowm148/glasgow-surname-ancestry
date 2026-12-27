@@ -1,11 +1,15 @@
 # Findings: [Glasgow-1162](https://www.wikitree.com/wiki/Glasgow-1162)
 
-Last updated: 2026-10-07
+Last updated: 26 December 2026
 
 
 <!-- opr-birth-review-row-5 -->
 
 ## Current conclusion
+
+**26 December 2026.** The widow of John Gardiner in Edinburgh’s College parish in 1695 is a possible later identity for this child, then about 46. The widow is securely identified in the index. Her childhood and her children are open questions.
+
+**12 December 2026.** Catharine was the third of four daughters indexed to the Edinburgh couple in 1644–1650. The [Scotland’s People](https://www.scotlandspeople.gov.uk/) Edinburgh entry of 16 January 1649 (685/1, 50/282, FR1400) identifies her as female. The other three references in volume 50 are 128, 206 and 334. The [1671 graduate](/people/glasgow-3413.html) remains a possible brother.
 
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3187](https://www.wikitree.com/wiki/Glasgow-3187). Confident for the record-defined father and full couple. The stale biography’s alternative modern profile ID is a mapping issue; Thomas’s own earlier identity and proposed burgess identification remain separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -37,3 +41,9 @@ Next useful test: Use the household’s occupation or address to test Thomas’s
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [CATHARINE 16-01-1649 THOMAS GLASGOW/CATHARINE WEIR FR 1400 (FR 1400) Edinburgh 685/1 F](https://www.wikitree.com/wiki/Glasgow-1162)
+
+## Catherin Glasgow, widow of John Gardiner — 26 December 2026
+
+Edinburgh City Archives, *Index to Edinburgh Poll Tax Records 1694–1699*, SL225, College parish 1695, item 207, links [Mrs Catherin Gardiner and John Gardiner](https://www.edinburgh.gov.uk/downloads/file/24888/edinburgh-poll-tax-returns-1694-1699#page=61) with [Catherin Glasgow](https://www.edinburgh.gov.uk/downloads/file/24888/edinburgh-poll-tax-returns-1694-1699#page=63). The [index key](https://www.edinburgh.gov.uk/downloads/file/24888/edinburgh-poll-tax-returns-1694-1699#page=1) explains the two surnames and the star beside the deceased husband. John Gardner in Greyfriars, item 204, is a separate entry. The index gives no death date. The original return could identify others in the household.
+
+In the Scottish baptism index John Gairdner and Catharine or Katharin Glasgow are parents of [Elizabeth](https://www.ancestry.co.uk/search/collections/60143/records/13719950), [Thomas](https://www.ancestry.co.uk/search/collections/60143/records/19801090) and [Katharin](https://www.ancestry.co.uk/search/collections/60143/records/3462641). A [second Thomas entry](https://www.ancestry.co.uk/search/collections/60143/records/20207765) may repeat the first. None supplies a date or parish. The parent names and the names Thomas, Katharin and Elizabeth fit this Edinburgh family, including [Catharine’s sister Elizabeth](/people/glasgow-1161.html), but the names recur elsewhere. The Libberton record of Katharin Wilson or Glasgow with Robert Glasgow in 1718 gives another couple. No marriage, baptism date or child is assigned here. Check item 207 and the original Gairdner baptisms for a shared residence or occupation.

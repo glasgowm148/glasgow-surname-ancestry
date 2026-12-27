@@ -1,0 +1,33 @@
+# The Archer family of Churchville and the Stumps of Perry Point
+
+[Susanna Pannell Glasgow](../Glasgow-2106/findings.md) married Thomas Archer. Their son [R. Harris](../Archer-5114/findings.md) became a Churchville elder in 1870. The [church history](https://archive.org/details/cu31924028867681/page/182/mode/1up) identifies him by his father, and identifies Thomas in turn as a son of Dr Robert. That second link brings the family back to a physician born in 1775. The Perry Point inheritance helps identify Thomas’s probable mother.
+
+## Reading the three generations
+
+| Churchville entry | Independent check | Conclusion |
+| --- | --- | --- |
+| No. 24, Dr Robert H. Archer, 1826 | [The doctor’s burial entry](https://www.hshccatalog.org/uploads/CemeteryRecordsByNames2019.pdf#page=85) gives 28 August 1775 and 19 May 1857. The [Cecil register](https://msa.maryland.gov/megafile/msa/coagser/c600/c632/000000/000001/pdf/mdsa_c632_1.pdf#page=164) pairs Robert H. Archer with Mary Stump on 1 April 1805. | [Archer-5506](../Archer-5506/findings.md) fits. The [other Robert Harris Archer](https://www.wikitree.com/wiki/Archer-8443) was born in 1820. |
+| No. 27, Thomas, son of Dr Robert, 1859 | [Thomas’s entry](https://www.hshccatalog.org/uploads/CemeteryRecordsByNames2019.pdf#page=87) gives 7 August 1808 and 17 February 1870. His [1850](https://archive.org/details/populationschedu0294unix/page/n186/mode/1up) and [1860](https://archive.org/details/populationschedu476unit/page/n18/mode/1up) ages agree. The [death notice](https://www.loc.gov/resource/sn83016107/1870-02-18/ed-1/?sp=2) places him near Churchville. | Dr Robert as father **98%**. Thomas who died in 1821 belongs to an earlier generation. |
+| No. 30, R. Harris, son of Thomas, 1870 | The wills of [Thomas](https://msa.maryland.gov/megafile/msa/coagserm/cm500/cm599/000000/000008/pdf/mdsa_cm599_8.pdf#page=89) and [Susanna](https://msa.maryland.gov/megafile/msa/coagserm/cm500/cm599/000000/000011/pdf/mdsa_cm599_11.pdf#page=45) both name him. The [widow’s notice](https://www.loc.gov/resource/sn83016107/1888-12-14/ed-1/?sp=3) identifies her father as Dr James Glasgow. | Thomas and Susanna as parents **99% each**, already assessed. |
+
+The marriage licence gives an issue date. A [family account](https://www.archercousins.com/ArcherAssn/johnarcher1741.html) gives a wedding at Perry Point on 5 April and puts the doctor’s death on 9 May. The two Harford compilations agree on 19 May. They could be drawing on the same inscription. A photograph would also help with Susanna’s birth. The [2019 list](https://www.hshccatalog.org/uploads/CemeteryRecordsByNames2019.pdf#page=87) gives her husband’s dates on page 87 and her birth on page 86 as 7 May 1812. The [memorial cited on her profile](https://www.findagrave.com/memorial/105272896/susanna-p-archer) gives 7 March. Their marriage licence is dated [16 November 1841](https://msa.maryland.gov/megafile/msa/coagserm/cm500/cm586/000000/000001/pdf/mdsa_cm586_1.pdf#page=39).
+
+## A bequest payable at sixteen
+
+The [Cecil index](https://msa.maryland.gov/megafile/msa/coagserm/cm300/cm364/000000/000001/pdf/msa_cm364_000001.pdf#page=150) puts John Stump in both the testator and executor columns. The two Johns were father and son. In the [register of wills](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-8), select images 165 and 166, book A 8, pages 312–315.
+
+- On 31 May 1825 [John Stump](../Stump-831/findings.md) gave his daughter [Mary Archer](../Stump-2022/findings.md) eleven shares in the Baltimore Bank. His son John was to pay $2,000 to a granddaughter, Hannah Archer, at sixteen. The legacy was a charge on the land that passed to him, including the home plantation at Perry Point.
+- The codicil of 3 June 1828 redistributed road stock. It again identifies Mary Archer as a daughter. The court recorded both on 27 December 1828.
+- On 21 July 1863 [Mary Archer made her will](https://msa.maryland.gov/megafile/msa/coagserm/cm500/cm599/000000/000007/pdf/mdsa_cm599_7.pdf#page=571). The right page on image 571 is inverted. She left her estate to her daughter Hannah S. Archer, appointing her sole executrix. [Image 572](https://msa.maryland.gov/megafile/msa/coagserm/cm500/cm599/000000/000007/pdf/mdsa_cm599_7.pdf#page=572) preserves Thomas Archer’s oath on presenting the will and the witnesses’ proof in September 1864.
+
+Thomas was born three years after the licence of Dr Robert and Mary. The church identifies the father, the bequest and the later will agree on Hannah, and Thomas carried Mary’s will to court. Together they support **Mary Stump as his mother at 92%**. Delivering a will was possible for a person outside the immediate family. The bequest does not identify Hannah’s parents and neither document calls Thomas Mary’s son. A baptism, family register or distribution among Dr Robert’s heirs would test the inference directly.
+
+## Two death notices name the same household
+
+Susanna’s brother [James Glasgow](../Glasgow-2107/findings.md) had a different father-in-law. The [licence of 26 August 1852](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM581-1), [1870 deed index](https://msa.maryland.gov/megafile/msa/coagsere/ce100/ce115/000000/000008/pdf/msa_ce115_000008.pdf#page=138) and [Baltimore return](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM1132-31) help connect Helen Theresa Gough with the several forms of her name.
+
+Her [death notice in June 1887](https://www.loc.gov/resource/sn83016107/1887-06-10/ed-1/?sp=2) calls her the daughter of Harry D. Gough and sister of Mrs Richard E. Bouldin of Bel Air. [In December 1867](https://www.loc.gov/resource/sn83016107/1867-12-06/ed-1/?sp=2) the same paper had reported that Harry died on 2 December at the home of his son-in-law Richard E. Bouldin. The [Rock Spring list](https://www.hshccatalog.org/uploads/CemeteryRecordsByNames2019.pdf#page=1163) gives the matching man’s full name, **Harry Dorsey Gough, 99%**. A separate Harry died in 1807, long before Helen’s birth.
+
+The [Southampton Farm history](https://apps.mht.maryland.gov/medusa/pdf/harford/HA-933.pdf#page=25) places the Glasgows and Bouldins together in the 1870 transfer. The deed index names Charles H. Gough as grantee. The title history varies the order of his names and places Harry on the property in 1793, when the later official would have been about two. The 1790s ownership and the identity of Helen’s mother remain open. Compare the grantors and their marital releases in ALJ 24, page 410.
+
+[Earlier Glasgow and Archer households](deer-creek-and-baltimore-2026-12-26.md) · [Early branches](early-branches-2026-12-26.md)

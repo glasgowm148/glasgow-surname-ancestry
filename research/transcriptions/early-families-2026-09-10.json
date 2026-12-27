@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-09-10",
+  "reviewed_at": "2026-12-12",
   "title": "Reconstructing the early Glasgow families",
   "intro": "A surname is not a pedigree. The testaments reveal real households; burgess admissions, apprenticeships and property transfers help us decide which households belong together.",
   "answer": "We can reconstruct several substantial family groups, but not one proved original Glasgow family. The Glasgow burgh line has a secure sixteenth-century core and a credible circle of probable siblings. Ninian's immediate family is substantially recoverable. Leith, Ayrshire and the Lothian and Lanark households have their own secure relationships. The weak points are the joins between these groups, not the existence of the people within them.",
@@ -209,9 +209,9 @@
           ]
         },
         {
-          "people": "Thomas Glasgow and William Glasgow, the weavers",
+          "people": "Thomas Glasgow in Edinburgh and William Glasgow in Leith",
           "status": "unresolved",
-          "evidence": "Thomas, weaver in Edinburgh, helps oversee the minor sons and writes the will; William, weaver in Leith, appears as a creditor. They are useful collateral candidates because of their names, places and roles around this household.",
+          "evidence": "Thomas, described as wryt in Edinburgh, oversees the sons, writes the will and gives security. William, weaver in Leith, is a creditor.",
           "limit": "Neither role says brother. Captain George Cock is also an overseer; an office held alongside a namesake is not a kinship formula. The adult creditor William must not silently be confused with Archibald's minor son William.",
           "sources": [
             "ARCHIBALD"
@@ -251,9 +251,9 @@
           ]
         },
         {
-          "people": "Geillis + Thomas Wilson; James, Isobell and Bessie Wilson",
+          "people": "Geillis and Thomas Wilson, with James, Isobell and Helen Wilson",
           "status": "unresolved",
-          "evidence": "Geillis's spouse Thomas acts for named executors James, Isobell and Bessie Wilson. The compressed words after James remain unresolved. Her estate owed money to James Glasgow in Stevenston, placing him in the same local economic network.",
+          "evidence": "Thomas acts for James, Isobell and Hellen Wilson, probably their children. Bessie appears in the wages. James Glasgow in Stevenston is a creditor.",
           "limit": "A tempting provisional reading of son was withdrawn after closer inspection. The executor group is clear; its exact kinship is not. The debt establishes the direction of the financial relationship, not ancestry.",
           "sources": [
             "GEILLIS"
@@ -272,7 +272,7 @@
           "people": "John of Saltcoats → Katherine and Agnes; widow Isobell Gray",
           "status": "confirmed",
           "evidence": "The 1637 testament repeatedly calls Katherine and Agnes John's lawful children and calls him their father. Isobell Gray is his widow; John Broune the sailor is cautioner.",
-          "limit": "The daughter is Agnes, not Mary. The record does not establish the widow's maternity. Do not import this household into the Glasgow-1030 and Jonet Mathie family merely because both men were sailors.",
+          "limit": "Isobell Gray is John’s widow and the presumed mother of Katherine and Agnes. Keep this household distinct from Glasgow-1030 and Jonet Mathie.",
           "sources": [
             "SALTCOATS"
           ]
@@ -332,7 +332,7 @@
           "people": "Andrew + Elizat Stevinsoun → Robert; daughters Marion, Jonet and Isobel",
           "status": "confirmed",
           "evidence": "Image 124 explicitly identifies Robert as Andrew's son begotten upon Elizat, his wife. The record also names the three daughters and a conditional provision if Elizat was pregnant. The will is dated 6 February 1597/8, followed by Andrew's death on 7 February; confirmation was 10 July 1598.",
-          "limit": "Robert's maternity is explicit here, unlike many widow-and-children clauses. The conditional unborn child is not a proved birth. The ScotlandsPeople index confirms Corstoun; the manuscript place remains provisionally read as Corsoun.",
+          "limit": "Elizat Stevinsoun is the mother of Robert and the presumed mother of Marion, Jonet and Isobel. The unborn child is conditional. The index gives Corstoun.",
           "sources": [
             "ANDREW",
             "EDINBURGHINDEX"
@@ -396,7 +396,7 @@
       "short_title": "Lanark and Quothquan",
       "period": "1650-1685 · separate deaths and court proceedings",
       "title": "Separate the Johns before building another generation",
-      "conclusion": "Quothquan is a valuable locality anchor, but it cannot erase three different probate histories. The 1650 sibling clause is particularly useful. Later executors and court officers must not be turned into sons simply because they manage a Glasgow estate.",
+      "conclusion": "Bessie and John are siblings in 1650. The 1662 estate names father and son, both John. Compare the younger John with Jonet’s husband in 1685.",
       "relationships": [
         {
           "people": "John in the 1650 case ↔ Bessie Glasgow, his sister",
@@ -408,10 +408,10 @@
           ]
         },
         {
-          "people": "John's 1662 case and William's 1673 case",
-          "status": "unresolved",
-          "evidence": "The renewed name audits distinguish the personal names from their probate roles. In particular, Thomas's description in the 1662 material is not a secure sonship clause; the William 1673 executor and caution names should be read in their procedural context.",
-          "limit": "Neither a sole executor nor a cautioner is automatically a child or sibling. Use the case audit for the revised readings rather than inherited tree labels.",
+          "people": "John Glasgow, his son John and probable second son James",
+          "status": "confirmed",
+          "evidence": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
+          "limit": "The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates. In 1673 Alexander Broun is the likely son-in-law of William of Quothquan.",
           "sources": [
             "LANARK1662",
             "WILLIAM1673"
@@ -420,7 +420,7 @@
         {
           "people": "John of Quothquan + widow Jonet, surname still under review",
           "status": "confirmed",
-          "evidence": "The 1685 original supplies a widow, Jonet, and identifies the estate's legal participants. William Wilkie is a procurator fiscal and William Watson a cautioner, not documented Glasgow relatives.",
+          "evidence": "Jonet was the widow in 1685. William Watson stood surety. The similar designations of the court officers on images 67 and 68 need comparison.",
           "limit": "The widow's surname remains qualified in the manuscript audit. No direct child or parent relationship has been recovered here; existing attached children are not confirmed by this testament.",
           "sources": [
             "QUOTHQUAN"
@@ -581,7 +581,7 @@
       "id": "GEILLIS",
       "title": "Geillis Glasgow,1603",
       "url": "/research/transcriptions/geillis-1603/#name-audit",
-      "detail": "Thomas Wilson, executors James/Isobell/Bessie Wilson, and estate debt to James Glasgow of Stevenston.",
+      "detail": "Thomas Wilson acts for James, Isobell and Hellen Wilson. James Glasgow of Stevenston is a creditor.",
       "access": "Both supplied original pages reread10Sep2026; compressed executor kinship wording remains unresolved."
     },
     {
@@ -637,8 +637,8 @@
       "id": "LANARK1662",
       "title": "John Glasgow,1662 confirmation",
       "url": "/research/transcriptions/john-lanark-1662/#name-audit",
-      "detail": "Separate John who died1661; Thomas descriptor and administrative roles considered in the name audit.",
-      "access": "Supplied original reread10Sep2026."
+      "detail": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
+      "access": "Images 138–139 examined again 12 December 2026."
     },
     {
       "id": "WILLIAM1673",

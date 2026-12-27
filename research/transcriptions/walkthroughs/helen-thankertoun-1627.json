@@ -14,6 +14,16 @@
       "explanation": "Her description of Peter as her husband comes immediately before the appointment. The court confirmation repeats the relationship.",
       "proves": "Peter Broun was Helen’s husband and sole executor.",
       "does_not_prove": "The appointment gives no parent for Helen or father for her son Thomas."
+    },
+    {
+      "id": "children",
+      "title": "Thomas and the gift to Jonet",
+      "page_label": "Register image 966, earlier legacies",
+      "original": "[…] my sone Thomas […] / […] my [dochter?] / Jonet […]",
+      "reading": "Helen leaves a gift to her son Thomas and appears to name a daughter Jonet.",
+      "explanation": "The probable relationship precedes Jonet’s name across a line break. The surnames are harder to read. Stevin and Spence are possibilities.",
+      "proves": "Thomas was Helen’s son.",
+      "does_not_prove": "The wording leaves the father’s identity and Jonet’s relationship open."
     }
   ],
   "evidence_basis": "original",
@@ -28,7 +38,14 @@
     "children": [
       {
         "name": "Thomas [surname uncertain]",
-        "relationship": "son"
+        "relationship": "son",
+        "evidence_step": "children"
+      },
+      {
+        "name": "Jonet [surname uncertain]",
+        "relationship": "possible daughter",
+        "status": "uncertain",
+        "evidence_step": "children"
       }
     ],
     "other_kin": []
@@ -44,7 +61,13 @@
       "name": "Thomas [surname uncertain]",
       "role": "son",
       "status": "explicit",
-      "evidence_step": "helen-thankertoun-1627-kin"
+      "evidence_step": "children"
+    },
+    {
+      "name": "Jonet [surname uncertain]",
+      "role": "Possible daughter",
+      "status": "uncertain",
+      "evidence_step": "children"
     }
   ]
 }

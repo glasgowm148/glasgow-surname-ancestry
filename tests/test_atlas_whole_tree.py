@@ -6,7 +6,8 @@ from pathlib import Path
 from tests._generated_data import requires_generated_data
 
 from tools.approved_restorations import approved_document, documentary_renderer, entries, source, usable_tester_panel
-from tools.atlas_whole_tree import LOCATION_JS, MARKER, PATCHES, TREE_JS, whole_tree_renderer
+from tools.atlas_birth_range import YEAR_JS
+from tools.atlas_whole_tree import LOCATION_JS, MARKER, PATCHES, TREE_JS, _whole_tree_base, whole_tree_renderer
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -22,7 +23,7 @@ class WholeTreeRendererTest(unittest.TestCase):
     def test_every_patch_applies_to_the_approved_source(self):
         for old, _ in PATCHES:
             self.assertEqual(self.original.count(old), 1, old[:70])
-        page = documentary_renderer(usable_tester_panel(self.original))
+        page = _whole_tree_base(usable_tester_panel(self.original))
         for _, new in PATCHES:
             self.assertIn(new, page)
         self.assertIn(MARKER, page)
@@ -88,6 +89,34 @@ class WholeTreeRendererTest(unittest.TestCase):
 class WholeTreePassThroughTest(unittest.TestCase):
     def test_pages_without_the_canopy_pass_through(self):
         self.assertEqual(whole_tree_renderer('const x=1;'), 'const x=1;')
+
+    @unittest.skipUnless(shutil.which('node'), 'requires Node.js')
+    def test_birth_range_is_inclusive_and_resets_both_limits(self):
+        result = subprocess.run(['node'], input=YEAR_JS + r'''
+const assert = require('node:assert/strict');
+const state = {maxYear:2030};
+const document = {getElementById: () => null};
+const $ = () => null, hideTooltip = () => {}, canopyDirty = () => {};
+const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+const P = new Map(Object.entries({older:1899, first:1900, last:1920, later:1921, undated:0}));
+const yearNum = y => y;
+const shown = () => [...P.keys()].filter(id => yearShown({id,displayYear:1920}));
+assert.deepEqual(shown(), [...P.keys()]);
+setMinYear(1900);
+assert.deepEqual(shown(), ['first','last','later']);
+setMaxYear(1920);
+assert.deepEqual(shown(), ['first','last']);
+assert.equal(birthRangeLabel(), 'Born 1900–1920');
+setMinYear(1921);
+assert.equal(state.maxYear, 1921);
+assert.deepEqual(shown(), ['later']);
+setMaxYear(1900);
+assert.deepEqual(shown(), ['first']);
+setBirthRange(null, YEAR_MAX);
+assert.equal(birthRangeLabel(), 'All years');
+assert.deepEqual(shown(), [...P.keys()]);
+''', text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
 
 
 class BranchLocationTest(unittest.TestCase):

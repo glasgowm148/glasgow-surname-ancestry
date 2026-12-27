@@ -5,6 +5,50 @@ from tools import catalogue_machine_data as machine
 
 
 class SelectedDossierTests(unittest.TestCase):
+    def test_discovery_catalogue_description_of_unexamined_journal_is_derivative(self):
+        url = 'https://discovery.nationalarchives.gov.uk/details/r/C10568938'
+        title = "ADM 101/103/1/1, catalogue description. The original journal has not been examined."
+        nearby = [("The original journal was examined.", url, "original"),
+                  (title, "https://example.com/details/r/C10568938", "original"),
+                  (title, url, "derivative")]
+        for description, source_url, expected in nearby:
+            with self.subTest(description=description, url=source_url):
+                person = {'wikitree_evidence': [{'profile_id': 'Glasgow-4550', 'sources': [
+                    {'citation': description, 'urls': [source_url]}]}]}
+                self.assertEqual(machine._profile_source_evidence(person)[0]['source_quality'], expected)
+
+    def test_explicit_index_preserves_negation_scope_across_phrase_variants(self):
+        url = 'https://www.ancestry.co.uk/search/collections/62624/records/214557'
+        variants = (
+            ('Index transcription. The original page has not been inspected.', 'derivative'),
+            ('Index transcript; original register uninspected.', 'derivative'),
+            ('Transcription of the index; the original image was never viewed.', 'derivative'),
+            ('Index abstract only; no original record was consulted.', 'derivative'),
+            ('Index transcript; not checked against the original entry.', 'derivative'),
+            ('Index transcript initially. Original register image later examined.', 'original'),
+            ('Index transcript; original page not examined, then original register inspected in person.', 'original'),
+            ('Book of original records. The original page has not been inspected.', 'original'),
+        )
+        for title, expected in variants:
+            with self.subTest(title=title):
+                self.assertEqual(machine._profile_citation_quality(title, url), expected)
+
+    def test_full_build_preserves_pending_documentary_hold_for_dashboard(self):
+        basis = {'latest_birth_year': 1650, 'source_url': 'https://archive.example/record'}
+        person = dict(catalogue_id='record-parent', name='Ada Fable', profile_ids=[], records=[],
+                      wikitree_evidence=[], pending_profile_creation=True, creation_ready=False,
+                      creation_status='identity_hold', creation_historical_basis={**basis, 'internal': 'omit'})
+        with patch.object(machine, '_relationship_assessments', return_value=[]), \
+                patch.object(machine, '_research_plans', return_value={}):
+            dossiers, _ = machine.build_machine_models([person])
+        row = dossiers['record-parent']
+        self.assertIs(row['pending_profile_creation'], True)
+        self.assertIs(row['creation_ready'], False)
+        self.assertEqual(row['creation_status'], 'identity_hold')
+        self.assertEqual(row['historical_basis'], basis)
+        self.assertEqual(machine.creation_metadata({**person, 'profile_ids': ['Fable-1']}), {})
+        self.assertEqual(machine.creation_metadata({**person, 'pending_profile_creation': False}), {})
+
     def test_unlinked_record_identity_is_not_a_wikitree_profile_url(self):
         for ident in ('record-ancestry-glasgow-6c9f95c319c0', 'record-george-mureistoun-1586'):
             with self.subTest(ident=ident):

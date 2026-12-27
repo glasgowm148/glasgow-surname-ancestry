@@ -1,8 +1,14 @@
 # Findings: Glasgow-4092
 
-Last updated: 2026-10-07
+Last updated: 2026-12-13
 
 ## Current conclusion
+
+**13 December 2026.** In the [sworn petition, § IV, scan p. 3](https://www.wikitree.com/photo/jpg/Glasgow-4090), Hiram Walworth calls Ann McClelland a deceased sister of [Nancy Glasgow](/people/glasgow-4070.html). He knew neither the names nor the addresses of her children. On [p. 2](https://www.wikitree.com/photo/jpg/Glasgow-951-2) he names [John of Lisnagaver](/people/glasgow-867.html) as Nancy’s brother. John’s [1846 marriage, entry 13](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf) names his father as [John Glasgow, farmer](/people/glasgow-4090.html). The siblings probably shared that father. The petition does not distinguish full siblings from half siblings.
+
+The earlier 88% assessment relied in part on the Scottish records of Andrew McClelland’s family. The executor calls Ann a sister directly. That takes the estimate for the woman in the petition to **90%**. Identifying her as Andrew’s wife is still a separate, probable conclusion.
+
+## Earlier assessment, October 2026
 
 Current father assessment (22 October 2026): **88% (probable)** for [Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090). Selected father-profile identity and paternal relationship; maternal identity is separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -56,3 +62,17 @@ Next useful test: Compare full probate kinship wording with the Irish siblings�
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [The Plattsburgh Sentinel, 26 February 1892, p. 6. newspaper page (https://www.nyshistoricnewspapers.org/?a=d&d=plts18920226-01.1.6); also printed in The Plattsburgh Republican, 23 January–13 February 1892.](https://www.nyshistoricnewspapers.org/?a=d&d=plts18920226-01.1.6)
+
+### 2026-12-13: the McClelland children named in Nancy's estate
+
+Clinton County Surrogate’s Court, Nancy Glasgow estate, family correspondence, statement of Ann and Mary McClelland to the surrogate, Balnamore, County Antrim, 7 March 1892, original court copy scan p. 10 inspected. Ann and Mary of Balnamore and Robert of Cheapside Street, Glasgow, are named as children of Ann McClelland, sister of the deceased Nancy. The two women make their marks; James Neill of Church Street, Ballymoney, witnesses. The letter lists these three as still alive, not every historical child. The number of Robert's Glasgow address may differ from Robert Dysart's 4 February list; only the street is used. The statement does not name Andrew, give the older Ann’s own residence, or independently identify her father.
+
+This strengthens identification of the Irish sister with the mother of the Glasgow-resident Robert in the Scottish marriage index. It supplies names for the daughters but not enough for safe profile matches or creation in this pass. Added and verified the fully cited statement on the owned live Glasgow-4092 profile, replacing the ‘no son named in connection with Nancy’ caveat; no structured vitals, certainty or family links changed.
+
+Checked the OCR of the [1891–1892 Post-Office annual Glasgow directory](https://archive.org/stream/postofficeannual00glas/postofficeannual00glas_djvu.txt), p. 693 Cheapside Street and alphabetical McClelland/McLelland variants. The street list jumps from 45 to 71 on the odds and from 50 to 4 on the evens; neither possible house no. 42 nor 47 appears. The Robert namesakes found in OCR have other addresses or occupations. This directory is selective; not a negative census result or reason to alter the manuscript wording.
+
+For the younger Ann and Mary, the original 1901 and 1911 Seacon electoral division indexes, including Ballinamore Town, yielded no matching pair. The [1901 Ballee Mary Ann McClelland](https://api-census.nationalarchives.ie/census/image/nai000268522.pdf) signs her own return, unlike the mark on the 1892 letter; in [1911](https://api-census.nationalarchives.ie/census/image/nai001358338.pdf) and [1915 death no. 71](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1915/05283/4467687.pdf) her family associates include niece Lizzie Giffen. [Lizzie's original birth no. 157](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1878/02945/2078770.pdf) identifies Hugh and Jane McClelland, whose [marriage no. 80](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1875/11190/8100620.pdf) gives Jane's father a farmer, unlike the known carpenter in this branch. A different family is likelier, but literacy may change and the mother's family is not exclusively resolved. No new profile edit from this check.
+
+The witness James Neill of Church Street is very likely the locally documented retired constable. His [1880 marriage no. 72](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1880/11023/8030752.pdf) places his bride Sarah Martin at Church Street; the [1886 birth of his son, no. 454](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1886/02595/1958468.pdf) and [Sarah's 1896 death, no. 58](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1896/05909/4677160.pdf) place James there on either side of the 1892 letter. The originals name no link to the McClellands and do not show that he witnessed in an official capacity. Local only.
+
+The National Records of Scotland [1891 Glasgow street index, PDF p. 32](https://www.nrscotland.gov.uk/media/fvyh0pmr/1891-glasgow.pdf#page=32) and [1881 index, PDF p. 32](https://www.nrscotland.gov.uk/media/hbahyep4/1881-glasgow.pdf#page=32) put Cheapside Street in district 644/10, enumeration books 11–12 in both years. Index only, not proof that Robert was there at either census. The relevant images and a signed-out census match for Robert and Martha were not established. No matching Ballymoney civil death index result for the younger Mary or Ann (including surname variants) in the bounded 1892–1901 check, which does not exclude travel or a married surname.

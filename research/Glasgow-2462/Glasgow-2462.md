@@ -12,18 +12,26 @@ August and baptised 21 August 1639 at Inveresk, son of Thomas Glasgow and Agnes
 Thomson; archive reference OPR 689/1, item 1, record
 SCOT/OPR/BAP/4437421 (accessed 3 September 2026).</ref>
 
-The Inveresk and Musselburgh parish material records the following children
-of Thomas Glasgow and Agnes Thomson:<ref name="InvereskFamily">Old Parish
-Registers, Inveresk and Musselburgh, Midlothian, Scotland, OPR 689/1, frame
-259, entries for children of Thomas Glasgow and Agnes Thomsone.</ref>
-
-* [[Glasgow-2460|Agnes Glasgow]], baptised 27 July 1634;
-* [[Glasgow-2461|Thomas Glasgow]], baptised 6 August 1637;
-* William, born 20 August and baptised 21 August 1639;<ref name="WilliamBaptism" />
-* [[Glasgow-3049|Marione Glasgow]], baptised 18 December 1642; and
-* [[Glasgow-3050|Margaret Glasgow]], baptised 16 November 1643.
+The same parents are named in the Inveresk entries for [[Glasgow-2461|Thomas]] in 1637 and [[Glasgow-3049|Marione]] in 1642.<ref>National Records of Scotland, Old Parish Registers, births and baptisms, Inveresk and Musselburgh 689, 10/300, FR259. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Thomas Glasgow, 6 August 1637, Thomas Glasgow and Agnes Thomsone.</ref><ref>National Records of Scotland, Old Parish Registers, births and baptisms, Inveresk and Musselburgh 689, 20/23, FR376. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Marione Glasgow, 18 December 1642, Thomas Glasgow and Agnes Thomson.</ref> The 1634 entry for [[Glasgow-2460|Agnes]] names only Thomas.<ref>National Records of Scotland, Old Parish Registers, births and baptisms, Inveresk and Musselburgh 689, 10/251. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Agnes Glasgow, 27 July 1634, Thomas Glasgow.</ref>
 
 == Research Notes ==
+The records identify the father by name. His identification with the child baptised in Glasgow in 1612 or the father recorded at Linlithgow remains uncertain.
+
+The 16 November 1643 entry sometimes assigned to [[Glasgow-3050|Margaret Glasgow]] of Inveresk was recorded in Glasgow for [[Glasgow-1524|Margaret]], daughter of William Glasgow and Bessie Howie.<ref>National Records of Scotland, Old Parish Registers, births and baptisms, Glasgow 644/1, 30/360. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Margaret Glasgow, 16 November 1643, Wm. Glasgow and Bessie Howie.</ref> A separate Inveresk entry would be needed to identify Margaret as a child of Thomas and Agnes.
+
+=== Possible children at Polwarth ===
+The Polwarth baptism indexes for [[Glasgow-3362|Elizabeth Glasgow]] in 1656
+and [[Glasgow-1605|William Glasgow]] in 1658 each name their father only as
+William Glasgow.<ref name="ElizabethPolwarth">“Scotland, Births and Baptisms,
+1564-1950,” FamilySearch database,
+[https://www.familysearch.org/ark:/61903/1:1:XYL3-24Q Elizabeth Glasgow], 17
+August 1656, Polwarth.</ref><ref name="WilliamPolwarth">“Scotland, Births and
+Baptisms, 1564-1950,” FamilySearch database,
+[https://www.familysearch.org/ark:/61903/1:1:XTBH-RJS William Glasgow], 4
+April 1658, Polwarth.</ref> Neither index identifies the father as this
+Inveresk man, and no reviewed marriage, residence or occupational record
+bridges the two places. A record placing the Inveresk William in Polwarth would help test both identifications.
+
 === Selected uncertain family — 16 October 2026 ===
 
 Two possible adult identities of the already attached Polwarth child are now placed under this William with very low confidence. No distinct extra sons are established.
@@ -37,28 +45,6 @@ The weakest stage is the proposed father’s identity. [[Glasgow-2462]] was born
 The Polwarth child could be a different man from the Cavers Covenanter, and the Covenanter could be different from the late family history’s William. The Hawick father [[Glasgow-2731]] in 1692 and Cavers groom [[Glasgow-3587]] in 1708/09 remain competing later identities for the Covenanter; neither is newly equated with him. The attached [[Glasgow-3370]] entry in 1694 does not independently establish the Polwarth man as her father. If later Scottish records identify the Covenanter continuously there, the family history’s permanent Irish settlement would need reconsideration. Other Scottish William candidates and the possibility that the late ancestor account is mistaken remain open. A missing contemporary Irish bridge is not an exclusion, but the combined identification is especially uncertain. No surname or Y-DNA grouping supplies these missing generations.
 
 Two very uncertain local father hypotheses are selected from existing research; no new original inspection, certain relationship, identity merge or live WikiTree save. Existing child/adult records, vital fields, attached relatives and their grades remain unchanged. Connectivity counts retained profile accounts, including possible duplicates, and describes the selected model rather than a proved pedigree. [https://glasgow.phenotype.dev/branches/early-scottish-records/#polwarth-cavers-ulster-working-family Full selected model, competing families and source limits]. <ref>Existing reviewed records and public profile citations: [https://www.familysearch.org/ark:/61903/1:1:XTBH-RJS Polwarth William, 4 April 1658, father William: FamilySearch baptism index XTBH-RJS]; [https://www.familysearch.org/ark:/61903/1:1:XYL3-24Q Polwarth Elizabeth, 17 August 1656, father William: FamilySearch index XYL3-24Q]; [https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4437421&tab=this Inveresk William, born 20 August and baptised 21 August 1639, Thomas/Agnes: reviewed Findmypast transcript OPR 689/1]; [https://www.findmypast.co.uk/transcript?id=GBPR%2FCOVENANT%2F028558&tab=this Cavers William, examination June 1679, servant at Ormistoun: reviewed Findmypast transcript JC39/22]; [https://www.findmypast.co.uk/transcript?id=GBPR%2FCOVENANT%2F028560&tab=this Ormistoun William, October 1684 servant list: reviewed Findmypast transcript PC8/8 and PC12/9A]; [https://archive.org/details/cloudofwitnesses00edin A Cloud of Witnesses, 1714, banished-prisoner list pp.274–276; early derivative source]; [https://www.wikitree.com/photo/pdf/Glasgow-590 William Melanchthon Glasgow, History of the Glasgow Family, pp.1–2 and 5; late descendant tradition]; [https://en.wikisource.org/wiki/Page:Annals_of_Augusta_County.djvu/21 Waddell, Annals of Augusta County, 1886 p.5 note 1; late blanket Ulster claim]; [https://archive.org/stream/annalsofaugustac00wadd/annalsofaugustac00wadd_djvu.txt Waddell, revised Annals, 1902 p.8; some survivors, neither Glasgow named]; [https://ulster-scots.com/wp-content/uploads/2023/11/USCN-Covenanters-in-Ulster-Tabloid.pdf Holden and Thompson, The Covenanters in Ulster, pp.6–7; modern secondary associate/route evidence]. These are derivative indexes, reviewed transcripts and later historical accounts; the adult identities remain uncertain.</ref>
-
-
-=== Current evidence assessment ===
-
-The cached biography linked William's father through [[Glasgow-2459]]; that ID
-resolves to the currently attached [[Glasgow-1103|Thomas Glasgow]]. This draft
-uses the current profile ID and does not imply a second father.
-
-==== Attached Polwarth children ====
-The Polwarth baptism indexes for [[Glasgow-3362|Elizabeth Glasgow]] in 1656
-and [[Glasgow-1605|William Glasgow]] in 1658 each name their father only as
-William Glasgow.<ref name="ElizabethPolwarth">“Scotland, Births and Baptisms,
-1564-1950,” FamilySearch database,
-[https://www.familysearch.org/ark:/61903/1:1:XYL3-24Q Elizabeth Glasgow], 17
-August 1656, Polwarth.</ref><ref name="WilliamPolwarth">“Scotland, Births and
-Baptisms, 1564-1950,” FamilySearch database,
-[https://www.familysearch.org/ark:/61903/1:1:XTBH-RJS William Glasgow], 4
-April 1658, Polwarth.</ref> Neither index identifies the father as this
-Inveresk man, and no reviewed marriage, residence or occupational record
-bridges the two places. Preserve the current relationships as uncertain while
-seeking that bridge; do not detach either child unless the evidenced
-replacement father is ready to attach.
 
 == Sources ==
 <references />

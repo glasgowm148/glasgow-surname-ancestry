@@ -193,6 +193,51 @@ class GlasgowMigrationFixture(unittest.TestCase):
                 workbench_migrate.Migration(project, self.source, ["Harrow-14"]).run(["profiles", "records"])
             self.assertEqual(project.store.all("SELECT path FROM asset"), [])
 
+    def test_studies_link_known_people_without_creating_identities_from_artwork(self) -> None:
+        self.migrate()
+        with open_project(self.project) as project:
+            selected = workbench_migrate.Migration(project, self.source)
+            story = {"map": {"source": "Images/The_Crossroads-1.png"},
+                     "chapters": [{"body": ["[Isaac](/people/harrow-14.html)"]}],
+                     "clusters": [{"people": ["harrow-357", "unknown-2"]}]}
+            ids = selected.study_people(story)
+            expected = [selected.research.find_external("wikitree", name)[0] for name in ("Harrow-14", "Harrow-357")]
+            self.assertCountEqual(ids, expected)
+            self.assertFalse(selected.research.find_external("wikitree", "Crossroads-1"))
+
+    def test_selected_study_tracks_revisions_and_protects_independent_work(self) -> None:
+        relative = "tools/study_stories/selected.json"
+        story = {"id": "selected", "standfirst": "Original", "reviewed": "2026-10-15", "chapters": []}
+        write(self.source, relative, story)
+        write(self.source, "tools/study_stories/other.json", {"id": "other"})
+        key = stable_id("std", "glasgow", "selected")
+        with open_project(self.project, create=True) as project:
+            def run(*names):
+                return workbench_migrate.Migration(project, self.source, study_ids=list(names)).run(["studies"])
+
+            with self.assertRaises(ValueError):
+                run("selected", "../other")
+            self.assertIsNone(project.store.get("study", key))
+            run("selected")
+            self.assertIsNone(project.store.get("study", stable_id("std", "glasgow", "other")))
+            story.update(standfirst="Revised", reviewed="2026-12-24", chapters=[{"body": ["Checked"]}])
+            write(self.source, relative, story)
+            self.assertFalse(run("selected")["conflicts"])
+            self.assertFalse(run("selected")["steps"]["studies"])
+            row = project.store.get("study", key)
+            self.assertEqual(row["summary"], "Revised")
+            self.assertEqual(row["updated_on"], story["reviewed"])
+            self.assertEqual(json.loads(row["extra_json"])["legacy"], story)
+            versions = project.store.all("SELECT id, supersedes_id FROM asset WHERE path=? ORDER BY rowid",
+                                         (relative,))
+            self.assertEqual(len(versions), 2)
+            self.assertEqual(versions[1]["supersedes_id"], versions[0]["id"])
+            with project.store.write(actor="reviewer", tool="test") as tx:
+                tx.update("study", key, {"summary": "Independent"}, expected_revision=row["revision"])
+            write(self.source, relative, {**story, "standfirst": "File changed"})
+            self.assertEqual(len(run("selected")["conflicts"]), 1)
+            self.assertEqual(project.store.get("study", key)["summary"], "Independent")
+
     def test_a_changed_file_is_registered_as_a_new_version_of_the_old(self) -> None:
         write(self.source, "research/Harrow-14/presentation.json", {"evidence_questions": []})
         self.migrate()

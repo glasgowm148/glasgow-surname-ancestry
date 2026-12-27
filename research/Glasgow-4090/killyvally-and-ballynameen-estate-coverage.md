@@ -1,0 +1,5 @@
+# Killyvally and Ballynameen: not a single estate search
+
+14 December 2026. Signed-out printed Griffith's Valuation checked by reviewer, 1859, Coleraine Union, Desertoghil parish. [Ballynameen p. 45, lot 6](https://griffiths.librariesireland.ie/page/180057) lists Lady Garvagh as **occupier** of the 5a 2r 20p plantation, with the carry-forward lessor Nathaniel Alexander, confirmed by [exact record 848404](https://griffiths.librariesireland.ie/record/848404). [Killyvally p. 46](https://griffiths.librariesireland.ie/page/180058) has Alexander M'Alister occupying the lot 1 corn mill under Nathaniel Alexander, Neal O'Kane at 2 A/B under Lady Garvagh, and Lady Garvagh in fee at 8 A/B. [P. 47](https://griffiths.librariesireland.ie/page/180059) lists Lady Garvagh as lessor for lots 27–32 and Nathaniel Alexander for 33, 34a and 36.
+
+The 1859 titles are not evidence of title or occupation in 1796. Later interests divided among both parties defeat the assumption that one estate archive suffices for the entire townland and distinguish the mill in particular. No link to the 1796 John Glasgow or to Samuel of Lisnagaver. No edit.

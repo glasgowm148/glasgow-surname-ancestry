@@ -2,9 +2,13 @@
 
 ## Current conclusion
 
+**15 December 2026.** The [debt account](/research/transcriptions/john-lanark-1650/) mentions the goods of the late [Thomas Glasgow of Quothquan](/people/glasgow-4554.html). Neither his relationship to John nor the full reading of the abbreviated name W[?] Glasgow is established.
+
+**12 December 2026.** The current uncertain father link is to [James, weaver at Quothquan](/people/glasgow-3910.html). If the John named by the weaver’s widow in CC14/5/2, images 930–931, was the 1650 testator, his mother was Margaret Threipland. Margaret Graham is a different proposed mother. The 1650 testament identifies [Bessie Glasgow](/people/glasgow-4547.html) as his sister without naming their parents. The two sibling statements in CC14/5/5, images 65–66, identify her as the executrix at Quothquan. Her WikiTree account and John’s were linked on 15 December 2026. A record naming Bessie with William or with the Threiplands would test the identification.
+
 **30 November 2026.** The selected working father for John of Quodquen, who died in April 1650, is [James Glasgow, the Quodquen weaver](/people/glasgow-3910.html), uncertain. James’s confirmation names a Glasgow son whose forename may read [Jo…], and John’s household is documented in the same locality. John’s own testament names his lawful sister Bessie and does not identify their parents. Margaret Threipland’s maternity remains unknown. [Stephen Glasgow](/people/glasgow-1029.html) remains an unselected uncertain alternative; the earlier Stephen-based sibling reconstruction remains conditional. The earlier Mid Calder and Montfoid occurrences are uncertain identity comparisons and do not independently establish this John’s age. [James’s testament](/research/transcriptions/james-quothquan-1624/) · [John’s testament](/research/transcriptions/john-lanark-1650/).
 
-Reviewed: 2026-10-18. **The former selected father route to Easter Newtoun John-3610 remains an unselected uncertain alternative, 28%; James-991 is preferred at 40%. The October assessment kept his Stephen hypothesis at 22% and his proved sister Bessie at 99%.**
+Earlier assessment of 18 October 2026, superseded on 30 November 2026. **The former selected father route to Easter Newtoun John-3610 remains an unselected uncertain alternative, 28%; James-991 is preferred at 40%. The October assessment kept his Stephen hypothesis at 22% and his proved sister Bessie at 99%.**
 
 Prefer James Glasgow-991 as the possible working father of the Easter Newtoun adult John Glasgow-3610 at 40% subjective confidence, through the adult’s possible identity with John Glasgow-1084, the Mid Calder child of 1616. The 1616 index names James as father. The existing 1616-child account already carries the specific later-family attribution to Annah and the proposed 1642 Porteous marriage and 1643 Edinburgh child. The inspected 1649 and 1652 transcripts now place the named father Johne at Easter Newtoune/Easter Newtoun, supporting one adult household. This makes the existing 1616-family comparison a more economical preferred reconstruction than the 1608 route: the latter requires both the 1608 child’s identification with this adult and the identification of his named Mid Calder father with the Quothquan testator John-3296. Neither route is proved. The inherited Annah attribution is not independent corroboration of the new residence reading.
 
@@ -48,11 +52,7 @@ and generation, but the record does not bridge Montfoid in Ayrshire to
 Quothquan in Lanarkshire. Present the 1610 occurrence as an uncertain earlier
 identity rather than a proved movement.
 
-Glasgow-3608 now also redirects to this profile. That former profile represented
-the father named in Mid Calder baptisms of Jhone in 1608 and William in 1609.
-The baptisms prove those local father-child pairs but do not identify the father
-with the Montfoid or Quodquen man. Preserve both children only as uncertain
-relationships and keep the three-place identity problem explicit.
+Private family details withheld.
 
 Father assessment: **Stephen Glasgow-1029 is attached as uncertain**. The 1650
 testament identifies John's sister but names neither parent, and no inspected
@@ -67,9 +67,7 @@ record bridges the Quodquen household to Stephen's family.
 | Same live capture | Structured data still gives death 1649 at Carluke and attaches Glasgow-3019 as son. | Inconsistent with the profile's cited evidence. |
 | Francis J. Grant, ed., *Commissariot Record of Glasgow*, [p. 426](https://archive.org/details/scottishrecordso07scotuoft/page/n435/mode/1up) and cross-reference [p. 196](https://archive.org/details/scottishrecordso07scotuoft/page/196/mode/1up) | Bessie Robertson, spouse of John Glasgow in Montfoid, was indexed on 17 August 1610. | Direct spouse and locality evidence for the Montfoid man; identity with the 1650 Quothquan John remains inferred. |
 
-
 ## WikiTree update instructions
-
 
 ### Suggested additions
 
@@ -160,24 +158,21 @@ Add the record as supporting evidence while preserving all existing sources and 
 <!-- repo-integration-audit-2026-10-07:L16-016 -->
 ## Source findings — Mid Calder baptism citations and duplicate caution, 7 October 2026
 
-The two Mid Calder baptisms carried into this profile by the Glasgow-3608 merge are indexed as Jhone Glasgow, 1608, father Jhone Glasgow ([FamilySearch X1BL-X8B](https://familysearch.org/ark:/61903/1:1:X1BL-X8B)), and William Glasgow, baptised 24 December 1609, son of Jhone Glasgow ([FamilySearch X1B2-3LV](https://www.familysearch.org/ark:/61903/1:1:X1B2-3LV)). Derivative indexes; no bridge to the 1650 Quodquen man.
+Private family details withheld.
 
 [Glasgow-1561](https://www.wikitree.com/wiki/Glasgow-1561), John Glasgow of nearby Linlithgow, is a duplicate candidate only; similar name, date and region do not justify another merge without an identity bridge.
 
 Recorded in `research/Glasgow-3296/Glasgow-3296.md` (2026-09-07); carried into this file on 7 October 2026.
 
-
 ## Linlithgow John comparison — 15 October 2026
 
-[Glasgow-1561](https://www.wikitree.com/wiki/Glasgow-1561) is the compatible existing father represented by Linlithgow baptisms in 1613, 1617 and 1622. The former Glasgow-3608 now resolves here, as rechecked through the live public API. Mid Calder 1608/1609 and Linlithgow 1613–1622 permit one career, but the inspected indexes supply no common wife, occupation or holding. The two John baptisms,1608 and 1617, need original-page and household comparison. No merger, paternal connection or certainty upgrade is made. See [the full comparison](../Glasgow-1561/findings.md); the Montfoid and Quothquan identities remain qualified above.
-
+Private family details withheld.
 
 ## Selected working descendants —15 October2026
 
 - [John Glasgow of Kirknewton](/people/glasgow-3610.html) is now a selected **uncertain** son in the local working model. The older John already represents the father named in Mid Calder baptisms1608–1609. His son John-1086, baptised1608, is a viable earlier identity for the adult John who had children in neighbouring Kirknewton/East Calder1646–1650: age38 at the1646 birth is straightforward. Select the older John as working father of3610 on that local and chronological reconstruction. Keep the two son profiles separate while testing their possible identity. Alternatives remain in the child’s account.
 
 [Working-model reasoning](/branches/early-scottish-records/#selected-working-joins). No new proof or shared mother is claimed; earlier interpretations remain in their recorded context.
-
 
 ## Earlier working family — 16 October 2026
 
@@ -194,18 +189,15 @@ The route depends both on the proposed James–John brotherhood and on John’s 
 - [Glasgow protocol 2431, 25 June 1582: Stephen and spouse Margaret Grahame](https://archive.org/details/abstractsofproto08glas/page/56/mode/2up)
 - [John Glasgow of Quothquan: existing CC14/5/5 transcription and 27 May 1650 confirmation review](https://www.wikitree.com/wiki/Glasgow-3296)
 
-
 ## Surviving identity alternative — 16 October 2026
 
 James Glasgow-3332 remains a surviving cross-profile identity alternative for the 1624 Quothquan weaver. Its circa-1634 birth is an unsupported estimate and cannot by itself exclude that earlier man. Identification with the distinct weaver indexed at Back of Lindsaylands in 1680 would exclude a death before 1624 if established, but that later identity is itself only possible. Retain Glasgow-3910 as the record-defined 1624 account for the selected uncertain family; do not merge the profiles or transfer Glasgow-3332’s unproved parent and child attachments. Those existing family fields remain unchanged, and the proposed Stephen placement is an alternative to that account’s current pedigree. [Working family comparison](/branches/early-scottish-records/#quothquan-working-family).
-
 
 ## Bessie executrix: bounded candidate audit — 17 October 2026
 
 The local public catalogue and live WikiTree Bessie/Elizabeth Glasgow searches retain compatible Glasgow/Leith child profiles: [Bessie-3361](https://www.wikitree.com/wiki/Glasgow-3361), [Elizabeth-1091](https://www.wikitree.com/wiki/Glasgow-1091), [Bessie-1092](https://www.wikitree.com/wiki/Glasgow-1092) and [Elizabeth-1517](https://www.wikitree.com/wiki/Glasgow-1517). These could be the later executrix; their recorded fathers are alternatives to Stephen if identity is established. The older John estimate is not a sufficient reason to exclude them. More weakly fitting candidates and the concrete exclusions are retained in the [single complete HOLD draft](../../surname-research/new-people/1650_Scotland_Lanark_Bessie_Glasgow.md). No candidate is selected and no new WikiTree person is claimed necessary.
 
 Search scope: `searchPerson`, Bessie/Elizabeth + Glasgow, pages 0/100/200, 236/295 results respectively; public non-living historical candidates received biography reads, with an additional direct read for Elizabethe Glasgow-1091. The review used CC14/5/5 images 65–66 as already transcribed in `research/transcriptions/originals-2026-09-10-reread/john-lanark-1650.json`; no new original reading is claimed. The birth boundary is before 1650, with birthplace and death unknown. Bessie's own Quothquan residence and documented sibling relationship can be published while the profile identity remains open.
-
 
 ## Working ancestry reassessment — 18 October 2026
 

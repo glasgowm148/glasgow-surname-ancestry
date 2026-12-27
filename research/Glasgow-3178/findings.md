@@ -2,13 +2,22 @@
 
 ## Current conclusion
 
+**27 December 2026.** The Glasgow register index gives 4 March 1628 for Agnes Glasgw, wife of Johnne Logane, a trumpmaker in Stevenston. The supplied ScotlandsPeople entry confirms the reference CC9/7/22. The 2 September entry in that volume belongs to Jonet Glasgw, wife of George Logane. The Stevenston parish account reports that the commissary record put Agnes’s death in 1627. It matches both her husband and his unusual occupation. The account explains that the local instrument makers made jaw harps. It places the couple in Stevenston without identifying their house as Piper Heugh. The account reports what its author read in the same estate record that was indexed later. It is good evidence for 1627, subject to checking the death clause. The secure limit remains 4 March 1628. No parent or sibling is established.
+
+[Francis J. Grant, Glasgow testaments, p. 195, Agnes and Geillis Glasgow](https://archive.org/details/scottishrecordso07scotuoft/page/195/mode/1up) · [Francis J. Grant, Glasgow testaments, p. 196, Katherine Glasgow and Thomas Weir](https://archive.org/details/scottishrecordso07scotuoft/page/196/mode/1up) · [ScotlandsPeople, Glasgow Commissary Court, Agnes Glasgw, CC9/7/22, indexed 4 March 1628](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills) · [New Statistical Account of Scotland V, Stevenston, p. 453, Piper Heugh](https://archive.org/details/b21365805_0005/page/453/mode/1up)
+
+The witness list at John Bell’s installation leaves a gap before Glasgow among the elders. Robert Cunyngham, named in the same witness list, is described as minister at Holywood in Ireland. Reid dates his admission to the ministry to 9 November 1615. Broun’s printed text says Sunday 28 January 1613. That day was a Thursday under the calendar then in use. In 1616 the date fell on Sunday and matched the two stated regnal years, 49 and 13. The preceding and following instruments are dated 3 and 31 January 1616. The Fasti gives 28 January 1613, although it dates Bell’s royal presentation later that year. The witness’s office independently favours 28 January 1616. The missing forename prevents an identification with either James, or with another particular Glasgow. The entry is a parish comparison only.
+
+[Robert Broun, protocol XXXII, p. 191, date and regnal years](https://archive.org/details/archologicaland05unkngoog/page/n218/mode/1up) · [Broun, p. 192, the witnesses at Stevenston](https://archive.org/details/archologicaland05unkngoog/page/n219/mode/1up) · [James Seaton Reid, History of the Presbyterian Church in Ireland I, p. 95, Robert Cunningham](https://archive.org/details/historyofpresbyt01reid/page/95/mode/1up) · [Fasti Ecclesiae Scoticanae III, p. 122, John Bell at Stevenston](https://archive.org/details/fastiecclesiaesc03scot/page/122/mode/1up)
+
+[Full comparison](../ancestry-connections/stevenston-glen-and-the-logans-2026-12-27.md) · [Biography draft](stevenston-glen-and-the-logans-2026-12-27.wiki)
+
 **Stevenston working family, 16 October 2026:** James Glasgow younger is selected as Agnes’s uncertain working father; James elder, Edward and another local family remain alternatives. No mother or sibling proof is inferred. [Comparison and chronology](/branches/early-scottish-records/#agnes-stevenston-family).
 
 Reviewed: 2026-10-16
 
 
-Agnes was the wife of John Logan, a trumpmaker at Stevenston, and died before
-her testament dative was recorded on 4 March 1628. The testament-calendar entry
+Agnes was the wife of John Logan, a trumpmaker at Stevenston. She probably died in 1627, before her testament dative was recorded on 4 March 1628. The testament-calendar entry
 does not name either parent.
 
 A 1932 published index to the Ayr Secretary's Register of Sasines also names
@@ -70,7 +79,9 @@ Add the record as supporting evidence while preserving all existing sources and 
 <!-- END FMP-GLASGOW-fmp-glasgow-5bd8a860759f -->
 
 <!-- repo-integration-audit-2026-10-07:L03-011 -->
-## Unresolved — volume reference for the 1628 testament, 10 September 2026
+## Earlier question about the volume, 10 September 2026
+
+**Resolved at index level, 27 December 2026.** The [audit of the supplied archival index](../transcriptions/wills-audit-2026-12-12.md) and [index walkthrough](../transcriptions/walkthroughs/agnes-logan-1628.json) both record CC9/7/22. Only the manuscript remains to be checked.
 
 The public WikiTree biography cites NRS CC9/7/22 for Agnes's testament, confirmed 4 March 1628 (Grant, *Commissariot Record of Glasgow*, p. 195). Neither her entry in that volume nor the volume's date coverage has been checked, and repeating the citation does not verify it. Treat CC9/7/22 as the candidate volume until the original entry is found on Scotland's People.
 

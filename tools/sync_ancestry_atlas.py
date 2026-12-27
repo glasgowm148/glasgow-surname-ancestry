@@ -189,7 +189,13 @@ def overlay_model(retained: dict, fresh: dict, *, site_root: Path | None = None)
     """Add current public people and refresh reviewed fields on retained subjects."""
     result = deepcopy(retained)
     incoming = {p['id']: p for p in fresh['people']}
-    selected = {p['id'] for p in fresh['people'] if p.get('edge', {}).get('type') == 'hypothesis'}
+    working_mothers = set(fresh['meta'].get('workingMotherIds', []))
+    # The layout can follow a recorded father while a reviewed maternal
+    # hypothesis still needs to be synchronized and tracked for withdrawal.
+    selected = {p['id'] for p in fresh['people']
+                if p.get('edge', {}).get('type') == 'hypothesis'
+                or any(r.get('role') == 'mother' and r.get('hypothesis') and r.get('id') in working_mothers
+                       for r in p.get('parents', []))}
     prior_people = {p['id']: p for p in retained['people']}
     prior_selected = set(result['meta'].get('workingOverlayIds', []))
     documentary = {p['id'] for p in fresh['people'] if p.get('documentary')}
@@ -245,7 +251,7 @@ def overlay_model(retained: dict, fresh: dict, *, site_root: Path | None = None)
         edge = person.get('edge', {})
         if edge.get('parent') in aliases:
             edge['parent'] = aliases[edge['parent']]
-    mother_ids = set(fresh['meta'].get('workingMotherIds', []))
+    mother_ids = working_mothers.copy()
     for child, mothers in maternal_scope.items():
         recorded = [r for r in existing.get(child, {}).get('parents', []) if r.get('role') == 'mother']
         mother_ids |= {mother for mother in mothers if not recorded
@@ -337,7 +343,6 @@ def overlay_model(retained: dict, fresh: dict, *, site_root: Path | None = None)
     alternative_parents = set(fresh['meta'].get('workingParentAlternativeIds', []))
     prior_alternatives = set(result['meta'].get('workingParentAlternativeIds', []))
     family_parents |= alternative_parents | prior_alternatives
-    working_mothers = set(fresh['meta'].get('workingMotherIds', []))
     family_parents |= working_mothers | set(result['meta'].get('workingMotherIds', []))
     family_parents |= set(fresh['meta'].get('publicFamilyRelatedIds', []))
     family_parents |= set(result['meta'].get('publicFamilyRelatedIds', []))

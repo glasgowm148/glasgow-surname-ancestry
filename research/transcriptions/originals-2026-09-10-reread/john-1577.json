@@ -2,8 +2,8 @@
   "id": "john-1577",
   "title": "Johne Glasgow, Hirmenschelis: inventory and confirmation",
   "record": "NRS Edinburgh Commissary Court CC8/8/5, images 276-277; both record images freshly reviewed",
-  "date": "4 May 1577 (marginal court date); death in March, year unresolved",
-  "reviewed_at": "2026-09-10",
+  "date": "4 May 1577 (court date), death date under review",
+  "reviewed_at": "2026-12-12",
   "index_confirmation": {
     "status": "confirmed_by_index",
     "source": "User-supplied ScotlandsPeople index excerpt",
@@ -93,13 +93,13 @@
     }
   ],
   "plain_english": [
-    "This is a court-appointed estate inventory for the late John Glasgow. It says he died in March, but the death-year numerals cannot be securely read in this review. The marginal court date is 4 May 1577.",
-    "Margaret, whose surname remains unresolved, is expressly his widow. She submits the inventory in the name and on behalf of Katherine and Marjory Glasgow (accepted human reading m[ar]iory), called lawful children and administrators appointed to their deceased father. The possessive before 'lauchfull barnis' is not securely distinguishable as 'his' or 'thair': a 'thair' reading with John and Margaret as antecedent could support maternity, but the visible letters do not make that direct evidence secure.",
+    "This is a court-appointed estate inventory for the late John Glasgow. March and November have both been proposed for the death month, and the death-year numerals cannot be securely read in this review. The marginal court date is 4 May 1577.",
+    "Margaret is John’s widow and the presumed mother of Katherine and Marjory. She acts for her daughters, the lawful children and executors of their father. The accepted reading m[ar]iory gives Marjory.",
     "The estate includes cattle, a mare, sheep, oats, barley, household goods and clothing. The debts list financial associates. A separate outgoing-debt entry names Katherine Glasgow as a servant owed wages; that description alone does not demonstrate that she is the same Katherine as the named child.",
     "Image 277 continues John's confirmation and repeats the named children and their late father. Marjory is identified from the accepted opening reading. The following testament on image 277 is a separate entry. PDF page 3 contains an associated Hutcheson fragment delivered with image 276, retained as a possible Hochaine/Hutchin family-network lead rather than dismissed as genealogically unrelated."
   ],
   "findings": [
-    "Image 276, opening lines 7-9: widowhood and the children's paternal relationship are stated independently of executor status. The explicit later 'thair said vmqle father' supports John as father. The earlier possessive before 'lauchfull barnis' remains unresolved as 'his/thair?', so Margaret's maternity is possible but not securely stated.",
+    "Image 276, opening lines 7–9, and image 277 identify the widow and children. The possessive sign remains unexpanded.",
     "Image 276, outgoing debts lines 35-38: the rent creditor's place appears consistent with Hirmenschelis; the creditor and servant names remain working readings, not proved family connections.",
     "Image 276, line 38: the outgoing-debt total is visibly six pounds. Other account totals are not sufficiently secure to replace the older ledger numerals.",
     "Image 277 repeats the child/executor/father relationship for Katherine and Marjory, with John as their father. The accepted name Marjory comes from the supplied human m[ar]iory reading of the opening. This is corroboration within the same testament, not an independent source.",
@@ -107,7 +107,7 @@
     "A fresh partial transcription of supplementary strip 396A identifies confirmation/administration wording, repeated Andro Huchesoun, secure bairnis and provisional Johne [huchesoun?]. The incomplete clause does not establish their parentage or roles. Its mapping to John's Image 276 is an open question for NRS, not proof of kinship or a cataloguing error."
   ],
   "changes_from_previous": [
-    "Confirms Margaret's explicit widowhood while refining the maternity issue: the disputed 'his/thair?' could support maternity if read as 'thair' with the couple as antecedent, but it is not secure enough to prove it.",
+    "Margaret is John’s widow and the presumed mother of Katherine and Marjory.",
     "Accepted human correction: m[ar]iory, modernized as Marjory, supersedes the earlier model reading Androw. Double_Show_9316 supplied the reading; the project owner accepts it and notes the lack of support for the initial a required by the old guess. The old Androw letter segmentation is retired.",
     "Freshly reads image 277 rather than merely noting its presence; it repeats the children/executor/father relationship and closes the record-boundary gap.",
     "Revised the overstrong dismissal of PDF page 3: a distinct Hutcheson estate fragment is not thereby an accidental inclusion or a genealogically unrelated family. Preserve the supplemental image and investigate its archival and Hochaine/Hutchin connections.",
@@ -129,7 +129,7 @@
       "Katherine Glasgow"
     ]
   ],
-  "confidence_statement": "The source-image review supports the widow/child/father roles, repeated confirmation and record boundaries. The second child's accepted name, m[ar]iory / Marjory, follows the supplied human transcription endorsed by the project owner, not a fresh model re-reading. The ScotlandsPeople index independently confirms Hirmenschelis; individual manuscript locality strokes remain provisional. Margaret's surname, several associates and account numerals remain uncertain. Full coverage means the complete supplied record span was inspected, not that every legal or financial word is deciphered. In image 277, [Marjory] identifies the repeated child from the opening rather than supplying an independently verified diplomatic spelling.",
+  "confidence_statement": "The source-image review supports the widow/child/father roles, repeated confirmation and record boundaries. I prefer the supplied reading m[ar]iory (Marjory). An independent rereading suggested Marioun. The final loop and extra strokes favour Marjory, but the ending is uncertain. The ScotlandsPeople index independently confirms Hirmenschelis; individual manuscript locality strokes remain provisional. Margaret's surname, several associates and account numerals remain uncertain. Full coverage means the complete supplied record span was inspected, not that every legal or financial word is deciphered. In image 277, [Marjory] identifies the repeated child from the opening rather than supplying an independently verified diplomatic spelling.",
   "reviewer": "LLM-assisted source review with supplied human name correction accepted by the project owner",
   "accepted_name_correction": {
     "date": "2026-09-10",

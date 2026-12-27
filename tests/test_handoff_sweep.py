@@ -58,7 +58,7 @@ class GuideLinkTests(unittest.TestCase):
         self.assertEqual(questions.QUESTION_ACTIONS['glasgow-951'][0], link.get_text(strip=True))
 
     def test_home_about_records_and_sources_link_the_guide(self):
-        for path in ('tools/site_sources/reader_guidance/home-start.html', 'tools/site_sources/reader_guidance/about-intro.html',
+        for path in ('tools/site_sources/reader_guidance/home-intro.html', 'tools/site_sources/reader_guidance/about-intro.html',
                      'tools/records_page.py', 'tools/repair_sources_page.py'):
             self.assertIn('href="/evidence/', (ROOT / path).read_text(encoding='utf-8'), path)
 

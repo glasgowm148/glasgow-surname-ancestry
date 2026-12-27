@@ -1,0 +1,5 @@
+## Orritor civil marriage: Matilda Glasgow and Thomas Nobbs, 13 December 2026
+
+[Original civil marriage return](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1867/11495/8225905.pdf), Cookstown district, Orritor Presbyterian Church in Kildress parish, County Tyrone, p. 587, entry 159, image 08225905, inspected signed out. Certified 4 July 1867 as a copy of the church book. The marriage by licence on 4 May 1867 names Thomas Nobbs, bachelor of full age and farmer of Gortin, Kildress, son of farmer George Nobbs, and Matilda Glasgow, spinster of full age of Orritor Craigs, Derryloran, daughter of farmer James Glasgow. Witnesses Robert Montgomery and Sarah Ann Glasgow; no kinship specified for either witness.
+
+The original establishes Thomas as the existing spouse, not a new person. Fixed both first-name fields from Unknown to Thomas and the biography. Reopened with reciprocal spouse [Matilda Glasgow](https://www.wikitree.com/wiki/Glasgow-4334) still linked and existing vital dates unchanged. No George Nobbs profile was assigned and the 1866 informant remains unresolved.

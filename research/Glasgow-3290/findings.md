@@ -2,6 +2,39 @@
 
 ## Current conclusion
 
+Reviewed 26 December 2026. Father [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) **98%**. Mother [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) **93%**. These estimates cover the Cecil couple. Their origins need separate proof.
+
+James was a brother of [Ezekiel](https://www.wikitree.com/wiki/Glasgow-3293) and [Adam](https://www.wikitree.com/wiki/Glasgow-3292). Both gave him a role in their wills. Adam names their parents James and Ann. The repeated family group supports the identification of the younger James as a child of the same couple.
+
+## Maryland originals, 26 December 2026
+
+On 7 January 1784 [his father](https://www.wikitree.com/wiki/Glasgow-2868) identified Elenor as the daughter of his son James. James the son renounced the executorship on 5 February 1784. His representatives received a quarter of the residue in February 1789, establishing that he had died by then. The year 1789 in the earlier account may be the year of settlement.
+
+Samuel Slicer appointed his wife Hannah and his friend James Glasgow junior on 30 March 1782. The widow presented the will on 8 April. Two Glasgow brothers call their sister Hannah Slicer, making her brother James a strong candidate for the appointment. The will calls him a friend and does not show who actually administered the estate.
+
+### Relationship evidence
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [James Glasgow, son of James](https://www.wikitree.com/wiki/Glasgow-3290) · 94% → **98%**. The will names son James, father of Elenor. He renounced the executorship in February 1784. His representatives received his share by February 1789. Both brothers appoint James. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [James Glasgow, son of James](https://www.wikitree.com/wiki/Glasgow-3290) · 50% → **93%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Both sibling wills name James and his father names his daughter Elenor. No separate maternal clause for James the son has been located. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. Common maternity is inferred. A half-sibling relationship has not been excluded.
+
+### Sources and limits
+
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 3, pp. 6–9, images 8–9](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 46, pp. 141–144, images 70–71](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, account 228, pp. 311–314, images 159–161](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives, James Glasgow Sr, Cecil County EE 5, will and codicil of 7 January 1784, proof 5 February 1784](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-5)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, distribution 80, p. 395, image 201](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 24, pp. 66–68, images 37–38, especially p. 67](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives,Samuel Glasgow,MSA SC 3520-17195,Owen Lourie 2016: authored probate summary,read 16 October 2026; original wills not inspected](https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/017100/017195/html/17195bio.html)
+- [Pennsylvania Gazette,15 February 1786,p.1: Cecil plantation notice, previously inspected original; no kinship stated](https://www.newspapers.com/image/41024006/)
+
+The full register supersedes the earlier extract. The date is 7 January 1784. The widow’s name comes from the account. The earlier birth estimate is unconfirmed. The record of a will and the dates of execution and proof do not establish age.
+
+## Previous assessment and research history
+
+Keep the earlier evidence for comparison. The review above supersedes conflicting dates, selections and readings.
+
 Current father assessment (22 October 2026): **94% (proved)** for [Glasgow-2868](https://www.wikitree.com/wiki/Glasgow-2868). Named child to the specific adult family role represented by the selected father; independent earlier ancestry is outside this assessment. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->

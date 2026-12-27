@@ -7,8 +7,12 @@ from pathlib import Path
 import re
 try:
     from tools.site_identity import SITE_NAME, page_title
+    from tools.record_exports import record_rows
+    from tools.study_place_links import include_county_dossiers, study_type
 except ModuleNotFoundError:
     from site_identity import SITE_NAME, page_title
+    from record_exports import record_rows
+    from study_place_links import include_county_dossiers, study_type
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'www'
@@ -108,6 +112,34 @@ GROUPS = [
          sources=['research/Glasgow-991/findings.md']),
 ]
 
+def county_study(county, edition, years, description, question, conclusion, next_record):
+    # Follow explicit links in the maintained reading edition, including comparisons.
+    # Never expand the county through assumed relatives or a birthplace search.
+    source = f'research/free-space-pages/edition/{edition}.wiki'
+    text = (ROOT / source).read_text(encoding='utf-8')
+    members = list(dict.fromkeys(match.lower() for match in
+        re.findall(r'\[\[([\w-]+-\d+)(?=[|\]])', text)))
+    return dict(id='research-' + county.lower(), label='The Glasgows of ' + county,
+                members=members, years=years, place=county + ', Scotland', county=county,
+                description=description, question=question, conclusion=conclusion,
+                boundary='The directory includes spouses, witnesses and people compared by name. Each family link needs its own evidence.',
+                next=next_record, evidence=[('Read the illustrated county study and family directory', f'/free-space/{edition}/')],
+                sources=[source])
+
+
+GROUPS.extend([
+    county_study('Lanarkshire', 'the-glasgows-of-lanarkshire-1e0b23', (1447, 1873),
+                 'Follow the Quothquan tenants and the Biggar weavers, then compare them with the Saltmarket property owners and the families of Wiston and Symington.',
+                 'Which records connect Quothquan and Biggar, and where does the Saltmarket family fit?',
+                 'A debt in 1626 and a son-in-law in 1673 connect the two communities. The Glasgow city deeds have yet to identify a Quothquan tenant.',
+                 'Look for a son James or a brother John in the 1680 Lindsaylands inventory, CC14/5/10.'),
+    county_study('Ayrshire', 'the-ayrshire-crossroads-f06a4d', (1549, 1828),
+                 'Start with the tenants of Kilwinning Abbey and follow the records to Saltcoats, the manse at Kilbirnie and the merchants of Irvine.',
+                 'Can the sons named at Corsankell be traced into the coastal households?',
+                 'The Corsankell deed names two sons and the Saltcoats testament names two daughters. The generation connecting those households remains uncertain.',
+                 'Look for a lease or succession naming the Saltcoats sailor’s father in the Stevenston estate papers.'),
+])
+
 # The maintained Early Ireland overview distinguishes locality evidence from
 # proposed descent. These small studies retain that distinction in navigation.
 IRISH_GROUPS = [
@@ -139,6 +171,17 @@ def insert_after_page_header(text, content):
     if count != 1:
         raise ValueError('Research page header not found inside main')
     return updated
+
+
+def scottish_study_navigation(text, entries):
+    """Restore the county links independently of the research panels."""
+    marker = '<!-- curated-scottish-studies -->'
+    text = re.sub(r'<!-- curated-scottish-studies --><nav\b[^>]*>.*?</nav>', '', text, flags=re.S)
+    county_links = ''.join(
+        f'<a href="{escape(entry["url"], quote=True)}">{escape(entry["label"])}</a>'
+        for entry in entries if entry.get('county'))
+    navigation = marker + f'<nav class="experience-branch-nav" aria-label="Scottish research studies"><p>Scottish families and places</p><div class="r-actions">{county_links}<a href="/branches/#research-studies">All {len(GROUPS)} Scottish family and place studies</a><a href="/research/#open-questions">The main open research questions</a></div></nav>'
+    return insert_after_page_header(text, navigation)
 
 
 def father_audit_section(audit):
@@ -215,7 +258,56 @@ def repair_record_updates(group_ids=None):
     return changed
 
 
-def repair():
+def _study_entries(web, registry, groups, *, public_ids=None):
+    """Use the same named anchors for the full study pages and the public indexes."""
+    import runpy
+    evidence_status = runpy.run_path(str(ROOT / 'tools/repair_family_browsing.py'))['status']
+    counts = Counter(row.get('p') for row in record_rows(web / 'assets/research/record-index.json')
+                     if row.get('p') and not row.get('map_only'))
+    for group in groups:
+        include_county_dossiers(registry, group, web)
+        members = [slug for slug in dict.fromkeys(group['members']) if slug in registry
+                   and (public_ids is None or slug in public_ids)]
+        if group.get('county') or public_ids is not None:
+            # A retired WikiTree ID can still have an HTML redirect and a registry row.
+            members = [slug for slug in members if all(
+                (web / 'people' / f'{slug}.{suffix}').is_file() for suffix in ('html', 'json'))]
+        countries = dict(Counter(registry[slug].get('country') or 'other' for slug in members))
+        entry = dict(id=group['id'], label=group['label'], description=group['description'],
+                     kind='research', curatedResearch=True, root='', rootId='',
+                     anchorIds=[registry[slug].get('id', slug) for slug in members],
+                     members=members, count=len(members), countries=countries,
+                     record_count=sum(counts[slug] for slug in members),
+                     review_count=sum(bool(registry[slug].get('reviewed')) for slug in members),
+                     url='/branches/' + group['id'] + '/', topic_ids=['early-ireland' if group.get('irish') else 'scottish-families'],
+                     evidence_sources=group['sources'], question=group['question'])
+        entry.update({'from': group['years'][0], 'to': group['years'][1]})
+        if group.get('county'):
+            entry['county'] = group['county']
+        status = evidence_status(group) if group.get('boundary') else None
+        entry['type_label'] = study_type(group | {'kind': 'research'}, status)
+        yield group, entry
+
+
+def restore_studies(web, branches):
+    """Recover directory studies after a partial tree refresh, without rewriting their stories."""
+    assets = web / 'assets/research'
+    directory = assets / 'branches-directory.json'
+    if not directory.is_file():
+        return branches
+    listed = {row['id'] for row in json.loads(directory.read_text()).get('groups', [])
+              if row.get('kind') == 'research'}
+    missing = listed - {row['id'] for row in branches}
+    groups = [group for group in GROUPS + IRISH_GROUPS if group['id'] in missing
+              and (web / 'branches' / group['id'] / 'index.html').is_file()]
+    if not groups:
+        return branches
+    registry = {p['slug']: p for p in json.loads((assets / 'registry.json').read_text())}
+    public_ids = {row['catalogue_id'] for row in record_rows(web / 'data/people-index.json')}
+    return branches + [entry for _, entry in _study_entries(web, registry, groups, public_ids=public_ids)]
+
+
+def repair(group_ids=None):
     changed = Counter()
     def write(path, text):
         file = WEB / path
@@ -225,32 +317,15 @@ def repair():
             changed['research_groups'] += 1
 
     registry = {p['slug']: p for p in json.loads((WEB / 'assets/research/registry.json').read_text())}
-    records = json.loads((WEB / 'assets/research/record-index.json').read_text())
     branch_path = WEB / 'assets/research/branches.json'
     branches = [b for b in json.loads(branch_path.read_text()) if not b.get('curatedResearch')]
     template = (WEB / 'branches/family-glasgow-1095/index.html').read_text()
-    try:
-        from study_place_links import study_type
-    except ModuleNotFoundError:
-        from tools.study_place_links import study_type
-    import runpy
-    evidence_status = runpy.run_path(str(ROOT / 'tools/repair_family_browsing.py'))['status']
-    type_label = lambda item: study_type(item, evidence_status(item) if item.get('boundary') else None)
     entries = []
-    for group in GROUPS + IRISH_GROUPS:
-        members = [slug for slug in group['members'] if slug in registry]
-        countries = dict(Counter(registry[slug].get('country') or 'other' for slug in members))
-        entry = dict(id=group['id'], label=group['label'], description=group['description'],
-                     kind='research', curatedResearch=True, root='', rootId='',
-                     anchorIds=[registry[slug].get('id', slug) for slug in members],
-                     members=members, count=len(members), countries=countries,
-                     record_count=sum(r.get('p') in members for r in records),
-                     review_count=sum(bool(registry[slug].get('reviewed')) for slug in members),
-                     url='/branches/' + group['id'] + '/', topic_ids=['early-ireland' if group.get('irish') else 'scottish-families'],
-                     evidence_sources=group['sources'], question=group['question'])
-        entry.update({'from': group['years'][0], 'to': group['years'][1]})
-        entry['type_label'] = type_label(group | {'kind': 'research'})
+    for group, entry in _study_entries(WEB, registry, GROUPS + IRISH_GROUPS):
+        members = entry['members']
         entries.append(entry)
+        if group_ids and group['id'] not in group_ids:
+            continue
         people = ''.join('<a href="/people/' + escape(slug) + '.html"><span><strong>' +
                          escape(registry[slug]['name']) + '</strong><br><small>' +
                          escape(registry[slug].get('id', slug)) + '</small></span><span>View evidence</span></a>'
@@ -258,7 +333,7 @@ def repair():
         links = ''.join('<li><a href="' + escape(url, quote=True) + '">' + escape(label) + '</a></li>'
                         for label, url in group['evidence'])
         regional_link = '<a href="/branches/#irish-research-studies">Early Ireland studies</a>' if group.get('irish') else '<a href="/branches/scottish-families/">Scottish families</a><a href="/branches/family-glasgow-1095/#research-studies">Within the John c.1475 tree umbrella</a>'
-        content = f'''<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">{escape(type_label(group | {'kind': 'research'}))}</span><h1>{escape(group['label'])}</h1><p class="r-lead">{escape(group['description'])}</p><p class="r-caption">{escape(group['place'])} &middot; {group['years'][0]}-{group['years'][1]}</p></header>
+        content = f'''<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">{escape(entry['type_label'])}</span><h1>{escape(group['label'])}</h1><p class="r-lead">{escape(group['description'])}</p><p class="r-caption">{escape(group['place'])} &middot; {group['years'][0]}-{group['years'][1]}</p></header>
 <nav class="experience-branch-nav" aria-label="Study navigation"><div class="r-actions"><a href="/branches/#research-studies">All family studies</a>{regional_link}<a href="/research/#open-questions">Open research questions</a></div></nav>
 <section class="experience-topic"><span class="r-kicker">The open question</span><h2>{escape(group['question'])}</h2><p>{escape(group['conclusion'])}</p></section>
 <div class="r-grid2"><section><h2>People to investigate</h2><p class="r-caption">Named anchors and candidates, not an automatic descendant list.</p><div class="r-linklist">{people}</div></section><section><h2>What connects these people?</h2><p>{escape(group['boundary'])}</p><h3>What would move it forward?</h3><p>{escape(group['next'])}</p><h3>Read the evidence</h3><ul>{links}</ul></section></div></main>'''
@@ -298,10 +373,7 @@ def repair():
         write(relative, text)
     relative = 'branches/scottish-families/index.html'
     text = (WEB / relative).read_text()
-    marker = '<!-- curated-scottish-studies -->'
-    text = re.sub(r'<!-- curated-scottish-studies --><nav\b[^>]*>.*?</nav>', '', text, flags=re.S)
-    navigation = marker + f'<nav class="experience-branch-nav" aria-label="Scottish research studies"><p>Look inside uncertain tree connections</p><div class="r-actions"><a href="/branches/#research-studies">{len(GROUPS)} Scottish family studies</a><a href="/research/#open-questions">The main open research questions</a></div></nav>'
-    text = insert_after_page_header(text, navigation)
+    text = scottish_study_navigation(text, entries)
     audit_path = ROOT / 'research/pre-1600-glasgow-father-evidence-audit-2026-09-28.json'
     if audit_path.exists():
         audit = json.loads(audit_path.read_text())
@@ -309,7 +381,7 @@ def repair():
         text = insert_after_page_header(text, father_audit_section(audit))
         write('assets/research/early-father-audit.json', json.dumps(audit, ensure_ascii=False, separators=(',', ':')) + '\n')
     write(relative, text)
-    changed.update(repair_record_updates())
+    changed.update(repair_record_updates(group_ids))
     return changed
 
 

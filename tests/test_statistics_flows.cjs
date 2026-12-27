@@ -140,7 +140,7 @@ links.forEach(link => assert.equal(hasClass(link, 'is-connected'), link.dataset.
 nodes.concat(labels).filter(node => node.dataset.flowRegion === 'Ireland').forEach(node => assert(hasClass(node, 'is-selected')));
 assert(hasClass(country('France'), 'is-muted'));
 assert(hasClass(country('Canada', 'death'), 'is-muted'));
-assert(status.textContent.includes('Ireland: 19 recorded migrations across 4 routes.'));
+assert(status.textContent.includes('Ireland: 19 people in 4 region pairs.'));
 assert.equal(tooltip.hidden, false);
 assert(tooltip.textContent.includes('Ireland: 14 (45.2%)'));
 fire(country('Ireland'), 'pointerleave');

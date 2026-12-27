@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-08-29",
   "watchlistUrl": "https://www.wikitree.com/index.php?title=Special:WatchedList&p=24779879&do_s=1",
-  "pageCount": 71,
+  "pageCount": 77,
   "format": "Exact WikiTree edit-source plus structured page metadata",
   "pages": [
     {
@@ -348,7 +348,7 @@
       "title": "Glasgow Families of County Londonderry",
       "viewUrl": "https://www.wikitree.com/wiki/Space:Glasgow%20Families%20of%20County%20Londonderry",
       "editUrl": "https://www.wikitree.com/index.php?title=Space:Glasgow_Families_of_County_Londonderry&action=edit",
-      "editDate": "Jul 21, 2026",
+      "editDate": "Dec 12, 2026",
       "pageName": "",
       "startDate": "",
       "startStatus": "",
@@ -360,7 +360,8 @@
       "capturedUrl": "https://www.wikitree.com/index.php?title=Space:Glasgow_Families_of_County_Londonderry&action=edit",
       "wikitreeId": "Space:Glasgow Families of County Londonderry",
       "localFile": "research/free-space-pages/pages/018-glasgow-families-of-county-londonderry.wiki",
-      "sourceLength": 31557
+      "sourceLength": 45829,
+      "capturedAt": "2026-12-12"
     },
     {
       "index": 19,
@@ -1417,11 +1418,124 @@
       "endStatus": "",
       "location": "Killycurragh, Derryloran, County Tyrone, Ireland",
       "locationStatus": "",
-      "tags": ["glasgow"],
+      "tags": [
+        "glasgow"
+      ],
       "capturedUrl": "https://www.wikitree.com/index.php?title=Space:Glasgow_of_Killycurragh%2C_early_C19&action=edit",
       "wikitreeId": "Space:Glasgow of Killycurragh, early C19",
       "localFile": "research/free-space-pages/pages/072-glasgow-of-killycurragh-early-c19.wiki",
       "sourceLength": 5010
+    },
+    {
+      "index": 73,
+      "title": "Alexander Glasgow of Lisnagaver - Evidence and Research Notes",
+      "viewUrl": "https://www.wikitree.com/wiki/Space:Alexander_Glasgow_of_Lisnagaver_-_Evidence_and_Research_Notes",
+      "editUrl": "https://www.wikitree.com/index.php?title=Space:Alexander_Glasgow_of_Lisnagaver_-_Evidence_and_Research_Notes&action=edit",
+      "editDate": "Dec 12, 2026",
+      "pageName": "",
+      "startDate": "",
+      "startStatus": "",
+      "endDate": "",
+      "endStatus": "",
+      "location": "",
+      "locationStatus": "",
+      "tags": [
+        "Glasgow"
+      ],
+      "capturedUrl": "https://www.wikitree.com/index.php?title=Space:Alexander_Glasgow_of_Lisnagaver_-_Evidence_and_Research_Notes&action=edit",
+      "wikitreeId": "Space:Alexander Glasgow of Lisnagaver - Evidence and Research Notes",
+      "localFile": "research/free-space-pages/pages/073-alexander-glasgow-lisnagaver-evidence.wiki",
+      "sourceLength": 103376,
+      "capturedAt": "2026-12-12"
+    },
+    {
+      "index": 74,
+      "title": "Five Glasgow Families in Ulster - Y-DNA and the Paper Trail",
+      "viewUrl": "https://www.wikitree.com/wiki/Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail",
+      "editUrl": "https://www.wikitree.com/index.php?title=Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail&action=edit",
+      "editDate": "Dec 13, 2026",
+      "pageName": "",
+      "startDate": "",
+      "startStatus": "",
+      "endDate": "",
+      "endStatus": "",
+      "location": "Ulster, Ireland",
+      "locationStatus": "",
+      "tags": [
+        "Glasgow"
+      ],
+      "capturedUrl": "https://www.wikitree.com/index.php?title=Space:Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail&action=edit",
+      "wikitreeId": "Space:Five Glasgow Families in Ulster - Y-DNA and the Paper Trail",
+      "localFile": "research/free-space-pages/pages/074-five-glasgow-families-in-ulster.wiki",
+      "sourceLength": 123572,
+      "capturedAt": "2026-12-13"
+    },
+    {
+      "index": 75,
+      "title": "Robert de Glascu (father of Alexander)",
+      "viewUrl": "https://www.wikitree.com/wiki/Space:Robert_de_Glascu_%28father_of_Alexander%29",
+      "editUrl": "https://www.wikitree.com/index.php?title=Space:Robert_de_Glascu_%28father_of_Alexander%29&action=edit",
+      "editDate": "Dec 14, 2026",
+      "pageName": "",
+      "startDate": "",
+      "startStatus": "",
+      "endDate": "",
+      "endStatus": "",
+      "location": "",
+      "locationStatus": "",
+      "tags": [
+        "Glasgow"
+      ],
+      "capturedUrl": "https://api.wikitree.com/api.php?action=getProfile&key=Space:Robert_de_Glascu_%28father_of_Alexander%29&fields=Title,Privacy,Bio,Touched",
+      "wikitreeId": "Space:Robert de Glascu (father of Alexander)",
+      "localFile": "research/free-space-pages/pages/075-robert-de-glascu-father-of-alexander.wiki",
+      "sourceLength": 1552,
+      "capturedAt": "2026-12-14"
+    },
+    {
+      "index": 76,
+      "title": "Glasgow Record Index Corrections and Unresolved Files",
+      "viewUrl": "https://www.wikitree.com/wiki/Space:Glasgow_Record_Index_Corrections_and_Unresolved_Files",
+      "editUrl": "https://www.wikitree.com/index.php?title=Space:Glasgow_Record_Index_Corrections_and_Unresolved_Files&action=edit",
+      "editDate": "Dec 14, 2026",
+      "pageName": "",
+      "startDate": "",
+      "startStatus": "",
+      "endDate": "",
+      "endStatus": "",
+      "location": "",
+      "locationStatus": "",
+      "tags": [
+        "Glasgow",
+        "Glads"
+      ],
+      "capturedUrl": "https://api.wikitree.com/api.php?action=getProfile&key=Space:Glasgow_Record_Index_Corrections_and_Unresolved_Files&fields=Title,Privacy,Bio,Touched",
+      "wikitreeId": "Space:Glasgow Record Index Corrections and Unresolved Files",
+      "localFile": "research/free-space-pages/pages/076-glasgow-record-index-corrections.wiki",
+      "sourceLength": 4364,
+      "capturedAt": "2026-12-14"
+    },
+    {
+      "index": 77,
+      "title": "The Glasgows of Lanarkshire",
+      "viewUrl": "https://www.wikitree.com/wiki/Space:The_Glasgows_of_Lanarkshire",
+      "editUrl": "https://www.wikitree.com/index.php?title=Space:The_Glasgows_of_Lanarkshire&action=edit",
+      "editDate": "Dec 14, 2026",
+      "pageName": "",
+      "startDate": "",
+      "startStatus": "",
+      "endDate": "",
+      "endStatus": "",
+      "location": "Lanarkshire, Scotland",
+      "locationStatus": "",
+      "tags": [
+        "Glasgow"
+      ],
+      "capturedUrl": "https://www.wikitree.com/index.php?title=Space:The_Glasgows_of_Lanarkshire&action=edit",
+      "wikitreeId": "Space:The Glasgows of Lanarkshire",
+      "localFile": "research/free-space-pages/pages/077-the-glasgows-of-lanarkshire.wiki",
+      "sourceLength": 11214,
+      "capturedAt": "2026-12-14"
     }
   ]
 }

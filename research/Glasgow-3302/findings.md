@@ -5,6 +5,19 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**14 December 2026.** The Scottish baptism index names six children with Barbara Glasgow and [George Johnstoun](https://www.wikitree.com/wiki/Johnstoun-29), the couple in the [Edinburgh marriage entry of 21 November 1616](https://www.familysearch.org/ark:/61903/1:1:XYMH-HZJ). The earlier search missed the parent entries because they were filed under Barbara without dates. Each pair of Ancestry 60143 entries counts once. The children’s years cannot be established from these extracts alone. The family of [Catharine Little](/people/little-6307.html) is a separate identification question.
+
+| Child as indexed | Parent entries | Revised assessment |
+| --- | --- | --- |
+| [James Johnstoun](/people/johnstoun-30.html) | [10104399](https://www.ancestry.co.uk/search/collections/60143/records/10104399) and [17200055](https://www.ancestry.co.uk/search/collections/60143/records/17200055) | Barbara’s mother link rises from 60% probable to **98% confident**. George was already assessed as confident. |
+| [Daniell Johnestoun](/people/johnstoun-31.html) | [14470872](https://www.ancestry.co.uk/search/collections/60143/records/14470872) and [18920942](https://www.ancestry.co.uk/search/collections/60143/records/18920942) | Barbara’s mother link rises from 60% probable to **98% confident**. George was already assessed as confident. |
+| [Archebald Johnstoun](/people/johnstoun-32.html) | [21014444](https://www.ancestry.co.uk/search/collections/60143/records/21014444) and [8183709](https://www.ancestry.co.uk/search/collections/60143/records/8183709) | Barbara’s mother link rises from 60% probable to **98% confident**. George was already assessed as confident. |
+| [Catharine Johnstoun](/people/johnstoun-33.html) | [24245438](https://www.ancestry.co.uk/search/collections/60143/records/24245438) and [26489680](https://www.ancestry.co.uk/search/collections/60143/records/26489680) | Barbara’s mother link rises from 60% probable to **98% confident**. George was already assessed as confident. |
+| [Marione Johnstoun](/people/johnstoun-47.html) | [18359854](https://www.ancestry.co.uk/search/collections/60143/records/18359854) and [19493717](https://www.ancestry.co.uk/search/collections/60143/records/19493717) | Both parent links are **95% confident**. George was previously uncertain and Barbara 60% probable. |
+| [Margaret Johnstoun](/people/johnstoun-48.html) | [16506494](https://www.ancestry.co.uk/search/collections/60143/records/16506494) and [19492872](https://www.ancestry.co.uk/search/collections/60143/records/19492872) | Both parent links are **95% confident**. George was previously uncertain and Barbara 60% probable. |
+
+**12 December 2026.** In South Leith OPR 692/2, 90/219, FR2993, the Wilson entry falls eleven days after Catharine Little’s birth and nine days before her baptism. The dates permit a comparison without identifying the women. The [1613 cordiner admission](https://archive.org/details/scottishrecordso43scotuoft/page/43/mode/1up) leaves the previous burgess unnamed. The [1639 apprenticeship](https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up) identifies the father of the apprentice as [William of Leith](/people/glasgow-3075.html). CC9/7/9, images 143–144, cannot establish him as Ninian’s son. Shared trades support a search for kin without proving the placement.
+
 Reviewed: 2026-10-15
 
 **Selected working father:** [Ninian Glasgow](/people/glasgow-3188.html), uncertain / possible, from the existing daughter-or-niece/household comparison. Documentary parentage remains unidentified. No mother or identity merge is selected.
@@ -99,7 +112,7 @@ This batch adds supporting evidence or a qualified comparison only; it raises no
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| 'Scotland, Births and Baptisms, 1564–1950', FamilySearch, [Daniell Johnestoun, 1617](https://www.familysearch.org/ark:/61903/1:1:X1YQ-BX4) and [Archebald Johnstoun, 1618](https://www.familysearch.org/ark:/61903/1:1:X1Y3-2XL), Edinburgh parish | Barbara Glasgow is the mother named in the entries for two children of George Johnstoun. | Index only, cited in a user-written biography; not re-inspected by the audit; originals uninspected. Supports a Johnstoun–Glasgow household after the 1616 marriage. Further children (Marione, Margaret, James, Catharine) are listed only in a FamilySearch tree's source list and are unverified. |
+| 'Scotland, Births and Baptisms, 1564–1950', FamilySearch, [Daniell Johnestoun, 1617](https://www.familysearch.org/ark:/61903/1:1:X1YQ-BX4) and [Archebald Johnstoun, 1618](https://www.familysearch.org/ark:/61903/1:1:X1Y3-2XL), Edinburgh parish | Barbara Glasgow is the mother named in the entries for two children of George Johnstoun. | Index only, cited in a user-written biography; not re-inspected by the audit; originals uninspected. Supports a Johnstoun–Glasgow household after the 1616 marriage. The September review saw four other children only in a tree. The December review above identifies their baptism index entries. |
 
 FamilySearch tree profile [9VM1-52D](https://www.familysearch.org/tree/person/details/9VM1-52D) attaches both the Johnstoun records and Catharine Little's 1611 baptism to one Barbara. This is a tree assertion, not evidence: whether Catharine's mother (Glasgow-567) and the Johnstoun wife were one woman remains unresolved.
 

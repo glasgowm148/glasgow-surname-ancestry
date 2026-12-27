@@ -32,6 +32,18 @@ GLASGOW_SURNAME_VARIANTS = frozenset({
 })
 
 
+def creation_metadata(person: dict) -> dict:
+    """Keep the same reviewed hold and historical evidence on full and targeted builds."""
+    if person.get("pending_profile_creation") is not True or person.get("profile_ids"):
+        return {}
+    fields = {key: person[key] for key in ("pending_profile_creation", "creation_ready", "creation_status")
+              if key in person}
+    basis = person.get("creation_historical_basis")
+    if basis:
+        fields["historical_basis"] = {k: basis[k] for k in ("latest_birth_year", "source_url") if k in basis}
+    return fields
+
+
 def compact_resolver_row(row: dict) -> dict:
     """Keep operational discovery fields without copying dossier narratives.
 
@@ -587,6 +599,40 @@ def _tree_relations(person: dict, people_by_id: dict[str, dict], public_ids: set
     return list({(item.get("id"), item["relationship"]): item for item in relations}.values())
 
 
+_CITED_ORIGINAL = r"originals?(?:[ /-]+(?:baptism|civil|document|entry|image|journal|manuscript|page|parish|record|register|sheet|source)){0,5}"
+_REVIEW_WORD = r"(?:checked|consulted|examined|inspected|read|seen|sighted|viewed)"
+_UNREVIEWED_CITATION = re.compile(
+    rf"\b(?:{_CITED_ORIGINAL}\s+(?:(?:has|have|had|is|are|was|were|been|remains?)\s+)*"
+    rf"(?:un(?:checked|examined|inspected|read|seen)|(?:not|never)\s+"
+    rf"(?:(?:yet|been|visually|independently|directly)\s+)*{_REVIEW_WORD})"
+    rf"|(?:uninspected|unexamined|unread|unseen)\s+(?:the\s+)?{_CITED_ORIGINAL}"
+    rf"|(?:not|never)\s+(?:(?:yet|been|visually|independently|directly)\s+)*"
+    rf"{_REVIEW_WORD}\s+(?:(?:against|from|in)\s+)?(?:the\s+)?{_CITED_ORIGINAL}"
+    rf"|no\s+{_CITED_ORIGINAL}\s+(?:(?:has|have|was|were|been)\s+)*{_REVIEW_WORD})\b",
+    re.I,
+)
+_REVIEWED_CITATION = re.compile(
+    rf"\b(?:{_REVIEW_WORD}\s+(?:the\s+)?{_CITED_ORIGINAL}"
+    rf"|{_CITED_ORIGINAL}\s+(?:(?:has|have|was|were|been|visually|previously|directly)\s+)*{_REVIEW_WORD})\b",
+    re.I,
+)
+
+
+def _profile_citation_quality(title, url):
+    """Keep explicit index evidence derivative when its underlying record was unread."""
+    parsed = urlsplit(url or "")
+    discovery = (parsed.hostname == "discovery.nationalarchives.gov.uk"
+                 and re.fullmatch(r"/details/r/[CD]\d+/?", parsed.path)
+                 and re.search(r"\bcatalogue (?:description|entry|abstract)\b", title, re.I))
+    transcript = re.search(r"\b(?:index[- ](?:transcript(?:ion)?|abstract)|"
+                           r"transcript(?:ion)? of (?:the |an? )?index)\b", title, re.I)
+    if discovery or transcript:
+        remaining = _UNREVIEWED_CITATION.sub("", title)
+        if remaining != title and not _REVIEWED_CITATION.search(remaining):
+            return "derivative"
+    return _source_quality(title)
+
+
 def _profile_source_evidence(person: dict) -> list[dict]:
     evidence = []
     for capture in person.get("wikitree_evidence", []):
@@ -594,12 +640,13 @@ def _profile_source_evidence(person: dict) -> list[dict]:
             citation = item.get("citation", "").strip()
             url = (item.get("urls") or [None])[0]
             title = _citation_label(citation, url)
+            source_quality = _profile_citation_quality(title, url)
             evidence_id = _stable_id("E", "citation", capture.get("profile_id"), url or citation)
             evidence.append({
                 "id": evidence_id, "claim_ids": [], "record_type": "extracted citation", "date": None,
                 "place": None, "subjects": [capture.get("profile_id")],
                 "assertion": "Citation extracted from the WikiTree profile; its underlying record has not been interpreted here.",
-                "evidence_status": "unassessed", "source_quality": _source_quality(title),
+                "evidence_status": "unassessed", "source_quality": source_quality,
                 "independence_group": _independence_group(url or "", title),
                 "source": {"title": title, "repository": None, "reference": None, "url": url},
                 "provenance": "wikitree_profile_citation",
@@ -898,6 +945,7 @@ def build_machine_models(public_people: list[dict], *, catalogue_ids=None) -> tu
                            "profile_capture": "Public WikiTree profile evidence capture",
                            "relationship_assessments": "Controlled local relationship hypothesis register"},
         }
+        dossier.update(creation_metadata(person))
         dossiers[slug] = dossier
         compact_index.append(build_compact_person_index(person, dossier))
     return dossiers, compact_index

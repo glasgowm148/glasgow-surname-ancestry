@@ -1,12 +1,12 @@
 # Glasgow record-index corrections and unresolved files
 
-**Publication disposition:** supporting WikiTree free-space page only. None of
-the records below defines a safe new person profile or supports an amendment to
-an existing profile.
+**Published 14 December 2026.** The [WikiTree research page](https://www.wikitree.com/wiki/Space:Glasgow_Record_Index_Corrections_and_Unresolved_Files)
+covers George’s two court files, Hugh’s testament and the spelling Henry Glads.
+The [verified source](../../research/free-space-pages/pages/076-glasgow-record-index-corrections.wiki)
+preserves the published text. The separate Agnes burial comparison below remains
+unpublished.
 
-Suggested title: `Space:Glasgow Record Index Corrections and Unresolved Files`
-
-## Paste-ready WikiTree page
+## Earlier working draft
 
 ```wikitext
 = Glasgow Record Index Corrections and Unresolved Files =
@@ -64,5 +64,5 @@ These are resolved source dispositions, not profile-creation holds. Reopen a per
 
 - Link this page from `[[Space:Glasgow_Name_Study]]` or the wills/testaments
   supporting page, not from a new person profile.
-- After the WikiTree page exists, add its confirmed `Space:` URL to the three
-  catalogue disposition entries.
+- The catalogue links George, Hugh and Henry to the supporting study. No
+  individual profile identity has been assigned from these entries.

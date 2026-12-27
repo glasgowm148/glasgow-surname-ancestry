@@ -1,6 +1,6 @@
 {
   "id": "james-quothquan-1624",
-  "intro": "James Glesgow, weaver in Quothquan, died in July 1623. His testament was confirmed on 26 July 1624.",
+  "intro": "James Glesgow, weaver in Quothquan, died in July 1623. His testament was confirmed on 26 July 1624. The last line provides for two sons.",
   "steps": [
     {
       "id": "james-quothquan-1624-kin",
@@ -8,11 +8,11 @@
       "page_label": "NRS CC14/5/2, image 737",
       "image": "/assets/research/testament-crops/james-quothquan-1624-kin.jpg",
       "alt": "James appoints his wife and eldest son in the original Lanark register",
-      "original": "I nominat my eldest sone and my wyff my ex[ecuto]ris",
-      "reading": "James gave his wife lifetime use of his goods, with the goods to be divided among his three sons after her death.",
-      "confidence": "The appointment is clear. Square brackets mark expansions or omitted wording.",
-      "explanation": "The executor appointment is followed by the lifetime use and distribution clauses. The next image names Margaret Threipland as the widow.",
-      "proves": "James had three sons and appointed his wife and eldest son as executors.",
+      "original": "I nominat my eldest sone and my wyff my ex[ecuto]ris […] my twa sones",
+      "reading": "James nominates his eldest son and his wife. The goods are for his wife’s use during her lifetime and then for his two sons.",
+      "confidence": "Strong for two sons. The two inventory entries and the family clause are in the same hand.",
+      "explanation": "On image 737 the word before sones has the same looped w and final a as twa in two inventory entries. The separate accounting line divides the estate into three parts. Margaret’s 1626 will names John and William Glasgow as her two sons.",
+      "proves": "The eldest son is one of the two sons in the disposition.",
       "does_not_prove": "The clause leaves the children’s identities and ages unresolved."
     },
     {
@@ -27,6 +27,17 @@
       "proves": "The confirmation calls this man the testator’s son.",
       "does_not_prove": "The entry gives no later identifier linking him to the 1650 Quothquan testator.",
       "confidence": "Sonship is clear. The expansion John is probable."
+    },
+    {
+      "id": "debt-and-portion",
+      "title": "The marriage portion",
+      "page_label": "NRS CC14/5/2, image 737, debts due by the estate",
+      "original": "[…] Wm [Glesgow?] in Biggar […] Rot [W]auch his guidsone for the remanent of his toch[e]r […]",
+      "reading": "The account lists a William in Biggar and separately a debt to Robert Wauch for the balance of a marriage portion.",
+      "explanation": "The word guidsone alongside the marriage portion favours son-in-law. Margaret later left a gift to Thomas Wauche, son of Robert.",
+      "proves": "The debt gives evidence for a likely son-in-law and therefore a daughter in addition to the two sons.",
+      "does_not_prove": "The daughter’s name and the identity of the Biggar creditor with the younger son remain open.",
+      "confidence": "Probable for the relationship. The creditor’s surname is less clear."
     }
   ],
   "evidence_basis": "original",
@@ -35,37 +46,65 @@
     "spouse": [
       {
         "name": "Margaret Threipland",
-        "relationship": "Widow and executor"
+        "relationship": "Widow and executor",
+        "evidence_step": "james-son-reading"
       }
     ],
     "children": [
       {
-        "name": "Three sons",
-        "relationship": "sons"
+        "name": "Two sons",
+        "relationship": "eldest son and one other son",
+        "status": "explicit",
+        "evidence_step": "james-quothquan-1624-kin"
+      },
+      {
+        "name": "Unnamed daughter",
+        "relationship": "inferred from Robert Wauch’s marriage portion",
+        "status": "inferred",
+        "evidence_step": "debt-and-portion"
       }
     ],
-    "other_kin": []
+    "other_kin": [
+      {
+        "name": "Robert Wauch",
+        "relationship": "probable son-in-law",
+        "status": "probable",
+        "evidence_step": "debt-and-portion"
+      }
+    ]
   },
   "people": [
     {
       "name": "Margaret Threipland",
       "role": "Widow and executor",
       "status": "explicit",
-      "evidence_step": "james-quothquan-1624-kin",
+      "evidence_step": "james-son-reading",
       "profile_id": "Threipland-8"
     },
     {
-      "name": "Three sons",
-      "role": "sons",
+      "name": "Two sons",
+      "role": "The eldest was nominated with his mother",
       "status": "explicit",
       "evidence_step": "james-quothquan-1624-kin"
     },
     {
       "name": "John Glasgow",
-      "role": "Probably the abbreviated name of the son in the confirmation",
-      "status": "tentative",
+      "role": "Probable reading for the eldest son. The 1650 testator is a candidate.",
+      "status": "uncertain",
       "profile_id": "Glasgow-3296",
       "evidence_step": "james-son-reading"
+    },
+    {
+      "name": "Robert Wauch",
+      "role": "Probable son-in-law, named in the debts",
+      "status": "uncertain",
+      "evidence_step": "debt-and-portion"
+    },
+    {
+      "name": "William [Glesgow?]",
+      "role": "Creditor in Biggar",
+      "status": "uncertain",
+      "evidence_step": "debt-and-portion"
     }
   ]
 }

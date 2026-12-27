@@ -1,15 +1,23 @@
 # Findings: [Glasgow-3931 (Glasgow-3931), birth unknown, birthplace unknown](https://www.wikitree.com/wiki/Glasgow-3931)
 
-Last updated: 2026-10-06
+Last updated: 2026-12-13
 
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**13 December 2026. Moneysallin is the best place to start looking for this Hugh.** The four names after him in the [1740 list, image 108, typed p. 100](https://www.virtualtreasury.ie/item/PRONI-T808-15258) are Patrick O’Quin, widow Davison, Neal O’Neal and James Graham. In 1831, only one of 22 areas in the parish had all four surnames. The enumerator wrote Moneysallagh. See [John Davison at 6](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246494_00077&c19=true), [John Quinn at 17 and James O’Neil at 20](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246494_00078&c19=true) and [Samuel Graham at 34–35](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246494_00079&c19=true). Two more surnames from just before Hugh recur as [Mary McCotter at 54 and the McLarys at 62, 64 and 65](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246494_00080&c19=true). No Glasgow heads a household on those four sheets at Moneysallagh.
+
+I compared the [1740 return](https://www.billmacafee.com/1740returns/1740protestantreturnsderry.xls) with [1,904 entries in 1831](https://www.billmacafee.com/1831census/1831derrycensus.xlsx), combining each village with its townland. I counted each distinct standardised surname once. Moneysallin matches six of the eight surnames at 1191–99 excluding Hugh, ahead of every other area by at least two. I counted McAllary and McLary under McAlary and kept O’Kane separate from Kane. The four following surnames still single out this place without either choice. This test gives equal weight to every surname. When uncommon surnames count more, the answer changes with the number of neighbours included. The comparison suggests where to search, without proving a residence or a link to [Adam](/people/glasgow-3905.html).
+
+**Which rents to check.** [Moneysallin belongs to the Mercers’ estate](https://www.billmacafee.com/estates/landlords/landlordsderryc1860.pdf#page=56). [Macafee’s inventory, nos. 266–267](https://www.billmacafee.com/estates/landlords/estaterecordsextantderry.pdf#page=15), lists Alexander Stewart’s May 1768 rent roll, PRONI D654/R4/1, and the 1781–90 account book D2784/19. Check the Moneysallin entries if they survive for [John](/people/glasgow-549.html) and [Robert](/people/glasgow-550.html) as well as Hugh. I found no online copy of those entries. A tenant called John or Robert would still need evidence connecting him to [Hugh the weaver](/people/glasgow-548.html).
+
+**13 December 2026.** This is **entry 1195** in [the 1740 return](https://www.billmacafee.com/1740returns/1740religiousreturnsulstername.pdf#page=119). The neighbourhood that fits Inishrush best surrounds **entry 1272**, the other Hugh. [Adam of Inishrush](/people/glasgow-3905.html) appears as a brother of this Hugh on WikiTree. The [1772 deed](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W) names Adam without naming any relatives. If Hugh had a son who fathered [John the farmer](/people/glasgow-4090.html), the generations could fit. The sons John and Robert in [William’s history, pp. 2–3](https://www.wikitree.com/photo.php/0/0a/Glasgow-590.pdf) belong to [Hugh the weaver](/people/glasgow-548.html). We cannot assign them to either householder from the list alone. Compare [the two entries](/free-space/five-glasgow-families-in-ulster-y-dna-and-the-paper-trail-7f035d/) before assuming that the other Hugh needs a new profile.
+
 Current father assessment (22 October 2026): **12% (uncertain)** for [Glasgow-3959](https://www.wikitree.com/wiki/Glasgow-3959). Existing child-to-father link assessed from held public evidence; John’s c 1705 birth is estimated; 1740 Ballyboggy residence gives no age or Hugh relationship. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
-Glasgow-3931 is the newly created profile for Tamlaght O'Crilly householder
+**Earlier assessment of the two households.** Glasgow-3931 was the newly created profile for Tamlaght O'Crilly householder
 entry 1195 in 1740. The return proves a distinct adult Hugh but gives no
 townland, occupation or relationship. The return supplies no basis for
 attaching him as father of the unidentified placeholder Glasgow-3905. That

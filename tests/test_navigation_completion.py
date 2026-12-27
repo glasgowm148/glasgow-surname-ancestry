@@ -66,17 +66,21 @@ class NavigationCompletionTests(unittest.TestCase):
         self.assertIn("root === '/latest-findings/'", js)
         # Changes and Feedback stay under About (AGENTS.md); site audit S1-07
         # adds the evidence guide and privacy to the same section.
-        self.assertIn("evidence|resources|coverage|data|statistics|changes|privacy|feedback|status", js)
+        self.assertIn("evidence|resources|coverage|data|changes|privacy|feedback|status", js)
         about_start = js.index("if (root === '/about/') return [")
         about_end = js.index("      ];", about_start)
         about_fallback = js[about_start:about_end]
         self.assertEqual(
-            ["/about/", "/evidence/", "/coverage/", "/statistics/", "/data/", "/resources/",
+            ["/about/", "/evidence/", "/coverage/", "/data/", "/resources/",
              "/changes/", "/privacy/", "/feedback/"],
             re.findall(r"make\('([^']+)'", about_fallback),
         )
         first_paint = [href for href, _ in NAV.SECTION_SUBMENU_ITEMS["/about/"]]
         self.assertEqual(first_paint, re.findall(r"make\('([^']+)'", about_fallback))
+        people_start = js.index("if (root === '/catalogue/') return [")
+        people_fallback = js[people_start:js.index("      ];", people_start)]
+        self.assertEqual([href for href, _ in NAV.SECTION_SUBMENU_ITEMS["/catalogue/"]],
+                         re.findall(r"make\('([^']+)'", people_fallback))
         self.assertIn("location.hash = url.hash", js)
         self.assertIn("addEventListener('popstate', schedule)", js)
         self.assertIn("document.body.classList.remove('g-nav-open')", js)

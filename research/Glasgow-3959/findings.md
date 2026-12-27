@@ -4,6 +4,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**13 December 2026.** The [map of four parishes](/free-space/five-glasgow-families-in-ulster-y-dna-and-the-paper-trail-7f035d/) shows why John merits comparison with the Glasgows of the Bann valley. The [Ballyboggy lease](https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx), D2223/15/56, places an adult John in Dunaghy in 1740. [Joh Glask in the return](https://www.billmacafee.com/1740returns/1740religiousreturnsulstername.pdf#page=119) is a likely second appearance of this man. He provides an alternative Antrim family to investigate, without a documented relationship to [John the farmer](/people/glasgow-4090.html).
+
 John Glasgow of Ballyboggy is directly documented as an adult co-lessee in 1740.
 The matching order of the Protestant Householders' Return and same-day Ballyboggy
 lease groups strongly identifies him with `Joh Glask` in Dunaghy parish.

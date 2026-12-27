@@ -19,6 +19,16 @@ SPEC.loader.exec_module(NAVIGATION)
 
 
 class PrimaryNavigationTests(unittest.TestCase):
+    def test_shared_catalogue_footer_and_nested_reader_assets_are_idempotent(self):
+        original = '<body><main>Find a person</main></body>'
+        location = Path('catalogue/index.html')
+        page = NAVIGATION.repair_site_identity_page(original, location)
+        self.assertIn('Change log', page)
+        self.assertEqual(page, NAVIGATION.repair_site_identity_page(page, location))
+        reader = '<link href="../people/catalogue.css?v=123"><script src="../people/external-links.js"></script>'
+        updated = NAVIGATION.repair_site_identity_page(reader, Path('people/early-bearers/index.html'))
+        self.assertEqual(reader.replace('../people/', '/people/'), updated)
+
     expected = (
         ("/", "Home"),
         ("/catalogue/", "People"),
@@ -41,11 +51,12 @@ class PrimaryNavigationTests(unittest.TestCase):
             self.assertIn(f'<span>{label}</span>', nav)
         self.assertNotIn('href="/statistics/"', nav)
         self.assertNotIn('href="/resources/"', nav)
-        # Statistics belongs under About.
         people = NAVIGATION.render_primary_navigation(Path("catalogue/index.html"))
-        self.assertNotIn('href="/statistics/"', people)
+        self.assertIn('<a href="/statistics/">Statistics</a>', people)
+        about = NAVIGATION.render_primary_navigation(Path("about/index.html"))
+        self.assertNotIn('href="/statistics/"', about)
         statistics = NAVIGATION.render_primary_navigation(Path("statistics/index.html"))
-        self.assertIn('href="/about/" aria-current="page"', statistics)
+        self.assertIn('href="/catalogue/" aria-current="page"', statistics)
         self.assertIn('<a href="/statistics/" aria-current="location">Statistics</a>', statistics)
 
     @requires_generated_data

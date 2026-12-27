@@ -1,8 +1,10 @@
 # Margaret Glasgow (Glasgow-3086)
 
-Last updated: 2026-09-10
+Last updated: 26 December 2026
 
 ## Current conclusion
+
+**26 December 2026.** Margaret is a possible match for the bride of William Smith in 1718. The father’s name agrees. The similarly aged [daughter of George](/people/glasgow-3162.html) has the wrong father for this comparison.
 
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-3087](https://www.wikitree.com/wiki/Glasgow-3087). Confident for the recorded child and father; John’s estimated 1670 birth and earlier ancestry remain independent. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -72,3 +74,9 @@ Next useful test: Inspect the original for any further parent residence or occup
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast, Scotland, Parish Births & Baptisms 1564-1929, transcript “Margaret Glasgow in 1688,” baptism 3 June 1688, Kilwinning, Ayrshire, father John Glasgow, mother Bessie Smith, archive reference OPR 599/1, item 1, page 28; record ID SCOT/OPR/BAP/3624944; transcript (https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624944&tab=this), accessed 4 September 2026.](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624944&tab=this)
+
+## The Piperheugh bride and two Kilwinning baptisms — 26 December 2026
+
+[Kilwinning OPR 599/1, item 1, p. 311](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FMAR%2F1143644%2F2&tab=this) records banns on 21 November and a marriage on 16 December 1718. Margaret Glasgow of Piperheugh is indexed as daughter of John Glasgow. William Smith of Aikenyeards is indexed as son of William Smith.
+
+The [3 June 1688 baptism](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624944&tab=this), p. 28, names John Glasgow and Bessie Smith. The [23 September entry](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624976&tab=this), p. 29, gives Stenston but names George as father. The matching place cannot overcome the conflicting forename. The first child is one candidate, alongside daughters of other Johns and a possible unrecorded child. The Smith surname supplies no independent link. Look for John’s residence in the marriage manuscript, a testimonial for Piperheugh or a witness shared with the June family.

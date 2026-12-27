@@ -1,12 +1,14 @@
 # Findings: [Henry Glasgow (Glasgow-2418)](https://www.wikitree.com/wiki/Glasgow-2418)
 
-Last updated: 2026-10-07
+Last updated: 2026-12-12
 
 ## Current conclusion
 
-The project tree places Henry in the later family of Adam Glasgow-2419 and
-Eliza. The supplied Inishrush audit found no record connecting that family to
-elder Adam Glasgow-3902, either James identity, William/Lindsey, or plot 29.
+**The 1893 occupier, 12 December 2026.** [George Downing’s registered will](https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/L-0014-0133-0.png), first entry, 4 February 1893, identifies [Eliza](https://www.wikitree.com/wiki/Unknown-618872) as his daughter and [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-2419) as her husband. George bought the farm for Adam subject to payment of Stewart’s £200 mortgage. The [Glasgow sale](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-Q3CZ-3), [mortgage](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKM-XSH3-Q) and [reconveyance of 1916](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVT-CQG2-Q) identify the land by area, village share and the parties. The will explains how Adam succeeded to the farm without identifying his parents. The separate question is how John Glasgow and the grocer Adam Glasgow acquired their interests before 3 May 1892. See the [Inishrush title study](../Glasgow-4090/innisrush-bay-1831.md).
+
+**The Philadelphia family, 12 December 2026.** [1901, house 24](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000639963) and [1911, house 35](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002860799) establish the common household of [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-2419), [Eliza](https://www.wikitree.com/wiki/Unknown-618872) and American-born sons [Adam](https://www.wikitree.com/wiki/Glasgow-2420) and [Henry](https://www.wikitree.com/wiki/Glasgow-2418). Henry was away in 1911. Eliza recorded five children and two surviving. Philadelphia returns for [George D. in 1882](https://www.familysearch.org/ark:/61903/3:1:S3HY-6P3W-DQR), [a stillbirth in 1884](https://www.familysearch.org/ark:/61903/3:1:S3HT-XC33-G5G) and [William A. in 1891](https://www.familysearch.org/ark:/61903/3:1:S3HT-67Q4-HC) each name Adam and Eliza. They give addresses on Amber Street in ward 31 and North Cedar Hill Cemetery. The three returns form a strong family group. Linking the group to the family who returned to Ireland remains probable. The census does not specify how a stillbirth was counted.
+
+The [birth index](https://www.familysearch.org/ark:/61903/1:1:VB1W-PFR) dates Henry’s Philadelphia birth to 27 August 1888 and names Adam and Eliza Glassgow. The 1893 change of occupier and the Downing will now connect this household to plot 29. The older Glasgow ancestry remains unknown.
 
 ## Recommended research
 

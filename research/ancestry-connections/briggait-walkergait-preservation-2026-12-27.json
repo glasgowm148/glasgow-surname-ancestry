@@ -1,0 +1,46 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Test the Pady marriage and two candidate sons of William Glasgow against the deeds on adjoining streets.",
+  "profiles": {
+    "Glasgow-3917": {
+      "current_sha256": "61b0fbe114a12a0326306e808cb8edb80a98fd0e03fb893980aa0537fdadb4f5",
+      "proposed_sha256": "0a194e857b6152d046ceddd0bd48f4da775f9f9ddd6bdb7dc32800e7d5dc53c7",
+      "public_read_sha256": "61b0fbe114a12a0326306e808cb8edb80a98fd0e03fb893980aa0537fdadb4f5",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3917/briggait-walkergait-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Identify a carter at the Briggait holding in 1585 and distinguish the two Padyne admissions in 1599.",
+      "capture_sources": 17,
+      "checked_public_sources": 17,
+      "proposed_sources": 24
+    },
+    "Glasgow-1097": {
+      "current_sha256": "9874aab1b988fbc6bb0b33f22106f71445dcbb02e1539bf847535e6515b3cecb",
+      "proposed_sha256": "972e946a3d617022741fec3ba343af94e05b575e0dca7825d7fc3fb1ea99e79c",
+      "public_read_sha256": "c7ae1d62331769fa1009fba2049182a242370ae97a34666ab239fae33bcefd92",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-1097/briggait-walkergait-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Compare the separate Beith properties to locate the tenement Archibald and Isobell bought in 1551.",
+      "capture_sources": 5,
+      "checked_public_sources": 5,
+      "proposed_sources": 17
+    },
+    "Glasgow-1096": {
+      "current_sha256": "1798d3d953abc7ffce4a452144071a1070cd654ea52db3b45a07bf45614a2fbd",
+      "proposed_sha256": "a341baf5aef5f635dcd97b81bc195bf28e84909134e5354c2057b02d9666c4c9",
+      "public_read_sha256": "1798d3d953abc7ffce4a452144071a1070cd654ea52db3b45a07bf45614a2fbd",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-1096/briggait-walkergait-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Trace the northern boundary of Robert’s property and test its possible identification with Walter Lufe’s land.",
+      "capture_sources": 19,
+      "checked_public_sources": 19,
+      "proposed_sources": 34
+    }
+  }
+}

@@ -15,7 +15,7 @@
       "reading": "Margaret [surname unresolved]; Hoghame-like and Cochrane-like surname parses remain alternatives; the possessive before 'lauchfull barnis' is [his/thair?]",
       "status": "unresolved",
       "basis": "The given name and following 'his relict' are clear, but intrusive strokes and crowded joins prevent a defensible surname segmentation. The separate possessive before 'lauchfull barnis' is not securely distinguishable as 'his' or 'thair'.",
-      "relationship_effect": "Confirms Margaret as John's widow. If the disputed possessive is 'thair' with John and Margaret as antecedent it could support maternity, but the visible letters do not make that direct evidence secure.",
+      "relationship_effect": "Margaret is John’s widow and the presumed mother of Katherine and Marjory.",
       "source_files": [
         "testaments/ScotlandsPeople_CC000800008-00005-00276-.jpg",
         "testaments/Edinburgh/1577_John/1577_John.pdf"
@@ -28,7 +28,7 @@
       "reading": "m[ar]iory Glasgow (Marjory)",
       "status": "confirmed",
       "basis": "Accepted supplied human reading by Double_Show_9316, endorsed by the project owner on 10 September 2026. The unsupported initial a and earlier Androw-specific segmentation are retired. The confirmation repeats the name group within the same record, not as a separately established diplomatic spelling.",
-      "relationship_effect": "Marjory is a named lawful child of John. Acceptance of her name does not prove a later profile identity or Margaret's maternity.",
+      "relationship_effect": "Marjory is a named lawful child of John. Her later identity remains open.",
       "source_files": [
         "testaments/Edinburgh/1577_John/1577_John.pdf"
       ]
@@ -211,7 +211,7 @@
       "reading": "Marione, Jonet and Isobell named after Andrew's son and cancelled daughter-word sequence",
       "status": "confirmed",
       "basis": "The three names and surrounding dispositive grammar are visible; the cancelled word is recorded rather than silently restored.",
-      "relationship_effect": "Confirms three daughters of Andrew. The clause does not expressly identify Elizat as their mother.",
+      "relationship_effect": "Elizat Stevinsoun is the mother of Robert and the presumed mother of Marion, Jonet and Isobel.",
       "source_files": [
         "testaments/Edinburgh/1598_Andro/1598_Andrew.pdf",
         "testaments/Edinburgh/1598_Andro/1598_Andrew_p2.png"
@@ -396,7 +396,7 @@
   "connections": [
     {
       "case_id": "john-1577",
-      "connection": "John Glasgow (Glasgow-3181) is directly father of Katherine Glasgow (Glasgow-3590) and Marjory Glasgow, the latter named m[ar]iory in the accepted human reading. Margaret is directly John's widow. Her maternity remains unresolved because the possessive before lauchfull barnis is not securely distinguished as his or thair. The earlier proposed connection to Glasgow-3163 depended on the superseded Androw reading and is withdrawn; no later identity for Marjory is established here."
+      "connection": "John Glasgow (Glasgow-3181) is the father of Katherine (Glasgow-3590) and Marjory (Glasgow-3589), read as m[ar]iory. Margaret is John’s widow and the presumed mother of Katherine and Marjory. The earlier Andrew comparison is withdrawn."
     },
     {
       "case_id": "margaret-1580",

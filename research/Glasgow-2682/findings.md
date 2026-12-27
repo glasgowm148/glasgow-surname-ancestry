@@ -2,13 +2,15 @@
 
 ## Current conclusion
 
+**26 December 2026.** The [1705 entry](https://archive.org/details/scottishrecordso23scotuoft/page/236/mode/1up) identifies the father of [Jean, the Hall bride](/people/glasgow-3528.html) as an Edinburgh weaver and burgess. This is a confident identification with the man in the Duff household (96%). Her likely identity with [the daughter recorded in 1677](/people/glasgow-3088.html) does not establish a second child.
+
 The original will of the surgeon [James Glasgow-4124](/people/glasgow-4124.html), made 15 June 1716 and proved 21 August 1719, calls Isabell Duff his mother and Jean his sister, and names Swift at Sheerness. This confirms the Edinburgh/Duff context of the selected son identification. This profile is the **father, weaver and burgess**, not the surgeon. No legible father’s name is supplied by the will; the 1733 testament index remains the paternal clause. The son’s father assessment remains 95%, and this man’s own ancestry and older-weaver identity assessments are unchanged.
 
 Reviewed: 30 October 2026. **The 1733 printed testament index directly identifies this Edinburgh weaver/burgess and Isobel Duff as parents of a naval surgeon James, confidently identified with existing Glasgow-4124; propose the surgeon's father and mother attachments at 95% each.** The ship remains *Surf* in the checked printed index versus *Swift* of Sheerness in the held Dobson derivative. This supplies a sourced child/family connection, while this man's own Robert-1156 father hypothesis stays **61% probable** and his identity with the 1649 burgess James-1150 stays **70%**. No child-profile merger or new vital date is inferred. See the dated source argument below.
 
-### Retained ancestry assessment — 21 October 2026
+## Earlier ancestry assessment — 21 October 2026
 
-Reviewed: 2026-10-21. **Select Robert Glasgow-1156 as new probable father61%, through probable identity with the older Edinburgh weaver70%; supersede the circa1655 estimate with a conditional pre-16June1641 boundary.**
+Reviewed: 2026-10-21. The earlier review favoured [Robert Glasgow](/people/glasgow-1156.html) as his father (61%). That assessment depends on identifying James with [the older Edinburgh weaver](/people/glasgow-1150.html) (70%). If they were the same man, James was born before 16 June 1641. The former estimate of about 1655 cannot then stand.
 
 James Glasgow-2682, father of the Edinburgh Duffe household, probably represents the same adult as James Glasgow-1150, the weaver apprenticed on 16 June 1641 and admitted burgess on 20 June 1649: 70% subjective identity confidence. The 1696 James and 1699 youngest-son Thomas apprenticeships name a father James Glasgow, weaver and burgess of Edinburgh. Thomas’s maintained 1684 baptismal identification and the Duffe household’s James children of 1679 and 1680 fit those apprenticeship ages and the youngest-son order. The older craftsman independently has that specific craft and civic status, with an exact master/date cross-reference between his 1641 apprenticeship and 1649 admission. The maintained admission review found one matching admission, although this does not establish uniqueness. His marriages to Bessie Whyte on 6 July 1649 and Agnes Duncan on 11 November 1653, followed by Agnes’s burial as the weaver’s wife on 21 January 1674, permit a later Duffe household beginning in 1677. Successive marriages explain the wife sequence without requiring another same-name weaver and burgess.
 
@@ -26,7 +28,7 @@ No mother is selected for James-2682; do not transfer Deborah Ivey or any wife o
 
 The earlier dated material below remains as evidence history. Statements selecting Johnne26% or saying that ancestry and circa1655 birth stay unchanged are superseded by the current assessment. Other household, mother and child grades remain in force.
 
-Last updated: 2026-10-20
+Last updated: 26 December 2026
 
 ### Earlier conclusion retained — superseded only where noted
 
@@ -161,3 +163,7 @@ This does not identify the surgeon with apprentice Glasgow-4114 or either 1679/1
 The original will of the surgeon [James Glasgow-4124](/people/glasgow-4124.html), made 15 June 1716 and proved 21 August 1719, calls Isabell Duff his mother and Jean his sister, and names Swift at Sheerness. This confirms the Edinburgh/Duff context of the selected son identification. This profile is the **father, weaver and burgess**, not the surgeon. No legible father’s name is supplied by the will; the 1733 testament index remains the paternal clause. The son’s father assessment remains 95%, and this man’s own ancestry and older-weaver identity assessments are unchanged.
 
 [James Glasgow, surgeon of HMS sloop Swift, will dated 15 June 1716 and proved 21 August 1719](https://discovery.nationalarchives.gov.uk/details/r/D682397), The National Archives, PROB 11/569/479, PDF pp.1–2; original images visually checked by the lead researcher on 12 November 2026. See the [surgeon’s current account](/people/glasgow-4124.html) for source limits and the separate will reading.
+
+## Jean and the Hall marriage entry — 26 December 2026
+
+The [1705 marriage entry](https://archive.org/details/scottishrecordso23scotuoft/page/236/mode/1up), Paton p. 236 (PDF p. 246), names Jean’s father as James Glasgow, weaver and burgess, the same description used in the [1733 testament index](https://www.electricscotland.com/history/records/scottishrecordso03scotuoft.pdf#page=116). The [1716 will](https://discovery.nationalarchives.gov.uk/details/r/D682397) names the surgeon’s mother Isabell Duff and sister Jean. The [baptism index](https://www.ancestry.co.uk/search/collections/60143/records/4009701) puts Jean and James Hall in the parent fields for Marion Hall. A [second extract](https://www.ancestry.co.uk/search/collections/60143/records/8134207) repeats this family without a date or place. The identification of this child with [Marion Hall or Bathgate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y15F?view=fullText) remains probable. See [the full comparison with the minister’s Hall family](/people/glasgow-3528.html) and check the original Hall baptism and Bathgate marriage for witnesses.

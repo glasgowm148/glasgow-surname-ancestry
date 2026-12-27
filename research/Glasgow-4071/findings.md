@@ -1,8 +1,12 @@
 # Findings: Glasgow-4071
 
-Last updated: 2026-10-06
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+**12 December 2026.** In [§ IV of Nancy Glasgow’s sworn probate petition, scan p. 3](https://www.wikitree.com/photo/jpg/Glasgow-4090), the executor calls the mother of David, James and Samuel Anderson of Gortahar a sister of [Nancy](/people/glasgow-4070.html). This is stronger than the printed citation alone. The baptism of Robert Anderson, whom Nancy called her nephew, independently names his mother Betty Glascaw. The identification with Elizabeth is well supported. A shared father, [John Glasgow, farmer](/people/glasgow-4090.html), is inferred at 91%.
+
+## Earlier assessment, October 2026
 
 Current father assessment (22 October 2026): **91% (proved)** for [Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090). Selected father-profile identity and paternal relationship; maternal identity is separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 

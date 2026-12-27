@@ -2,10 +2,10 @@
 [[Category:Glasgow Name Study]]
 
 == Biography ==
-'''Father review, 17 October 2026:''' [[Glasgow-1148|Alexander Glasgow]] is now the '''strongly supported father''', from the named father and the combined Inveresk/Fisherrow family sequence. The mother’s grade and all dates remain unchanged.<ref name="FisherrowFamilyReview" />
-Bessie was born in 1635. She is the daughter of [[Glasgow-1148|Alexander Glasgow]] and [[Clerk-296|Jannet Clerk]].
+Bessie Glasgow was recorded at Inveresk and Musselburgh on 22 March 1635. The births and baptisms index names her father as Allexander Glasgow.<ref>National Records of Scotland, Old Parish Registers, births and baptisms, Inveresk and Musselburgh 689, 10/263. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Bessie Glasgow, 22 March 1635, Allexander Glasgow.</ref> FamilySearch explicitly calls 22 March the christening date. Its birth field contains only the number 3. The birth on 20 March shown above needs checking against the register.
 
 == Research Notes ==
+
 === Fisherrow family review — 17 October 2026 ===
 
 The Inveresk entries name Alexander Glasgow as father of Marioune in 1630, Johnne in 1632 and Bessie in 1635. They fall within the 1626–1637 series already represented by the Fisherrow Alexander’s family. The 1624–1625 sasines identify his wife [[Clerk-296|Janet Clerk]], and the 1637 child entry repeats that parental pair. The repeated father, parish, ordered child series and independently named couple strongly support this Alexander as the father in all three entries. This is confident family reconstruction from the combined records, not an assertion that each earlier entry names his occupation or wife.
@@ -49,7 +49,7 @@ From https://www.myheritage.com/profile-329162861-4001037/bessie-glasgow-mcmilla
 
 The supplied Scotland’s People index records '''BESSIE GLASGOW''' on '''22/03/1635''' at Inveresk and Musselburgh, with parent text “ALLEXANDER GLASGOW/”.<ref name="OPRBirth061">Scotland’s People, [https://www.scotlandspeople.gov.uk/ Old Parish Registers, births and baptisms], exact surname Glasgow through 1700, index text supplied 10 September 2026: BESSIE GLASGOW, 22/03/1635, ALLEXANDER GLASGOW/, indexed gender F, Inveresk and Musselburgh, parish 689, reference 10 / 263. Original register image not inspected for this review.</ref>
 
-The profile’s structured birth date is 1635-03-20, whereas this index date is 1635-03-22. The two dates remain unreconciled. The combined births and baptisms collection does not establish whether the indexed date is a birthday or a baptism date. A parent’s name alone does not uniquely identify an attached historical person, and the index does not establish an unnamed parent.
+The profile’s structured birth date is 1635-03-20, whereas this index date is 1635-03-22. FamilySearch records the christening on 22 March. The separate birthday remains unverified. The combined births and baptisms collection does not establish whether the indexed date is a birthday or a baptism date. A parent’s name alone does not uniquely identify an attached historical person, and the index does not establish an unnamed parent.
 
 == Sources ==
 <references />

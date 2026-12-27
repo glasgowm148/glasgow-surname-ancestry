@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** [Grimes, *Abstract of North Carolina Wills*, p. 135](https://archive.org/details/abstractofnorthc01nort/page/n146/mode/1up) places Robert Glasco in Chowan Precinct, names **Jan** as wife and executrix, and gives 26 March and 6 October 1690. Neither date is identified as his death. Currituck County belongs to the following entry for William Glasgow. The abstract does not distinguish [the older Robert](/people/glasgow-1157.html) from [his proposed son](/people/glasgow-1526.html). Seek the full will and estate papers for relatives and land descriptions. The first date is the exact day given for the younger Robert’s death. His connection to Chowan remains unproved.
+
 Current father assessment (22 October 2026): **45% (possible)** for [Glasgow-1157](https://www.wikitree.com/wiki/Glasgow-1157). Possible inherited placement; no independent Virginia parent clause or Scottish-to-American identity bridge has been identified. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Inherited claim that Robert, born about 1648, was son of Robert Glasgow and Ann Johnson. Robert’s c 1648 birth fits the specific Robert/Ann Johnson family account and an ordinary paternal age near thirty-six. Possible inherited placement; no independent Virginia parent clause or Scottish-to-American identity bridge has been identified.

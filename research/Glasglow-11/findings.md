@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+**12 December 2026.** The [court petition, § IV, scan p. 2](https://www.wikitree.com/photo/jpg/Glasgow-951-2) names Robert Dysart as the son of Jane Dysart, a deceased sister of [Nancy Glasgow](/people/glasgow-4070.html). It strengthens the sibling identification. It does not name Jane’s father. [John Glasgow, farmer](/people/glasgow-4090.html), remains the 92% local proposal. The live relationship on Jane’s own profile was not changed.
+
+## Earlier assessment, October 2026
+
 Reviewed 23 October 2026: propose replacing [Alexander Glasgow-3904](https://www.wikitree.com/wiki/Glasgow-3904), previously named but ungraded, with [John Glasgow-4090, farmer](https://www.wikitree.com/wiki/Glasgow-4090) at **92% confident inference**. This is a substantive local father replacement, not a newly discovered original record or an Unknown-father reduction.
 
 Jane’s identity is anchored by Nancy Glasgow’s express niece Margaret Kennedy, the Rasharkin baptism naming Margaret’s mother Jane Glascaw, and James Dysart’s 1881 will naming daughter Margaret Kennedy, son Robert and granddaughter Mary Anne McCaughern. The 1892 probate citation coherently identifies Jane Dysart’s wider child group. Mary Anne’s appearance as a witness at Ann Glasgow’s 1875 marriage independently links the Dysart descendants to John Glasgow-867’s household. That John’s 1846 marriage names father John Glasgow, farmer. The combined kinship, recorded Glasgow birth surnames, compatible generations and matched households support the same record-defined father for Jane at 92% confident inference, replacing the unsupported older-Alexander pedigree.

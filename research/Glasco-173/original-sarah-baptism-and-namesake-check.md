@@ -1,0 +1,5 @@
+# Thomas and Catherine Glasco: direct evidence and a namesake boundary
+
+St Michan’s Roman Catholic parish, Dublin, [original baptism image 0861](https://www.irishgenealogy.ie/files/church/st.michans_mf_1726-1830_ba_0861.pdf), left page, second August entry: 10 August 1760, Sarah of Thomas and Catherine Glasco, sponsors Michael Follan and Mary Flannagan. Two index hits represent this single baptism. No trade, street, mother's maiden surname or grandparent is stated.
+
+[Wilson’s Dublin Directory, 1760, p. 19](https://archive.org/download/bim_eighteenth-century_the-dublin-directory-fo_wilson-peter-bookselle_1760/page/n22_w900.jpg) jumps from Glannon to Gleadowe; absence here does not rule out a shop or non-listed resident. The [9 June 1778 St Andrew’s original](https://registers.nli.ie/static/high/000633472/vtls000633472_042.jpg) names Philip of Laurence and Catherine, with Thomas Glascoe as sponsor. That record does not place Philip under Thomas, or make this the same Catherine. No identification of either Thomas as the watchmaker and no live edit.

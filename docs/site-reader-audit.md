@@ -1,5 +1,37 @@
 # Reader wording and navigation audit — 29 September 2026
 
+## Site audit — 15 December 2026
+
+### Reader experience
+
+The homepage gives readers three starting points. They can find a person, browse families by place or search records. The guide explains when a relationship still needs checking. The About page retains the AI disclosure, and the feedback page explains how to contact the project or a WikiTree manager.
+
+The mobile menu now includes expandable sections in keyboard navigation and resets when the layout changes. Search supports paging through every match in a category. A query such as `Glasgow-951` goes to the exact profile. The search worker and its fallback share the same index reader, handle partial downloads and retry failed requests. The source library retains usable links if its interactive list fails.
+
+Quick search now excludes broken and placeholder destinations. The original research records remain intact. Four Early Records links follow existing reviewed profile mappings while retaining their historical entry IDs.
+
+### Local measurements
+
+These figures count uncompressed bytes for the named resources. They exclude other page assets and network overhead. The catalogue comparison used the same frozen 8,001-person input, with 5,114 people in the default birth cohort.
+
+| Request or asset | Before | After | Reduction |
+| --- | ---: | ---: | ---: |
+| Opening 50 people, search index and result details | 12,956,991 | 183,422 | 98.6% |
+| Default map, person data including the first page | 15,088,251 | 1,526,888 | 89.9% |
+| Profile lookup script, 7,768 routes | 397,357 | 211,454 | 46.8% |
+| Section search data, 2,294 entries | 838,167 | 599,912 | 28.4% |
+
+The opening comparison used the builder at `36afd89a24f5`. It requested the search index and 36 detail files. The new opening view with a worker uses one detail file. Paging, sorting and mapping load the full search index on demand. Browsers without a worker use the full search path. Both builds produced the same ordered IDs for the full catalogue and the default cohort.
+
+The map comparison starts after the change to birth-ordered detail files. Its 103 detail files became the opening file plus a map index. The table excludes shared search and boundary data from both map figures. Family labels and nesting matched for the full input and two subsets. In Chromium, both paths mapped 3,315 people. Filtering by Lanarkshire returned 384 people with the same first 50 links. The new path used one area index and three detail files. The map and area indexes load only when needed.
+
+### Release checks
+
+- Rebuild the public pages from the maintained inputs, including both catalogue routes, About pages and source collections. Run the release totals and primary navigation checks on the resulting tree. During this audit the shared checkout had concurrent edits and stale catalogue and status totals. An isolated rebuild of the affected pages passed both checks.
+- Check the opening requests in a clean browser session, then try page two, a profile ID, a county filter and the map. Repeat with workers disabled. Check the mobile menu with Tab, Shift-Tab and Escape.
+- Run `tools/check_nginx_cache.py` against the maintained includes. The local fixture verified a single copy of each header on 200, 304, 308 and 404 responses. Mutable assets revalidate. Content-addressed detail files retain long-lived caching.
+- After an authorised deployment, verify the [homepage](https://glasgow.phenotype.dev/) and [catalogue](https://glasgow.phenotype.dev/catalogue/) over HTTPS. Both returned HTTP 200 with Brotli and revalidation during this audit. Neither returned `X-Content-Type-Options`, `Referrer-Policy` or `X-Frame-Options`. Confirm the serving host uses the updated include and check the responses again.
+
 ## Follow-up audit repairs — 2 October 2026
 
 The delegated audit fixes are maintained in the builders and shared assets:

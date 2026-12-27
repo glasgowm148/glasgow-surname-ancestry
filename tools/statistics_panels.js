@@ -131,14 +131,14 @@
     const scale = (available - gap * Math.max(0, count - 1)) / total;
     const stage = element('div', undefined, 'statistics-flow-stage');
     const toolbar = element('div', undefined, 'statistics-flow-toolbar');
-    const status = element('p', 'Hover or focus a country to explore its routes. Select to keep it highlighted.', 'statistics-flow-status');
+    const status = element('p', 'Hover or focus a region to explore its connections. Select to keep it highlighted.', 'statistics-flow-status');
     status.setAttribute('role', 'status');
     status.setAttribute('aria-live', 'polite');
     const clear = element('button', 'Clear selection', 'statistics-flow-clear');
     clear.type = 'button';
     clear.disabled = true;
     toolbar.append(status, clear);
-    const svg = svgElement('svg', {viewBox: '0 0 900 ' + height, role: 'group', 'aria-label': 'Recorded migrations from birth region to death region', class: 'statistics-flow-svg'});
+    const svg = svgElement('svg', {viewBox: '0 0 900 ' + height, role: 'group', 'aria-label': 'People by recorded birth and death region', class: 'statistics-flow-svg'});
     svg.append(svgElement('text', {x: 240, y: 22, 'text-anchor': 'end', class: 'statistics-flow-heading'}, 'Birth region'));
     svg.append(svgElement('text', {x: 660, y: 22, class: 'statistics-flow-heading'}, 'Death region'));
     stage.append(toolbar, svg);
@@ -168,10 +168,10 @@
         style(item, connected, selected, !!selection);
       });
       if (!selection) {
-        status.textContent = 'Hover or focus a country to explore its routes. Select to keep it highlighted.';
+        status.textContent = 'Hover or focus a region to explore its connections. Select to keep it highlighted.';
       } else {
         const label = selection.kind === 'country' ? selection.region : selection.origin + ' → ' + selection.destination;
-        status.textContent = label + ': ' + number(sum(related)) + ' recorded migrations across ' + related.length + (related.length === 1 ? ' route.' : ' routes.') + (' Share: ' + percentage(sum(related), total) + '.') + (pinned ? ' Selection pinned.' : ' Select to keep highlighted.');
+        status.textContent = label + ': ' + number(sum(related)) + (sum(related) === 1 ? ' person in ' : ' people in ') + related.length + (related.length === 1 ? ' region pair.' : ' region pairs.') + (' Share: ' + percentage(sum(related), total) + '.') + (pinned ? ' Selection pinned.' : ' Select to keep highlighted.');
       }
     }
     function reset() {
@@ -254,8 +254,7 @@
         });
       });
     });
-    const note = element('p', number(total) + ' recorded migrations. ' + (data.complete ? 'All recorded broad-region flows are included.' : 'Only the flows in the displayed list are included; other recorded migrations are outside this diagram.') + ' Widths and node heights use the same count scale. Birth and death columns are separate even when a region appears in both. These endpoints do not establish a direct move or travel route. Hover or focus a country to highlight all its incoming and outgoing routes. Click, Enter or Space pins a country or route; Escape, Clear selection or the empty chart clears it.', 'statistics-chart-note');
-    update();
+    const note = element('p', number(total) + (total === 1 ? ' person. ' : ' people. ') + (data.complete ? 'All recorded pairs of different regions are included.' : 'Only pairs in the displayed list are included.') + ' The width of each band shows how many people share that pair of regions. A line between two places does not establish a direct journey. Hover or focus a region to highlight its connections. Click or press Enter or Space to pin a selection. Press Escape or use Clear selection to reset the diagram.', 'statistics-chart-note');
     return [stage, note];
   }
   function horizontalBars(rows, title, tooltip) {
@@ -278,7 +277,8 @@
     return [svg, element('p', subset + 'Counts match the linked source list. Each bar uses the same scale; categories may overlap where a person has several documented associations.', 'statistics-chart-note')];
   }
   function columns(rows, total, title, tooltip) {
-    const numbered = rows.map(row => [Number((row.name.match(/^\d+/) || [])[0]), row]);
+    const periods = rows.every(row => /^\d{4}s$/.test(row.name));
+    const numbered = rows.map(row => [Number((row.name.match(/^\d+/) || [])[0]) / (periods ? 100 : 1), row]);
     if (numbered.every(([century]) => Number.isInteger(century))) {
       const first = Math.min(...numbered.map(([century]) => century));
       const last = Math.max(...numbered.map(([century]) => century));
@@ -287,7 +287,7 @@
         const ordinal = value => value + ([11, 12, 13].includes(value % 100) ? 'th' : ({1: 'st', 2: 'nd', 3: 'rd'}[value % 10] || 'th'));
         rows = Array.from({length: last - first + 1}, (_, index) => {
           const century = first + index;
-          return known.get(century) || {name: ordinal(century) + ' century', count: 0};
+          return known.get(century) || {name: periods ? century * 100 + 's' : ordinal(century) + ' century', count: 0};
         });
       }
     }
@@ -308,16 +308,16 @@
       label.append(svgElement('title', {}, row.name));
       svg.append(label);
     });
-    svg.append(svgElement('text', {x: 305, y: 304, 'text-anchor': 'middle', 'font-size': 10, class: 'statistics-chart-axis'}, 'Birth century'));
-    return [svg, element('p', number(total) + ' people have a usable birth year. Columns show recorded century counts, including zero for empty intervening centuries; estimated birth years remain estimates.', 'statistics-chart-note')];
+    svg.append(svgElement('text', {x: 305, y: 304, 'text-anchor': 'middle', 'font-size': 10, class: 'statistics-chart-axis'}, periods ? 'Birth period' : 'Birth century'));
+    return [svg, element('p', number(total) + ' people have a usable birth year. Columns include empty periods. Dates may be estimates or bounds.', 'statistics-chart-note')];
   }
   document.querySelectorAll('.statistics-panel').forEach(panel => {
     if (panel.dataset.chartEnhanced) return;
     const heading = panel.querySelector('h3'), list = panel.querySelector('ol.statistics-bars');
     if (!heading || !list) return;
     const title = heading.textContent.trim();
-    const isFlow = title === 'Most common recorded migrations';
-    const isCentury = title === 'Birth centuries';
+    const isFlow = panel.id === 'migration' || title === 'Birth and death regions' || title === 'Most common recorded migrations';
+    const isCentury = panel.id === 'birth-centuries' || title === 'Birth years by period' || title === 'Birth centuries';
     const isPie = ['Most frequent given names', 'Largest exported family branches'].includes(title);
     const isOverlap = ['People by region', 'Most frequent mapped places', 'Surnames joined by marriage to Glasgow'].includes(title);
     if (!isPie && !isFlow && !isCentury && !isOverlap) return;

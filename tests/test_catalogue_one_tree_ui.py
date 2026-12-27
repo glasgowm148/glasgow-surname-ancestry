@@ -63,7 +63,7 @@ def main() -> None:
         page.locator(".catalogue-results-table").wait_for(state="visible")
         assert toolbar_total() == cunningham_count
         page.goto(f"{BASE}/catalogue.html?q=Alexander", wait_until="networkidle")
-        page.locator("#catalogue-group-tree").check()
+        page.select_option("#catalogue-group-by", "tree")
         tree = page.locator(".catalogue-one-tree")
         assert tree.is_visible()
         result_count = int(page.locator(".catalogue-result-toolbar > strong").inner_text().split()[0].replace(",", ""))
@@ -114,8 +114,7 @@ def main() -> None:
         page.locator(".catalogue-tree-navigation > summary").click()
         assert page.locator(".catalogue-tree-pins > button").count() == 2
         assert page.locator(".catalogue-tree-pins a", has_text="Compare pinned people").is_visible()
-        assert not page.locator("#catalogue-group-locations").is_checked()
-        assert not page.locator("#catalogue-group-families").is_checked()
+        assert page.input_value("#catalogue-group-by") == "tree"
         assert "groupTree=1" in page.url
         toggle = page.locator(".catalogue-tree-toggle").first
         assert toggle.get_attribute("aria-expanded") == "true"

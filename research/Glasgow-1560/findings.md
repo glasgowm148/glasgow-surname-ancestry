@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** The [Linlithgow christening index](https://www.familysearch.org/ark:/61903/1:1:X1RN-XVQ) names John Glesgow as father and gives 20 January 1622 for George’s christening. It gives no mother. A later [George at Campbeltown](/people/glasgow-3100.html) could fit this age but the Campbeltown entry supplies no evidence of Linlithgow origins.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-1561](https://www.wikitree.com/wiki/Glasgow-1561). Confident for the recorded child; the index date remains a baptism/event date rather than an automatic birthday. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Reviewed: 2026-10-16

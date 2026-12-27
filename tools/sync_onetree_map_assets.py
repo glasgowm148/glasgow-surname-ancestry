@@ -53,6 +53,7 @@ def sync(web=ROOT / 'www', *, profiles=None, policy=None):
     if profiles is None:
         profiles, _ = merged_map_profiles()
     policy = policy or from_sources(profiles=profiles)
+    policy.load_record_reviews(web)
     read = lambda relative: json.loads((web / relative).read_text())
     changed = 0
     pending = {}
@@ -193,7 +194,7 @@ def sync(web=ROOT / 'www', *, profiles=None, policy=None):
                             'country': country, 'category': record['record_category'],
                             'association': row['association'], 'status': row['evidence'], 'quality': 'unknown',
                             'title': record['source_title'], 'research_date': False,
-                            'document_id': None, 'citation': 'unresolved'})
+                            'document_id': None, 'citation': 'unresolved', 'map_only': True})
         precision = row['record_precision']
         broad = 'country' in precision.casefold()
         relative = point_files[1 if broad else 0]

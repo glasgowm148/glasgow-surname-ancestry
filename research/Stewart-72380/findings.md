@@ -20,3 +20,7 @@ Read Jane Stewart’s administration and the earlier mortgage recited in 548257.
 ## Live completion
 
 Managed WikiTree biography and dates saved and rendered-readback verified on 21 September 2026. Exact text: larne-continuation-2026-09-21.wiki. No family links changed.
+
+## Jane Stewart’s 1818 administration, 13 December 2026
+
+[National Archives of Ireland, Connor Index to Wills and Administrations, vol. 4B, R.B. 878, film 100913, DGS 007246596 frame 844](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246596_00844&c19=true), no. 1687, original index image inspected signed out: Jane Stewart, Larne, £500, intestate, bond and inventory; Eliza Glasgow administratrix, 17 September 1818. This independently corroborates the role of the 1823 mortgage assignor identified there as Elizabeth Glasgow, widow, administering Jane Stewart of Curran. It does not identify their relationship or establish that Elizabeth was William Glasgow’s widow. The underlying bond and inventory were not seen, and the nearby “Entered in Down” remark concerns George Shannon, not Jane. Added exact reference and qualification on the live managed profile; reopened and verified, no vital or relationship edits.

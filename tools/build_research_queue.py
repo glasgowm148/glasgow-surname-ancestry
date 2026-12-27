@@ -222,11 +222,19 @@ def render_new_profiles(suggestions):
                     '</strong> — complete sourced draft</a><p>' + escape(p['assessment']) +
                     '</p><small>Existing-profile search reviewed ' + escape(p['reviewed_on']) + '</small></li>'
                     for p in suggestions)
-    return (NEW_START + '<section id="wikitree-new-profiles" class="r-section rq-section"><h2>Needs updated on WikiTree: suggested new profiles</h2>' +
+    return (NEW_START + '<section id="wikitree-new-profiles" class="r-section rq-section"><h2>Suggested new WikiTree profiles</h2>' +
             '<p>' + str(len(suggestions)) + ' people have sourced drafts after existing-profile searches found no compatible match. ' +
             'Each linked draft gives creation fields, citations, the actual duplicate-search scope and remaining source or family qualifications. ' +
-            'These suggestions are separate from the existing-profile amendments above; none has been created on WikiTree.</p><details><summary>Read the new-profile suggestions (' +
+            'These suggestions are separate from the existing-profile amendments; none has been created on WikiTree.</p><details><summary>Read the new-profile suggestions (' +
             str(len(suggestions)) + ')</summary><ul>' + items + '</ul></details></section>' + NEW_END)
+
+
+def pending_update(person, pending_ids):
+    """Older catalogue builds signalled pending amendments only in the search index."""
+    update = person.get('wikitree_update') or {}
+    if not update or (person.get('wikitree_comparison') or {}).get('pending') is False:
+        return False
+    return update.get('pending', person.get('catalogue_id') in pending_ids) is True
 
 
 def collect(web=ROOT / 'www', root=ROOT):
@@ -296,11 +304,14 @@ def collect(web=ROOT / 'www', root=ROOT):
             assessment or 'Saved identity and source review; check the full draft before creating a profile.', url,
             re.findall(r'[A-Za-z]+-\d+',audit.get('candidate_wikitree_ids','')) if audit else ())
         drafts.append(dict(id=ident, name=name, status=status, assessment=assessment, wikitext=text, url=url))
+    catalogue = web / 'data/catalogue-search-index.json'
+    pending_ids = {row['id'] for row in json.loads(catalogue.read_text())
+                   if row.get('needs_wikitree_update')} if catalogue.is_file() else set()
     for path in sorted((web / 'people').glob('*.json')):
-        if path.name.endswith('.network.json'):
+        if path.name == 'catalogue-atlas.json' or path.name.endswith('.network.json'):
             continue
         person = json.loads(path.read_text()); update = person.get('wikitree_update') or {}
-        if update.get('pending'):
+        if pending_update(person, pending_ids):
             assessment = update.get('summary', 'Reviewed amendment awaits a live WikiTree save.')
             review = update.get('application_review') or {}
             if review.get('assessment'):
@@ -308,7 +319,8 @@ def collect(web=ROOT / 'www', root=ROOT):
             new_profile = update.get('new_profile')
             add('update-' + person['id'].lower(), person['name'], 'Profile identity' if new_profile else 'WikiTree amendment',
                 ('Draft review' if person.get('creation_ready') else 'On hold') if new_profile else 'Pending update', assessment,
-                urlparse(person['canonical_url']).path + '#wikitree-update', [] if update.get('new_profile') else [person['id']])
+                audit_destination(web, urlparse(person['canonical_url']).path + '#wikitree-update'),
+                [] if new_profile else [person['id']])
     for slug, name, date, question, context in questions.QUESTIONS:
         add('question-' + slug, name, 'Research question', 'Open question', question,
             '/people/' + slug + '.html', [slug])
@@ -396,6 +408,28 @@ def render(rows, progress=None, *, lazy_rows=None, opened=False):
     return START + f'<section id="research-queue" class="r-section rq-section"><details class="rq-disclosure"{" open" if opened else ""}><summary><span>Held and pending research</span><small>{len(rows)} register entries · {open_count} open · {closed_count} closed</small></summary>{progress_html}{breakdown}<p>One worklist for the maintained research registers. Repeated research notes for one research case are grouped; expand them to see each person’s separate identity assessment. Closed identity reviews (matched, linked compatible candidate, excluded, record-only or superseded) remain listed for provenance but are not open research cases. Open actions need a live WikiTree save, a profile-creation decision or a record not yet held. Each row links to its full evidence and next steps.</p><p><a href="/research/profile-matches/">Profile matching audit · all 140 original items →</a></p><div class="rq-controls"><label>Search research<input id="rq-query" type="search" placeholder="Person, place, profile or question"></label><label>Status<select id="rq-status"><option value="">All statuses</option>{options(statuses)}</select></label><label>Work type<select id="rq-kind"><option value="">All work</option>{options(kinds)}</select></label><label>Profile match<select id="rq-match"><option value="">All matches</option>{options(matches)}</select></label><label>Closure<select id="rq-closure"><option value="">All entries</option><option value="open">Open actions</option><option value="closed">Closed identity reviews</option></select></label>{review_control}<button id="rq-clear" type="button">Clear</button></div><p id="rq-count" role="status">{len(rows)} research items · {open_count} open</p><div class="rq-table-wrap"><table><thead><tr><th>Person or study</th><th>Status</th><th>Work type</th><th>Profile match</th><th>Assessment and evidence</th></tr></thead>'+tbody+'</table></div>'+full+'</details></section>'+END
 
 
+def audit_destination(web, url):
+    """Use the corresponding public section when the original target has moved."""
+    chapter = re.fullmatch(r'(/branches/[\w-]+/)#([\w-]+)', url)
+    if chapter:
+        page = web / chapter[1].lstrip('/') / 'index.html'
+        if page.is_file():
+            text = page.read_text(encoding='utf-8')
+            if f'id="{chapter[2]}"' not in text and f'id="chapter-{chapter[2]}"' in text:
+                return f'{chapter[1]}#chapter-{chapter[2]}'
+        return url
+    match = re.fullmatch(r'(/people/[\w-]+\.html)#wikitree-update', url)
+    if not match:
+        return url
+    page = web / match[1].lstrip('/')
+    if not page.is_file():
+        return url
+    text = page.read_text(encoding='utf-8')
+    if re.search(r"""\bid=["']wikitree-update["']|data-r-fragment-anchors=["'][^"']*\bwikitree-update\b""", text):
+        return url
+    return match[1] + ('#overview' if 'id="overview"' in text else '')
+
+
 def publish_match_audit(web, template):
     baseline_path = ROOT / 'research/queue-match-audit-2026-09-30/baseline.json'
     registry_path = ROOT / 'research/research-queue-matches.json'
@@ -413,11 +447,12 @@ def publish_match_audit(web, template):
             replacement = next((v for k,v in overrides.items() if 'draft-' + k.lower().replace('_','-') == row['id']), None)
             if replacement:
                 row['url'] = replacement['url']
+        row['url'] = audit_destination(web, row['url'])
         row['assessment'] = row['match_review']['assessment']
     from collections import Counter
     counts = Counter(row['match_review']['label'] for row in rows)
     summary = ' · '.join(f'{count} {label.lower()}' for label,count in sorted(counts.items()))
-    main = '<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">' + WORKROOM_KICKER + '</span><h1>Profile matching audit</h1><p>All 140 original worklist items reviewed on 30 September 2026. This includes 116 identity reviews, 10 already-linked amendments and 14 research questions. A compatible candidate is linked for comparison; identity remains qualified. No live WikiTree changes were made.</p><p>' + escape(summary) + '</p><p><a href="/catalogue/#research-queue">Current research queue</a> · <a href="/data/research-queue-match-audit.json">Download the reviewed matches</a></p></header>' + render(rows).replace('class="rq-disclosure"', 'class="rq-disclosure" open') + '</main>'
+    main = '<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">' + WORKROOM_KICKER + '</span><h1>Profile matching audit</h1><p>All 140 original worklist items reviewed on 30 September 2026. This includes 116 identity reviews, 10 already-linked amendments and 14 research questions. A compatible candidate is linked for comparison; identity remains qualified. No live WikiTree changes were made.</p><p>' + escape(summary) + '</p><p><a href="/research/queue/">Current research queue</a> · <a href="/data/research-queue-match-audit.json">Download the reviewed matches</a></p></header>' + render(rows).replace('class="rq-disclosure"', 'class="rq-disclosure" open') + '</main>'
     page = shell_page(template, main, 'Profile matching audit', '/research/profile-matches/index.html')
     page = page.replace('</head>', '<link rel="stylesheet" href="' + queue_asset('css') + '"></head>')
     page = page.replace('</body>', '<script src="' + queue_asset('js') + '" defer></script></body>')
@@ -427,12 +462,19 @@ def publish_match_audit(web, template):
     (web/'data/research-queue-match-audit.json').write_text(json.dumps(dict(schema_version=1, reviewed_on=registry['reviewed_on'], rows=rows), ensure_ascii=False, indent=2)+'\n')
 
 
-def publish_full_queue(web, template, rows, progress):
-    """The whole worklist on its own page, plus the rows the catalogue loads."""
+def workroom_main(section, suggestions):
+    return (f'<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">{WORKROOM_KICKER}</span>'
+            '<h1>Held and pending research</h1>'
+            '<p><a href="/catalogue/?needsUpdate=1&amp;sort=updatePriority%3Adesc#catalogue-filters">WikiTree profiles to update</a>'
+            ' · <a href="/candidate-matches/">Profiles with strong candidate matches</a></p></header>'
+            + render_new_profiles(suggestions) + section + '</main>')
+
+
+def publish_full_queue(web, template, rows, progress, suggestions=()):
+    """Publish the complete worklist and suggested profiles together."""
     section = render(rows, progress, opened=True)
     (web / QUEUE_ROWS.lstrip('/')).write_text(json.dumps(dict(schema_version=1, html=table_rows(rows)), ensure_ascii=False) + '\n')
-    main = (f'<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">{WORKROOM_KICKER}</span>'
-            f'<h1>Held and pending research</h1><p>The full worklist, also available from the <a href="/catalogue/#research-queue">catalogue</a>.</p></header>{section}</main>')
+    main = workroom_main(section, suggestions)
     page = shell_page(template, main, 'Held and pending research', QUEUE_PAGE + 'index.html')
     page = page.replace('</head>', '<link rel="stylesheet" href="' + queue_asset('css') + '"></head>')
     page = page.replace('</body>', '<script src="' + queue_asset('js') + '" defer></script></body>')
@@ -457,32 +499,10 @@ def build(web=ROOT / 'www'):
             target.write_text(shell_page(template,main,'Research lead', '/'+target.relative_to(web).as_posix()))
     for d in drafts:
         body = Renderer([]).render(d['wikitext'])
-        main = f'<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">{WORKROOM_KICKER} · {escape(status_words(d["status"]))}</span><h1>{escape(d["name"])}</h1><p>{escape(d["assessment"])}</p><p><a href="/catalogue/#research-queue">← Held and pending research</a></p></header><article class="fsp-reading">{body}</article><details><summary>Saved WikiTree evidence draft</summary><textarea readonly style="width:100%;min-height:300px">{escape(d["wikitext"])}</textarea></details></main>'
+        main = f'<main class="r-main" id="main"><header class="r-page-head"><span class="r-kicker">{WORKROOM_KICKER} · {escape(status_words(d["status"]))}</span><h1>{escape(d["name"])}</h1><p>{escape(d["assessment"])}</p><p><a href="/research/queue/">← Held and pending research</a></p></header><article class="fsp-reading">{body}</article><details><summary>Saved WikiTree evidence draft</summary><textarea readonly style="width:100%;min-height:300px">{escape(d["wikitext"])}</textarea></details></main>'
         target = web / d['url'].strip('/') / 'index.html'; target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(shell_page(template, main, d['name'], d['url'] + 'index.html'))
-    for route in ('catalogue/index.html', 'catalogue.html'):
-        path = web / route
-        if not path.exists(): continue
-        open_count = sum(closure_status(row) == 'open' for row in rows)
-        page = path.read_text(); section = render(rows, progress, lazy_rows=QUEUE_ROWS)
-        if suggestions:
-            section = section.replace('<div class="rq-controls">', '<p><a href="#wikitree-new-profiles">Needs updated on WikiTree · ' + str(len(suggestions)) + ' suggested new profiles with complete drafts →</a></p><div class="rq-controls">', 1)
-        page = re.sub(re.escape(START) + r'.*?' + re.escape(END), '', page, flags=re.S)
-        page = re.sub(re.escape(NEW_START) + r'.*?' + re.escape(NEW_END), '', page, flags=re.S)
-        # Retire the old separate OPR-only queue now all those rows are represented.
-        page = re.sub(r'<!-- opr-marriage-identities:start -->.*?<!-- opr-marriage-identities:end -->', '', page, flags=re.S)
-        page = page.replace('</main>', section + render_new_profiles(suggestions) + '</main>', 1)
-        page = re.sub(r'<(?:link|script)\b[^>]*(?:href|src)="/assets/research/research-queue\.[^" ]+"[^>]*>(?:</script>)?', '', page)
-        page = page.replace('</head>', '<link rel="stylesheet" href="' + queue_asset('css') + '"></head>')
-        page = page.replace('</body>', '<script src="' + queue_asset('js') + '" defer></script></body>')
-        if 'id="research-queue-jump"' not in page:
-            page = page.replace('</h1>', f'</h1><p id="research-queue-jump"><a href="/catalogue/#research-queue">Held and pending research · {open_count} open of {len(rows)} items →</a></p>', 1)
-        else:
-            page = re.sub(r'(<p id="research-queue-jump">).*?(</p>)', lambda m:m[1]+f'<a href="/catalogue/#research-queue">Held and pending research · {open_count} open of {len(rows)} items →</a>'+m[2], page, flags=re.S)
-        pending = sum(row['kind'] == 'WikiTree amendment' for row in rows)
-        page = re.sub(r'(<a\b[^>]*href="\?needsUpdate=1"[^>]*>\s*<strong>[^<]+</strong>\s*<span>)\d+ profiles ranked by significance', lambda m: m[1] + f'{pending} profiles ranked by significance', page)
-        path.write_text(page)
-    publish_full_queue(web, template, rows, progress)
+    publish_full_queue(web, template, rows, progress, suggestions)
     for ext in ('css', 'js'):
         (web / ('assets/research/research-queue.' + ext)).write_text((ROOT / ('tools/research_queue.' + ext)).read_text())
     (web / 'data/research-queue.json').write_text(json.dumps(dict(schema_version=1, rows=rows, review_progress=progress), ensure_ascii=False, indent=2)+'\n')

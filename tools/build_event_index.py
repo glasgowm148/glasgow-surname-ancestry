@@ -5,8 +5,9 @@ The event index was last generated as a whole by a builder that is no longer
 in the repository. Its personal rows (births and deaths, about nine in ten
 rows) follow each person's dossier vitals, so they are produced here:
 
-* a row whose dossier date, place or status changed is rewritten from the
-  dossier, and a dossier vital with no row gets one;
+* a row follows the dossier name, date, place and status. An approved vital
+  also carries its qualified display, source and assessment ID. A dossier
+  vital with no row gets one;
 * a row's country (the map colour group) is kept while its place is
   unchanged, and otherwise derived from the place;
 * reviewed vitals (any basis other than ``imported_vital``) and the mention,
@@ -83,12 +84,20 @@ def year(date):
 def vital_row(slug: str, dossier: dict, kind: str, vital: dict, previous: dict | None) -> dict:
     place = vital.get("place")
     same_place = previous is not None and previous.get("place") == place
-    return {**(previous or {}), "p": slug, "person": dossier.get("name"), "research": False, "id": kind,
+    row = {**(previous or {}), "p": slug, "person": dossier.get("name"), "research": False, "id": kind,
             "year": year(vital.get("date")), "date": display(vital.get("date")), "raw_date": vital.get("date"),
             "label": kind.title(), "event_type": kind, "kind": "personal", "role": "Subject",
             "participants": [{"id": dossier.get("id"), "role": "Subject"}], "place": place,
             "status": vital.get("status"), "basis": "imported_vital", "source_url": None, "note": "",
             "country": previous.get("country") if same_place else country(place)}
+    # Keep the imported row's identity so a later revision can supersede it.
+    # Separately authored event rows remain outside this projection.
+    row.pop("vital_review", None)
+    provenance = vital.get("provenance")
+    if isinstance(provenance, dict) and provenance.get("assessment_id"):
+        row.update(vital_review=provenance["assessment_id"], date=vital.get("display_date") or row["date"],
+                   source_url=vital.get("source_url"), note=vital.get("note") or "")
+    return row
 
 
 def build(web: Path, policy=None) -> tuple[list[dict] | None, Counter]:
@@ -122,9 +131,16 @@ def build(web: Path, policy=None) -> tuple[list[dict] | None, Counter]:
             row = rows[index]
             if row.get("basis") != "imported_vital":
                 continue   # a reviewed vital is kept
-            if (row.get("raw_date"), row.get("place"), row.get("status")) == (vital.get("date"), vital.get("place"), vital.get("status")):
+            fields_unchanged = all(row.get(field) == vital.get(key) for field, key in
+                                   (("raw_date", "date"), ("place", "place"), ("status", "status")))
+            if fields_unchanged and not (row.get("vital_review") or vital.get("provenance")):
+                # A spelling correction alone must preserve existing event annotations.
+                fresh = {**row, "person": dossier.get("name") or row.get("person")}
+            else:
+                fresh = vital_row(slug, dossier, kind, vital, row)
+            if row == fresh:
                 continue
-            updated[index] = vital_row(slug, dossier, kind, vital, row)
+            updated[index] = fresh
             counts["vital rows updated"] += 1
     result = updated + added
     return (result if result != rows else None), counts

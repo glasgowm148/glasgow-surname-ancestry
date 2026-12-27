@@ -82,4 +82,4 @@ Prioritise a discriminating household link for the Easter Newtoun adult: compare
 - [Findmypast, John, 22 April 1649, father Johne at Easter Newtoune; transcript inspected 18 October 2026](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4473470)
 - [Findmypast, Annah, 20 June 1652, father Johne at Easter Newtoun; transcript inspected 18 October 2026](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4473604)
 - [Paton, Register of Marriages for the Parish of Edinburgh 1595–1700, printed p.267: John Glasgow, whipman, and Isobel Porteous, 30 June 1642; retained extract, no new page inspection](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/register_of_marriages_for_the_parish_of_edinburgh_1595-1700_~_1898.pdf)
-- [FamilySearch, Isobell, Edinburgh, 4 April 1643; parents John Glasgow and Issobell Porteous; retained citation](https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD)
+- [FamilySearch, Issobell Glasgo, Edinburgh, christened 9 April 1643, parents Johnne Glasgo and Issobell Porteous](https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD)

@@ -5,6 +5,12 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**14 December 2026.** The [opening and residue of Jonet Meik’s testament](/research/transcriptions/jonet-melk-1607/) both call Robert “hir sone” (NRS CC9/7/5, images 82–83). The opening pairs him with her husband, a Glasgow burgess. [Ninian’s will](/research/transcriptions/ninian-1613/) calls Robert “his sone” (CC9/7/9, image 144). These original readings identify [Jonet Meik](/people/meik-14.html) as Robert’s mother at **99% confident**, up from 85% probable on 5 November. The cordiner’s identity remains a separate question.
+
+**12 December 2026.** The [17 November 1618 baptism](/people/glasgow-1078.html) and [13 May 1619 baptism](/people/glasgow-1088.html) fall 177 days apart. Glasgow High Kirk OPR 644/1, 10/272 and 10/289, give the indexed families. The transcribed sponsors are John and George Glasgow for the first child and George Glasgow, Mathew Will and Robert Glasgow for the second. The fathers’ forenames recur as witnesses. The pattern fits an uncle and nephew but cannot distinguish namesakes. The original baptism images remain to be collated.
+
+[Matthew Will, merchant, 1 December 1614](https://archive.org/details/scottishrecordso43scotuoft/page/45/mode/1up), second son of a burgess, is a local candidate for the witness. [Robert’s admission, 22 April 1613](https://archive.org/details/scottishrecordso43scotuoft/page/43/mode/1up), identifies a cordiner and heir of an unnamed burgess. Neither roll entry states a relationship between the witnesses.
+
 Reviewed: 2026-10-16
 
 **Selected working family, 16 October 2026:** The 1652 Edinburgh cordiner Glasgow-3938 is tentatively placed under Robert Glasgow-1027 and Jonet Cunningham-20923 through possible identity with their 1618 child Glasgow-1078. Both adult parent links are uncertain. Larne and Lorimer namesakes remain separate accounts; no dates, existing attachments or confidence grades are overwritten. [Evidence and alternatives](/branches/early-scottish-records/#edinburgh-cordiner-family).

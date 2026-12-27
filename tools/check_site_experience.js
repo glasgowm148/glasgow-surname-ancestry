@@ -36,6 +36,11 @@ async (page) => {
       for (let i=0; i<await panels.count(); i++) check(await panels.nth(i).isVisible(), `${width}: hidden statistics panel ${i}`);
       await visit('/changes/');
       check(await visible('#latest-research .latest-research-entry'), `${width}: research feed unavailable`);
+      await visit('/feedback/?person=Glasgow-951');
+      await page.evaluate(() => window.GlasgowResearch?.ready);
+      check(await visible('#feedback-person-line'), 'Missing correction subject');
+      check((await page.locator('#feedback-template').inputValue()).includes('Glasgow-951'), 'Correction outline lost its person');
+      check(!(await visible('#r-context')), 'Correction form opened an unrelated family filter');
       await visit('/branches/');
       for (const id of ['experience-regions', 'research-studies', 'irish-research-studies']) check(await visible('#' + id), `${width}: missing family section ${id}`);
       check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${width}: family page horizontal overflow`);
@@ -55,8 +60,20 @@ async (page) => {
       if (width === 390) {
         await page.locator('#g-nav-toggle').click();
         check(await page.locator('#g-nav-toggle').getAttribute('aria-expanded') === 'true', 'Mobile navigation did not open');
+        const more = page.locator('.g-mobile-more-links > summary');
+        await more.focus();
+        await page.keyboard.press('Tab');
+        check(await page.locator('.g-rail a[href]').first().evaluate(a => a === document.activeElement), 'Tab left the drawer');
+        await page.keyboard.press('Shift+Tab');
+        check(await more.evaluate(el => el === document.activeElement), 'Shift+Tab skipped More links');
         await page.keyboard.press('Escape');
         check(await page.locator('#g-nav-toggle').getAttribute('aria-expanded') === 'false', 'Escape did not close mobile navigation');
+        check(await page.locator('#g-nav-toggle').evaluate(el => el === document.activeElement), 'Escape lost focus');
+        await page.locator('#g-nav-toggle').click();
+        await page.setViewportSize({width:1440,height:900});
+        await page.waitForFunction(() => !document.body.classList.contains('g-nav-open'));
+        await page.setViewportSize({width,height:900});
+        await page.waitForFunction(() => document.querySelector('.g-rail').inert);
       }
     }
     await visit('/map/?path=1&rootA=Glasgow-951&rootB=Glasgow-822&evidence=explicit&q=Mary%20Glasgow#map');

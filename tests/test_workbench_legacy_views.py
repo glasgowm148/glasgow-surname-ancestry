@@ -393,5 +393,34 @@ class LegacyWordingCorrectionTests(unittest.TestCase):
             self.views([self.original, dict(self.correction, estimate_percent=99)]).assessments()
 
 
+class VerifiedProfileTests(unittest.TestCase):
+    def test_verified_identity_is_explicit_and_preserves_history(self):
+        from genealogy.cli import initialize_project
+        from genealogy.store import Research, open_project
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / 'project'
+            initialize_project(root, 'Profile aliases')
+            with open_project(root) as project:
+                research = Research(project.store)
+                with project.store.write(actor='test', tool='genealogy.assess') as tx:
+                    research.create_person(tx, id='local')
+                    research.map_external(tx, 'local', 'glasgow-local', 'record-old')
+                    research.map_external(tx, 'local', 'wikitree', 'Fable-1', verified=True)
+                views = Views(project.store)
+                row = {'people': ['record-old'], 'profile_names': {'record-old': 'Test'},
+                       'perspectives': {'record-old': {}}, 'assessment_history': ['record-old']}
+                def revision(profile):
+                    return {'extra_json': json.dumps({'verified_profile_links': {'record-old': profile}})}
+                self.assertEqual(views._legacy_participants(row)['people'], ['record-old'])
+                with self.assertRaises(ValueError):
+                    views._legacy_participants(row, revision('Fable-2'))
+                view = views._legacy_participants(row, revision('Fable-1'))
+                self.assertEqual(view['people'], ['Fable-1'])
+                self.assertEqual(view['profile_names'], {'Fable-1': 'Test'})
+                self.assertEqual(view['perspectives'], {'Fable-1': {}})
+                self.assertEqual(view['assessment_history'], ['record-old'])
+                self.assertEqual(row['people'], ['record-old'])
+
+
 if __name__ == "__main__":
     unittest.main()

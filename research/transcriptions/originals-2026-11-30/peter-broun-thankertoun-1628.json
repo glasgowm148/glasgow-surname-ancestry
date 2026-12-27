@@ -2,8 +2,8 @@
   "id": "peter-broun-thankertoun-1628",
   "title": "Peter Broun of Thankertoun",
   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/3, images 3–4",
-  "date": "Confirmed 11 September 1628; conflicting January and February dates in the entry",
-  "reviewed_at": "2026-11-30",
+  "date": "Will 1 February 1628, probable death 2 February 1628, confirmed 11 September 1628",
+  "reviewed_at": "2026-12-12",
   "source_files": [
     "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00003-00003-.pdf"
   ],
@@ -26,33 +26,34 @@
       "page": "3, opening and witnesses",
       "lines": [
         "The testament test[amenta]r and inventar of the guidis, geir, sowmes of money and debtis pertening to umquhile Peter Broun in Thankertoun […]",
-        "quha deceissit upoun the secund day of Januarij in this instant zeir of God 1628 zeir",
-        "faithfullie maid and gevin up be him self upoun the first day of Februarij the zeir of God foirsaid, befoir thir witnessis Johne Broun in Bigger, Williame Bell in Thankertoun […]"
+        "quha deceissit upoun the secund day of [Februarij?] in this instant zeir of God 1628 zeir",
+        "faithfullie maid and gevin up be him self upoun the first day of Februarij the zeir of God foirsaid, befoir thir witnessis Johne Broun in Bigger, Williame [B…] in Thankertoun […]"
       ]
     },
     {
       "page": "4, latterwill and confirmation",
       "lines": [
         "Upoun the first day of Februarij the zeir of God 1628 zeir […] the said umquhile Peter Broun maid his legacie & latterwill",
-        "Item I leive my bairnis […]",
+        "Item I leive my debtis first to be payit […]",
+        "[…] to Wm [Bo…]s bairnes […]",
         "I leive to Johne Carmichell […]",
         "I leive [to] my wyiff and I nominat hir my onlie ex[ecut]rix […]",
         "Sic subscribitur. Thomas Campbell minister in Bigger.",
-        "[Confirmation names Bessie, surname uncertain, as] onlie ex[ecut]rix test[amenta]r nominat be the said umquhile Peter Broun hir spous",
+        "[Confirmation names Bessie Lepar?, as] onlie ex[ecut]rix test[amenta]r nominat be the said umquhile Peter Broun hir spous",
         "At Lanerk the xj day of Sept[em]ber the zeir of God 1628 zeir […]"
       ]
     }
   ],
   "plain_english": [
-    "Peter Broun named his wife as sole executrix and referred to his children collectively. His inventory named John Broun in Biggar as a witness."
+    "Peter Broun appointed his wife Bessie [Lepar?] sole executrix. He directed payment of debts and left a gift to William [Bo…]’s children. John Broun of Biggar witnessed the inventory."
   ],
   "findings": [
-    "John Broun in Biggar is a documented associate of the Thankertoun household. William Bell was another witness.",
-    "The court act appears to give the executrix’s forename as Bessie. The surname is unresolved.",
-    "The opening places Peter’s death on 2 January 1628, while the latterwill twice gives 1 February 1628 as the date he acted."
+    "The two month forms on image 3 look alike. The will date repeats on image 4. Will 1 February 1628, probable death 2 February 1628, confirmed 11 September 1628.",
+    "The court act repeats Bessie’s name. Lepar or Leper is a tentative reading. She is distinct from Helen Glasgow, Peter’s earlier wife.",
+    "John Broun of Biggar and William [B…] of Thankertoun witnessed. The surety may be the same William. His identification with the father in the bequest is uncertain. John Carmichell received a legacy. Thomas Campbell, minister in Biggar, subscribed."
   ],
   "unresolved": [
-    "The executrix’s surname, the apparent conflict between the death and will dates, and the identities of his children.",
+    "Bessie’s surname and the spelling of William’s surname. The gift supplies no names for children of Peter.",
     "Whether John Broun was related to Peter or to Alexander Broun in the 1673 Quothquan testament."
   ],
   "profiles": [
@@ -65,5 +66,8 @@
       "William Glasgow, 1673 testator attribution; later Biggar Broun comparison"
     ]
   ],
-  "confidence_statement": "Names and roles in the quoted passages are distinguished from the open household identifications."
+  "confidence_statement": "Names and roles in the quoted passages are distinguished from the open household identifications.",
+  "changes_from_previous": [
+    "On 12 December the debt instruction and the following gift to William’s children replaced the earlier reading of a collective gift to Peter’s own children. February is now preferred for both opening dates."
+  ]
 }

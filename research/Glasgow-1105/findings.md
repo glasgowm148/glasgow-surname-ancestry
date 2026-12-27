@@ -6,6 +6,8 @@ Last updated: 2026-09-10
 
 ## Current conclusion
 
+**12 December 2026.** The [Scotland’s People](https://www.scotlandspeople.gov.uk/) entry at Linlithgow on 25 February 1644 (668, 10/365, FR375) names Thomas Glasgow and Hellin Bryse. A child born around that time would be about 24 at Hellen’s 1668 baptism. That supports a possible identification with Agnes Eastone’s husband. A marriage naming his father or a deed connecting the households would test it.
+
 
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 

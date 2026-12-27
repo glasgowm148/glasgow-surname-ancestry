@@ -13,6 +13,8 @@ build), the same totals that About, statistics and the people search show.
 """
 from __future__ import annotations
 
+from collections import Counter
+from collections.abc import Iterable
 from datetime import date
 from html import escape
 import json
@@ -49,6 +51,20 @@ def load_health(web: Path = WEB) -> dict:
     return json.loads((web / "health.json").read_text(encoding="utf-8"))
 
 
+def dossier_totals(dossiers: Iterable[dict]) -> tuple[int, int, dict[str, int]]:
+    """Count published entries once, including case notes added after the catalogue build."""
+    notes = 0
+    pairs = set()
+    qualities = Counter()
+    for dossier in dossiers:
+        notes += bool(dossier.get("research_findings"))
+        qualities.update(item.get("source_quality") or "unknown" for item in dossier["evidence"])
+        for candidate in dossier.get("similar_people", []):
+            if candidate.get("classification") == "possible duplicate":
+                pairs.add(tuple(sorted((dossier["id"], candidate["id"]))))
+    return notes, len(pairs), dict(qualities)
+
+
 def headline_totals(health: dict) -> tuple[int, int, int]:
     """People, record entries and places: the one set of site-wide totals."""
     counts = health["counts"]
@@ -61,9 +77,9 @@ def render_status_body(health: dict) -> str:
     people, records, places = headline_totals(health)
     cards = (
         ("People in the index", people),
-        ("Record entries linked to people", records),
+        ("Record entries", records),
         ("Places", places),
-        ("People with written research notes", counts.get("substantive_findings_files", 0)),
+        ("Entries with research notes", counts.get("substantive_findings_files", 0)),
         ("Possible duplicate pairs to compare", counts.get("possible_duplicate_comparisons", 0)),
     )
     card_html = "".join(
@@ -82,15 +98,17 @@ def render_status_body(health: dict) -> str:
         'the people search use the same totals.</p>'
         f'<div class="status-grid">{card_html}</div>'
         '<section id="record-sources"><h2>Sources for each record entry</h2>'
-        '<p>A record entry links one person to one record or event. It is different from a collected reference in the '
-        '<a href="/sources/">Source Library</a>: one document can produce several person entries, and several '
-        'references can describe the same document. '
+        '<p>An entry describes a record or a person’s connection to it. Some entries have no identified '
+        'person yet. One document in the <a href="/sources/">Source Library</a> can support several '
+        'entries. Several citations can also refer to the same document. '
         f'{explicit:,} entries cite their source directly. {candidate:,} have a possible match in the source library '
         f'that still needs checking. {unresolved:,} still need their source added. '
         'The maintained-reading category covers separately recorded readings of source material.</p>'
         f'<div class="status-grid">{source_html}</div></section>'
-        '<section><h2>What these numbers do not show</h2><p>They describe what the catalogue contains, not whether '
-        'every family relationship is correct. A possible source match is a lead until someone has checked it.</p>'
+        '<section><h2>What these numbers do not show</h2><p>The people total counts catalogue entries. '
+        'An entry can group several profiles, and a profile can appear in more than one entry. '
+        'The notes count includes draft profiles and counts each entry once, even when it has several notes. '
+        'A source citation alone cannot establish a family relationship. A possible match needs checking.</p>'
         '<p><a href="/coverage/">About the data</a> · <a href="/statistics/">Statistics</a> · '
         '<a href="/changes/">Change log</a></p>'
         '<p><a href="/health.json">Download these totals (JSON)</a> · '
@@ -112,24 +130,22 @@ def render_feedback_body() -> str:
                 f'<div class="actions">{identity.contact_link_html("Send a correction", "button")}</div>')
     else:
         send = (
-            '<p>A direct contact route for corrections is being set up. Until it is ready you can raise a correction '
-            f'with the <a href="{identity.WIKITREE_STUDY_URL}">{escape(identity.WIKITREE_STUDY_NAME)}</a> or in the '
-            f'<a href="{identity.DISCUSSION_GROUP_URL}">{escape(identity.DISCUSSION_GROUP_NAME)}</a>. '
-            'If the person has a WikiTree profile, you can also add a sourced correction there.</p>')
+            f'<p>Share your correction with the <a href="{identity.WIKITREE_STUDY_URL}">'
+            f'{escape(identity.WIKITREE_STUDY_NAME)}</a> or in the '
+            f'<a href="{identity.DISCUSSION_GROUP_URL}">{escape(identity.DISCUSSION_GROUP_NAME)}</a>.</p>')
     return (
-        '<p class="kicker">Corrections and new evidence</p><h1>Report a correction</h1>'
-        '<p class="lede">Found a mistake, or hold a record, photograph or family paper that would help? '
-        'Corrections and new evidence are welcome.</p>'
-        '<p id="feedback-person-line" hidden>About: <strong id="feedback-person"></strong></p>'
-        '<section id="what-to-include"><h2>What a useful correction contains</h2><ul>'
+        '<h1>Report a correction</h1>'
+        '<p class="lede">Tell us what needs changing and how you know. A record, photograph or family paper can help.</p>'
+        '<p id="feedback-person-line" hidden>About <strong id="feedback-person"></strong></p>'
+        '<section id="what-to-include"><h2>What to include</h2><ul>'
         '<li>The person’s name and dates, or the address of their page on this site.</li>'
         '<li>The detail that is wrong, and what you think it should say.</li>'
-        '<li>The record that shows it: the archive or website, the reference and the date, or a photograph of it. '
+        '<li>The archive or website, record reference and date, or a photograph of the record. '
         'If you know it from family papers or memory, say so.</li>'
         '<li>Please do not send details of people who may still be living.</li></ul></section>'
         f'<section id="how-to-send"><h2>How to send it</h2>{send}</section>'
-        '<section id="wikitree-profile"><h2>If the person is on WikiTree</h2><p>Adding the sourced correction to the '
-        'WikiTree profile, or telling its managers, keeps the shared tree and this site in step.</p>'
+        '<section id="wikitree-profile"><h2>If the person is on WikiTree</h2><p>You can also add the correction and '
+        'its source to the WikiTree profile or contact its managers. This site and WikiTree are updated separately.</p>'
         '<div class="actions"><a id="feedback-wikitree" class="button" hidden>Open the WikiTree profile</a></div></section>'
         '<section id="prepare"><h2>Prepare your message</h2><p>Fill in this outline and copy it into your message.</p>'
         '<textarea id="feedback-template" class="feedback-template" rows="10" aria-label="Correction outline"></textarea>'

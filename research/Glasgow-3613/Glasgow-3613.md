@@ -5,7 +5,7 @@
 
 '''Margaret Glasgow''' was the spouse or sometime wife of [[Edstoun-3|John Estoun or Edstoun]] in Croftmalloch. She died intestate in '''December 1578'''. Her testament dative was dealt with by the Edinburgh Commissary Court in 1580.<ref name="MargaretTestament">National Records of Scotland, Edinburgh Commissary Court, CC8/8/8, images 355–356, testament dative and inventory of Margaret Glasgow.</ref><ref name="MargaretIndex">''Scotland, Will and Testament Index 1481–1807'', Margaret Glasgow, sometime spouse to John Edstoun in Croftmalloch, [https://www.findmypast.co.uk/transcript?id=SCOT%2FWILLS%2F057454&tab=this record SCOT/WILLS/057454], 8 November 1580; see also ''Commissariot of Edinburgh: Register of Testaments, 1514–1600'', [https://archive.org/details/scottishrecordso01scotuoft/page/n117/mode/1up p. 108].</ref>
 
-Margaret's son '''[[Edstoun-4|Cuthbert Kaddell or Keddell]]''' of Croftmalloch gave up her inventory and was appointed executor-dative in place of the procurator fiscal. His surname appears as Kaddell in the opening and Keddell in the confirmation. The record repeatedly calls Cuthbert her son. The appointing decree appears to be dated '''16 October 1580'''.<ref name="MargaretTestament" />
+Margaret's son '''[[Edstoun-4|Cuthbert Kaddell or Keddell]]''' of Croftmalloch gave up her inventory and was appointed executor-dative in place of the procurator fiscal. His surname appears as Kaddell in the opening and Keddell in the confirmation. The record repeatedly calls Cuthbert her son. The appointing decree appears to be dated '''[16?] October 1580'''.<ref name="MargaretTestament" />
 
 The confirmation repeats the relationship in two independent phrases: Cuthbert
 is “sone to the said umquhile Margaret” and Margaret is “his mother.” This is
@@ -73,8 +73,7 @@ These are contemporary Scots amounts, not modern sterling values.<ref name="Marg
 The confirmation names the Edinburgh commissaries '''Edward Henryson''' and
 '''Alexander Sym'''. It records the formal citation process, the procurator
 fiscal's initial appointment, Cuthbert's substitution in his place and the
-grant of authority to administer Margaret's estate. The marginal confirmation
-date is '''8 November 1580''', matching the published index. The day in the
+grant of authority to administer Margaret's estate. The published index gives '''8 November 1580'''. The day in the margin cannot be confirmed from the cropped opening alone. The day in the
 appointment decree is less certain and should remain '''[16?] October
 1580'''.<ref name="MargaretTestament" /><ref name="MargaretIndex" />
 
@@ -83,9 +82,7 @@ appointment decree is less certain and should remain '''[16?] October
 === Dates and record boundaries ===
 
 The index date, 8 November 1580, is not Margaret's death date. The manuscript
-death clause reads December 1578. The older readings November 1578, a decree
-dated 17 October, and a marginal date of the last day of November are not
-supported by the higher-resolution reading.
+death clause reads December 1578. The first letter of the month resembles the looped ''d'' in the preceding clause. The marginal November entry concerns proceedings in 1580.
 
 Margaret's entry begins in the lower part of image 355 and continues on image
 356. The upper portion of image 355 belongs to the preceding estate and its

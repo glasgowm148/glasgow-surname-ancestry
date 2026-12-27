@@ -1,8 +1,10 @@
 # Findings: Glasgow-2983
 
-Last updated: 2026-08-19
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+**12 December 2026.** The [absentee schedule for house 29](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246513_00247&c19=true) confirms that William James was 14, a son of James and attending school. The [30 January 1891 death, Ballymena entry 198](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1891/06083/4735295.pdf) concerns William Glasgow, a widowed labourer aged 58 at Tully, Ballyclug. John Bones of Tully was present. The return supplies neither a middle name nor a relative. His age is several years above that expected from the census and the workhouse. This is a candidate only. The separate [Carnlea death in 1900](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1900/05763/4628395.pdf) names the deceased’s sister Anne Jane Russell of Drumfin.
 
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-2981](https://www.wikitree.com/wiki/Glasgow-2981). Held 1851 census relationship quotation/summary and existing source citations establish the census-defined child’s father; no fresh image inspection or adult identity extension. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 

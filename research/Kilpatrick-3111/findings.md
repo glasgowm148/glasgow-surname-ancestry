@@ -16,10 +16,18 @@ In 1901 Maggie Glasgow, 41, lived in Paisley with [John Glasgow](https://www.wik
 
 A contributed family tree gives Margaret’s death as 23 April 1938 at Paisley. A death registration has yet to be checked. [FamilySearch Family Tree, 9WQH-RN4](https://www.familysearch.org/en/tree/person/details/9WQH-RN4), contributed profile.
 
-## Recorded and probable sons
+## Sons of John and Maggie
 
-The sons identified or provisionally attributed from the reviewed records are [David Glasgow](/people/glasgow-4433.html), [James Glasgow](/people/glasgow-4434.html), [Tarbert Marshal Glasgow](/people/glasgow-4435.html), [Robert Glasgow](/people/glasgow-4436.html), [Robert Glasgow](/people/glasgow-4437.html), [Robert Glasgow](/people/glasgow-4438.html), [John Glasgow](/people/glasgow-4446.html).
+The sons identified or provisionally attributed from the reviewed records are [David Glasgow](/people/glasgow-4433.html), [James Glasgow](/people/glasgow-4434.html), [Tarbert Marshall Glasgow](/people/glasgow-4435.html), [Robert (1882–1883)](/people/glasgow-4436.html), [Robert (1888–1890)](/people/glasgow-4437.html), [Robert (born 1903)](/people/glasgow-4438.html), [John Glasgow](/people/glasgow-4446.html).
 
 ## Statutory marriage comparison, 29 November 2026
 
 The statutory marriage record names [John Glasgow](/people/glasgow-4409.html) and [Margaret Kilpatrick](/people/kilpatrick-3111.html) on 29 April 1881 in Paisley (573/189). WikiTree now displays the indexed date and place. [FamilySearch statutory transcript](https://www.familysearch.org/ark:/61903/1:1:6TFP-PT37).
+
+## Ten children, eight living, 12 December 2026
+
+The 1911 census at 5 Buchanan Terrace, Paisley, records ten children born alive and eight still living. The original registers account for both deaths. [Robert (1882–1883)](/people/glasgow-4436.html) died at 83 Dempster Street, Greenock, aged 16 months. [Robert (1888–1890)](/people/glasgow-4437.html) died in Paisley, aged 21 months. [Robert (born 1903)](/people/glasgow-4438.html) was born on 31 December and registered on 8 January 1904. Each birth gives the same parents and their Paisley marriage on 29 April 1881. John, a journeyman engine fitter, signed both older boys’ death entries as father.
+
+The 1921 census puts the household at 4 Buchanan Terrace. A family account identifies this as 97 Greenock Road after renumbering in 1923. James and the youngest Robert each gave 97 Greenock Road at marriage. An independent street list or valuation roll is still needed for the renumbering.
+
+[National Records of Scotland, statutory registers](https://www.scotlandspeople.gov.uk/search-records/statutory-records), original Paisley births 1882, 573/1080 and 1888, 573/1163, Greenock death 1883, 564/3/710, Paisley death 1890, 573/412 and Paisley birth 1904, 573/1/57. Paisley censuses 573/1, district 51, 1911, p. 7, schedule 48 and 1921, pp. 5–6, schedule 42. Glasgow statutory marriages 1932, 644/10/2304 and 1938, 644/8/456.

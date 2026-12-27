@@ -49,7 +49,7 @@ while Ninian's direct statement that this Marion was his sister establishes a
 substantial competing family context. This profile is not the present match;
 do not attach Andrew without an identity bridge. [[Glasgow-4095|The testament-named Marion of Corsoun]] has a separate profile while the identity remains unproved.
 
-Marion was named as a legatee in the 1607 testament of Jonet Meik, wife of [[Glasgow-3188|Ninian Glasgow]], but the testament does not describe Marion as their daughter. Ninian's 1613 testament proves their sibling relationship; the currently attached [[Meik-14|Jonet Meik]] mother relationship remains uncertain.
+[[Meik-14|Jonet Meik]] was the wife of Marion’s brother [[Glasgow-3188|Ninian Glasgow]]. If the Marion in Jonet’s testament was this woman, she was already connected to Jonet as a sister-in-law. The bequest alone gives no evidence of the mother-daughter relationship suggested here. Ninian’s testament calls Marioun his sister and leaves her ten merks.<ref name="Ninian1613" />
 
 An earlier profile note mentioned [[Glasgow-992|William Glasgow]] and [[Howie-1119|Bessie Howie]]. That association does not identify Marion's father or change the direct 1610 evidence naming James Fultoun as her son and Robert Fultoun as the child's father.
 

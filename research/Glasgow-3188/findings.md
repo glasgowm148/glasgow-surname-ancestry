@@ -21,6 +21,10 @@ are retained separately, not silently substituted for unread manuscript text.
 
 ## Current conclusion
 
+**12 December 2026.** A check of CC9/7/9 images 143–144 distinguishes the intact clause naming Robert as son from the break after William’s name. The continuation names John as brother, Marioun as sister with ten merks, and Robert as son. John’s exact legacy and the day in January remain unresolved. [John of Hirmanscheillis](/people/glasgow-3181.html) died in 1576. The possible sister [Margaret](/people/glasgow-3613.html) has no parent named in her own testament.
+
+A fisher called Ninian Hutchesoun was admitted on [3 December 1583](https://archive.org/details/scottishrecordso43scotuoft/page/13/mode/1up) through his marriage to the eldest daughter of a burgess. He could be the man listed beside Ninian Glasgow in 1605. No name for the bride or kinship with Jonet Hutchesoun follows from this entry.
+
 Reviewed: 2026-10-17
 
 **William–Ninian review:** Ninian remains William’s selected possible father, now assessed individually at **38%**. The estate association, compatible generation and craft network favour him over the named alternatives, but the damaged text and unresolved adult identities do not warrant probable or confident status. No mother or family topology changes. See the combined reasoning and record locators below.

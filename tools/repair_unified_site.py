@@ -20,10 +20,12 @@ import runpy
 from urllib.parse import unquote, urlsplit
 
 try:
+    from publish_clean_urls import LOCAL_FILE_LINKS, LOCAL_LINK_SCRIPT_RE
     from records_page import records_body, records_assets
     from site_analytics import audit as audit_analytics, repair as repair_analytics, with_analytics, without_analytics
     from catalogue_theme import CATALOGUE_ASSET_VERSION, ensure_catalogue_stylesheet, refresh_catalogue_stylesheet_references, write_catalogue_css
 except ModuleNotFoundError:
+    from tools.publish_clean_urls import LOCAL_FILE_LINKS, LOCAL_LINK_SCRIPT_RE
     from tools.records_page import records_body, records_assets
     from tools.site_analytics import audit as audit_analytics, repair as repair_analytics, with_analytics, without_analytics
     from tools.catalogue_theme import CATALOGUE_ASSET_VERSION, ensure_catalogue_stylesheet, refresh_catalogue_stylesheet_references, write_catalogue_css
@@ -60,20 +62,6 @@ def repair_connections_overlay(web: Path = WEB) -> int:
 
 
 ARCHIVAL_SNAPSHOTS = ()  # Superseded and tester-level originals are now private.
-
-LOCAL_FILE_LINKS = (
-    '<script data-local-file-links>addEventListener("DOMContentLoaded",()=>{'
-    'document.querySelectorAll(\'a[href^="#"]\').forEach(a=>{const h=a.getAttribute("href");'
-    'if(h&&h!=="#")a.href=location.href.split("#")[0]+h});if(location.protocol!=="file:")return;'
-    'document.querySelectorAll(\'a[href^="/"]\').forEach(a=>{const h=a.getAttribute("href"),'
-    'm=h.match(/^([^?#]*)(.*)$/),p=m[1];a.href=(p==="/"?"index.html":p.endsWith("/")?'
-    'p.slice(1)+"index.html":/\\.[^/]+$/.test(p)?p.slice(1):p.slice(1)+"/index.html")+m[2]})});</script>'
-)
-
-LOCAL_LINK_SCRIPT_RE = re.compile(
-    r'<script\b[^>]*\bdata-local-file-links(?:\s*=\s*["\'][^"\']*["\'])?[^>]*>.*?</script>',
-    re.I | re.S,
-)
 
 DESCRIPTION_RE = re.compile(
     r'<meta\b(?=[^>]*\bname\s*=\s*["\']description["\'])[^>]*>', re.I | re.S
@@ -274,7 +262,8 @@ def repair_records() -> Counter[str]:
     compact = json.loads(compact_path.read_text(encoding="utf-8"))
     citation_by_id = {row["record_id"]: row["supporting_source_status"] for row in source}
     for row in compact:
-        row["citation"] = citation_by_id[row["id"]]
+        if row["id"] in citation_by_id:
+            row["citation"] = citation_by_id[row["id"]]
     encoded = json.dumps(compact, ensure_ascii=False, separators=(",", ":"))
     if compact_path.read_text(encoding="utf-8") != encoded:
         compact_path.write_text(encoded, encoding="utf-8")
@@ -893,7 +882,7 @@ def audit() -> tuple[dict[str, object], list[str]]:
     source = json.loads((WEB / "data/records-index.json").read_text(encoding="utf-8"))
     compact = json.loads((WEB / "assets/research/record-index.json").read_text(encoding="utf-8"))
     expected = Counter(row["supporting_source_status"] for row in source)
-    actual = Counter(row.get("citation") for row in compact)
+    actual = Counter(row.get("citation") for row in compact if not row.get("map_only"))
     records_page = (WEB / "records/index.html").read_text(encoding="utf-8")
     worker = (WEB / "assets/research/search-worker.js").read_text(encoding="utf-8")
     if expected != actual or 'id="r-record-citation"' not in records_page or "m.citation" not in worker:

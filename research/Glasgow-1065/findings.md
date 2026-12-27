@@ -1,10 +1,12 @@
 # Glasgow-1065 research findings
 
-Last updated: 2026-12-02
+Last updated: 26 December 2026
 
 <!-- BEGIN FMP-GLASGOW-fmp-glasgow-f26e15d015c1 -->
 
 ## Current conclusion
+
+**26 December 2026.** The indexed mother at [Alexander’s 1710 baptism](/people/glasgow-2712.html) and [Matthew’s 1715 baptism](/people/glasgow-2466.html) is [Jean Wylie or Wyllie](/people/wyllie-1044.html). These entries distinguish this Kilwinning household from families of other men named John.
 
 **2 December 2026.** The Kilwinning register records two boys on 16 September 1683 (OPR 599/10/45, FR57). The first entry calls [John Glasgow](https://www.wikitree.com/wiki/Glasgow-1065) the lawful son of [George Glasgow](https://www.wikitree.com/wiki/Glasgow-4457) and [Jean Gardiner](https://www.wikitree.com/wiki/Gardiner-6839) in Stevenston. On 30 November the profile for this father replaced the previous identification with [George, the South Leith child](https://www.wikitree.com/wiki/Glasgow-2714).
 
@@ -49,7 +51,6 @@ The transcript-validated baptism record for **Jon Glasgow**, 16 Sep 1683, Kilwin
 
 Add the record as supporting evidence while preserving all existing sources and uncertain relationships. Do not infer an unstated birth place, parent, spouse, or child.
 <!-- END FMP-GLASGOW-fmp-glasgow-37cd5c63b64f -->
-
 
 
 <!-- opr-birth-review-row-43 -->
@@ -109,3 +110,7 @@ Scope: Complete father-profile placement48%; the old George-1058 link is chronol
 Next useful test: Read the 1683 original and compare the 1678 marriage for residence and trade.
 
 This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
+
+## The children at Oldhall and Laigh Fergushill — 26 December 2026
+
+The [Oldhall entry](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3625950&tab=this) names Jean Wylie. The [Laigh Fergushill entry](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3626246&tab=this) names Jean Wyllie, matching [Margaret’s parents and residence in 1712](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3626052&tab=this). This is evidence for the adult couple, with no new information about which boy baptised in 1683 became the father. The two full paternal assessments remain 89% probable.

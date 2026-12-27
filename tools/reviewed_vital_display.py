@@ -34,11 +34,26 @@ def apply(model, site_root, location_for, locations):
             fields.update(projection)
         for kind in kinds & {'birth', 'death'}:
             vital = dossier['vitals'][kind]
+            # A positively withdrawn attribution can leave no death date at all.
+            if (kind == 'death' and vital.get('status') == 'unknown'
+                    and vital.get('place_status') == 'unknown'
+                    and vital.get('date', '') is None and vital.get('place', '') is None):
+                fields.update(died=None, deathDisplay='Death unknown',
+                              deathplace='', deathLocationRegion='other')
+                continue
             date = str(vital.get('date') or '')
             year = re.search(r'(?<!\d)(\d{4})(?!\d)', date)
             if not year or (not vital.get('place') and vital.get('place_status') != 'unknown'):
                 raise ValueError('Reviewed tree vital requires a dated, located replacement')
             fields['born' if kind == 'birth' else 'died'] = int(year[1])
+            # A last sighting can replace a disproved death date. Keep its
+            # display text without turning the census year into a death year.
+            if kind == 'death' and re.match(r'\s*(?:after\b|aft\b|>)', date, re.I) and any(
+                    a.get('status') == 'approved' and a.get('project_tree_vitals') is True
+                    and (a.get('vitals', {}).get('death') or {}).get('date') == date
+                    and (a.get('catalogue_projection') or {}).get('death_year', '') is None
+                    for a in dossier.get('research_assessments', [])):
+                fields['died'] = None
             fields[kind+'Display'] = vital.get('display_date') or date
             fields[kind+'place'] = vital.get('place') or ''
             fields[kind+'LocationRegion'] = location_for(vital['place']) if vital.get('place') else 'other'

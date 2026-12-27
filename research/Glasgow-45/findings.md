@@ -1,6 +1,31 @@
 # Findings: Glasgow-45
 
+Last updated: 2026-12-27
+
 ## Current conclusion
+
+Reviewed: 2026-12-27
+
+James, husband of Elizabeth Groff, was living in Jackson Township, Osage County, Missouri, in 1850. A second [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2577) was farming near his brother Taylor in Antis Township in Pennsylvania that same year. Both households had a Caroline.
+
+John of Antis left his farm to James and Taylor, traceable there through the 1830 assessment and 1859 map. His son James was the Pennsylvania farmer. The Logan man [Joseph Glasgow](https://www.wikitree.com/wiki/Glasgow-146) was a son of Richard. The college record of Samuel L. gives no parent. None of these comparisons identifies the parents of James in Missouri.
+
+## Source comparisons
+
+- [Huntingdon County, Pennsylvania, Wills 1822–1847, volumes 3–4, register pp. 139–140, John Glasgow of Antis Township, will 21 January 1825, proved 12 March 1825, FamilySearch, Pennsylvania Probate Records, image 103 of 607](https://familysearch.org/ark:/61903/3:1:3QS7-L99B-T8NH?cc=1999196&wc=9PM6-7MN%3A268496101%2C268530601). John made his will on 21 January 1825. James and Taylor were his sons, joint executors and equal devisees of the home property, about 322 acres and 72 perches. Margaret retained rooms, provisions and use of household property. The remaining payments fell due in stages. Hannah and Jane each had $200, as did Mathew, John, William and Richard. Samuel had $50. The residue provision counted nine children. Probate followed on 12 March.
+- [The Pennsylvania College Book, non-graduates, p. 352, key on p. 336](https://archive.org/details/pennsylvaniacoll01gett/page/352/mode/1up). The entry for Samuel L. Glasgow of Williamsburg gives the span 1842–48, the abbreviations F. and Philo., and a subsequent legal career at Huntingdon. The key identifies the freshman class and the Philomathaean Society.
+- [1850 United States census, Antis Township, Blair County, families 196 and 198 and continuation, NARA M432, roll 755](https://archive.org/details/populationschedu0755unix/page/n443/mode/1up). James, 57, farmed property valued at $7,500 and lived with Hannah, 56, and Caroline, 8. Two households away were Taylor, 50, Ann, 48, Hannah, 22, James, 20, Angeline and Mary. Wilson, Margaret, Robert and Francis follow on the next page.
+- [Pennsylvania State Archives, 1850 agricultural census, Blair County, Antis Township, schedule 4, PDF p. 3, rows 4–5](https://www.phmc.state.pa.us/portal/communities/agriculture/files/1850/manuscripts/blair/1850_Blair_Antis%20Twp.pdf#page=3). The adjacent returns of Taylor and James give each 80 improved and 77 unimproved acres. The farms are valued at $8,000 and $7,500 respectively. James’s valuation agrees with his household entry five days earlier.
+- [1850 United States census, Jackson Township, Osage County, Missouri, p. 436A, family 293, NARA M432, roll 408](https://archive.org/details/populationschedu0408unix/page/n432/mode/1up). James Glasgow, 54, lived with Elizabeth, 40, and a group including Caroline, 9, born in Missouri. The Antis farmer lived with Hannah and a different Caroline.
+- [Geil & Freed, Map of Blair County, Pennsylvania, from special surveys (1859), Bell’s Mills and northeast Logan, UWM American Geographical Society Library, 31816](https://collections.lib.uwm.edu/digital/collection/agdm/id/31816/). Jas. and T. W. Glasgo appear near Bell’s Mills, with a sawmill. A separate Logan cluster places Richard near John Coleman, James L. Gwin, G. W. Nelson and John Hutchison. The Coleman, Gwinn and Nelson households recur on either side of the 1860 census entry.
+- [Kinney v. Glasgow, 53 Pa. 141, especially pp. 141–142, appeal from the Blair Common Pleas, April term 1865](https://static.case.law/pa/53/case-pdfs/0141-01.pdf). The agreed facts identify Joseph as son of Richard and one of the children of the first two marriages. Richard’s third wife Isabella Kinney was mother of Richard Taylor. The younger Richard took 65 acres and 57 perches subject to support for Isabella and a right to share the spring with Joseph. He also owed $100 to his half-sister Sarah. He died unmarried, intestate and childless. Isabella survived him briefly. Her son Jackson Kinney brought the action.
+- [J. Simpson Africa, History of Huntingdon and Blair Counties, Blair section, pp. 37–39, Antes Township](https://archive.org/details/historyofhunting00afri/page/n725/mode/1up). The account lists John’s 100 acres by improvement in 1787. In 1811 John, John Jr., William and Richard appear, with Samuel and another Richard among single freemen. In 1830 James and Taylor are entered together with 320 acres, four horses and four cows. Richard has 150 acres and Mary 187.
+
+## Previous research
+
+The material below preserves the previous record and questions. The review dated 27 December 2026 supersedes earlier placements and percentages where they differ.
+
+### Earlier conclusion
 
 **Original will review — 24 October 2026:** The Huntingdon will test is now completed: John Glasgow of Antis names a son James, joint devisee and executor with Taylor. The 12 March 1825 probate grants letters to both sons. James-45 is a compatible candidate by name, generation, Pennsylvania origin and the immigrant-father tradition. The probable enlistee’s Downington birthplace and the Missouri marriage on 12 June 1825 do not identify him as this Antis executor; there is no checked residence, wife, signature or estate bridge. The closer local adult James-2577 is the preferred80% working identification of the executor; James-45 remains a compatible alternative. Keep James-45’s father unknown. The next test is a receipt, deed or estate account identifying the executor James’s residence/signature, compared with the Missouri man, the York Bible and the Philadelphia-estate tradition. This supersedes the earlier unperformed-will question; an omitted son is not the issue, because the son James is explicitly named.
 
@@ -12,7 +37,7 @@
 
 The later identity remains probable. No father or mother is selected and all current vital/family fields are preserved. Read the source comparison below before treating Downington as the Missouri man’s established birthplace. Samuel Glasgow’s 1824 West Fallowfield estate, file 7520, is a specific test of a compatible Chester candidate, alongside the Philadelphia immigrant-father tradition.
 
-## Downington drummer and parent search — 23 October 2026
+### Downington drummer and parent search — 23 October 2026
 
 The original army register gives James Glasgow/Glassgow, aged 21, a **drummer**, born **“Downington,” Pennsylvania**, enlisted29 December 1818 at **Philadelphia**. Entry404 is in 5th Infantry, Co. G; it gives stature 5 ft 5 in and service remarks continuing through30 June 1821. [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=USM%2FENLIST%2F11887224271) and [original image](https://search.findmypast.co.uk/record?id=USM%2FENLIST%2F005257035%2F00272&parentid=USM%2FENLIST%2F11887224271); NARA M233,roll 15,volume 029,p. 37; Findmypast image 005257035/00272. Original entry and column headings inspected 23 October 2026. The licensed scan is retained privately. The already cited [FamilySearch record](https://familysearch.org/pal:/MM9.1.1/QJD5-P8NN) refers to the same entry, not an independent record.
 
@@ -22,25 +47,25 @@ This is a **probable record match** to James-45: his c1796 Pennsylvania birth an
 
 The existing Pennsylvania birth field and all family links are preserved while the enlistee’s later identity is tested. The separate Christiana/StLouis death-index candidate remains unverified; it is not made the Missouri man’s identity by this army entry.
 
-## Place and estate locator — 23 October 2026
+### Place and estate locator — 23 October 2026
 
 Identifying the register’s “Downington” with modern Downingtown is a geographical inference, not a second birthplace record. The [borough’s official history](https://www.downingtown.org/254/History) describes the name changing from Downing’s Town to Downingtown after the War of 1812; [Chester County’s place-name index](https://www.chesco.org/4455/Chester-County-Place-Names) locates Downingtown in the county.
 
 The [official Chester County wills and administrations index](https://www.chesco.org/DocumentCenter/View/83366/Wills-and-Administrations-1714-1923), PDF p. 420, lists **Samuel Glasgow, 1824, file 7520, West Fallowfield**, with will, inventory and accounts. This supplies a specific candidate-estate locator; the index does not name James or prove that this estate is Samuel-2872’s. The original file was subsequently opened through the official Chrome portal and read: [will pp. 588–589](https://portal.laserfiche.com/Portal/DocView.aspx?id=773006&page=588&repo=r-24f48cc6) names wife Tabitha, infant daughter Margaret Ellen and three Glasgow brothers in Ireland. These are the testator’s relatives, not a proved identification with Samuel-2872. The inspected estate does not name James-45 as a son. [Full candidate comparison](/people/glasgow-2872.html#research-findings).
 
-## Candidate estate read — 23 October 2026
+### Candidate estate read — 23 October 2026
 
 The original file was subsequently opened through the official Chrome portal and read: [will pp. 588–589](https://portal.laserfiche.com/Portal/DocView.aspx?id=773006&page=588&repo=r-24f48cc6) names wife Tabitha, infant daughter Margaret Ellen and three Glasgow brothers in Ireland. These are the testator’s relatives, not a proved identification with Samuel-2872. The inspected estate does not name James-45 as a son. [Full candidate comparison](/people/glasgow-2872.html#research-findings). The 17 May date is the will date; no death field is corrected from it.
 
 
-## Source and next-question reconciliation —24October2026
+### Source and next-question reconciliation —24October2026
 
 The earlier compatible-only question about Chester estate7520’s testator has been superseded by the24October Samuel-2872 identity review: the combined memorial family names Judith,Tabitha and Margaret Ellen identify that testator at98%. This does not name the Missouri James as a son. Samuel’s own preferred father James-1025 is a separate67% inference, not evidence of James-45’s parentage. James’s father remains unknown and no percentage is assigned. Read Samuel’s current account before repeating its identity test. The next unperformed candidate test is the1825 Huntingdon will of John-1549; compare any named James and his residence/family with the drummer and Missouri household. The York Bible and immigrant-father tradition remain separate tests.
 
 [Existing Samuel identity review](/people/glasgow-2872.html#research-findings); original estate7520 reading and memorial comparison retained there.
 
 
-## Original Huntingdon will — 24 October 2026
+### Original Huntingdon will — 24 October 2026
 
 The Huntingdon will test is now completed: John Glasgow of Antis names a son James, joint devisee and executor with Taylor. The 12 March 1825 probate grants letters to both sons. James-45 is a compatible candidate by name, generation, Pennsylvania origin and the immigrant-father tradition. The probable enlistee’s Downington birthplace and the Missouri marriage on 12 June 1825 do not identify him as this Antis executor; there is no checked residence, wife, signature or estate bridge. The closer local adult James-2577 is the preferred80% working identification of the executor; James-45 remains a compatible alternative. Keep James-45’s father unknown. The next test is a receipt, deed or estate account identifying the executor James’s residence/signature, compared with the Missouri man, the York Bible and the Philadelphia-estate tradition. This supersedes the earlier unperformed-will question; an omitted son is not the issue, because the son James is explicitly named.
 

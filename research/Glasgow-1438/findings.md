@@ -4,6 +4,8 @@ Last updated: 17 October 2026
 
 ## Current conclusion
 
+**12 December 2026.** [Paton’s Edinburgh marriage register, p. 267](https://archive.org/details/scottishrecordso16scotuoft/page/267/mode/2up) calls John Glasgow a whipman when it records him with Isobel Porteous on 30 June 1642. The Edinburgh [christening index](https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD) names Johnne Glasgo and Issobell Porteous as parents of Issobell, christened **9 April 1643**. The birth field contains only “4”. A birth on 4 April remains unverified. A record linking the whipman to his parents would help test the proposed Mid Calder identification.
+
 Current father assessment (22 October 2026): **52% (possible)** for [Glasgow-1084](https://www.wikitree.com/wiki/Glasgow-1084). Possible identification of the named adult father with John-1084. Patoune and Porteous are not silently equated and the mothers remain separately assessed. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The cited records below are assessed separately from the identity of this profile. The proposed biography preserves those qualifications.

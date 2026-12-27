@@ -16,13 +16,17 @@ const form=root.querySelector('.sc-m-search'),facetBox=root.querySelector('.sc-m
 const recordSearch=root.querySelector('#source-record-search');
 let notesBox=root.querySelector('.sc-m-notes');if(!notesBox){notesBox=document.createElement('div');notesBox.className='sc-m-notes';notesBox.hidden=true;activeBox.after(notesBox)}
 const KEYS=['q','cat','coll','country','provider','century','decade','year','period','linked','level','ev','id','sort'];
-let rows=[],base=[],cats=[],colls=[],collAt=new Map(),notes=[],reading='',state={},shown=0,filtered=[];
+let ready=false,base=[],cats=[],colls=[],collAt=new Map(),notes=[],reading='',state={},shown=0,filtered=[];
 const read=()=>{const u=new URLSearchParams(location.search);const s={};for(const k of KEYS)s[k]=u.get(P+k)||'';if(!SORTS[s.sort])s.sort='date';if(!/^\d{4}$|^undated$/.test(s.year))s.year='';if(!/^\d{3}0$/.test(s.decade))s.decade='';if(!/^\d{2}00$/.test(s.century))s.century='';if(!PERIODS[s.period])s.period='';if(!EVIDENCE[s.ev])s.ev='';if(!/^[\w-]{1,160}$/.test(s.id))s.id='';if(s.coll&&!collAt.has(s.coll))s.coll='';return s};
 function write(push){const u=new URLSearchParams(location.search);for(const k of KEYS){const v=k==='sort'&&state.sort==='date'?'':state[k];if(v)u.set(P+k,v);else u.delete(P+k)}const qs=u.toString(),url=location.pathname+(qs?'?'+qs:'')+location.hash;try{history[push?'pushState':'replaceState']({sc:1},'',url)}catch{}}
 const linkedOf=r=>r.p?'yes':r.pp?'pending':'no';
 const decadeOf=r=>r.y==null?'':String(Math.floor(r.y/10)*10);
 const inPeriod=(r,p)=>{if(r.y==null)return false;if(p==='before-1800')return r.y<1800;const lo=Number(p.slice(0,4)),hi=p.endsWith('onwards')?9999:Number(p.slice(5,9));return r.y>=lo&&r.y<=hi};
 const collOf=r=>(r.g||[]).map(i=>colls[i]&&colls[i][0]).filter(Boolean);
+function searchable(r){
+ return r.h??=[r.i,r.t,r.pv,r.cl,r.rf,r.rt,...(r.pl||[]),...(r.n||[]).flat(),
+  ...(r.p||[]).map(p=>p[0]),...(r.x||[]).map(x=>x[1]),r.y,r.d].join(' ').toLowerCase();
+}
 function hit(r,skip){
  if(state.id&&r.i!==state.id)return false;
  if(skip!=='cat'&&state.cat&&!r.c.includes(cats.indexOf(state.cat)))return false;
@@ -33,7 +37,10 @@ function hit(r,skip){
  if(skip!=='level'&&state.level&&r.lv!==state.level)return false;
  if(skip!=='ev'&&state.ev&&(r.a||'c')!==state.ev)return false;
  if(skip!=='time'){if(state.year==='undated'?r.y!=null:state.year&&!(r.y===Number(state.year)||(r.ys||[]).includes(Number(state.year))))return false;if(state.decade&&decadeOf(r)!==state.decade)return false;if(state.century&&(r.y==null||String(Math.floor(r.y/100)*100)!==state.century))return false;if(state.period&&!inPeriod(r,state.period))return false}
- if(state.terms.length&&!state.terms.every(t=>r.h.includes(t)))return false;
+ if(state.terms.length){
+  const text=searchable(r);
+  if(!state.terms.every(t=>text.includes(t)))return false;
+ }
  return true}
 const tally=(skip,key)=>{const m=new Map();for(const r of base)if(hit(r,skip))for(const k of [].concat(key(r)))m.set(k,(m.get(k)||0)+1);return m};
 const PERIOD_LABEL=v=>v==='undated'?'Date unresolved':v;
@@ -119,20 +126,30 @@ function renderTimeline(){
   const inP=x=>state.period&&inPeriod({y:x},state.period)&&inPeriod({y:x+9},state.period);
   for(let x=lo;x<=hi;x+=10){const n=dec.get(x)||0;bars+=`<button type="button" class="sc-tl-bar${state.decade===String(x)||inP(x)?' is-selected':''}" data-decade="${x}" ${n?'':'disabled'} title="${x}s: ${n.toLocaleString()} references" aria-label="${x}s: ${n} references" style="--h:${hgt(n,max)}%">${n?`<span class="sc-tl-n">${n.toLocaleString()}</span>`:''}</button>`}
   // Axis: one label per century segment (the first may start mid-century).
-  for(let c=Math.floor(lo/100)*100;c<=hi;c+=100){const a=Math.max(lo,c),b=Math.min(hi,c+90),w=(b-a)/10+1;axis+=`<span class="sc-tl-axis" style="grid-column:span ${w}">${w>=3||a===c?a:''}</span>`}}
+  for(let c=Math.floor(lo/100)*100;c<=hi;c+=100){const a=Math.max(lo,c),b=Math.min(hi,c+90),w=(b-a)/10+1;axis+=`<span class="sc-tl-axis" style="grid-column:span ${w}"><span class="sc-century-label">${a}</span></span>`}}
  const active=state.year||state.decade||state.century||state.period;
  const scaleBtns=['sqrt','log','linear'].map(s=>`<button type="button" data-scale="${s}" aria-pressed="${scale===s}">${s==='sqrt'?'√ Square root':s==='log'?'Log':'Linear'}</button>`).join('');
  const hint=unit==='year'?`References per year, ${cz}s · select a year or decade`:unit==='span'?`References per year · select a year${note?' · '+note:''}`:unit==='decade'?`References per decade${strip?' · select a decade, or a century above to see its years':' · select a decade'}`:'';
  const few=cols&&cols<=FEW?' is-few':'';
  timeline.innerHTML=`<div class="sc-tl-head"><span class="sc-facet-label">Timeline</span><span class="sc-tl-hint">${esc(hint||note)}</span><span class="sc-tl-tools">${unit?`<span class="sc-tl-scale" role="group" aria-label="Bar scale">${scaleBtns}</span>`:''}${active?'<button type="button" class="sc-tl-clear">All years</button>':''}</span></div>`+
-  (strip?`<div class="sc-tl-strip" style="--cols:${(c1-c0)/100+1}" aria-label="References by century">${strip}</div>`:'')+
+  (strip?`<div class="sc-tl-strip" aria-label="References by century">${strip}</div>`:'')+
   (unit?`<div class="sc-tl-main sc-tl-by-${unit==='span'?'year':unit}${few}"><div class="sc-tl-bars" style="--cols:${cols}">${bars}</div><div class="sc-tl-${unit==='year'?'decades':'axisrow'}" style="--cols:${unit==='year'?cols/10:cols}">${axis}</div></div>`:'')+
-  `<div class="sc-tl-foot"><span>${unit?`Bar heights on a ${SCALE_TEXT[scale]} scale${scale==='linear'?'':'; compare the counts, not the heights'}.`:''}</span>${undatedHit||state.year==='undated'?`<button type="button" class="sc-chip sc-tl-undated" data-undated="1" aria-pressed="${state.year==='undated'}">Date unresolved, not on the chart <span>${undatedHit.toLocaleString()}</span></button>`:''}</div>`}
-const sorters={date:(a,b)=>(a.y??9999)-(b.y??9999),name:(a,b)=>a.sn.localeCompare(b.sn)||(a.y??9999)-(b.y??9999),collection:(a,b)=>a.sc.localeCompare(b.sc)||(a.y??9999)-(b.y??9999)};
+  `<div class="sc-tl-foot"><span>${unit?`Bar heights use a ${SCALE_TEXT[scale]} scale.${scale==='linear'?'':' Compare the labelled counts.'}`:''}</span>${undatedHit||state.year==='undated'?`<button type="button" class="sc-chip sc-tl-undated" data-undated="1" aria-pressed="${state.year==='undated'}">Undated references <span>${undatedHit.toLocaleString()}</span></button>`:''}</div>`}
+const byYear=(a,b)=>(a.y??9999)-(b.y??9999);
+const surname=r=>r.sn??=(r.n?.[0]?.[0]||r.p?.[0]?.[0]||'\uffff').split(/\s+/).reverse().join(' ').toLowerCase();
+const collection=r=>r.sc??=(r.cl||r.pv||'\uffff').toLowerCase();
+const sorters={
+ date:byYear,
+ name:(a,b)=>surname(a).localeCompare(surname(b))||byYear(a,b),
+ collection:(a,b)=>collection(a).localeCompare(collection(b))||byYear(a,b)
+};
 const pill=m=>`<span class="sc-m-match sc-m-match-${esc(m.toLowerCase().replace(/\W+/g,'-'))}">${esc(m)}</span>`;
 const hrefOf=r=>r.hr||'/sources/'+encodeURIComponent(r.i)+'/';
 const evPill=r=>r.a==='c'?'<span class="sc-m-ev sc-m-ev-c">Citation only — no transcription yet</span>':r.a==='m'?'<span class="sc-m-ev sc-m-ev-m">Citation · matching record found</span>':'';
 function row(r,i){
+ if(r.i.startsWith('c-')&&!r.hr){
+  r.hr='/sources/?'+new URLSearchParams({coll:collOf(r)[0]||'',id:r.i})+'#source-list';
+ }
  const href=hrefOf(r);
  const date=r.y==null?(r.ys?r.ys.join(', '):'—'):(r.d||String(r.y));
  const people=(r.n||[]).slice(0,3).map(([n,role])=>`<span class="sc-m-name">${esc(n)}${role?` <small>${esc(role)}</small>`:''}</span>`).join('')+((r.n||[]).length>3||r.nn?`<small class="sc-m-extra">+${(r.nn||r.n.length)-3} more</small>`:'');
@@ -176,6 +193,7 @@ const HEAD='<thead><tr><th scope="col" class="sc-m-c-date"><button type="button"
 function appendChunk(){const t=out.querySelector('table');if(!t)return;const html=filtered.slice(shown,shown+CHUNK).map((r,j)=>row(r,shown+j)).join('');t.insertAdjacentHTML('beforeend',html);shown=Math.min(filtered.length,shown+CHUNK);more.hidden=shown>=filtered.length;more.textContent=`Show more (${(filtered.length-shown).toLocaleString()} remaining)`}
 function toggle(body,open){const btn=body.querySelector('.sc-m-toggle');btn.setAttribute('aria-expanded',String(open));body.classList.toggle('is-open',open);const det=body.querySelector('.sc-m-detail');if(open&&!det){body.insertAdjacentHTML('beforeend',detail(filtered[Number(body.dataset.i)]));const box=body.querySelector('.sc-m-text');if(box)loadText(box)}else if(det)det.hidden=!open}
 function render(){
+ if(!ready)return;
  if(recordSearch){
    const filters=new URLSearchParams();
    const context=new URLSearchParams(location.search);
@@ -190,7 +208,7 @@ function render(){
  filtered=base.filter(r=>hit(r));const key=state.sort.replace('-',''),dir=state.sort.startsWith('-')?-1:1;filtered.sort((a,b)=>{if(key==='date'&&(a.y==null)!==(b.y==null))return a.y==null?1:-1;return dir*sorters[key](a,b)||a.i.localeCompare(b.i)});
  renderFacets();renderTimeline();renderNotes();
  const total=filtered.length;shown=0;
- out.scrollTop=0;out.innerHTML=total?`<table class="sc-m-table">${HEAD}</table>`:'<p class="sc-m-empty">No references match these filters. Try a spelling variant or clear the filters; a missing match is not evidence of absence.</p>';
+ out.scrollTop=0;out.innerHTML=total?`<table class="sc-m-table">${HEAD}</table>`:'<p class="sc-m-empty">No references match these filters. Try another spelling or clear the filters. The collection is incomplete.</p>';
  for(const b of out.querySelectorAll('[data-sort]')){const on=b.dataset.sort===key;b.closest('th').setAttribute('aria-sort',on?(dir>0?'ascending':'descending'):'none')}
  appendChunk();
  if(state.id&&total===1)toggle(out.querySelector('.sc-m-item'),true);
@@ -223,16 +241,45 @@ timeline.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t
 out.addEventListener('click',ev=>{const s=ev.target.closest('[data-sort]');if(s){const k=s.dataset.sort;set({sort:state.sort===k?'-'+k:k});return}
  const tg=ev.target.closest('.sc-m-toggle')||(!ev.target.closest('a,button')&&ev.target.closest('.sc-m-row'));if(!tg)return;const body=tg.closest('.sc-m-item');toggle(body,body.querySelector('.sc-m-toggle').getAttribute('aria-expanded')!=='true')});
 addEventListener('popstate',()=>{state=read();if(d.category)state.cat='';render()});
-const started=performance.now();
-count.textContent='Loading the complete source list…';
-fetch('/assets/sources/master-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('master index');return r.json()}).then(data=>{
- cats=data.categories;rows=data.rows;colls=data.collections||[];collAt=new Map(colls.map((c,i)=>[c[0],i]));notes=data.notes||[];reading=data.reading||'';if(data.evidence)EVIDENCE=data.evidence;
- for(const r of rows){if(r.i.startsWith('c-')&&!r.hr)r.hr='/sources/?'+new URLSearchParams({coll:collOf(r)[0]||'',id:r.i})+'#source-list';r.h=[r.i,r.t,r.pv,r.cl,r.rf,r.rt,...(r.pl||[]),...(r.n||[]).flat(),...(r.p||[]).map(p=>p[0]),...(r.x||[]).map(x=>x[1]),r.y,r.d].join(' ').toLowerCase();r.sn=((r.n&&r.n[0]&&r.n[0][0])||(r.p&&r.p[0]&&r.p[0][0])||'￿').split(/\s+/).reverse().join(' ').toLowerCase();r.sc=(r.cl||r.pv||'￿').toLowerCase()}
- const ci=d.category?cats.indexOf(d.category):-1,yr=d.year,per=d.period;
- base=rows.filter(r=>(ci<0||r.c.includes(ci))&&(!d.country||r.co.includes(d.country))&&(!yr||(yr==='undated'?r.y==null:(r.y===Number(yr)||(r.ys||[]).includes(Number(yr)))))&&(!per||(per==='undated'?r.y==null:inPeriod(r,per))));
- state=read();if(d.category)state.cat='';
- root.classList.add('is-live');render();if(io)io.observe(more);
- if(state.id){const it=out.querySelector('.sc-m-item');if(it)it.scrollIntoView({block:'start'})}
- root.dataset.loadMs=String(Math.round(performance.now()-started));
-}).catch(()=>{count.textContent='The interactive list is unavailable. The first references and the complete index below remain accessible.'});
+async function loadMaster(){
+ const started=performance.now();
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),15000);
+ count.textContent='Loading the source list…';
+ try{
+  const response=await fetch('/assets/sources/master-index.json',{cache:'no-cache',signal:controller.signal});
+  if(!response.ok)throw Error('Source list unavailable');
+  const data=await response.json();
+  cats=data.categories;
+  colls=data.collections||[];
+  collAt=new Map(colls.map((c,i)=>[c[0],i]));
+  notes=data.notes||[];
+  reading=data.reading||'';
+  if(data.evidence)EVIDENCE=data.evidence;
+  const ci=cats.indexOf(d.category),yr=d.year,per=d.period;
+  base=data.rows.filter(r=>
+   (!d.category||r.c.includes(ci))&&(!d.country||r.co.includes(d.country))&&
+   (!yr||(yr==='undated'?r.y==null:r.y===Number(yr)||(r.ys||[]).includes(Number(yr))))&&
+   (!per||(per==='undated'?r.y==null:inPeriod(r,per))));
+  state=read();
+  if(d.category)state.cat='';
+  ready=true;
+  render();
+  root.classList.add('is-live');
+  if(io)io.observe(more);
+  if(state.id)out.querySelector('.sc-m-item')?.scrollIntoView({block:'start'});
+  root.dataset.loadMs=String(Math.round(performance.now()-started));
+ }catch{
+  ready=false;
+  count.textContent='Could not load the interactive list. The reference links below are still available. ';
+  const retry=document.createElement('button');
+  retry.type='button';
+  retry.textContent='Try again';
+  retry.addEventListener('click',loadMaster,{once:true});
+  count.append(retry);
+ }finally{
+  clearTimeout(timer);
+ }
+}
+loadMaster();
 })();

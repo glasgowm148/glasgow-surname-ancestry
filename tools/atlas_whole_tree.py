@@ -79,6 +79,11 @@ from __future__ import annotations
 
 import json
 
+try:
+    from tools.atlas_birth_range import birth_range_renderer
+except ModuleNotFoundError:
+    from atlas_birth_range import birth_range_renderer
+
 MARKER = 'whole-tree-fixes'
 
 CSS = (
@@ -956,8 +961,8 @@ PATCHES = [
 ]
 
 
-def whole_tree_renderer(page: str) -> str:
-    """Apply the canopy fixes once; pages without the canopy pass through."""
+def _whole_tree_base(page: str) -> str:
+    """Bring the approved snapshot's tree renderer up to the maintained base."""
     if 'function drawCanopy(' not in page:
         return page
     # An existing generated renderer may contain an older hourglass block.
@@ -969,6 +974,8 @@ def whole_tree_renderer(page: str) -> str:
         if end < 0 or page.find('const TREE=', start, end) < 0:
             raise ValueError('Existing generated family-tree block has no safe boundary')
         page = page[:start] + TREE_JS + page[end:]
+    if 'function installBirthRange()' in page:
+        return page
     for old, new in PATCHES:
         if new in page:
             continue
@@ -976,3 +983,8 @@ def whole_tree_renderer(page: str) -> str:
             raise ValueError('Whole-tree patch anchor not found exactly once: ' + old[:70])
         page = page.replace(old, new, 1)
     return page
+
+
+def whole_tree_renderer(page: str) -> str:
+    """Apply the canopy fixes once; pages without the canopy pass through."""
+    return birth_range_renderer(_whole_tree_base(page))

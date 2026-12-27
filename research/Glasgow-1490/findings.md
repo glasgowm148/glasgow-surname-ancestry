@@ -7,6 +7,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**12 December 2026.** The [High Church christening index](https://www.familysearch.org/ark:/61903/1:1:VQHV-96F) names Rot. Glasgow and Jonet Cuningham. It gives 2 October 1627 as Cathren’s christening, matching Glasgow OPR 644/1, 20/192. The separate birth field contains only “10”.
+
 Current father assessment (22 October 2026): **98% (proved)** for [Glasgow-1027](https://www.wikitree.com/wiki/Glasgow-1027). Confident for the 1627 recorded daughter; surname and abbreviated father-name variants remain literal source forms. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->

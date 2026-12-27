@@ -63,6 +63,7 @@ def category_for(page: dict) -> str:
         word in title
         for word in (
             "de glasg",
+            "de glascu",
             "medieval",
             "medevil",
             "bearers of",
@@ -80,12 +81,14 @@ def category_for(page: dict) -> str:
         word in title
         for word in (
             "protocol",
+            "record index corrections",
             "will",
             "testament",
             "census",
             "unions",
             "marriages",
             "ayrshire",
+            "lanarkshire",
             "scottish borders",
             "stirling",
             "glasgow history",

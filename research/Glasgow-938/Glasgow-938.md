@@ -23,8 +23,8 @@ In 1851 Robert was ten and living at Lisnagaver with his parents and siblings
 name="Census1851" />
 
 On 5 April 1866 Robert, aged twenty-five, married [[Graham-21720|Jane Graham]].
-He was a bachelor farmer of Lisnagaver and named his father Alexander Glasgow,
-farmer. Jane lived at Gortereghy.<ref name="Marriage1866">[https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1866/11531/8240963.pdf General Register Office of Ireland, civil marriage register], Robert Glasgow
+He was a bachelor labourer of Lisnagaver and named his father Alexander Glasgow,
+farmer. Jane also lived at Lisnagaver.<ref name="Marriage1866">[https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf General Register Office of Ireland, civil marriage register], Robert Glasgow
 and Jane Graham, 5 April 1866.</ref>
 
 A Robert Glasgow occupied the separate house ''18c'' at Gortereghy in PRONI's

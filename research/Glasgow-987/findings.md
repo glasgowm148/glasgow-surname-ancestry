@@ -1,8 +1,14 @@
 # Findings: Glasgow-987
 
-Last updated: 2026-10-07
+Last updated: 2026-12-15
 
 ## Current conclusion
+
+**15 December 2026. Thomas’s sister at Drumoolish.** [Mary Glasgow](/people/record-mary-glasgow-black.html), sister of Thomas and [Robert of Prescott](/people/glasgow-4150.html), is named with Robert Black in the [baptism transcript for Elizabeth, 31 July 1845, no. 116](https://genealogy.torrens.org/BannValley/church/TamlaghtP/Baptisms.html). Her son John named Robert Black as his father in [1862](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1862/09627/5491449.pdf). The [Prescott deed, C298](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLG-LQTY-K) and the [1901 census](https://api-census.nationalarchives.ie/census/image/nai000610702.pdf) agree on John’s wife Martha and his sister Rose Ann.
+
+The [Heyland rental, lot 6, p. 23](https://www.familysearch.org/ark:/61903/3:1:9Q97-YSVV-NK3) names Robert Black on farm 5 in 1856. The [sale plan](https://www.familysearch.org/ark:/61903/3:1:9Q97-YSVV-NK6) places one piece towards the Clady and a second across the road. Their shapes and neighbours match [lots 39 and 40](https://griffiths.librariesireland.ie/gv4/single_layer/tiles/15/15786/10383.jpg) held by John Black in [Griffith’s Valuation, p. 25](https://griffiths.librariesireland.ie/page/178033). The areas differ by 25 perches, comparing Robert’s arable entry alone. Robert’s bog was rented separately.
+
+The [revision marked 82](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21A/IRELBEL1D_VAL12B-30-21A_M_00049.jpg) replaces James with John on lot 36, while [39 and 40](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21A/IRELBEL1D_VAL12B-30-21A_M_00050.jpg) already belonged to a John Black. The later book labels the men [junior on 36](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21C/IRELBEL1D_VAL12B-30-21C_M_00058.jpg) and [senior on 39–41](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21C/IRELBEL1D_VAL12B-30-21C_M_00059.jpg). [Junior’s marriage to Margaret Nelson](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1869/11407/8188808.pdf) identifies James as his father. These families account for two possible witnesses at the [1866 wedding of Thomas’s neighbour’s son](/people/glasgow-938.html). The title to the farms and the relationship to the groom are separate questions. See the [family comparison](/branches/lisnagaver-rasharkin/#chapter-prescott-john-mary-siblings).
 
 Current father assessment (22 October 2026): **57% (possible)** for [Glasgow-3904](https://www.wikitree.com/wiki/Glasgow-3904). Possible 57%; late family testimony is the parent evidence, while the will proves brotherhood only. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -117,6 +123,12 @@ therefore a useful migration/network hypothesis, not parentage proof.
 
 ## Local-cluster update
 
+### The widow’s father and the Taylor household, 12 December 2026
+
+The [West Church marriage register, 18 February 1889, entry 67](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1889/10721/5908553.pdf) now gives a name and occupation for the father of Thomas’s widow, **John McCracken, farmer**. No townland is given for him. The Carnfinton tithe holder is a candidate. The [1901 census, Rosedermott 11](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000270838) identifies the remarried couple as John and Mary Anne Smyth. In the [1911 Lisnagaver return, house 7](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai001389360) the widow lived with [Sarah and Charles Taylor](../Glasgow-3975/findings.md) and their daughter Sarah. The entry for the grandmother, the [birth of Sarah Taylor, entry 166](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1893/02307/1864819.pdf) and the granddaughter at the [1914 death entry 301](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1914/05313/4478270.pdf) now support the maternal link. [Mary Ann’s evidence](../McCracken-5681/findings.md) distinguishes the surnames.
+
+### The two Glasgow households
+
 Younger Alexander `Glasgow-951` is Thomas's possible brother or cousin, based on their
 similar ages, farming status, tightly grouped Lisnagaver households, movements
 between adjoining Gortereghy and Lisnagaver, and the late family account. His son
@@ -160,13 +172,7 @@ McCrackens came from Carnfinton: the documented marriages belong to the
 post-migration Newberry community, and no record yet bridges the two McCracken
 groups. McCracken is also a spouse surname and cannot explain Glasgow Y-DNA.
 
-The Marks witnesses are now a parallel free-research route. John Marks
-witnessed Alexander's son Robert in 1866; Jane Marks witnessed Thomas's daughter
-Anne/Nancy in 1879; Lizzie J. Marks witnessed Thomas's son Daniel Neely in 1888;
-and Alexander Marks witnessed James William McCracken in 1886. Proving how
-Alexander/George Mark relate to John, Jane, Lizzie and the tithe-era Gardiner
-Marks could connect both Glasgow households to the same McCracken in-law family
-without relying on surname repetition alone.
+The [1866 register](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf) reads John Black, correcting the earlier reading of Marks. Jane Marks witnessed the wedding of Thomas’s daughter Anne in 1879. Lizzie J. Marks witnessed his son Daniel Neely’s wedding in 1888. Alexander Marks witnessed James William McCracken’s wedding in 1886. Their relationship to Gardiner Marks remains to be established.
 
 The older Alexander `Glasgow-3904` and Rosanna Unknown are defensible uncertain
 working parents. Their dates must be earlier than the current 1790 estimates if
@@ -243,7 +249,7 @@ The published [Kilrea Girls' National School register](https://genealogy.torrens
 
 - *Coleraine Chronicle*, 23 February 1889, p.1 (BNA `BL/0001283/18890223/002`): "Smith and Glasgow — At Ballymena, on the 18th inst., John Smith, formerly of Moneydie [Perthshire, per the Findmypast index], but now of Rosdernat [Rosedermot], Cloughmills, to Mrs. Glasgow, Lisnagaver, Rasharkin." The civil marriage index has **Mary Anne Glasgow**, Ballymena, January–March 1889, vol. 1, p.127; John Smith is among the names on the same index page (`IRE/BMD/M/614399501`).
 - *Ballymena Observer*, 29 March 1889, p.3 (BNA `BL/0001426/18890329/067`): Samuel Hood, auctioneer, Church Street, Ballymena, was instructed by "Mrs. Smith (late Mrs. Glasgow), of Lisnagaver" to sell on the premises on Monday 1 April 1889. The sale comprised hay, two stacks of corn, pits of potatoes and the entire household furniture, including a sofa, two glass cases, bedsteads and **three eight-day clocks**.
-- Together these date the remarriage to **18 February 1889** and show the Lisnagaver household being sold up on 1 April 1889, six weeks after the wedding and two days after the 30 March Exchequer judgment. They add **Moneydie, Perthshire** as John Smith's earlier home. The clocks are suggestive of the Kilrea watch-and-clock-making family context, but they are not evidence of it.
+- Together these date the remarriage to **18 February 1889** and show the Lisnagaver household being sold up on 1 April 1889, six weeks after the wedding and two days after the 30 March Exchequer judgment. The newspaper index suggests Moneydie, Perthshire, for an earlier residence. The 1901 return gives Armagh as his birthplace. The clocks are suggestive of the Kilrea watch-and-clock-making family context, but they are not evidence of it.
 
 Source: [Findmypast sweep report](../Glasgow-951/findmypast-sweep-2026-10-07.md).
 

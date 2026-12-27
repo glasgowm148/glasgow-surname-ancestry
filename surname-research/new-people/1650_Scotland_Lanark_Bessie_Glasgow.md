@@ -5,7 +5,7 @@ Reviewed: 2026-10-17. **One record-defined woman; compatible existing profiles s
 ## Minimum creation fields, if identity is subsequently resolved for creation
 
 - First name: Bessie; last name at birth: Glasgow; female (the record calls her sister and executrix).
-- Birth: before 1650, place unknown. This is a conservative boundary from her appearance in 1650, not a recorded birthday or an age-derived year.
+- Birth estimate before 1635 if aged at least 16 when confirmed as executrix. Place unknown.
 - Death: unknown; alive when confirmed as executrix on 27 May 1650. No death place is supplied.
 - Residence: Quodquen, modern Quothquan, Libberton, Lanarkshire, Scotland, in the 1650 record. Residence is not a birth or death place.
 - Sibling: [John Glasgow-3296](https://www.wikitree.com/wiki/Glasgow-3296), documented in CC14/5/5, **99% subjective confidence** for the record-defined pair.
@@ -39,9 +39,11 @@ No candidate is presently selected: the record supplies neither age nor parents 
 == Biography ==
 '''Bessie Glasgow''' lived at Quodquen, now Quothquan in Lanarkshire, in 1650. She was the lawful sister of [[Glasgow-3296|John Glasgow]], whose testament dative and inventory were confirmed at Lanark on 27 May 1650. The opening calls Bessie his lawful sister; the confirmation calls the deceased John her brother and identifies her as his executrix dative.<ref name="Quothquan1650">National Records of Scotland, Lanark Commissary Court, testament dative and inventory of John Glasgow in Quodquen, confirmed 27 May 1650, CC14/5/5, register images 65–66; [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland's People wills search]. The sibling clauses and continuity of both images were visually checked in the maintained original-image review of 10 September 2026; the full opening and accounts are not yet completely transcribed.</ref><ref>Francis J. Grant, ed., ''The Commissariot Record of Lanark: Register of Testaments, 1595–1800'' (Edinburgh: Scottish Record Society, 1903), printed p. 38, “Glasgow, John, in Quodquen,” 27 May 1650, [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50 digital copy, PDF p. 50]. The calendar confirms John's estate entry; the original supplies Bessie's relationship.</ref>
 
-Bessie was alive at that confirmation and was born before 1650. No age, birthplace, death date, spouse or child has been established. Quothquan is her recorded residence, not an established birthplace or death place.<ref name="Quothquan1650" />
+Bessie was alive at that confirmation. No age, birthplace, death date, spouse or child has been established. Quothquan is her recorded residence, not an established birthplace or death place.<ref name="Quothquan1650" />
 
 == Research Notes ==
+Bessie was her brother’s executrix in 1650. Assuming she was at least 16 when she acted places her birth before 1635. The confirmation gives no age.
+
 === Family and identity ===
 The two sibling clauses support the record-defined John–Bessie relationship at '''99% subjective confidence'''; they belong to one testament, not two independent sources. Bessie's identity among existing profiles remains unresolved. Compatible candidates include [[Glasgow-3361|Bessie Glasgow of South Leith, indexed in 1616]], [[Glasgow-1091|Elizabeth Glasgow of Glasgow, baptised in 1616]], [[Glasgow-1092|Bessie Glasgow of Glasgow, indexed in 1623]] and [[Glasgow-1517|Elizabeth Glasgow of Glasgow, christened in 1625]]. No baptism or later household is assigned to this woman merely from the shared name.
 

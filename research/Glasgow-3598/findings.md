@@ -5,6 +5,8 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**12 December 2026.** Margaret’s marriage preceded the apprentice entry by 28 years. The [1613 cordiner admission](https://archive.org/details/scottishrecordso43scotuoft/page/43/mode/1up) leaves the previous burgess unnamed. The [1639 apprenticeship](https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up) identifies the father of the apprentice as [William of Leith](/people/glasgow-3075.html). CC9/7/9, images 143–144, cannot establish him as Ninian’s son. Shared trades support a search for kin without proving the placement.
+
 Reviewed: 2026-10-15
 
 **Selected working father:** [Ninian Glasgow](/people/glasgow-3188.html), uncertain / possible, from the existing daughter-or-niece/household comparison. Documentary parentage remains unidentified. No mother or identity merge is selected.

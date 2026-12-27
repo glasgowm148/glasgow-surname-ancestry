@@ -1,6 +1,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import tempfile
 import unittest
 
 from tests._generated_data import requires_generated_data
@@ -18,6 +19,75 @@ def module():
 
 
 class BranchesDirectoryTests(unittest.TestCase):
+    def test_region_grid_includes_local_place_studies_in_their_home_region_only(self):
+        builder = module()
+        base = dict(status='Local study', url='/branches/test/', label='Old records', place='Calder',
+                    people=2, question='', region='scottish-families', regions=['scottish-families', 'early-ireland'],
+                    **{'from': 1600, 'to': 1610})
+        groups = [dict(base, kind=kind, id=kind) for kind in ('place', 'research', 'family')]
+        soup = BeautifulSoup(builder.study_grid(groups, 'scottish-families'), 'html.parser')
+        self.assertEqual({el['data-group-id'] for el in soup.select('.bd-card')}, {'place', 'research'})
+        self.assertNotIn('data-group-id', builder.study_grid(groups, 'early-ireland'))
+
+    def test_partial_refresh_restores_only_published_studies_and_complete_anchors(self):
+        from tools import repair_research_groups as studies
+
+        with tempfile.TemporaryDirectory() as tmp:
+            web = Path(tmp)
+            assets = web / 'assets/research'
+            assets.mkdir(parents=True)
+            listed, unpublished, unlisted = studies.GROUPS[:3]
+            a, b = listed['members'][:2]
+            (assets / 'branches-directory.json').write_text(json.dumps({
+                'groups': [{'kind': 'research', 'id': group['id']} for group in (listed, unpublished)]
+            }))
+            for group in (listed, unlisted):
+                path = web / 'branches' / group['id'] / 'index.html'
+                path.parent.mkdir(parents=True)
+                path.write_text('<main>Reviewed story</main>')
+            (assets / 'registry.json').write_text(json.dumps([{'slug': a}, {'slug': b}]))
+            (web / 'data').mkdir()
+            (web / 'data/people-index.json').write_text(json.dumps([{'catalogue_id': a}, {'catalogue_id': b}]))
+            (web / 'people').mkdir()
+            for slug in (a, b):
+                (web / 'people' / f'{slug}.html').touch()
+            (web / 'people' / f'{a}.json').write_text('{}')
+            (assets / 'record-index.json').write_text(json.dumps([
+                {'p': a}, {'p': b}, {'p': a, 'map_only': True}
+            ]))
+            original = [{'id': 'original', 'kind': 'family'}]
+            result = studies.restore_studies(web, original)
+            self.assertEqual([row['id'] for row in result], ['original', listed['id']])
+            self.assertEqual(result[-1]['members'], [a])
+            self.assertEqual(result[-1]['record_count'], 1)
+            self.assertEqual(result[:1], original)
+            self.assertEqual(studies.restore_studies(web, result), result)
+            (web / 'data/people-index.json').write_text(json.dumps([{'catalogue_id': b}]))
+            self.assertEqual(studies.restore_studies(web, original)[-1]['members'], [])
+            self.assertEqual((web / 'branches' / listed['id'] / 'index.html').read_text(),
+                             '<main>Reviewed story</main>')
+
+    def test_map_assets_replace_legacy_and_stamped_tags_on_repeat_builds(self):
+        builder = module()
+        with tempfile.TemporaryDirectory() as tmp:
+            builder.WEB = Path(tmp)
+            assets = builder.WEB / 'assets/research'
+            assets.mkdir(parents=True)
+            for ext in ('js', 'css'):
+                (assets / f'branches-directory.{ext}').write_text(ext)
+            page = ('<head><link rel="stylesheet" href="/assets/research/branches-directory.css?v=15">'
+                    '<link href="/assets/research/branches-directory.css?v=abcde01234" rel="stylesheet">'
+                    '<script defer src="/assets/research/core.js?v=ab12"></script></head><body>'
+                    '<script defer src="/assets/research/branches-map.js"></script>'
+                    '<script defer src="/assets/research/branches-directory.js?v=abcde01234"></script></body>')
+            for directory in (True, False):
+                revised = builder.directory_assets(page, after_core=directory)
+                self.assertEqual(revised, builder.directory_assets(revised, after_core=directory))
+                self.assertEqual(revised.count('branches-directory.css'), 1)
+                self.assertEqual(revised.count('branches-directory.js'), 1)
+                self.assertNotIn('branches-map.js', revised)
+                self.assertEqual(revised.index('branches-directory.js') < revised.index('</head>'), directory)
+
     @requires_generated_data
     def test_generated_directory_contract(self):
         directory = json.loads((ROOT / 'www/assets/research/branches-directory.json').read_text())
@@ -25,6 +95,13 @@ class BranchesDirectoryTests(unittest.TestCase):
         branches = json.loads((ROOT / 'www/assets/research/branches.json').read_text())
         self.assertEqual({branch['id'] for branch in branches if branch['kind'] != 'region'},
                          {group['id'] for group in groups})
+        by_id = {b['id']: b for b in branches}
+        for row in groups + directory['regions']:
+            branch = by_id[row['id']]
+            self.assertEqual(row['people'], len(set(branch['members'])), row['id'])
+            self.assertNotIn('', branch['members'], row['id'])
+            if 'records' in row:
+                self.assertEqual(row['records'], branch['record_count'], row['id'])
         self.assertEqual(len(groups), len({group['id'] for group in groups}))
         self.assertEqual({'family', 'research', 'place'}, {group['kind'] for group in groups})
         self.assertTrue(all(group['precision'] for group in groups))
@@ -36,6 +113,9 @@ class BranchesDirectoryTests(unittest.TestCase):
         soup = BeautifulSoup((ROOT / 'www/branches/index.html').read_text(), 'html.parser')
         cards = soup.select('.bd-card[data-group-id]')
         self.assertEqual(len(cards), len({card['data-group-id'] for card in cards}))
+        groups = json.loads((ROOT / 'www/assets/research/branches-directory.json').read_text())['groups']
+        self.assertEqual({g['id'] for g in groups if g['kind'] in ('place', 'research')},
+                         {card['data-group-id'] for card in cards})
         self.assertIsNone(soup.select_one('#r-branch-results'))
         self.assertIsNotNone(soup.select_one('link[href^="/assets/research/branches-directory.css?v="]'))
         self.assertIsNotNone(soup.select_one('script[src^="/assets/research/branches-directory.js?v="]'))

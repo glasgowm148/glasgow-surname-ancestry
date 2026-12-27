@@ -37,6 +37,15 @@ class ProfileUpdateDiffTests(unittest.TestCase):
                 html = catalogue._profile_update_html(update)
                 self.assertIn("draft needs reconciliation", html)
                 self.assertNotIn("textarea", html)
+                from tools import sync_catalogue_research as sync, repair_person_hierarchy as renderer
+                stored = sync.update_data(update)
+                with patch.object(renderer, "_PROFILE_UPDATE_CACHE", {}):
+                    recovered = renderer._profile_update_data(profile_id, {"wikitree_update": stored})
+                panel = BeautifulSoup(renderer._profile_update_panel(recovered), "html.parser").select_one("#wikitree-update")
+                self.assertIsNotNone(panel)
+                self.assertEqual(sync.reconciliation_panel_issues(panel, update), [])
+                panel.find("a").decompose()
+                self.assertEqual(sync.reconciliation_panel_issues(panel, update), ["draft reconciliation notice"])
                 capture["last_updated"] = "20261204120930"
                 with self.assertRaisesRegex(ValueError, "Stale WikiTree update replacement"):
                     catalogue._load_profile_updates({"profiles": {profile_id: capture}})

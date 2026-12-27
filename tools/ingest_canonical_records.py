@@ -21,9 +21,12 @@ import re
 from urllib.parse import parse_qs, urlsplit
 
 from tools.project_paths import ROOT, atomic_write_text
+from tools.record_exports import project_subject
+from tools.catalogue_location_regions import map_country, vital_region
 from tools.records_page import records_body
 from tools.source_collection_index import _safe_url
 from tools.repair_sources_page import SOURCE_INDEX_FIELDS, source_row
+from tools.reader_metadata import RETIRED, browse_page, obsolete_browse_pages
 
 
 def read(path):
@@ -35,7 +38,13 @@ def provider_key(row):
     url = row.get('source_url') or row.get('url') or ''
     parsed = urlsplit(url)
     if parsed.hostname and re.fullmatch(r'(?:www\.)?findmypast\.(?:co\.uk|com|ie|com\.au)', parsed.hostname):
-        ident = (parse_qs(parsed.query).get('id') or [row.get('provider_record_id')])[0]
+        query = parse_qs(parsed.query)
+        # Newspaper image references can be prose ("5 October 1849, p. 3").
+        # The issue and page URL identifies the image, even on a replay
+        # where the source document has no provider_record_id field.
+        if parsed.path.rstrip('/') == '/image-viewer' and query.get('issue') and not query.get('id'):
+            return ('url', url)
+        ident = (query.get('id') or [row.get('provider_record_id')])[0]
         if ident:
             return ('findmypast', ident)
     return ('url', url)
@@ -51,6 +60,27 @@ def entry_subjects(row):
     return frozenset(str(item).strip().casefold() for item in value if str(item).strip())
 
 
+def archive_portal(provider):
+    """The URL identifies a collection or register, rather than one specific entry."""
+    if provider[0] != 'url':
+        return False
+    parsed = urlsplit(provider[1])
+    # Maryland county microfilm links open a whole volume. Even the same
+    # family can have several instruments in it (sale, debts, distribution).
+    # Keep each reviewed record ID and its entry-specific source citation.
+    if (parsed.hostname == 'guide.msa.maryland.gov'
+            and parsed.path.casefold() == '/pages/item.aspx'
+            and re.fullmatch(r'ID=CM[0-9]+-[0-9]+', parsed.query, re.I)
+            and not parsed.fragment):
+        return True
+    if parsed.query or parsed.fragment:
+        return False
+    return ((parsed.hostname in {'scotlandspeople.gov.uk', 'www.scotlandspeople.gov.uk'}
+             and parsed.path in {'', '/'})
+            or (parsed.hostname == 'apps.proni.gov.uk'
+                and parsed.path.casefold() == '/proninames_ie/searchpage.aspx'))
+
+
 def scotlandspeople_search_form(provider):
     """A generic search form identifies neither a register page nor its entries."""
     if provider[0] != 'url':
@@ -58,6 +88,15 @@ def scotlandspeople_search_form(provider):
     parsed = urlsplit(provider[1])
     return (parsed.hostname in {'scotlandspeople.gov.uk', 'www.scotlandspeople.gov.uk'}
             and parsed.path.startswith('/search-records/') and not parsed.query and not parsed.fragment)
+
+
+def dated_index_year(row):
+    """A name index can cite several years for the same research subjects."""
+    if row.get('record_type') in {'Tax index', 'Testament index'} and entry_subjects(row):
+        year = str(row.get('year') or '')
+        if re.fullmatch(r'[1-9][0-9]{3}', year):
+            return year
+    return None
 
 
 def entry_key(row):
@@ -70,20 +109,27 @@ def entry_key(row):
     provider = provider_key(row)
     if provider[0] == 'findmypast':
         return provider
-    if scotlandspeople_search_form(provider):
+    if archive_portal(provider) or scotlandspeople_search_form(provider):
         return (*provider, row['record_id'])
-    return (*provider, entry_subjects(row))
+    key = (*provider, entry_subjects(row))
+    year = dated_index_year(row)
+    return (*key, year) if year else key
 
 
 def same_entry_rows(row, rows):
     """Existing rows that are the same entry as ``row`` (see :func:`entry_key`)."""
     provider = provider_key(row)
     previous = [r for r in rows if provider_key(r) == provider]
-    if scotlandspeople_search_form(provider):
+    if archive_portal(provider) or scotlandspeople_search_form(provider):
         return [r for r in previous if r['record_id'] == row['record_id']]
     if provider[0] == 'findmypast' or not entry_subjects(row):
         return previous
     matched = [r for r in previous if entry_subjects(r) == entry_subjects(row)]
+    if year := dated_index_year(row):
+        # Preserve stable IDs on corrections. Undated legacy rows remain
+        # candidates, so an ambiguous match still requires review.
+        matched = [r for r in matched if r['record_id'] == row['record_id']
+                   or not r.get('filter_year') or str(r['filter_year']) == year]
     if not matched and len(previous) == 1 and not entry_subjects(previous[0]):
         return previous   # an earlier row that names nobody can only be this entry
     return matched
@@ -109,14 +155,22 @@ def merge_citations(rows, supplied):
 
 def reviewed_event_rows(events, selected):
     """Apply explicit per-profile source scope without changing recorded dates."""
-    by_url = {row['source_url']: row for row in selected}
+    entries = defaultdict(list)
+    for source in selected:
+        for profile, detail in (source.get('profiles') or {}).items():
+            entries[source['source_url'], profile.casefold()].append((source, detail))
     result = []
     for previous in events:
-        source = by_url.get(previous.get('source_url'))
-        profiles = {key.casefold(): detail for key, detail in (source or {}).get('profiles', {}).items()}
-        detail = profiles.get(str(previous.get('p', '')).casefold())
+        matches = entries.get((previous.get('source_url'), str(previous.get('p', '')).casefold()), ())
+        if matches and previous.get('record_id'):
+            matches = [(s, d) for s, d in matches if s['record_id'] == previous['record_id']]
+        elif matches:
+            provider = provider_key(matches[0][0])
+            if archive_portal(provider) or scotlandspeople_search_form(provider):
+                matches = ()
         row = deepcopy(previous)
-        if detail:
+        if len(matches) == 1 and matches[0][1]:
+            source, detail = matches[0]
             if detail.get('timeline_group') == 'Possible family records':
                 row.update(kind='unresolved', research=True, event_type='identity_comparison',
                            status='possible', role=detail['role'], label='Possible record identity comparison',
@@ -297,17 +351,77 @@ def source_browse_pages(web, sources):
     for number in range(1, pages + 1):
         path = browse if number == 1 else browse.parent / f'page-{number}.html'
         current = path.read_text() if path.exists() else shell
+        if RETIRED in current:
+            current = shell
         previous = f'<a href="{route(number-1)}">← Previous</a>' if number > 1 else '<span></span>'
         following = f'<a href="{route(number+1)}">Next →</a>' if number < pages else '<span></span>'
         nav = f'<nav class="r-pagination" aria-label="Source index pages">{previous}<span>Page {number} of {pages} · {len(ordered):,} references</span>{following}</nav>'
         body = header[1] + nav + ''.join(source_row(r) for r in ordered[(number-1)*100:number*100]) + nav
         rendered = main_body(current, body)
-        if not path.exists():
-            rendered = re.sub(r'(<link\b[^>]*rel=["\']canonical["\'][^>]*href=)["\'][^"\']*["\']',
-                              lambda m: m[1] + '"https://glasgow.phenotype.dev' + route(number) + '"', rendered)
-            rendered = re.sub(r'data-g-path="[^"]*"', 'data-g-path="' + route(number) + '"', rendered, count=1)
-        writes[path] = rendered
+        writes[path] = browse_page(rendered, route(number))
+    writes.update(obsolete_browse_pages(browse.parent, pages))
     return writes
+
+
+def reconcile_record_subjects(web, full, compact, public):
+    """Keep targeted imports aligned with explicit published merge receipts."""
+    active = {person['id'] for person in public}
+    retired = {}
+    subjects = {row.get('native_merge_original_person') or row.get('catalogue_id') for row in full}
+    for slug in subjects - active:
+        if not slug or not re.fullmatch(r'record-[a-zA-Z0-9_-]+', slug):
+            continue
+        path = web / 'people' / (slug + '.json')
+        if not path.is_file():
+            continue
+        receipt = read(path)
+        target = receipt.get('native_merge_redirect')
+        if (receipt.get('id') == slug and target in active
+                and receipt.get('redirect_to') == f'/people/{target}.json'):
+            retired[slug] = target
+    for row in full:
+        project_subject(row, retired, active)
+    for row in compact:
+        project_subject(row, retired, active, field='p')
+
+
+def historical_date(row, rid):
+    """Check a reviewed record's historical publication bound and display date."""
+    year = row.get('year')
+    if isinstance(year, str) and re.fullmatch(r'[0-9]{4}', year):
+        year = int(year)
+    current_year = date.today().year
+    undated = 'year' in row and year is None and row.get('date_status') == 'undated'
+    if undated:
+        basis = row.get('historical_basis')
+        source = basis.get('source_url') if isinstance(basis, dict) else None
+        explanation = (basis.get('reason') or basis.get('explanation')) if isinstance(basis, dict) else None
+        event = basis.get('latest_event_year') if isinstance(basis, dict) else None
+        birth = basis.get('latest_birth_year') if isinstance(basis, dict) else None
+        valid_year = lambda value: isinstance(value, int) and not isinstance(value, bool) and 1 <= value <= current_year
+        if (not isinstance(source, str) or _safe_url(source) != source
+                or not isinstance(explanation, str) or not explanation.strip()
+                or (event is not None and (not valid_year(event) or event > 1900))
+                or (birth is not None and (not valid_year(birth) or birth >= current_year - 120))
+                or (event is None and birth is None)):
+            raise ValueError(f'{rid}: undated record requires a sourced historical event or birth bound and explanation')
+        date_label = row.get('date', 'Undated')
+        if not isinstance(date_label, str) or not date_label.strip() or any(ord(c) < 32 for c in date_label) or len(date_label) > 120:
+            raise ValueError(f'{rid}: invalid undated display label')
+        date_label = date_label.strip()
+    elif not isinstance(year, int) or isinstance(year, bool) or not 1 <= year <= current_year or row.get('date_status') == 'undated':
+        raise ValueError(f'{rid}: explicit historical record year required')
+    elif year > 1900:
+        basis = row.get('historical_basis') or {}
+        latest_birth = basis.get('latest_birth_year') if isinstance(basis, dict) else None
+        birth_source = basis.get('source_url') if isinstance(basis, dict) else None
+        if (not isinstance(latest_birth, int) or isinstance(latest_birth, bool)
+                or not 1 <= latest_birth < current_year - 120 or latest_birth > year
+                or not birth_source or _safe_url(birth_source) != birth_source):
+            raise ValueError(f'{rid}: post-1900 event requires a sourced historical birth bound')
+    if not undated:
+        date_label = row.get('date') or str(year)
+    return year, undated, date_label
 
 
 def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False):
@@ -334,6 +448,11 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
     # reviewed records against this unchanged input before merging any rows.
     full_by_provider = defaultdict(list)
     full_by_id = defaultdict(list)
+    entries_by_page = defaultdict(list)
+    selected_ids = set(record_ids)
+    for candidate in canonical:
+        if candidate['record_id'] in selected_ids or candidate.get('publish_to_record_index') is True:
+            entries_by_page[provider_key(candidate)].append(candidate)
     for existing in full:
         full_by_provider[provider_key(existing)].append(existing)
         full_by_id[existing['record_id']].append(existing)
@@ -352,7 +471,12 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
     for sid in source_ids:
         doc = read(web / f'assets/v3/sources/{sid}.json')
         if doc.get('url'):
-            url_ids.setdefault(provider_key(doc), []).append(sid)
+            provider = provider_key(doc)
+            if archive_portal(provider):
+                for record_id in {r.get('id') for r in doc.get('records', [])}:
+                    url_ids.setdefault((*provider, record_id), []).append(sid)
+            else:
+                url_ids.setdefault(provider, []).append(sid)
         del doc
     docs = {}
     source_template = next(iter(sorted((web / 'sources').glob('s-*/index.html'))), None)
@@ -399,6 +523,21 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
             record_aliases.add(retired)
         previous_rows = [item for item in same_entry_rows(row, full_by_provider.get(provider, ()))
                          if item['record_id'] not in retired_ids]
+        if (len(previous_rows) == 1 and not entry_subjects(previous_rows[0])
+                and provider[0] == 'url' and len(entries_by_page[provider]) > 1
+                and not archive_portal(provider) and not scotlandspeople_search_form(provider)):
+            # One unnamed legacy row cannot give its ID to every entry on a
+            # shared page. Only re-use it for an exact ID or a unique match
+            # on both its reviewed description and its source title.
+            old = previous_rows[0]
+            matches = [r for r in entries_by_page[provider] if r['record_id'] == old['record_id']]
+            if not matches:
+                matches = [r for r in entries_by_page[provider] if all(
+                    old.get(field) and old[field] == r.get(field) for field in ('association', 'source_title'))]
+            if len(matches) != 1:
+                raise ValueError(f'{rid}: ambiguous unnamed record on a shared page')
+            if matches[0]['record_id'] != rid:
+                previous_rows = []
         if len(previous_rows) > 1:
             raise ValueError(f'{rid}: multiple existing record IDs for this entry; review required')
         if previous_rows:
@@ -410,52 +549,32 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
                 if any(provider_key(r) != provider for r in aliases):
                     raise ValueError('Canonical record alias has a different source URL')
                 record_aliases.add(row['record_id'])
-        year = row.get('year')
-        current_year = date.today().year
-        undated = 'year' in row and year is None and row.get('date_status') == 'undated'
-        if undated:
-            basis = row.get('historical_basis')
-            source = basis.get('source_url') if isinstance(basis, dict) else None
-            explanation = (basis.get('reason') or basis.get('explanation')) if isinstance(basis, dict) else None
-            event = basis.get('latest_event_year') if isinstance(basis, dict) else None
-            birth = basis.get('latest_birth_year') if isinstance(basis, dict) else None
-            valid_year = lambda value: isinstance(value, int) and not isinstance(value, bool) and 1 <= value <= current_year
-            if (not isinstance(source, str) or _safe_url(source) != source
-                    or not isinstance(explanation, str) or not explanation.strip()
-                    or (event is not None and (not valid_year(event) or event > 1900))
-                    or (birth is not None and (not valid_year(birth) or birth >= current_year - 120))
-                    or (event is None and birth is None)):
-                raise ValueError(f'{rid}: undated record requires a sourced historical event or birth bound and explanation')
-            date_label = row.get('date', 'Undated')
-            if not isinstance(date_label, str) or not date_label.strip() or any(ord(c) < 32 for c in date_label) or len(date_label) > 120:
-                raise ValueError(f'{rid}: invalid undated display label')
-            date_label = date_label.strip()
-        elif not isinstance(year, int) or isinstance(year, bool) or not 1 <= year <= current_year or row.get('date_status') == 'undated':
-            raise ValueError(f'{rid}: explicit historical record year required')
-        elif year > 1900:
-            basis = row.get('historical_basis') or {}
-            latest_birth = basis.get('latest_birth_year') if isinstance(basis, dict) else None
-            birth_source = basis.get('source_url') if isinstance(basis, dict) else None
-            if (not isinstance(latest_birth, int) or isinstance(latest_birth, bool)
-                    or not 1 <= latest_birth < current_year - 120 or latest_birth > year
-                    or not birth_source or _safe_url(birth_source) != birth_source):
-                raise ValueError(f'{rid}: post-1900 event requires a sourced historical birth bound')
-        if not undated:
-            date_label = row.get('date') or str(year)
-        ids = url_ids.get(provider, [])
+        year, undated, date_label = historical_date(row, rid)
+        # A general archive search screen is not a shared source. Keep any
+        # existing document for this record, otherwise give it its own page.
+        portal = archive_portal(provider)
+        source_key = (*provider, rid) if portal else provider
+        ids = url_ids.get(source_key, [])
         if len(ids) > 1:
-            # WikiTree citations can keep their own source pages for tab and
-            # HTML-escaped URL variants. Update the one document whose URL is
-            # exactly the reviewed URL, without moving those citations or
-            # overwriting any other document that owns an indexed record.
+            # One register image can have several citation pages. Replay an
+            # entry only on its unique existing source, leaving the other
+            # citations and entries on the same image where they are.
             variants = [read(web / f'assets/v3/sources/{sid}.json') for sid in ids]
             exact = [doc for doc in variants if doc.get('url') == url]
-            if (provider[0] != 'findmypast' or len(exact) != 1
-                    or any(doc.get('records') or doc.get('events') or doc.get('is_collection')
-                           for doc in variants if doc is not exact[0])):
+            owners = [doc for doc in exact if any(
+                record.get('id') in {rid, row['record_id']} for record in doc.get('records', [])
+            )]
+            if provider[0] == 'url' and len(owners) == 1 and not owners[0].get('is_collection'):
+                ids = [owners[0]['id']]
+            elif (provider[0] == 'findmypast' and len(exact) == 1
+                  and not any(doc.get('records') or doc.get('events') or doc.get('is_collection')
+                              for doc in variants if doc is not exact[0])):
+                # A provider record ID can also have citation-only tab variants.
+                ids = [exact[0]['id']]
+            else:
                 raise ValueError(f'{rid}: ambiguous existing exact-URL source IDs')
-            ids = [exact[0]['id']]
-        sid = ids[0] if ids else 's-' + sha256(url.encode()).hexdigest()[:16]
+        source_identity = url + '\0' + rid if portal else url
+        sid = ids[0] if ids else 's-' + sha256(source_identity.encode()).hexdigest()[:16]
         if sid in docs or sid in source_id_set:
             # Exact provider matches are loaded for enrichment. A generated
             # ID may already belong to another source, so read that one row
@@ -463,13 +582,14 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
             existing_doc = docs.get(sid)
             if existing_doc is None:
                 existing_doc = read(web / f'assets/v3/sources/{sid}.json')
-            if provider_key(existing_doc) != provider:
+            if provider_key(existing_doc) != provider or (portal and not ids):
                 raise ValueError('Source ID collision')
             docs[sid] = existing_doc
-        url_ids[provider] = [sid]
+        # A later record on this image must resolve its own source independently.
+        url_ids.setdefault(source_key, [sid])
         doc = docs.setdefault(sid, {'id': sid, 'title': row.get('source_title') or row.get('association') or rid,
                                   'url': url, 'reference': row.get('provider_record_id') or rid,
-                                  'repository': '', 'grouping_basis': 'exact source URL',
+                                  'repository': '', 'grouping_basis': 'reviewed record ID' if portal else 'exact source URL',
                                   'members': [], 'citations': [], 'records': [], 'events': [],
                                   'transcription': None, 'image': None, 'annotations': {},
                                   'is_collection': False, 'date_basis': 'reviewed undated' if undated else 'reviewed record year'})
@@ -517,17 +637,15 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
         pending_note = ('Catalogue profile not yet published; the link follows when its page exists.' if pending else '')
         note = ' '.join(filter(None, [row.get('note'), qualification, pending_note, 'Reviewed ' + row['reviewed_on'] + '; ' + row['provenance']]))
         category = row.get('record_category') or ('Births and baptisms' if '/BAP/' in str(row.get('provider_record_id')) or 'baptis' in label.lower()
-                    else 'Deaths and burials' if re.search(r'bur|death|obituar', label, re.I) or '/BUR/' in str(row.get('provider_record_id')) else 'Other records')
+                    else 'Deaths and burials' if re.search(r'\b(?:burials?|buried|deaths?|obituar(?:y|ies))\b', label, re.I) or '/BUR/' in str(row.get('provider_record_id')) else 'Other records')
         # A subject's surname (Glasgow) is not a Scottish jurisdiction signal.
-        # Prefer the reviewed country, then the event place; collection wording
-        # is only a fallback when no event place was supplied.
-        geography = str(row.get('place') or row.get('association') or '')
-        country = str(row.get('country') or '').strip().casefold()
+        geography = str(row.get('place') or '').strip()
+        country = str(row.get('country') or vital_region(geography)).strip().casefold()
         if not country:
-            country = ('united states' if re.search(r'United States|Ohio|Pennsylvania', geography, re.I) else
-                       'ireland' if re.search(r'Ireland|Irish|Cork', geography, re.I) else
-                       'england' if re.search(r'Birmingham|England', geography, re.I) else
-                       'scotland' if re.search(r'Scot|Glasgow|Midcalder|Kirkliston|Leith|Cambusnethan|Kilmarnock', geography, re.I) else 'other')
+            locality = geography.split(',')[-1].strip().casefold()
+            country = ('united states' if locality in {'ohio', 'pennsylvania'} else
+                       'south africa' if locality == 'south africa' else
+                       'scotland' if locality in {'glasgow', 'edinburgh', 'midcalder', 'kirkliston', 'leith', 'cambusnethan', 'kilmarnock'} else 'other')
         # A candidate link is navigation, never identification with the subject.
         slug = linked[0][0]['id'] if linked else ''
         person_url = '/people/' + slug + '.html' if slug else '/sources/' + sid + '/'
@@ -557,7 +675,7 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
             raise ValueError(f'{rid}: existing record has a different source URL')
         new_full.append(record)
         new_compact.append(dict(id=rid, person=person_label, p=slug, year=record['year'], y=year,
-                                place=record['record_location'], location_id='', country=country,
+                                place=record['record_location'], location_id='', country=map_country(country),
                                 category=category, association=label + (' — ' + qualification if qualification else ''),
                                 status=row['status'], quality=quality, title=source_title,
                                 research_date=False, document_id=sid, citation='explicit'))
@@ -625,6 +743,27 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
         doc['members'] = list(dict.fromkeys([*doc.get('members', []), *(p['id'] for p, _ in linked)]))
         selected_docs.add(sid)
         writes[web / f'assets/research/records/{rid}.json'] = record
+        # Discovery catalogue item URLs identify a single case. A verified
+        # transfer can retain a stable public ID while leaving its prior
+        # canonical lookup in circulation with the old owner.
+        prior_alias = web / f'assets/research/records/{row["record_id"]}.json'
+        discovery = urlsplit(url)
+        retired_subject = row.get('retired_catalogue_id')
+        owner = row.get('canonical_profile_id')
+        if (rid != row['record_id'] and prior_alias.is_file()
+                and discovery.hostname == 'discovery.nationalarchives.gov.uk'
+                and re.fullmatch(r'/details/r/[CD]\d+/?', discovery.path)
+                and retired_subject and owner and set(context) == {owner}):
+            old_alias = read(prior_alias)
+            if (provider_key(old_alias) == provider
+                    and old_alias.get('record_id') == row['record_id']
+                    and (entry_subjects(old_alias) == {retired_subject.casefold()}
+                         or old_alias.get('canonical_record_id') == rid)):
+                writes[prior_alias] = {
+                    **record, 'record_id': row['record_id'], 'canonical_record_id': rid,
+                    'superseded_by': rid, 'superseded_on': row['reviewed_on'],
+                    'superseded_reason': 'Reviewed record retained at its stable public ID.',
+                }
         for retired in retired_ids:
             # Old record lookups remain usable and expose the corrected
             # binding; original occurrence/citation context stays in history.
@@ -669,6 +808,7 @@ def plan(root: Path, record_ids: list[str], *, defer_unpublished_profiles=False)
         shell = page.read_text() if page.exists() else source_template.read_text()
         writes[page] = source_page(shell, doc, existing=page.exists(), site_root=web)
     sources = merge(sources, sorted(source_rows, key=lambda r: r['id']), 'id')
+    reconcile_record_subjects(web, full, compact, public)
     writes[web / 'data/records-index.json'] = full
     writes[web / 'assets/research/record-index.json'] = compact
     event_path = web / 'assets/research/event-index.json'

@@ -251,8 +251,8 @@
       "confidence": "High for widow role",
       "context": "Read the complete name before his relict.",
       "review_status": "source-aligned",
-      "locator_note": "Read the complete name before his relict. Use relict for widowhood; it does not name the children's mother.",
-      "conclusion": "Maternity of Katherine and Agnes is not expressly supplied.",
+      "locator_note": "Read the complete name before his relict. Relict means widow.",
+      "conclusion": "Isobell is the widow and presumed mother of the two daughters.",
       "letters": [
         {
           "id": "saltcoats-1637-isobell-w1-g1",
@@ -522,7 +522,7 @@
             568,
             131
           ],
-          "text": "Use relict for widowhood; it does not name the children's mother."
+          "text": "Relict means widow."
         }
       ],
       "same_hand_comparisons": []
@@ -546,7 +546,7 @@
       "context": "Follow the first name, conjunction, second name and shared surname on the opening line.",
       "review_status": "source-aligned",
       "locator_note": "Follow the first name, conjunction, second name and shared surname on the opening line. Continue below to his lawfull bairnes instead of inferring kinship merely from the shared surname.",
-      "conclusion": "No daughter Mary is named and Isobell Gray's maternity is not stated.",
+      "conclusion": "Katherine and Agnes are named. Isobell Gray is their presumed mother.",
       "letters": [
         {
           "id": "saltcoats-1637-daughters-w1-g1",
@@ -854,7 +854,7 @@
       "context": "Read his lawfull bairnes as the direct children phrase.",
       "review_status": "source-aligned",
       "locator_note": "Read his lawfull bairnes as the direct children phrase. The later thair father reciprocates that relationship with the deceased. The long strokes crossing these lines are retained, not redrawn as missing letters.",
-      "conclusion": "The clause establishes the named children and father, not their mother's identity.",
+      "conclusion": "The clause names Katherine and Agnes and identifies John as their father.",
       "letters": [
         {
           "id": "lawfull-bairnes-w1-g1",

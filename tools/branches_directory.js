@@ -370,11 +370,13 @@
 
     function apply() {
       const terms = norm(input.value).split(/\s+/).filter(Boolean);
-      let shown = 0;
+      // A tree group can appear in several regional lists. Keep every matching
+      // link visible, but count its stable group ID only once.
+      const matched = new Set();
       for (const row of rows) {
         const match = terms.every(t => row.text.includes(t));
         row.el.hidden = !match;
-        if (match && !row.el.matches('.bd-priority-item')) shown++;
+        if (match && !row.el.matches('.bd-priority-item')) matched.add(row.el.dataset.groupId || row.el);
       }
       for (const d of details) {
         const any = [...d.querySelectorAll('li')].some(li => !li.hidden);
@@ -384,7 +386,7 @@
       document.querySelectorAll('#research-studies, #irish-research-studies').forEach(section => {
         section.hidden = terms.length > 0 && !section.querySelector('.bd-card:not([hidden])');
       });
-      count.textContent = terms.length ? `${shown} ${shown === 1 ? 'study or family matches' : 'studies and families match'}` : '';
+      count.textContent = terms.length ? `${matched.size} ${matched.size === 1 ? 'study or family matches' : 'studies and families match'}` : '';
       const url = new URL(location.href);
       if (terms.length) url.searchParams.set('q', input.value.trim()); else url.searchParams.delete('q');
       history.replaceState(null, '', url);

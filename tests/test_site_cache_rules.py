@@ -19,8 +19,8 @@ class CacheRulesTests(unittest.TestCase):
             self.assertIn('AddType "application/json; charset=UTF-8" .json', htaccess)
             self.assertIn("v=[a-f0-9]{10}", htaccess)
             self.assertIn("max-age=31536000, immutable", htaccess)
-            self.assertIn("/assets/research/fragments/*", headers)
-            self.assertIn("/data/catalogue-details/*", headers)
+            self.assertIn("/*\n  Cache-Control: public, max-age=0, must-revalidate", headers)
+            self.assertNotIn("immutable", headers)
 
 
 if __name__ == "__main__":

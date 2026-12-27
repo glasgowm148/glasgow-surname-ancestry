@@ -1,6 +1,6 @@
 # Findings: Robert Glasgow of Kilwaughter (Glasgow-1143)
 
-Last updated: 2026-10-07
+Last updated: 2026-12-13
 
 ## Live profile update — 30 August 2026
 
@@ -11,6 +11,12 @@ kinship. Robert's father remains explicitly unproved; no relationship was
 detached.
 
 ## Current conclusion
+
+**13 December 2026.** The [existing father link](https://www.wikitree.com/wiki/Glasgow-1143) to [Robert Glasgow](/people/glasgow-1502.html) is now marked uncertain. The [Ballykeel lease](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-B99B) identifies Rachel as Robert’s wife. The [1764 lease](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33Q6-L) identifies his son James. Neither names his father.
+
+**Wilson inheritance case, 12 December 2026.** The court papers identify Rachel’s two surviving children and her grandson’s claim to one sixth of Archibald Wilson’s real estate. The [1738 lease](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-B99B) identifies Robert’s wife as [Rachel Wilson](https://www.wikitree.com/wiki/Wilson-78088). Three links to a different wife in the biography have been corrected. Washington District, South Carolina, John Glasgow and others v. Robert Glasgow, Newberry equity records, 1819 no. 14, film 008300091. See the [complaint](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3MP-6), [first answer](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3M2-M), [continuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3MK-T) and [supplemental answer](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3M2-C). See the [Innisrush title study](../Glasgow-4090/innisrush-bay-1831.md) for the comparison with John Wilson’s family.
+
+**12 December 2026.** The [Agnew renewal of 7 October 1824](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-9SRF-4), registered in May 1825, recites Robert’s 13 February 1738 lease of 63 acres in Lower Ballykeel and 15 acres in Upper Ballykeel. His interest had become vested in John Crawford, farmer of Ballykeel. Hugh Shannon is a lease life. Neither kinship nor the route of transfer to Crawford is specified. There is no demonstrated link between Rachel Wilson and the Wilson tenant of Innisrush Bay.
 
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 
@@ -77,10 +83,10 @@ not a particular father, grandfather or paper pedigree.
 | [Registry memorial 74015, original opening](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-B9MS) and [continuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-B99B), vol. 105, pp. 301–302 | The manuscript names Robert Glasgow, `Jas Glasgow Junr` and `Rachel Glasgow otherwise Wilson Wife to the sd Robt Glasgow` as the three lives. Lease dated 13 February 1738 (1738/9 by modern reckoning); registered 22 May 1742. See the 6 October 2026 re-reading below. | Original-checked evidence for Robert’s wife; `junior` is not a son clause and Robert’s father is unnamed. |
 | [Archived Kilwaughter chronology](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html), derived from PRONI `MIC/1B/6` | Marriage in November 1729; James born 24 May 1731, Ann 15 November 1733 and Rachel 8 November 1738 to Robert and Rachel. | Direct relationship statements in a derivative register transcription; inspect the microfilm. |
 | [Registry memorial 76724, original image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S4ML), lease 17 June 1741 | Robert Glasgow of Kilwaughter, farmer, witnessed the Ballyboly lease and proved execution on 21 April 1743; it registered 13 June 1743. | Original-checked occupation and residence; no kinship statement. |
-| [1817 equity complaint](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Complaint.html) | Rachel Glasgow died in 1742 leaving James and Ann. | Direct relationship statement in a transcription of an original court pleading. |
-| [Robert Glasgow's sworn answer](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Reply.html) | Robert calls James his father, Rachel his paternal grandmother, and Ann his father's sister. | Direct sworn relationship evidence; original file not yet inspected. |
+| [1817 equity complaint](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Complaint.html) | Rachel Glasgow died in 1742 leaving James and Ann. | Transcription checked against the court images linked above. |
+| [Robert Glasgow's sworn answer](https://web.archive.org/web/20101124184247id_/http://www.lifesweaving.com/Glasgow/Paper_Reply.html) | Robert calls James his father, and Ann his father's sister. | Transcription checked against the court images linked above. |
 | [FamilyTreeDNA Glasgow project](https://www.familytreedna.com/public/Glasgow?iframe=ydna-results-overview), public results reviewed 9 August 2026 | Kit 254947, submitted for Robert c.1710 Northern Ireland, is STR-grouped in the working FT25406 subgroup and marked `upgrade to Big-Y required`; B835762, submitted for James 1731, is in the same working subgroup. | Provisional genetic support for this father-son line's wider paternal cluster. It does not confirm FT25406/FT20271 or identify Robert's father. |
-| [Robert's amended sworn answer, 18 June 1818](https://web.archive.org/web/20101104165918id_/http://lifesweaving.com/Glasgow/Paper_Answer.html) | Says Archibald Wilson's real estate descended through six sisters and identifies Robert as the eldest male heir of one sister, “Rachel his paternal grandmother.” | Direct grandparent and collateral-line statement in a derivative transcription. It also makes Archibald Rachel's brother and thus James's maternal uncle. |
+| [Robert's amended sworn answer, 18 June 1818](https://web.archive.org/web/20101104165918id_/http://lifesweaving.com/Glasgow/Paper_Answer.html) | Says Archibald Wilson's real estate descended through six sisters and identifies Robert as the eldest male heir of one sister, “Rachel his paternal grandmother.” | Transcription checked against the court images linked above. |
 | [Irish administrator's letter, 1 October 1817](https://web.archive.org/web/20101124215951id_/http://lifesweaving.com/Glasgow/Paper_Admin.html) | Discusses Robert's brother and sisters, Archibald's six sisters, and inheritance through Rachel's line. | Contemporary family/estate explanation preserved as a derivative transcription; inspect the original letter. |
 | [James Glasgow's 1775 will](https://web.archive.org/web/20101124184337id_/http://lifesweaving.com/Glasgow/Paper_JGlasgowWill.html) | Names wife Mary and children Robert, John, Archibald, Wilson, Margaret and Rachel. | Independently corroborates the South Carolina household in the later litigation, but names neither James's parents nor Mary's birth surname. |
 | Classon Porter, 17 May 1747 session transcription | Robert Glasgow, formerly a session member, was accused of fornication and refused public satisfaction. | Real disciplinary record, but it names no woman or child. It supplies no evidence that John-1022 was Robert's son. The Robert of this minute is probably this Robert, on age; no record states it. See the 6 October 2026 identity assessment below. |
@@ -271,9 +277,7 @@ On the saved screenshots of FamilySearch images 542 and 543 the three lives read
 
 **Death: after 20 December 1764**, when he granted a lease of half of Ballykeel in which he was a named life (memorial 159661, saved register images); probably after April 1772, if he is the Robert Glasgow printed next to James Glasgow and Hugh Shannon in the Larne, Kilwaughter and Raloo declaration in the *Belfast News-Letter* of 7 April 1772. The 1 April date and the Kilwaughter heading of that declaration are known only second-hand, from a derivative note citing PRONI T808/15082. No record of his death has been found; the present "about 1772" is a last sighting, not a death estimate.
 
-**Father status.** On WikiTree the link to Robert Glasgow-1502 carries no status, while the links of Hugh-1499, James-1504 and William-1505 to the same man are marked uncertain. Proposed: set it to uncertain and keep the attachment, because no evidenced replacement exists, and add to the biography: "No record names Robert's father. Robert Glasgow-1502 is recorded only for the South Side district in 1700-1701, while this Robert is documented at Kilwaughter. The attachment is a working hypothesis."
-
-These are proposals for the WikiTree date fields and are queued for review; nothing has been changed on WikiTree.
+**Father status.** The link to Robert Glasgow-1502 was unmarked in October. It was marked uncertain on 13 December 2026. The existing approximate birth and death years have been retained. The proposed birth limit assumes a minimum age at marriage. The 1764 lease gives the last secure date and the 1772 petition is a possible later appearance.
 
 <!-- larne-kilwaughter-audit-2026-10-06:followup-dna -->
 ## Next records — Y-DNA testing recommendation, 6 October 2026
@@ -321,3 +325,15 @@ Scope: Upstream father only. The explicit1764 son James and the proved Rachel/Ja
 Next useful test: Check the existing1738 Agnew lease and older congregation/property continuity for inheritance or a shared holding.
 
 This is a first numerical review of an existing attachment, not a new father, new branch connection or original-source discovery. The prior contributor mark is retained in the structured assessment history.
+
+### 2026-12-13 16:40 UTC: Separate head lease from Shannon sublease
+The held 1764 Ballykeel memorial no. 159661 covers half of Lower Ballykeel, 31½ acres, with half the office houses. Upper Ballykeel's 15 acres belong to the 1738/39 head lease and 1824 Crawford renewal (63 acres Lower and 15 Upper), not to Shannon's 1764 sublease. The later Shannon-to-Crawford memorial 537893, vol. 796 p. 358, DGS 008091883 calculated image 234, is indexed in both parts, but the image is gated and the terms are unverified. Test how Upper was held independently rather than treating the later reference as one continuous assignment. No live edit to this profile.
+
+16:45 verification by reviewer: held registered copy of memorial 159661, p. 415/image 542 (3Q9M-CSH3-33Q6-L) places Hugh Shanon already in possession of 31½ acres Lower Ballykeel, half the office houses and gardens. P. 416/image 543 (3Q9M-CSH3-33QZ-Y) expressly calls James the son of the grantor Robert. James is a named life; the grant is to Hugh, his representatives and assigns. Sonship is documented; inheritance, emigration and inclusion of Upper are not.
+
+### 2026-12-13 16:55 UTC: Corrected live memorial description
+Reinspected held registered memorial, Registry of Deeds Dublin, TB01.239 pp. 415–416 no. 159661, DGS 007905849 images 542–543, Robert Glasgow to Hugh Shannon, 20 December 1764. The lease covered Lower Ballykeel land already occupied by Hugh; James is Robert's son and a named measuring life but not the grantee. The original signed-out viewer returned 403; replaced both direct links with the exact citation in text. The date of registration is given as April 1766, exact day unverified, and Elinor's household is not inferred. Reopened and checked amended biography and unchanged vital and family fields.
+
+## 13 December 2026, 17:38 UTC — Ballykeel chronology corrected
+
+On the sole Mark-managed WikiTree free-space chronology, replaced the claim that Ann and Hugh might have taken over James’s lease. The registered memorial shows Robert leasing directly to Hugh Shanon, already in possession, and identifies James as a measuring life, not as the previous tenant. Ann is not named. WikiTree confirmed save; reopened and verified the rendered text and exact textual citation (memorial no. 159661, Registry of Deeds, Ireland, vol. 239, pp. 415–416, DGS 007905849, images 542–543). No relationship or profile fields changed.

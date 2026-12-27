@@ -7,7 +7,7 @@ not evidence that an event or residence actually occurred at the named place.
 from __future__ import annotations
 
 import csv
-from collections import defaultdict
+from collections import Counter, defaultdict
 from functools import lru_cache
 from pathlib import Path
 import re
@@ -48,6 +48,55 @@ scottish='Aberdeenshire|Angus|Argyll|Ayrshire|Banffshire|Berwickshire|Caithness|
 english='Buckinghamshire|Cornwall|Cumberland|Derbyshire|Devon|Dorset|Durham|Essex|Gloucestershire|Hampshire|Herefordshire|Hertfordshire|Kent|Lancashire|Leicestershire|Lincolnshire|Middlesex|Norfolk|Northumberland|Nottinghamshire|Shropshire|Somerset|Staffordshire|Suffolk|Surrey|Sussex|Warwickshire|Westmorland|Wiltshire|Worcestershire|Yorkshire|Oxfordshire|Bedfordshire|Cheshire'
 welsh='Anglesey|Breconshire|Caernarfonshire|Cardiganshire|Carmarthenshire|Denbighshire|Flintshire|Glamorgan|Glamorganshire|Merionethshire|Monmouthshire|Montgomeryshire|Pembrokeshire|Radnorshire'
 county_groups={**{key(v):'Ireland' for v in IRISH_COUNTY_NAMES},**{key(v):'Scotland' for v in scottish.split('|')},**{key(v):'England' for v in english.split('|')},**{key(v):'Wales' for v in welsh.split('|')}}
+_VITAL_COUNTRIES = {
+    **countries, 'u s a': 'United States', 'u s': 'United States', 'us': 'United States',
+    'upper canada': 'Canada', 'lower canada': 'Canada', 'canada east': 'Canada', 'canada west': 'Canada',
+    'new south wales': 'Australia', 'nsw': 'Australia',
+}
+
+
+def vital_region(location: str | None) -> str:
+    """Group birth/death places without guessing a country from a locality substring."""
+    # The display qualifier belongs to the place, not to the name of the country.
+    location = re.sub(r'\s*\((?:estimated|inferred)\)\s*$', '', location or '', flags=re.I)
+    parts = [part_key for part in location.split(',') if (part_key := key(part))]
+    # A place named for a British or Irish county can be on another continent.
+    # Resolve explicit countries before even considering a county fallback.
+    explicit = {_VITAL_COUNTRIES[part] for part in parts if part in _VITAL_COUNTRIES}
+    if explicit:
+        return next(iter(explicit)) if len(explicit) == 1 else ''
+    if not parts:
+        return ''
+    region = parts[-1]
+    if region in {'uk', 'united kingdom', 'great britain'} and len(parts) > 1:
+        region = parts[-2]
+    county = re.sub(r'^(?:county|co) ', '', region)
+    return county_groups.get(county, '')
+
+
+def regional_pairs(people):
+    """Count people with two resolved, distinct regions, once per profile."""
+    pairs = Counter()
+    for person in people:
+        if person.get('likely_living'):
+            continue
+        origin = vital_region(person.get('birth_location'))
+        destination = vital_region(person.get('death_location'))
+        if origin and destination and origin != destination:
+            pairs[origin, destination] += 1
+    return pairs
+
+
+def map_country(region: str | None) -> str:
+    """Return a key from the map's seven-colour legend, keeping unknowns separate."""
+    value = key(region or '')
+    if value in {'scotland', 'ireland', 'england', 'canada', 'america', 'oceania'}:
+        return value
+    return {'united states': 'america', 'united states of america': 'america', 'usa': 'america',
+            'australia': 'oceania', 'new zealand': 'oceania', 'wales': 'england',
+            'northern ireland': 'ireland', 'republic of ireland': 'ireland'}.get(value, 'other')
+
+
 # No bare ambiguous county/locality words: comma components, explicit County/Co.,
 # and long distinctive county names are the only county matching routes.
 def classify_location(loc: str) -> tuple[str | None, str]:

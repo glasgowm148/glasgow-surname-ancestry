@@ -8,24 +8,67 @@
       "source_urls": [
         "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
       ]
+    },
+    {
+      "claim": "Roy’s Military Survey maps Bog and Bogend as separate places in Stevenston, roughly 0.8 km apart.",
+      "confidence": "high",
+      "reasoning": "Both labels were checked on Roy sheet 3/2f and match Lowland gazetteer entries L12832 and L12817. The later maps do not identify the 1685 holding or its occupier.",
+      "source_urls": [
+        "https://maps.nls.uk/geo/roy/#zoom=14&lat=55.6434&lon=-4.7212&layers=1",
+        "https://maps.nls.uk/transcriptions/roy/download/roy-transcriptions-lowlands-2023-07-31.csv"
+      ]
+    },
+    {
+      "claim": "Ayrshire Archives separately catalogues a 1727 Auchenharvie rental and a 1729 decree for unpaid rents.",
+      "confidence": "high",
+      "reasoning": "These are the archive’s descriptions of distinct papers. Both are later checks for holding names and occupiers. The originals and any 1691 schedule are uninspected.",
+      "source_urls": [
+        "https://catalogue.ayrshirearchives.org.uk/records/CA/18/18",
+        "https://catalogue.ayrshirearchives.org.uk/records/CA/18/25",
+        "https://catalogue.ayrshirearchives.org.uk/records/CA/1/38"
+      ]
+    },
+    {
+      "claim": "The 1803 Stevenston land-tax roll lists Bog among Alexander Hamilton’s Kerrelaw lands.",
+      "confidence": "high",
+      "reasoning": "The original entry on p. 69 separates the Hamilton group from Warner and Cunninghame. The New Statistical Account dates the Kerila sale to John Hamilton of Grange in 1685, but neither proves that Bog was included then or identifies its occupier.",
+      "source_urls": [
+        "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-E106-4-5/REX01666?image_number=69",
+        "https://stataccscot.ed.ac.uk/data/pdfs/account2/StAS.2.5.426.P.Ayrshire.Stevenston.pdf#page=28",
+        "https://deriv.nls.uk/dcn23/9538/95389798.23.pdf#page=266"
+      ]
+    },
+    {
+      "claim": "The Ayr sasine minute book covering 1685 survives as NRS RS66/1 and appears on FamilySearch film 216986, image group 008263962.",
+      "confidence": "high",
+      "reasoning": "The catalogues specify the relevant dates and film. The signed-in searches did not locate the transfer and the image viewer restricted access. Anderson gives a separate 12 February 1714 charter locator for Kerilaw, within the dates of NRS C2/86. Neither original has been read. The 1714 text was not located online. The published calendar stops in 1668. The C7 Great Seal Warrants inventory is a possible parallel because the charter date lies between documented gaps.",
+      "source_urls": [
+        "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=RS66%2F1",
+        "https://www.familysearch.org/en/search/catalog/259942",
+        "https://www.familysearch.org/en/search/catalog/259934",
+        "https://deriv.nls.uk/dcn23/9538/95389798.23.pdf#page=267",
+        "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=C2%2F86",
+        "https://www.nrscotland.gov.uk/learning-and-events/research-guides/chancery-records/",
+        "https://archive.org/download/aguidetopublicr00livigoog/aguidetopublicr00livigoog_djvu.txt"
+      ]
     }
   ],
   "objective": "Identify the family of John Glasgow of Boog, Stevenston, from his 1685 probate and land records.",
   "questions": [
     {
-      "answer": "Glasgow-4171 and the 1678 Kilwinning groom are candidates. The 1694 Stevenston return lists two Georges, one immediately above Matthew Alassone, a possible later occurrence of a debtor in the 1685 testament. The original registers and Boog tenancy records may distinguish the men.",
+      "answer": "The 1683 original baptism places George Glasgow and Jean Gardiner in Stevenston. He is the closest documented household comparison for the 1685 executor. Both 1694 taxpayers and the 1702 George with Joan Smith remain distinct records. None gives a farm or a connection to the testator.",
       "id": "george",
       "question": "Is George the 1702 Stevenston father or another local adult?",
       "status": "open"
     },
     {
-      "answer": "The ordinal in the probate identifies his place in the family, but no name or survival date.",
+      "answer": "The 1685 testament twice names George as second lawful son. The elder son’s name and survival are unknown. No person identified solely as a later tenant can be assigned as the elder son.",
       "id": "elder-son",
       "question": "Who was the unnamed elder lawful son?",
       "status": "open"
     },
     {
-      "answer": "The original rent clause names the laird. The Ayr sasine minutes RS66/1 and full register RS14 remain to be searched.",
+      "answer": "The 1803 roll lists Bog in the Hamiltons’ Kerrelaw lands, but cannot identify which parcels sold in 1685. Compare the uninspected 1685 Kerelaw conveyance and Ayr sasine (RS66/1; FamilySearch film 216986, DGS 008263962) with the 1688 particulars and 1691 trust deed. Signed-in Full Text did not locate the 1685 entry and the original pages are restricted. The later 1714 Kerilaw charter is cited at Great Seal book 76, no. 102, within the dates of NRS C2/86. Neither original has been read and no tenant is identified. Anderson’s brief online notice gives no parcels or occupier. For a second route to the 1714 wording, check the C7 warrant inventory covering the date.",
       "id": "holding",
       "question": "Which Auchinharvie tenancy included Boog?",
       "status": "open"

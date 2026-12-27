@@ -1,6 +1,49 @@
 # Findings: [John Glasgow of Sinking Valley](https://www.wikitree.com/wiki/Glasgow-1549)
 
+Last updated: 2026-12-27
+
 ## Current conclusion
+
+Reviewed: 2026-12-27
+
+John Glasgow of Antis Township, Huntingdon County, made his will on 21 January 1825. His wife Margaret was to have rooms, provisions and the use of household property. He gave the home tract in equal shares to his sons [James](https://www.wikitree.com/wiki/Glasgow-2577) and [Taylor](https://www.wikitree.com/wiki/Glasgow-36), whom he appointed executors. The other children were Hannah, Jane, Matthew, John, William, Richard and Samuel. The will was proved on 12 March.
+
+The register of warrants and a survey trace a tract on the Little Juniata. The assessment of 1830 groups James and Taylor on 320 acres. Twenty years later their farms had exactly the same division of improved and unimproved acres.
+
+The Cambria account supplies the surname Hunter for the immigrant’s wife. The names and locations of several sons recur in accounts from other branches. The 1850 census describes William as born at sea. This supports a crossing during his infancy without establishing an exact year or port. Neither the number of sons in the Cambria history nor its birthplace claims agree throughout with the other records.
+
+## Family evidence
+
+The percentages describe individual relationships. A first rating of an existing attachment records the first review.
+
+- Spouse [Margaret Hunter](https://www.wikitree.com/wiki/Hunter-18237) · **Previously ungraded → 95%**. The Antis testator calls his wife Margaret. George’s family account gives Hunter as the surname of the woman who married his immigrant great-grandfather near Bellwood. The two other branches agree on the family of that grandfather.
+- Child [John Glasgow of Cambria](https://www.wikitree.com/wiki/Glasgow-664) · **86% → 97%**. The will names a son John. George traces his grandfather, the husband of a Bell who died in Cambria in 1845, back to the immigrant near Bellwood. Matthew’s son independently places his uncle John in Cambria. John Jr. was already on the Antis tax list in 1811.
+- Child [James Glasgow of Antis](https://www.wikitree.com/wiki/Glasgow-2577) · **80% → 98%**. John gave his home farm to sons James and Taylor. The 1830 assessment lists the two together on 320 acres. Their 1850 schedules each show 80 improved and 77 unimproved acres. The mapped farms and the McVeytown account put the brothers near Bellwood. James of Missouri had a separate household in 1850.
+- Child [Taylor Wilson Glasgow](https://www.wikitree.com/wiki/Glasgow-36) · **98% → 99%**. The testator names Taylor as son, executor and joint heir. The joint assessment, matching 1850 acreage, Bell’s Mills map and continuous family of Ann and the children carry that devise down to Taylor Wilson Glasgow.
+- Child [Matthew Glasgow](https://www.wikitree.com/wiki/Glasgow-1553) · **96% → 99%**. John left a scheduled $200 payment to Mathew. The life of Matthew’s merchant son names the millwright’s brothers at Bellwood and in Cambria and his sister Jane, a distinctive match to the Antis will.
+- Child [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1552) · **96% → 99%**. The will names William, who appears on the Antis lists. His son Andrew’s account names the grandfather John near Bellwood and reports a birth during migration. The 1850 census actually gives William’s birthplace as on the ocean. The children match the biography.
+- Child [Richard Glasgow](https://www.wikitree.com/wiki/Glasgow-1551) · **97% → 98%**. The testator calls Richard his son. Matthew’s family names a brother Richard among the same brothers. The Antis land entries, census and Blair case link a Richard of the right generation to the Logan property.
+- Child [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1984) · **88% → 92%**. A son Samuel received $50 in the will. The McVeytown account places Samuel near Three Springs. The district tax list includes a single Samuel and the 1831 survey refers to Samuel Glasco’s widow and heirs. This accords with the death in 1829.
+
+## Source comparisons
+
+- [Pennsylvania State Archives, RG 17, Huntingdon County warrant register, G, p. 44, entries 143, 161 and 183](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-88WarrantRegisters/HuntingdonPages/Huntingdon44.pdf). Entry 161 is the 2 November 1810 warrant to John Glasgow for 300 acres. Its return is 322 acres 74 perches, survey C55:270 and patent H12:204. Entry 143 is a different 100-acre warrant from 1795, much later returned to other patentees. Entry 183 points to Richard’s 169 acres 121 perches in Antis, C60:289 and H40:512.
+- [Pennsylvania State Archives, RG 17, copied surveys, C55, p. 270, John Glassgow, both sides](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Books%20C1-C234/Book%20C055/Book%20C-055%20pg%20542.pdf). The return gives 322 acres 74 perches on the Little Juniata. The names Edward Bell, James Hopkins and John Troxall help locate the tract. The 1825 will describes about 322 acres 72 perches at home.
+- [Huntingdon County, Pennsylvania, Wills 1822–1847, volumes 3–4, register pp. 139–140, John Glasgow of Antis Township, will 21 January 1825, proved 12 March 1825, FamilySearch, Pennsylvania Probate Records, image 103 of 607](https://familysearch.org/ark:/61903/3:1:3QS7-L99B-T8NH?cc=1999196&wc=9PM6-7MN%3A268496101%2C268530601). John made his will on 21 January 1825. James and Taylor were his sons, joint executors and equal devisees of the home property, about 322 acres and 72 perches. Margaret retained rooms, provisions and use of household property. The remaining payments fell due in stages. Hannah and Jane each had $200, as did Mathew, John, William and Richard. Samuel had $50. The residue provision counted nine children. Probate followed on 12 March.
+- [1850 United States census, Antis Township, Blair County, families 196 and 198 and continuation, NARA M432, roll 755](https://archive.org/details/populationschedu0755unix/page/n443/mode/1up). James, 57, farmed property valued at $7,500 and lived with Hannah, 56, and Caroline, 8. Two households away were Taylor, 50, Ann, 48, Hannah, 22, James, 20, Angeline and Mary. Wilson, Margaret, Robert and Francis follow on the next page.
+- [Pennsylvania State Archives, 1850 agricultural census, Blair County, Antis Township, schedule 4, PDF p. 3, rows 4–5](https://www.phmc.state.pa.us/portal/communities/agriculture/files/1850/manuscripts/blair/1850_Blair_Antis%20Twp.pdf#page=3). The adjacent returns of Taylor and James give each 80 improved and 77 unimproved acres. The farms are valued at $8,000 and $7,500 respectively. James’s valuation agrees with his household entry five days earlier.
+- [1850 United States census, Antis Township, Blair County, dwelling 399, family 410, lines 40–42, NARA M432, roll 755](https://archive.org/details/populationschedu0755unix/page/n472/mode/1up). Richard, a farmer aged 72 with real estate of $1,800, was followed by Isabella and Richard T., 16. The birthplace ditto for the elder Richard appears to carry Pennsylvania down the column.
+- [1850 United States census, Beccaria Township, Clearfield County, family 1314, last three lines and continuation on the next leaf, lines 1–3, NARA M432, roll 768](https://archive.org/details/populationschedu0768unix/page/n189/mode/1up). The corrected township heading reads Beccaria. William Glasgo, a farmer, has the birthplace “on the ocean”. Mary is 44. The end of the page is dark, but Andrew, about 20, can be read there. The next sheet continues with George W., 19, Elizabeth J., 14, and Martha, 11. All four appear among the children identified in Andrew’s family account.
+- [J. Simpson Africa, History of Huntingdon and Blair Counties, Blair section, pp. 37–39, Antes Township](https://archive.org/details/historyofhunting00afri/page/n725/mode/1up). The account lists John’s 100 acres by improvement in 1787. In 1811 John, John Jr., William and Richard appear, with Samuel and another Richard among single freemen. In 1830 James and Taylor are entered together with 320 acres, four horses and four cows. Richard has 150 acres and Mary 187.
+- [Biographical and Portrait Cyclopedia of Cambria County, Pennsylvania (Philadelphia, Union Publishing Co., 1896), G. L. Glasgow, pp. 279–280](https://archive.org/details/biographicalport00unio/page/280/mode/1up). George L. was born on the family farm on 8 October 1844 to John and Sarah Leamer. His grandfather John, husband of a Bell, settled near the later village of Glasgow about 1818 and died in 1845. The account names four married daughters, Eliza Noble, Jane Smiley, Hannah Shoff and Mary Ann Calderwood, and sons John and James. It takes this family back to a John near Bellwood who married a Hunter. George’s father John was born 12 January 1817 and died 12 January 1881. Among George’s siblings, Catherine Bell is identified as the wife of Joel A. Gates.
+- [Commemorative Biographical Encyclopedia of the Juniata Valley, vol. I (J. M. Runk, 1897), John Glasgow of McVeytown, p. 623](https://archive.org/details/commemorativebio01cham/page/623/mode/1up). The merchant John was a son of Matthew Glasgow, a millwright from Huntingdon County. His Scottish grandfather’s children included Taylor near Bellwood, James near Taylor, John in Cambria, Richard near Glen Hope, Samuel near Three Springs, Jane and Matthew. Matthew bought the Copeland mills in 1833, moved west in 1847 and died at Pittsburgh on the return journey in May 1849 aged 62. Sarah Drake was his first wife and Ruth Corbin his second.
+- [Commemorative Biographical Record of Central Pennsylvania, part 2 (Chicago, J. H. Beers, 1898), A. J. Glasgow, p. 596](https://archive.org/details/commemorativebio02jhbe_0/page/596/mode/1up). Andrew’s grandfather John and his wife reportedly left Ireland in 1781. Their son William was born during the crossing, married Mary Femalman, lived at Wooster and later farmed near the county line. William died 7 February 1853 and Mary on 17 April 1893. Their children were Thomas, Margaret, A. J., George W., Sarah, Elizabeth, Martha and Anthony. Margaret was born 15 August 1827 and went to Missouri with Jackson Wilson. Andrew was born 15 September 1829 and stayed on the farm with Martha Spangler. Elizabeth, born in Cambria, married Sebastian Clow. Martha married William Charlston. George married Margaret Shaw.
+
+## Previous research
+
+The material below preserves the previous record and questions. The review dated 27 December 2026 supersedes earlier placements and percentages where they differ.
+
+### Earlier conclusion
 
 **Original will review — 24 October 2026:** The original will and probate have now been inspected. The original will names wife Margaret, sons Richard, William, John, Samuel, Matthew, James and Taylor, and daughters Hannah and Jane. James and Taylor receive the 322-acre, 72-perch home tract jointly, subject to Margaret’s support and the legacies, and are appointed executors. The register records probate and the grant to both executors on 12 March 1825. The will names no mother for the children, no Hunter maiden surname, and no Scottish father for its testator. The widow Margaret is not automatically each child’s mother. Richard’s father confidence rises 72%→97%, William’s 65%→96%, Matthew’s 64%→96%, Taylor’s 64%→98%, and the Cambria John’s 57%→86%. Select Samuel-1984 as a new probable son at 88% and James-2577 as a new probable son at 80%. The Missouri James-45 is a surviving alternative to the preferred James-2577 identification, but the will gives no age, wife, residence or other feature tying the executor to the drummer. Do not treat them as an established identity. The testator’s own Richard father remains 21%; no Hunter mother is newly assigned. Earlier statements that the will was uninspected, or that Samuel had only a census-age slot, are superseded by this original reading.
 
@@ -16,11 +59,11 @@ Another unrecorded son John or a different Scottish immigrant remains possible. 
 
 
 
-## FamilySearch tree comparison corrections, 1 November 2026
+### FamilySearch tree comparison corrections, 1 November 2026
 
 The FamilySearch ID G7MK-866 cited for this John has been merged into **[93KS-TGC](https://www.familysearch.org/tree/person/details/93KS-TGC)**; use 93KS-TGC.
 
-## Source findings — Huntingdon and Cambria, 17 October 2026
+### Source findings — Huntingdon and Cambria, 17 October 2026
 
 [John Glasgow-1549, contributed family account in the saved public WikiTree biography: John and Margaret Hunter travelled in 1781 with young sons Richard and John (2); reviewed 17 October 2026; underlying family source unidentified](https://www.wikitree.com/wiki/Glasgow-1549)
 
@@ -32,11 +75,11 @@ The FamilySearch ID G7MK-866 cited for this John has been merged into **[93KS-TG
 
 [John S. Glasgow Jr., Glasgow-664, saved public WikiTree biography and family; reported 1777–1845 life and Elizabeth Bell household](https://www.wikitree.com/wiki/Glasgow-664)
 
-## Next questions — parentage
+### Next questions — parentage
 
 Inspect the cited Huntingdon will image 103 and adjacent continuation pages for John, the other named children, property descriptions and prior settlements. Trace the source behind the family account and inspect deeds, tax lists and any estate releases linking Sinking Valley to Allegheny/Cambria. Check the original 1790 and 1820 census pages and the basis of the younger John’s exact birthday and Daill birthplace. A named son in the will must still be identified with the Cambria adult; an omitted son is not by itself an exclusion. Keep the Scottish Richard/Ezekiel ancestry as a separate question.
 
-## Father confidence review, second batch — 22 October 2026
+### Father confidence review, second batch — 22 October 2026
 
 [Glasgow-1550](https://www.wikitree.com/wiki/Glasgow-1550) remains the selected father, assessed **21% (uncertain)**. Previous selected-tree status: **unmarked**, without an individual percentage.
 
@@ -49,7 +92,7 @@ Next useful test: Find John’s marriage, probate or earliest adult identifier b
 This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
 
 
-## Original Huntingdon will — 24 October 2026
+### Original Huntingdon will — 24 October 2026
 
 The original will and probate have now been inspected. The original will names wife Margaret, sons Richard, William, John, Samuel, Matthew, James and Taylor, and daughters Hannah and Jane. James and Taylor receive the 322-acre, 72-perch home tract jointly, subject to Margaret’s support and the legacies, and are appointed executors. The register records probate and the grant to both executors on 12 March 1825. The will names no mother for the children, no Hunter maiden surname, and no Scottish father for its testator. The widow Margaret is not automatically each child’s mother. Richard’s father confidence rises 72%→97%, William’s 65%→96%, Matthew’s 64%→96%, Taylor’s 64%→98%, and the Cambria John’s 57%→86%. Select Samuel-1984 as a new probable son at 88% and James-2577 as a new probable son at 80%. The Missouri James-45 is a surviving alternative to the preferred James-2577 identification, but the will gives no age, wife, residence or other feature tying the executor to the drummer. Do not treat them as an established identity. The testator’s own Richard father remains 21%; no Hunter mother is newly assigned. Earlier statements that the will was uninspected, or that Samuel had only a census-age slot, are superseded by this original reading.
 

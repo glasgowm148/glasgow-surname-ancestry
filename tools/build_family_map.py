@@ -385,7 +385,17 @@ def profile_metadata(records: list[dict], include_profile_ids: set[str] | None =
                 current_touched = str(current.get("Touched") or "")
                 evidence_touched = str(fields.get("Touched") or evidence.get("last_updated") or "")
                 if not current_touched or not evidence_touched or evidence_touched >= current_touched:
-                    profiles.setdefault(profile_id, {}).update(fields)
+                    merged = profiles.setdefault(profile_id, {})
+                    # Public captures can supply a new forename without the
+                    # old export's display fields. Do not let "Unknown Smith"
+                    # override a newer given name for the same surname.
+                    first = fields.get("FirstName") or fields.get("RealName")
+                    if first and first.casefold() != "unknown":
+                        surnames = {fields.get("LastNameAtBirth"), fields.get("LastNameCurrent")}
+                        for key in ("LongName", "BirthName"):
+                            if key not in fields and merged.get(key) in {f"Unknown {s}" for s in surnames if s}:
+                                merged.pop(key)
+                    merged.update(fields)
             spouses = (evidence.get("relations") or {}).get("spouses") or []
             current_touched = str(profiles.get(profile_id, {}).get("Touched") or "")
             evidence_touched = str(fields.get("Touched") or evidence.get("last_updated") or "")

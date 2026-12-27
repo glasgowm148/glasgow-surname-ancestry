@@ -1,12 +1,16 @@
 # Findings: [Henry Glasgow (Glasgow-3985), born about 1850, Inishrush](https://www.wikitree.com/wiki/Glasgow-3985)
 
-Last updated: 2026-10-07
+Last updated: 2026-12-12
 
 ## Current conclusion
 
+[Henry in 1878](https://www.wikitree.com/wiki/Glasgow-3985) and [the brother in 1882](https://www.wikitree.com/wiki/Glasgow-4144) may be one man. Both lived in Inishrush and reported deaths recorded on the [same family stone](https://www.oneirishrover.com/tamlaght-graveyard/). In [1878, no. 138](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1878/020497/7192875.pdf), Henry made his mark. The 1882 copy bears no corresponding mark. Neither register gives his age. Only the 1882 entry states a kinship. It establishes a brother for William, without naming their parents.
+
+**American comparison, 12 December 2026.** The [1880 Savannah household](https://www.familysearch.org/ark:/61903/1:1:MZN6-61N) includes Amanda and children. The [1900 schedule, household 328, line 20](https://www.familysearch.org/ark:/61903/3:1:S3HT-XXJ1-X4) reports 27 years of marriage and a son born in New York in January 1877. The immigration columns are blank. This is poor evidence for an Inishrush resident in both 1878 and 1882. The [Philadelphia-born Henry](https://www.wikitree.com/wiki/Glasgow-2418) was born [27 August 1888](https://www.familysearch.org/ark:/61903/1:1:VB1W-PFR), after both events. See the [Inishrush title study](../Glasgow-4090/innisrush-bay-1831.md).
+
 Current father assessment (22 October 2026): **32% (possible)** for [Glasgow-3903](https://www.wikitree.com/wiki/Glasgow-3903). Held citation and associated historical narrative address this selected father-child identity; no original was newly inspected. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
-Henry is directly recorded at Inishrush on 11 December 1878, when he was present
+Henry is directly recorded at Inishrush on 12 December 1878, when he was present
 at the death of [James Glasgow (Glasgow-3903)](https://www.wikitree.com/wiki/Glasgow-3903).
 The civil return does not state Henry's relationship to James. No located
 marriage, death, census, land, church or emigration record names James as
@@ -65,3 +69,12 @@ Next useful test: Find Henry’s marriage or baptism naming his father and separ
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [“Civil Records,” database with images, Irish Genealogy, death of James Glasgow, 12 December 1878, Group Registration ID 5928386, Magherafelt registration district, indexed record (https://www.irishgenealogy.ie/view/?record_id=cide-5928386) and original civil return (https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1878/020497/7192875.pdf).](https://www.irishgenealogy.ie/view/?record_id=cide-5928386)
+
+### Younger Inishrush namesake excluded, 13 December 2026
+
+The [original 1901 Census of Ireland household return, Inishrush, house 24, Form A](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000639963), signed by Adam Glasgow, lists Henry Glasgow on line 4, age 12, born in America, son of Adam on line 1. He was born after the 1878 and 1882 events and cannot be either informant. The [1878 Bellaghy death register, p. 552, entry 138](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1878/020497/7192875.pdf) was independently rechecked: Henry Glasgow of Innisrush made an X mark and was described as present at James’s death, with no relationship given. The exclusion was added and verified on this live profile. Do not infer that the older Henry was identical with the 1882 informant or that his father was James from these records.
+
+
+### Verified live cross-reference, 14 December 2026
+
+The signed-out [Bellaghy civil death return, p. 570 no. 486](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1882/06388/4834124.pdf) places William’s death on **27 November 1882** at Inishrush, with his brother Henry present. The published transcription of the family stone gives 21 November. Updated the cross-reference on the sole Mark-managed live profile, confirmed the save, and reopened it to verify the date, citation and unchanged structured fields. This is not evidence that the two Henry informants are one man or that a particular James was William’s father.

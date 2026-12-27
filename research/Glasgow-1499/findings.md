@@ -100,7 +100,7 @@ The next discriminators are the original1737 entry,1762 marriage, full James/Jan
 
 - [Donna Jean Glasgow, Life’s Weaving, archived Kilwaughter/Larne chronology, 1737 and1762 entries; reread18 October2026; derivative reconstruction, original register and reported stone not inspected](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
 - [Registry of Deeds memorial97407, mortgage6 November1749, FamilySearch image449; original reading of21 September2026 reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-7XCG)
-- [Registry of Deeds,10 September1760 Gardenmore ropewalk lease, registered24 November1763; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
+- [Registry of Deeds,10 October 1760 Gardenmore ropewalk lease, registered 24 November 1763, p. 332, checked 12 December 2026](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
 - [Registry affidavit27 October1773, registered15 November: James of Larne aged upwards of thirty; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M72W-M)
 - [Bigger and Hughes, Larne churchyard inscriptions, Ulster Journal of Archaeology, second series6, pp.47–48; previously inspected published monument transcription reused](https://archive.org/details/ulsterjournalofa06ulstiala/page/47/mode/1up)
 
@@ -126,3 +126,6 @@ Glasgow-1503 is the former Hugh profile now redirected to this canonical account
 - The [archived Life's Weaving page](https://web.archive.org/web/20101101170252id_/http://lifesweaving.com/Glasgow/Ireland/photo.html) and [archived Webshots album](https://web.archive.org/web/20120412114928id_/http://travel.webshots.com/album/558514063awmMGT) identify Donna Jean Glasgow's advertised 79-photo 2006 collection. The later image pages were not captured; recovery from the contributor's files remains a source lead, not inspected evidence.
 - The [Registry memorial 76,724 index](https://clugstonfamilytree.wordpress.com/records/irish-deeds-mentioning-clugstons/) names Robert Glasgow of Kilwaughter as a witness on 17 June 1741. That witness does not support a claim that Hugh became an elder in 1741.
 - The Larne monument account names [James Glasgow-3991](https://www.wikitree.com/wiki/Glasgow-3991) as a son of Hugh and Ann; this is the separately documented younger James, not the older ropemaker. The Dublin candidate and monument source do not establish Hugh's parentage or merge the two James accounts.
+
+### Reported second wife not corroborated, 13 December 2026
+The derivative chronology, nos. 7 and 14, assigns Hugh two wives (Ann, then Jane) and makes Jane mother of young Hugh. The printed inscription says Ann survived Hugh to 1786 and identifies its two Janes as a daughter who died in 1733 and the wife of his son James. Neither was young Hugh’s mother. No family links changed. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-1499&diff=259350396).

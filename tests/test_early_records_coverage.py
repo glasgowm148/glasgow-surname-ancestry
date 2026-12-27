@@ -19,6 +19,10 @@ FAST_INDEX = SITE / "data/catalogue-search-fast.json"
 # canonical catalogue person.  Keep this list explicit so a new held case
 # cannot silently disappear from search without a reviewed mapping.
 REVIEWED_SUCCESSORS = {
+    "record-saltcoats-1637-john-glasgow": "Glasgow-4152",
+    "record-saltcoats-1637-agnes-glasgow": "Glasgow-4151",
+    "record-saltcoats-1637-katherine-glasgow": "Glasgow-4153",
+    "record-john-of-portrush-robert-glasgow-1666": "Glasgow-4147",
     "record-edinburgh-1577-andrew-glasgow": "Glasgow-3589",
     "record-corsoun-1598-isobel-glasgow": "Glasgow-3336",
     "record-corsoun-1598-janet-glasgow": "Glasgow-3183",

@@ -48,7 +48,7 @@ The household is documented by the original census.<ref name="Census1851" />
 |-
 | Alexander || Possible child only, reported as an emigrant.<ref name="FamilyAccount" />
 |-
-| [[Glasgow-2413|Daniel Neely]] || Documented son: his 1888 marriage names Thomas, farmer, as father. “Full” means he was over 21, hence born before 28 June 1867.<ref name="DanielMarriage">Ireland civil marriage return no. 79, [[Glasgow-2413|Daniel Neely Glasgow]] and Mary Jane Boyd, 28 June 1888, Boveedy First Presbyterian Church, [https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1888/10763/5925382.pdf original image] (accessed 9 August 2026).</ref><ref name="GRONIFull">General Register Office for Northern Ireland, [https://www.nidirect.gov.uk/articles/gronis-online-search-results “GRONI's online search results”], explanation of “Full” (accessed 9 August 2026).</ref>
+| [[Glasgow-2413|Daniel Neely]] || Documented son: his 1888 marriage names Thomas, farmer, as father. “Full” means he was over 21, hence born before 28 June 1867.<ref name="DanielMarriage">Ireland civil marriage return, Ballymoney p. 167, no. 99, [[Glasgow-2413|Daniel Neely Glasgow]] and Mary Jane Boyd, 28 June 1888, Boveedy First Presbyterian Church, [https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1888/10763/5925382.pdf original image] (accessed 9 August 2026).</ref><ref name="GRONIFull">General Register Office for Northern Ireland, [https://www.nidirect.gov.uk/articles/gronis-online-search-results “GRONI's online search results”], explanation of “Full” (accessed 9 August 2026).</ref>
 |}
 
 === Brother Daniel and the Prescott connection ===

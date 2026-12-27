@@ -16,30 +16,40 @@
       "source_urls": [
         "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59"
       ]
+    },
+    {
+      "claim": "The 1689 and 1690 synod rolls name John. The April 1694 act orders temporary northern supply.",
+      "confidence": "high",
+      "reasoning": "The printed synod minutes identify the Irvine presbytery group and those at Irvine. The contemporary act already styles him at Kilbirnie and specifies reporting arrangements. His actual travel is unknown.",
+      "source_urls": [
+        "https://archive.org/details/miscellanymaitl00robegoog/page/n278/mode/2up",
+        "https://archive.org/details/miscellanymaitl00robegoog/page/n286/mode/1up",
+        "https://archive.org/details/bim_early-english-books-1641-1700_the-principal-acts-of-th_church-of-scotland_1694/page/n19/mode/2up"
+      ]
     }
   ],
   "objective": "Establish the identity and documented family of Glasgow-1073, separating sourced facts from tree assertions.",
   "questions": [
     {
-      "answer": "The 1672 university class entry, 1674 graduation, 1688 ordination, two marriages and 1721 death form the documented identity sequence; the university and ministerial sources do not name a parent.",
+      "answer": "The 1672 class and 1674 degree, the 1688 ordination, the 1689 and 1690 synod rolls and the 1694 northern-supply act identify his public career. A birth record, his activities before ordination, and an individual northern posting remain open.",
       "id": "identity",
       "question": "Which records prove the subject's identity across events?",
       "status": "answered"
     },
     {
-      "answer": "No reviewed source names either parent. John-1604 is the leading existing-profile candidate by generation and locality, but remains uncertain and tree-derived.",
+      "answer": "No record reviewed names the minister’s father or mother. John of Kilwinning is the 26% working father. John of Boog, Robert baptised in Glasgow in 1618, and the fathers of two possible childhoods are compared individually. The 1688 Auchenharvie estate particulars may identify occupants or successors.",
       "id": "parents",
       "question": "Which original or indexed records identify the parents?",
       "status": "open"
     },
     {
-      "answer": "Jean Cunningham, Margaret Scott and their fourteen children are supported by parish entries and the published Ayrshire pedigree. Barbara Alason's household may belong to the same John but is not yet resolved.",
+      "answer": "Kilbirnie records identify Jean Cunynghame, Margaret Scott and fourteen children across the two households. The degree student’s exact baptism and the identity of John Sword’s wife among the two Jeans have different evidence. The Allason household is unresolved, including Maria versus Barbara in the 1689 entry.",
       "id": "family",
       "question": "Which spouses and children are directly supported by records?",
       "status": "answered"
     },
     {
-      "answer": "Resolve Glasgow-3375 as a possible duplicate of the minister and Glasgow-3145 as a probable duplicate of Glasgow-1604. The current Robert-1078 parent route is geographically inferior to the Ayrshire branch.",
+      "answer": "Test the Kilwinning John married to Barbara Alason against the minister, taking account of the conflicting maternal reading in 1689. The Irvine provost is assigned to the sailor by a 1719 deed. The Kilbirnie 1690 baptism belongs to Glasgow-4468. The April 1694 act commissions temporary supply after the 1688 ordination.",
       "id": "conflicts",
       "question": "What conflicts or same-name conflations must be resolved?",
       "status": "open"

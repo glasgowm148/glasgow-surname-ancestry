@@ -7,7 +7,7 @@ const tick = () => new Promise(resolve => setImmediate(resolve));
 async function start(search, rows, selected = null, sourceIndex = null) {
   const events = {}, elements = {};
   for (const id of ['record-query','record-from','record-to','record-region','record-category','record-quality','r-record-citation','record-sort','record-count','record-results','record-reset','records-scope']) {
-    elements[id] = {value:'',tagName:'INPUT',textContent:'',innerHTML:'',addEventListener(){},querySelectorAll(){return []},querySelector(){return null},insertAdjacentHTML(_,html){this.innerHTML+=html},scrollIntoView(){}};
+    elements[id] = {value:'',tagName:'INPUT',textContent:'',innerHTML:'',addEventListener(type,fn){this[type]=fn},querySelectorAll(){return []},querySelector(){return null},insertAdjacentHTML(_,html){this.innerHTML+=html},scrollIntoView(){}};
   }
   if (sourceIndex) {
     for (const id of ['unified-source-count','unified-source-results','more-source-results','record-place']) {
@@ -50,6 +50,20 @@ const row=(id,region)=>({catalogue_id:id,person:id,filter_year:1800,region});
   }
   const conflict=await start('?country=scotland&region=Ireland',countries);
   assert.equal(conflict.elements['record-count'].textContent,'No record matches those filters.');
+  let reads=0;
+  const candidate={...row('Áine','Ireland'),get profile_ids(){reads++;return 'Glasgow-1821'}};
+  const filtered=await start('',[candidate,row('Brian','Ireland')]);
+  assert.equal(reads,0,'empty searches skip text normalisation');
+  const query=filtered.elements['record-query'];
+  query.value='missing';query.input();
+  query.value='aine';query.input();
+  await new Promise(resolve=>setTimeout(resolve,130));
+  assert.match(filtered.elements['record-count'].textContent,/of 1 record entries/);
+  assert.match(filtered.elements['record-results'].innerHTML,/Áine/);
+  query.value='1821';query.input();
+  await new Promise(resolve=>setTimeout(resolve,130));
+  assert.match(filtered.elements['record-results'].innerHTML,/Áine/);
+  assert.equal(reads,1,'record text is prepared only once');
   const unsupported=await start('?country=atlantis',countries);
   assert.equal(unsupported.elements['record-count'].textContent,'Unsupported country filter');
   assert.match(unsupported.elements['record-results'].innerHTML,/Remove this filter/);

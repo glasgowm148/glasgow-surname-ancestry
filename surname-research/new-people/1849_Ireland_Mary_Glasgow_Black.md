@@ -1,12 +1,12 @@
 [[Category:Glasgow Name Study]]
-Reviewed: 2026-10-18. Robert Glasgow's will names his sister Mary as a beneficiary; deed C298 identifies Mary Black, formerly Mary Glasgow, as Robert's sister and identifies her six children. The identity among existing profiles is unresolved. Do not invent a forename for her husband or treat “Mr Black” as a separate structured person.
+Reviewed 15 December 2026. The Prescott records name Mary Glasgow and her children. Records from Drumoolish identify her family there. Her parents remain uncertain and no existing WikiTree profile has been identified securely.
 
 == Profile fields and identity hold ==
 
 * First name: Mary; last name at birth: Glasgow; married name Black; female.
-* Birth and death: unknown. First dated record in this account: Robert's will, 9 October 1849. No death for Mary is established; she was represented through her children in C298, dated 15 September 1869.
-* Birthplace and death place: unknown. Places associated with her children in C298 include Drumoolish, County Londonderry; Newburgh, Orange County, New York; and Legrand, Marshall County, Iowa. These are not Mary's own residence or birthplaces.
-* Spouse: a Black, forename unknown. The record does not name him as a grantor or establish his identity.
+* Her birth and death dates are unknown. The Churchtown baptism transcript places her at Drumoolish by 31 July 1845. The Canadian deed records the death of her daughter Elizabeth. It gives no death date for Mary.
+* Her birthplace and place of death are unknown. The New York and Iowa addresses belong to her children.
+* Robert Black of Drumoolish was very likely her husband. The Churchtown baptism transcript names both parents of Elizabeth. A marriage entry would confirm that identification.
 * Brother: [[Glasgow-4150|Robert Glasgow of Prescott]], expressly identified by the will and C298.
 
 == Existing-profile comparison ==
@@ -30,7 +30,15 @@ The six children named in C298 are:
 
 The deed records execution in stages: John, Rose Ann and Martha at Coleraine on 27 November 1869; Jane Miller and Thomasina Montgomery at Newburgh on 29 April 1870; and Agnes's separate attestation at Coleraine, sworn 4 June 1870. These are execution places and dates, not Mary's residence. Rose Ann signed by mark in the registered copy.<ref name="c298" />
 
-No source cited here establishes Mary's birth or death, her husband's forename, or the identity of her parents beyond the documented sibling relationship to Robert.
+=== Mary’s family at Drumoolish ===
+At Churchtown on 31 July 1845 the baptism of Elizabeth Black was recorded under the names of Robert Black and Mary Glasgow of Drumoolish. The published transcript is especially useful because the Canadian deed names Elizabeth as a sister of John and Rose Ann.<ref>Churchtown Presbyterian, Tamlaght O’Crilly, [https://genealogy.torrens.org/BannValley/church/TamlaghtP/Baptisms.html baptism transcript], PRONI MIC1P/347A/1, p. 7, no. 116, 31 July 1845.</ref>
+
+John Black of Drumoolish married Martha Savage on 13 March 1862. He was a farmer and gave his father’s name as Robert Black, also a farmer.<ref>General Register Office of Ireland, [https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1862/09627/5491449.pdf marriage of John Black and Martha Savage], Coleraine, 13 March 1862, p. 178, entry 136.</ref> In 1901 John, aged 66, lived with Martha and his unmarried sister Rose Ann. The same census distinguishes a second John Black in the townland, aged 54, whose wife was Margaret.<ref>National Archives of Ireland, census of 1901, Tamlaght, Drumoolish, Form A, [https://api-census.nationalarchives.ie/census/image/nai000610702.pdf house 5] and [https://api-census.nationalarchives.ie/census/image/nai000610699.pdf house 1].</ref> That John had named James Black as his father when he married Margaret Nelson in 1869.<ref>General Register Office of Ireland, [https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1869/11407/8188808.pdf marriage of John Black and Margaret Nelson], Churchtown Presbyterian, 9 March 1869, Ballymoney, group registration 3122970.</ref>
+
+Martha died on 21 June 1904. Her widower John and his sister Rose Ann still shared a home at Drumoolish in 1911. John reported Rose Ann’s death there on 10 February 1912. John died on 20 November 1916, aged 81. His son John registered the death.<ref>General Register Office of Ireland, Coleraine registrations, [https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1904/05621/4581332.pdf Martha Black, entry 453], [https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1912/05377/4499904.pdf Rose Ann Black, entry 172] and [https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1916/05232/4449110.pdf John Black, entry 112]. National Archives of Ireland, 1911 census, [https://api-census.nationalarchives.ie/census/image/nai002813052.pdf Drumoolish, house 4].</ref>
+
+=== The farm beside the Clady ===
+The 1856 sale rental names Robert Black at no. 5. The position of the two pieces on either side of the road, the bend in the river and the adjoining Roe and Workman farms identify the likely successor holding as John Black’s lots 39 and 40. The measurements differ by 25 perches when Robert’s separately rented bog is left out.<ref>Incumbered Estates Court, [https://www.familysearch.org/ark:/61903/3:1:9Q97-YSVV-NGJ Langford Heyland sale, 29 October 1856], lot 6, Drumoolish, [https://www.familysearch.org/ark:/61903/3:1:9Q97-YSVV-NK3 p. 23] and [https://www.familysearch.org/ark:/61903/3:1:9Q97-YSVV-NK6 map], FamilySearch, DGS 004506867, images 193, 195 and 197. Compare Griffith’s Valuation, Tamlaght O’Crilly, [https://griffiths.librariesireland.ie/page/178033 p. 25] and the [https://griffiths.librariesireland.ie/gv4/single_layer/tiles/15/15786/10383.jpg map detail].</ref> The revision books distinguish John senior here from John junior on James Black’s former farm at lot 36. They record tenants without specifying kinship.<ref>PRONI, valuation revision books, Drumoolish, VAL/12/B/30/21A, [https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21A/IRELBEL1D_VAL12B-30-21A_M_00049.jpg lot 36] and [https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21A/IRELBEL1D_VAL12B-30-21A_M_00050.jpg lots 39–40], then VAL/12/B/30/21C, [https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21C/IRELBEL1D_VAL12B-30-21C_M_00058.jpg John Black junior] and [https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_067/IRELBEL1D_VAL12B-30-21C/IRELBEL1D_VAL12B-30-21C_M_00059.jpg John Black senior].</ref>
 
 == Research Notes ==
 
@@ -38,7 +46,7 @@ Mary's relationship as sister of Robert is '''proved (99%)''' by the direct stat
 
 [[Glasgow-3904|Alexander Glasgow-3904]] is the tentative father hypothesis already applied to the related Prescott brothers Thomas, Daniel, Samuel and Robert. Extending that same hypothesis to their documented sister Mary is assessed at '''27%''', uncertain. This adds no independent support for the father's identity and does not change the existing estimate. Her mother remains unknown; the records do not name either parent.
 
-The local historical catalogue check did not identify an established Mary Black/Glasgow profile. It was not a comprehensive search of all WikiTree profiles or records. Further work could compare Irish and North American records for the named children, while keeping each child's stated residence distinct from Mary's unknown residence.
+No established WikiTree identity for Mary was found in the local historical catalogue. Check the original Churchtown entries for Elizabeth and the child recorded as Thomson in 1843. The latter entry has an uncertain reading for the mother. An early lease, marriage record or an account of the family in Newburgh or Iowa could identify Mary’s parents.
 
 The 2007 online discussion supplies the derivative tradition naming Alexander and Rosanna as Thomas Glasgow’s parents, not a newly inspected original; it is retained only as context and does not establish Mary's identity.<ref>“Glasgow Family,” Genes Reunited discussion board, 2007, https://www.genesreunited.co.uk/boards/board/general_topics/thread/465937 (prior review reused; not freshly inspected for this draft).</ref>
 

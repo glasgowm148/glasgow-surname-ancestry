@@ -1,8 +1,26 @@
 # John Glasgow (Glasgow-4179): provisional father comparison
 
-Last updated: 2026-10-06
+Last updated: 2026-12-14
 
 ## Current conclusion
+
+**14 December 2026. Could [Alexander’s](/people/glasgow-951.html) grandfather have married in 1769?** [Samuel’s census age](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246523_00173&c19=true) and [death entry](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1875/20616/7233288.pdf) put his birth around 1790. That gives about 21 years for the couple to have a son, [John](/people/glasgow-4090.html), and for him to become [Samuel’s](/people/glasgow-2908.html) father.
+
+The closest comparison in the screened group was [Craigs 262, lines 1–4 and 8–9](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246508_00555&c19=true). Arthur and Elizabeth Talley gave 1825 for their wedding. Their son married in 1846, but the older grandson in the house was three on 30 March 1851, so he was born in 1847 or 1848. The 21 years between weddings become roughly 22–23 years to a grandson’s birth.
+
+**How the comparison was made.** In [George Bushell’s transcription, field definitions on p. 1 and Craigs on p. 32](https://durrushistory.com/wp-content/uploads/2012/10/1851irishcensusreturnscommadelimitedtextfilejul24_071.pdf), group Antrim occupant rows by fields 1–5. Require one head, male, aged an estimated 15–55 at first marriage, and a resident male marked Grandson with a positive age and the same last name. For each of 62 households take 1851 less the eldest such grandson’s age in completed years, less the head’s first marriage year. The median was 35. Only one estimate was 21 or less. That household, British 2 on p. 138, includes a child whose age places their birth before the recorded marriage.
+
+Requiring a wife with the same first marriage year and no listed son or daughter born before it left 43 households. The median was still 35 and the minimum 23. Birth years may fall one year earlier even with exact ages. Only grandsons living with their grandparents in 1851 were counted. This misses older grandsons living elsewhere. The comparison describes how tight the chronology is and cannot establish or exclude a father. A shared surname alone cannot establish which child was the grandson’s parent.
+
+**12 December 2026.** The marriage in 1769 and the gap in the Larne baptismal series leave time for a son who could have become [the farmer](/people/glasgow-4090.html). The Irish lease of 1764 names [James](/people/glasgow-1144.html) as a son of [Robert](/people/glasgow-1143.html) at Kilwaughter. No comparison yet represents a documented male line from John and Rose. See [Five Glasgow families in Ulster](/free-space/five-glasgow-families-in-ulster-y-dna-and-the-paper-trail-7f035d/) for the distinction between the Larne marriage and the possible American descent from Kilwaughter.
+
+**Proposed son, 12 December.** The link to [John Glasgow, farmer](../Glasgow-4090/findings.md), is now assessed as **uncertain at 15%**, previously 37%. The 1769 groom could have fathered a son in 1770. That son would have been 19 or 20 at the likely birth of [Samuel](../Glasgow-2908/findings.md). The [Antrim comparison](../Glasgow-4090/irish-father-audit-2026-12-12.md#how-short-was-the-interval) tests how short the interval is. The groom’s own proposed father is a separate question.
+
+**Larne street property, 12 December.** The [registered copy of the joint lease, memorial 63221](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-FXR2) dates the grant to [William](../Glasgow-1505/findings.md) and [Hugh](../Glasgow-1499/findings.md) to **10 March 1736** as written. It was registered on 10 April 1738. The two houses were on the north side of the street in Newtown of Larne. Robert Wilson, a Larne merchant, was a witness. Neither John nor a relationship to the Wilson families at Ballyeaston or Inishrush is stated.
+
+PRONI D300/2/1/100/3A gives the same date. The description of D2977/3A/4/81/72A gives 10 March 1757 but includes a 1751 endorsement. The matching parties, rent and property, and the earlier registered copy, favour a single grant in 1736. The 1824 renewal to Elizabeth Glasgow, widow, supplies no husband’s name in the catalogue description.
+
+**12 December 2026.** [John Glasgow, farmer](/people/glasgow-4090.html), remains attached as a possible son (37%). The [live relationship](https://www.wikitree.com/wiki/Glasgow-4090) is now marked uncertain. The [1846 marriage](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf) identifies the farmer as a father one generation later. It supplies no link to Larne.
 
 Current father assessment (22 October 2026): **48% (possible)** for [Glasgow-1499](https://www.wikitree.com/wiki/Glasgow-1499). Possible 48%; locality, generation and associates, without a named-son clause. Ann is not inferred as mother. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -57,7 +75,7 @@ These are proposals for the WikiTree date fields and are queued for review; noth
 <!-- larne-kilwaughter-audit-2026-10-06:routes -->
 ## Relationship assessment — John Glasgow-4090, 6 October 2026
 
-John Glasgow-4090 (John Glasgow, farmer, the probable father of Alexander Glasgow-951) is attached to this John as a son on WikiTree, with no status set. No record supports that link, and a son of the 1769 marriage would be barely twenty at the birth of Samuel Glasgow about 1790. It is proposed to be marked uncertain and kept, because no evidenced replacement exists. The link from this John to Hugh Glasgow-1499 stays uncertain (possible, on locality and generation only): Hugh as a forename occurs nowhere among John farmer's probable children or documented grandchildren, which gives the route no support and excludes nothing.
+John Glasgow-4090 (John Glasgow, farmer, the probable father of Alexander Glasgow-951) was attached to this John as a son on WikiTree, with no status set at the October review. No record supports that link, and a son of the 1769 marriage would be barely twenty at the birth of Samuel Glasgow about 1790. The link was marked uncertain on 12 December 2026 and retained. No evidenced replacement has emerged. The link from this John to Hugh Glasgow-1499 stays uncertain (possible, on locality and generation only): Hugh as a forename occurs nowhere among John farmer's probable children or documented grandchildren, which gives the route no support and excludes nothing.
 
 <!-- queue-record-integration-2026-10-17:start -->
 ## Record findings and identity limits — 17 October 2026
@@ -80,3 +98,7 @@ Next useful test: Test John and James together in the Larne deeds and family pro
 This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Donna Jean Glasgow, "GLASGOWS from Kilwaughter Parish and Larne, County Antrim, Northern Ireland … Timeline" () (archived 24 November 2010), a transcription of the Old Kilwaughter/Larne Non-Subscribing Presbyterian register entries](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
+
+### Reported marriage date, 13 December 2026
+
+The archived Larne–Kilwaughter chronology, summary item 13, reports 1769, without a day, month or citation to a register entry. Its dated timeline's 1769 entry is unrelated. The [PRONI church-record guide, p. 290](https://www.proni.gov.uk/files/proni/2026-01/PRONI%20Guide%20to%20Church%20Records.pdf#page=290) lists Larne and Kilwaughter Non-Subscribing Presbyterian **marriages** 1721–1769 and 1826–1908, and **baptisms** 1720–1769, 1796, 1801–1803 and 1826–1929, MIC1B/6. Check the surviving 1769 marriage pages; do not assume every month survives or infer a son from any marriage. No original marriage entry was inspected. Both live profiles were reopened after retaining the year and marking only the marriage date uncertain. Neither spouse link nor place was changed.

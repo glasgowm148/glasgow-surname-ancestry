@@ -68,11 +68,38 @@ def main() -> None:
         page = browser.new_page(viewport={"width": 1440, "height": 1000})
         page.on("pageerror", lambda error: errors.append(str(error)))
 
-        # Clean default view: header total from the loaded index, all panels closed, no chips.
+        # Default view keeps the total in statistics and the map closed.
         load(page)
         total = len(json.loads((ROOT / "www/data/catalogue-search-index.json").read_text(encoding="utf-8")))
-        assert page.locator("#catalogue-total").inner_text() == f"{total:,}"
-        assert f"Search {total:,} historical people" in page.locator(".catalogue-hero .lede").inner_text()
+        assert page.locator("#catalogue-total").count() == 0
+        assert f"{total:,}" not in page.locator(".catalogue-hero").inner_text()
+        assert page.locator("#statistics .statistics-summary strong").first.inner_text() == f"{total:,}"
+        toggle = page.locator(".catalogue-map-toggle")
+        assert toggle.get_attribute("aria-expanded") == "false"
+        assert page.locator(".catalogue-map-panel + .catalogue-table-results .catalogue-result-toolbar").is_visible()
+        toggle.click()
+        page.locator("#catalogue-map-canvas").wait_for()
+        assert page.locator(".catalogue-results-table").is_visible()
+        assert "view=map" in page.url
+        page.locator('[data-region="ie"]').click()
+        assert params(page)['mapRegion'] == 'ie'
+        grips = page.locator('.catalogue-year-grip')
+        assert grips.locator('span').all_inner_texts() == ['From', 'To']
+        start_box, end_box = grips.first.bounding_box(), grips.last.bounding_box()
+        assert start_box['y'] == end_box['y']
+        assert start_box['x'] + start_box['width'] < end_box['x']
+        assert page.locator('.catalogue-years').bounding_box()['height'] <= 56
+        end = page.locator('.catalogue-year-track input[type=range]').last
+        end.press("ArrowLeft")
+        page.wait_for_function("() => location.search.includes('to=' + document.querySelector('.catalogue-year-grip:last-child input[type=range]').value)")
+        assert end.input_value() == page.locator("#catalogue-date-to").input_value()
+        page.locator('[data-region="ie"][aria-pressed="true"]').wait_for()
+        page.locator('.catalogue-years input[aria-label="End year"]').fill("")
+        page.locator('.catalogue-years input[aria-label="End year"]').press("Tab")
+        page.wait_for_function("() => !new URLSearchParams(location.search).has('to')")
+        toggle.click()
+        assert "view=map" not in page.url
+        assert page.locator(".catalogue-results-table").is_visible()
         labels = page.locator(".catalogue-filter-toggle > span:first-child").all_inner_texts()
         assert labels == ["Name", "Relatives", "Dates", "Places", "Evidence", "Filters", "WikiTree"], labels
         assert open_panels(page) == []
@@ -254,11 +281,11 @@ def main() -> None:
         page.click('button[data-sort="birth"]')
         settle(page)
         assert params(page)["sort"] == "birth:asc"
-        page.check("#catalogue-group-families")
+        page.select_option("#catalogue-group-by", "family")
         assert page.locator(".catalogue-family-group").count() > 0 and params(page)["groupFamily"] == "1"
         page.reload(wait_until="networkidle")
         settle(page)
-        assert page.is_checked("#catalogue-group-families") and page.input_value("#catalogue-query") == "Alexander"
+        assert page.input_value("#catalogue-group-by") == "family" and page.input_value("#catalogue-query") == "Alexander"
         load(page, "q=Glasco&exact=1")
         page.go_back(wait_until="networkidle")
         settle(page)

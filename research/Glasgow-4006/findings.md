@@ -1,8 +1,10 @@
 # Findings: [Robert Glasgow of Corsoun (Glasgow-4006)](https://www.wikitree.com/wiki/Glasgow-4006)
 
-Last updated: 2026-10-17
+Last updated: 26 December 2026
 
 ## Current conclusion
+
+Reviewed: 2026-12-26. The 1632 grant points to **Corston in the Kirknewton district** as the place to trace Robert’s expected succession. No record yet shows him taking the land or identifies him with the Robert at Wester Duddingston.
 
 Reviewed: 2026-10-17
 
@@ -56,3 +58,13 @@ One paternal and one maternal working choice are replaced, affecting a child sid
 [Accepted illustrated testament reading](/research/transcriptions/andrew-1598/). Sources: [Andrew Glasgow testament, NRS CC8/8/32, images 123–124, made 6 February 1597/8 and confirmed 10 July 1598; accepted selected family-clause reading reviewed 27 September 2026, reused here](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills); [Grant, Edinburgh apprentices, printed p.71: James, son of Robert, Wester Duddingston association, 16 June 1641; existing reviewed reading](https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up); [Robert Glasgow of Duddingston: 17 January 1647 burial and the separate probable father assessment for James the weaver; existing source account](https://www.wikitree.com/wiki/Glasgow-1156).
 
 [Full parent comparison, retained alternatives and publication repairs](/branches/research-calder-testament-household/#duddingston-corsoun-parents).
+
+## How to test the succession to Andrew’s holding — 26 December 2026
+
+The [testament of Andrew Glasgow](/research/transcriptions/andrew-1598/) provides for Elizat Stevinsoun to use the land until her son [Robert](/people/glasgow-4006.html) came of age. That condition leaves the outcome open. [Andrew’s account](/people/glasgow-3163.html) compares the indexed parish and land title.
+
+A [royal grant of 17 November 1632](https://archive.org/details/registrummagnisi08scot/page/n718/mode/1up) associates a half share in Corstoun with Langtoun in the **barony of Caldercleir**, sheriffdom of Edinburgh. James Douglas, portioner of Over Gogar, received the grant after resignation by William, Earl of Morton. See *Register of the Great Seal* VIII, no. 2093, p. 711 (PDF p. 719), citing register LIV, fol. 48. [Norman Dixon, *The Placenames of Midlothian*, p. 222 (PDF p. 146)](https://spns.org.uk/wp-content/uploads/2017/11/The_Placenames_of_Midlothian_Norman_Dixon.pdf#page=146), equates this spelling with Corston in his Kirknewton section. He cites the same grant. His [account of the district](https://spns.org.uk/wp-content/uploads/2017/11/The_Placenames_of_Midlothian_Norman_Dixon.pdf#page=142) distinguishes the former East Calder parish from Mid Calder. Neither the farm boundary nor Andrew’s precise place of death is established.
+
+For a tenant trail, start with [James Lawrie in Corstoun, parish of Calder-Cleir, indexed 14 January 1622](https://archive.org/details/scottishrecordso02scotuoft/page/238/mode/1up), Grant, *Edinburgh Testaments* 1601–1700, p. 238 (PDF p. 254). The entry is nearly twenty-four years after Andrew’s will and lies closer to the expected succession than the Douglas grant. Check the testament for former occupiers, neighbours, rent arrears and debts. Compare [David Fairer in Corstoun, parish of Calder, 11 June 1638](https://archive.org/details/scottishrecordso02scotuoft/page/132/mode/1up), p. 132 (PDF p. 148), then [James Lyon in Corstoun, 4 December 1641](https://archive.org/details/scottishrecordso02scotuoft/page/257/mode/1up), p. 257 (PDF p. 273). The Lyon entry omits the parish. None of these names can safely fill a damaged name in Andrew’s will.
+
+The [Morton papers, GD150/740](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD150%2F740), catalogue entry for 3 July 1646 with sasine of 2 June 1648, concern William Douglas as heir of his father James in Corstoun and Langtoun. Only the catalogue description was available. Search the earlier deeds, rentals and tacks for Andrew, Elizat Stevinsoun and Robert. The family’s own succession would require an entry identifying a tenant or predecessor. The distinct Costoun rental in GD119/450 is a weaker lead.

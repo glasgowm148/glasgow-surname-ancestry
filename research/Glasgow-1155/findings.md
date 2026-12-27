@@ -7,6 +7,8 @@ Last updated: 2026-10-17
 
 ## Current conclusion
 
+**12 December 2026.** The [Inveresk christening index](https://www.familysearch.org/ark:/61903/1:1:VQ4J-13F) gives 22 March 1635, matching OPR 689, 10/263. The birth field contains only “3”. Check the register for a separate birth on 20 March and for the mother’s name. Jannet Clerk remains a likely identification from the surrounding household.
+
 **Father review, 17 October 2026:** Alexander Glasgow-1148 is now the **strongly supported father**, from the named father and the combined Inveresk/Fisherrow family sequence. The mother’s grade and all dates remain unchanged.
 
 ## Source findings

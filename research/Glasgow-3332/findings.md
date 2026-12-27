@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+Reviewed: 2026-12-12. The surety clause on image 139 of the [Lanark testament, NRS CC14/5/6, images 138–139](/research/transcriptions/john-lanark-1662/) appears to call James the brother of the executor. The surname and role are clearer than the abbreviated relationship. An estimated birth in 1634 would put James at about fourteen when [Johne](/people/glasgow-3093.html) was recorded at Mid Calder in 1648. Neither 1630 nor 1634 is a sourced birth. The father named Jamis in that index and the Quothquan surety remain separate identifications to test.
+
+**12 December 2026.** In the [Lanark Commissary Court, CC14/5/6, images 138–139](/research/transcriptions/john-lanark-1662/), confirmed 13 January 1662, James Glasgow appears to stand surety as brother to John, executor for their late father John. This is a candidate for James’s household. If the executor was [the John who died in 1685](/people/glasgow-1086.html), James would belong beside him as a brother. Check a deed naming the brothers before choosing between that reading of the profiles and the existing father hypothesis.
+
 Compared accounts: [James, proposed father](https://www.wikitree.com/wiki/Glasgow-3332); [James, 1690 apprentice](https://www.wikitree.com/wiki/Glasgow-4131); [James of Whitecastle](https://www.wikitree.com/wiki/Glasgow-1376); [James, Edinburgh weaver](https://www.wikitree.com/wiki/Glasgow-1150); [James, 1696 apprentice](https://www.wikitree.com/wiki/Glasgow-4114); [John, earlier father hypothesis](https://www.wikitree.com/wiki/Glasgow-1086); [Robert, Carnwath hypothesis](https://www.wikitree.com/wiki/Glasgow-3407).
 
 Reviewed: 2026-10-20. **Possible son James Glasgow-4131, 46%; recorded father role separated from the unresolved 1680/profile identification.**

@@ -12,6 +12,8 @@ The groom is probably [[Glasgow-3166|Samuel Glasgow]], the father named in the b
 Her birth, death and parents are unknown. Broun is her recorded surname; the transcript does not establish her last name at birth or whether she had previously married. Brown is a spelling to test, not an additional recorded form in this transcript.
 
 == Research Notes ==
+Dalziel banns on 23 June 1716 name Janet Broun and Samuel Glasgow, both resident there. Estimated birth before 1701, allowing sixteen years at the dated entry.<ref>[https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FMAR%2F1215123%2F1 Dalziel parish banns, Samuel Glasgow and Janet Broun, 23 June 1716, OPR 639/1 item 2 p.71].</ref>
+
 Janet is a possible maternal lead for James, but no mother is assigned from the banns alone. Samuel's own parentage is unresolved. The proposed later Cambusnethan connection remains at 41% and is not strengthened by a new parent clause here.
 
 Identity remains on '''HOLD''' before profile creation. A bounded anonymous WikiTree search on 18 October 2026 used FirstName Janet, LastName Broun and BirthDate 1685, returning 93 fuzzy matches on one page; this was not an exhaustive worldwide search. The nine Open, non-living exact-Janet Brown/Burn results were inspected with their biographies and spouse context. A local historical catalogue check for Janet/Jonet/Jennet/Jean/Jane Brown/Broun found no established match. Missing fields are not exclusions.

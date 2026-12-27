@@ -21,8 +21,8 @@
     },
     {
       "name": "William Wilkie",
-      "role": "Procurator fiscal",
-      "status": "explicit administrative role",
+      "role": "Appears in the confirmation heading, probably as commissary",
+      "status": "probable",
       "evidence_step": "procurator"
     },
     {
@@ -288,13 +288,13 @@
       "image": "/assets/research/testament-crops/quothquan-1685-procurator.jpg",
       "image_width": 1900,
       "image_height": 1050,
-      "alt": "3. Original manuscript crop beginning I William Wilkie procurator fiscal and naming the late John Glasgow.",
-      "original": "I William Wilkie procurator fiscall of this court ... goods and geir of the said umq[uhi]le John Glasgow",
-      "reading": "William Wilkie appears as procurator fiscal in the court request concerning the late John Glasgow's estate.",
-      "explanation": "Box 1 is the officer's personal name and Box 2 his title. Box 3 returns to John Glasgow as the deceased whose goods are in process. The role label controls interpretation: William is conducting procedure, not being introduced as kin.",
+      "alt": "William Wilkie in the heading of the confirmation on image 67.",
+      "original": "I William Wilkie of [Probane?] […] com[missa]r […]",
+      "reading": "William Wilkie appears to be acting as commissary.",
+      "explanation": "The name is followed by a territorial designation. Compare the court act on 68. A separate mention of the fiscal cannot supply William’s title.",
       "proves": "William Wilkie's official participation in the estate process.",
       "does_not_prove": "It does not make William Wilkie a brother, son or other relative of John or Jonet.",
-      "confidence": "High for William Wilkie and procurator fiscal; moderate for the surrounding legal formula.",
+      "confidence": "Name clear. Place and office less certain.",
       "marks": [
         {
           "x": 11.052632,
@@ -319,31 +319,6 @@
             ],
             "comparison": "The second W is smaller but shares the same angular downstroke pattern as the first.",
             "uncertainty": "The name is clear; reverse-page text intersects but does not replace its strokes."
-          }
-        },
-        {
-          "x": 45.789474,
-          "y": 28.571429,
-          "w": 38.421053,
-          "h": 14.761905,
-          "label": "procurator fiscall",
-          "kind": "role",
-          "pixel_bbox": [
-            870,
-            300,
-            1600,
-            455
-          ],
-          "analysis": {
-            "reading": "procurator fiscall",
-            "expansion": "procurator fiscal",
-            "features": [
-              "Procurator opens with a tall looped p whose descender falls below the baseline.",
-              "The c and r are open, narrow forms separated by visible pen lifts.",
-              "Fiscall contains a long s and ends with two tall l ascenders."
-            ],
-            "comparison": "Unlike relict and executrix in step 1, this title belongs to a court officer.",
-            "uncertainty": "The title is clear; spelling fiscall is literal."
           }
         },
         {
@@ -459,7 +434,7 @@
               "Watson has a distinct tall W and a long s before the final on.",
               "Cautioner begins with a large open C and ends with a short raised r."
             ],
-            "comparison": "William Wilkie in step 3 is procurator fiscal; William Watson here has the different role cautioner.",
+            "comparison": "William Wilkie in step 3 heads the confirmation; William Watson here has the different role cautioner.",
             "uncertainty": "The name and cautioner role are readable; the intervening place designation is not."
           }
         },

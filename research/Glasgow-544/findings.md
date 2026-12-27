@@ -5,6 +5,8 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**26 December 2026.** The proposed mother of Alexander is [Sarah (Sallie) Blair](/people/blair-3693.html), **91% confident**, previously 50%. Hugh names his son Alexander and Alexander’s daughter Sarah in the will. The 1850 household gives Alexander’s age as 62, consistent with a birth about 1787–88.
+
 Current father assessment (22 October 2026): **95% (proved)** for [Glasgow-540](https://www.wikitree.com/wiki/Glasgow-540). Confident95%; family-history evidence, no newly inspected contemporary parent record. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->
@@ -59,3 +61,21 @@ Next useful test: Compare the named son entry with Hugh’s family and probate p
 This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [William Melanchthon Glasgow, Family History Document; https://www.wikitree.com/photo/pdf/Glasgow-590](https://www.wikitree.com/photo/pdf/Glasgow-590)
+
+## 1850 birthplace conflict for Sarah — 13 December 2026
+
+The signed-out [1850 West Deer population schedule image](https://archive.org/download/populationschedu0747unix/page/n69_w1850.jpg), Allegheny County, Pennsylvania, NARA M432 roll 747, p. 33, dwelling 113, family 114, lines 14–16, enumerated 4 August, shows Alexr. Glasgow, 62, farmer, born Ireland, and Sarah Glasgow, 61, born **Pennsylvania**. The census does not identify the informant, state household relationships, or supply Sarah's maiden surname. It conflicts with the uncertain Ireland birthplace on [Sarah Unknown-729355](https://www.wikitree.com/wiki/Unknown-729355) and in [Alexander Glasgow-544](https://www.wikitree.com/wiki/Glasgow-544)'s family notes. Both profiles are managed by another user and were left alone. Do not substitute a definite birthplace, attach a Taggart parent, or conflate this woman with the younger Sarah Taggart. The latter's marriage or a probate/deed record explicitly naming the elder Sarah is the next test; later records for independently identified children can corroborate the birthplace.
+
+The proposed son [Robert S. Glasgow-995](https://www.wikitree.com/wiki/Glasgow-995), consistently identified in Richland by wife Leana and matching age, has a mother born in Pennsylvania in two further signed-out original schedules: [1880 Richland Township census](https://archive.org/download/10thcensus1090unit/page/n612.jpg?scale=4), Allegheny County, T9 roll 1090, ED 82, p. 12 (209D), dwelling 99/family 102, line 38; and [1900 Richland Township census](https://archive.org/download/12thcensusofpopu1370unit/page/n878.jpg?scale=4), T623 roll 1370, ED 481, sheet 7B, lines 69–70. 1880 gives his father's birthplace as Ireland; 1900 records Pennsylvania for both parents. This corroborates a Pennsylvania maternal birthplace if Robert is correctly attached, but does not name his mother or identify her maiden surname.
+
+Counterevidence: [1880 Richland, ED 82 p. 11 (209C)](https://archive.org/download/10thcensus1090unit/page/n611.jpg?scale=4), dwelling 89/family 92, line 21, gives Pennsylvania for Archey and Ireland for both his parents. It is a strong match for the 1870 Richland household: both census records place farmer Archie with Mary, and the [1870 continuation](https://archive.org/download/populationschedu1299unit/page/n81_w1540.jpg) names John, Randal and William with ages matching the 1880 family. This is material conflicting evidence if Archey and Robert are correctly attached as brothers; census evidence alone does not fix Sarah's birthplace. The estate-index test is [Pennsylvania State Archives, Allegheny County inventory, pp. 27–29](https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Allegheny.pdf#page=27), Estate Index Ga–Gr roll 74, plus Orphans' Court docket rolls 106–107 (1850) or 109–110 (1855–57). FamilySearch collection 1999196 index segments were blocked; no estate case or absence inferred.
+
+## The evidence for Sallie Blair as Alexander’s mother — 26 December 2026
+
+[William Melanchthon Glasgow, *History of the Glasgow Family*, scanned pp. 2–3](https://www.wikitree.com/photo.php/0/0a/Glasgow-590.pdf#page=3), lists the children after Hugh’s marriage to Sallie Blair. The typescript has only “177” for the marriage year and places Hugh’s death too early. The relationship rests on family testimony checked against other records.
+
+Hugh names his son Alexander and Alexander’s daughter Sarah in the will. The 1850 household gives Alexander’s age as 62, consistent with a birth about 1787–88. The reported February 1786 birth would conflict with his brother’s July 1786 birth if both were successive full-term births. The census makes the later estimate more plausible.
+
+Hugh’s [will of 29 March 1827](https://www.ancestry.com/search/collections/8802/records/1733435), Allegheny County Will Book 3, no. 252, pp. 492–493, proved 25 April 1831, names sons John, Hugh, Alexander and Robert and daughter Nancy. His wife is unnamed. The obligation to maintain Robert’s mother ties her to the provision already made for the wife. For the individual clauses see [Hugh’s estate and family](/people/glasgow-540.html).
+
+The [1850 population return](https://archive.org/download/populationschedu0747unix/page/n69.jpg), NARA M432 roll 747, p. 33, dwelling 113, family 114, lines 14–16, gives Alexander as 62 and born in Ireland. A birth on 26 February 1786 would precede [Hugh’s](/people/glasgow-539.html) reported birth on 25 July by only five months. A date around 1787–88 fits successive births and the census. The exact day remains open.

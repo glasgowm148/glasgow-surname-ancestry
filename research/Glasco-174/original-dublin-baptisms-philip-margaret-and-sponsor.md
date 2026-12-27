@@ -1,0 +1,7 @@
+# Original Dublin baptisms and the later Philip sponsor
+
+St Michael and John's RC, Dublin, NLI microfilm 07358/01, [image 009](https://registers.nli.ie/static/high/000633571/vtls000633571_009.jpg), July 1769, right page: 18 July, Phil son of Phil and Teresa Glasco of Christ Church Lane, sponsors Phil Glasco and Margt Collins. A possible suffix by the sponsor is not clear enough to identify him. This is a baptism date. Index DU-RC-BA-47852, book 4 p. 17 entry 13.
+
+Same register, [image 018](https://registers.nli.ie/static/high/000633571/vtls000633571_018.jpg), left page, first entry dated 15 under July: 15 July 1770, Margaret daughter of Phil Glasco and Teresa Plunkett, Christ Church Lane, sponsors John Reilly and Mary Rae. Index DU-RC-BA-48143, book 4 p. 34 entry 2. Teresa's maiden name and the shared residence distinguish the family. The original images were inspected by the reviewer.
+
+Same parish, NLI microfilm 07358/02, [image 058](https://registers.nli.ie/static/high/000639783/vtls000639783_058.jpg), first entry under October 1788: Philip Glasco and Elinor Quinn sponsored William, son of Andrew Fogarth and Mary Plunkett. Duplicate index returns DU-RC-BA-52618 and 52619 refer to the same entry. This is another documented Philip, but does not identify him with the 1769 child or 1784 sponsor, or establish kinship between Mary and Teresa Plunkett. The 1762 Phil baptism likewise has duplicate index IDs (46402 and 46403); it names mother Mary, not Teresa, and the original remains uninspected. No live edits for these additions yet.

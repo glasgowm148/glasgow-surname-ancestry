@@ -23,6 +23,10 @@ confirmed without proving the brother's existing-profile identity.
 
 ## Current conclusion
 
+**12 December 2026.** The [17 November 1618 baptism](/people/glasgow-1078.html) and [13 May 1619 baptism](/people/glasgow-1088.html) fall 177 days apart. Glasgow High Kirk OPR 644/1, 10/272 and 10/289, give the indexed families. The transcribed sponsors are John and George Glasgow for the first child and George Glasgow, Mathew Will and Robert Glasgow for the second. The fathers’ forenames recur as witnesses. The pattern fits an uncle and nephew but cannot distinguish namesakes. The original baptism images remain to be collated.
+
+[Matthew Will, merchant, 1 December 1614](https://archive.org/details/scottishrecordso43scotuoft/page/45/mode/1up), second son of a burgess, is a local candidate for the witness. [Robert’s admission, 22 April 1613](https://archive.org/details/scottishrecordso43scotuoft/page/43/mode/1up), identifies a cordiner and heir of an unnamed burgess. Neither roll entry states a relationship between the witnesses.
+
 Reviewed: 2026-10-16
 
 **Selected working families, 16 October 2026:** Matthew of Pyperheugh is placed under John Glasgow and Jonet Mathie, both uncertain and jointly very tentative. Margaret, the South Leith Lyell bride, is placed under William the Leith mealmaker, uncertain; her mother remains unknown and the Rathmalton daughter remains a compatible identity alternative. [Evidence and alternatives](/branches/early-scottish-records/#stevenston-leith-working-family).

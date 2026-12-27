@@ -1,9 +1,11 @@
 # Glasgow-3162 research findings
 
-Last updated: 2026-10-07
+Last updated: 26 December 2026
 
 
 ## Current conclusion
+
+**26 December 2026.** The 1718 bride of William Smith has a father named John. This Margaret’s baptism names George. The [other Kilwinning Margaret of 1688](/people/glasgow-3086.html) is the better comparison.
 
 Current father assessment (22 October 2026): **54% (possible)** for [Glasgow-1090](https://www.wikitree.com/wiki/Glasgow-1090). Possible full-profile placement. The record father George is named; Anne/Fanne and9/23 September are source variants, not resolved vital or maternal facts. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -72,3 +74,9 @@ Role in this account: Already assigned 23 September 1688 Kilwinning baptism acco
 
 [Current shared record account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800). These are reused September transcripts, not new provider captures. Source-defined child identities, adult-profile comparisons and unresolved birth-surname scope remain separate. Original register images were not inspected in this batch; existing relationship grades and family attachments are retained.
 <!-- END FMP-CACHED65-20261023 -->
+
+## Why the Piperheugh comparison fails — 26 December 2026
+
+[Kilwinning OPR 599/1, item 1, p. 311](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FMAR%2F1143644%2F2&tab=this) records banns on 21 November and a marriage on 16 December 1718. Margaret Glasgow of Piperheugh is indexed as daughter of John Glasgow. William Smith of Aikenyeards is indexed as son of William Smith.
+
+The [3 June 1688 baptism](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624944&tab=this), p. 28, names John Glasgow and Bessie Smith. The [23 September entry](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3624976&tab=this), p. 29, gives Stenston but names George as father. The matching place cannot overcome the conflicting forename. The first child is one candidate, alongside daughters of other Johns and a possible unrecorded child. The Smith surname supplies no independent link. Look for John’s residence in the marriage manuscript, a testimonial for Piperheugh or a witness shared with the June family.

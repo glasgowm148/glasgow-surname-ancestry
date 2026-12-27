@@ -1,9 +1,22 @@
 # George Glasgow (Glasgow-1058)
 
-Last updated: 2026-09-10
-
+Last updated: 2026-12-26
 
 ## Current conclusion
+
+Reviewed 26 December 2026. The Kilwinning marriage to [Margaret Martin](https://www.wikitree.com/wiki/Martin-103040) precedes the birth of their son [George](https://www.wikitree.com/wiki/Glasgow-3312) by a year. One transcript names the bride’s father Andrew Martain and assigns “Nether?” to the bridegroom. It distinguishes banns on 8 June from marriage on 22 June 1728. Another gives 11 June. These are readings of one marriage. [1](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FMAR%2F1143859%2F1&tab=this) [2](https://www.findmypast.co.uk/transcript?id=R_694399310%2F1&tab=this) [3](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3627149&tab=this)
+
+## Nethermains and Irvine, 26 December 2026
+
+A petition dated 1743 names George Glasgow of Nethermains and concerns Killrig and Oxenward in Kilwinning. The son would have been thirteen or fourteen. The elder George is the better candidate, subject to checking whether anyone acted for a minor. The case identifies an estate. It cannot on its own connect the petitioner to the Kilwinning baptism of 1687. [4](https://archive.org/details/WSSocietySessionPapersIndexAtoK/page/n342/mode/1up) [5](https://archive.org/details/WSSocietySessionPapersSubjectIndexAndWriters/page/n425/mode/1up) [6](https://archive.org/details/WSSocietySessionPapersSubjectIndexAndWriters/page/n429/mode/1up) [7](https://archive.org/details/WSSocietySessionPapersSubjectIndexAndWriters/page/n567/mode/1up)
+
+The 1762 dispute with William Peters and William Miller could involve either George. A student entry under 1763 calls George of Nether Mains deceased. If the student was the Irvine [Robert](https://www.wikitree.com/wiki/Glasgow-3315), the father of that family cannot also be the merchant entering a bond on 14 September 1768. [8](https://archive.org/details/WSSocietySessionPapersIndexAtoK/page/n342/mode/1up) [9](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_matriculation_albums_of_the_university_of_glasgow_from_1728-1858.pdf#page=95) [10](https://www.scottishindexes.com/deedentry.aspx?deedid=276918812)
+
+See [the linked households and sources](../ancestry-connections/nethermains-and-irvine-2026-12-26.md).
+
+## Previous assessment and research history
+
+The review above supersedes conflicting dates, index readings and relationship decisions in the earlier notes.
 
 Reviewed 23 October 2026.
 

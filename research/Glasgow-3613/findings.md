@@ -6,6 +6,22 @@
 
 ## Current conclusion
 
+**27 December 2026.** Margaret Glasgow died in December 1578. Her son Cuthbert, described at Croftmalloch, presented the inventory. A decree in October 1580 placed him in the procurator fiscal’s stead. The index date is 8 November 1580. The testament calls Margaret his mother but never calls her husband John Edstoun his father. The surname follows Cuthbert once in the opening on image 355 and twice in the confirmation on 356. The short finishing stroke resembles the endings in December and mother. Compare the two taller loops in the middle of Croftmalloch directly below the first occurrence. Kadder or Kedder is a plausible reading alongside Kaddell or Keddell. No change of surname follows from this comparison alone.
+
+On image 356, James Estoun in Wester Quhitburne owes Margaret £8. Grant indexes Alison Kedder, sometime wife of James Eastoun at that address, on 29 November 1578, just before Margaret’s death. A James Eastoun there also has an entry on 31 August 1598. The index places John Kedder at Kowhill in Livingston parish in 1597 and Jonet, widow of a John Kedder there, in 1597/98. That gives a second reason to check the Cowhill name. None of those index entries names Cuthbert or explains the debt. Grant gives John Eastoun in Torbane his own entry dated 9 November 1580. John in Croftmalloch has a separate cross-reference to Margaret’s entry the day before. Those entries alone cannot identify the two Johns as one man.
+
+[Edinburgh Commissary Court, CC8/8/8, Margaret Glasgow, images 355–356, indexed 8 November 1580](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills) · [Francis J. Grant, Edinburgh testaments I, p. 108, Glasgow](https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up) · [Francis J. Grant, Edinburgh testaments I, p. 149, Kedder](https://archive.org/details/scottishrecordso01scotuoft/page/149/mode/1up) · [Francis J. Grant, Edinburgh testaments I, p. 86, Eastoun](https://archive.org/details/scottishrecordso01scotuoft/page/86/mode/1up)
+
+On 22 September 1568 Cuthbert Caddar in Cowhill undertook to pay Alexander Mubra thirteen merks for two young oxen. On 9 November 1577 a witness to Robert Reule’s disposition to his son Allan was again named Cuthbert Caddar in Cowhill. Both entries give Cowhill. Neither gives Croftmalloch, Margaret or John Edstoun. A second Cuthbert, Tyndale of Easter Torbane, appears with his own son Peter in 1569. The shared forename and nearby lands are insufficient to identify either man as Margaret’s son. Check Alison’s and James’s full inventories for an answering debt, a discharge to Cuthbert or a stated relationship. Compare the Kowhill testaments for an explicit Croftmalloch address before identifying the two men.
+
+[Thomas Johnsoun, Linlithgow protocols, no. 807, p. 159](https://archive.org/details/scottishrecordso39scotuoft/page/159/mode/1up) · [Thomas Johnsoun, Linlithgow protocols, no. 950, p. 182](https://archive.org/details/scottishrecordso39scotuoft/page/182/mode/1up) · [Thomas Johnsoun, Linlithgow protocols, no. 846, p. 165](https://archive.org/details/scottishrecordso39scotuoft/page/165/mode/1up) · [Register of the Great Seal VIII, no. 1942, pp. 661–662](https://archive.org/details/registrummagnisi08scot/page/661/mode/1up)
+
+The former estimate of 1562 would put Margaret at about sixteen when she died. Her son would then have been a small child when he presented the inventory two years later. The testament gives neither age. If Cuthbert was about twenty in 1580 and Margaret about twenty at his birth, she was born around 1540. If he was fourteen and she was sixteen at his birth, the estimate moves to 1550. These ages are examples, without any presumption about the minimum age of an executor. The working estimate uses the first example. It cannot be used as independent evidence for Margaret’s father or for identifying Cuthbert with the Cowhill buyer.
+
+[Full comparison](../ancestry-connections/calder-corswood-croftmalloch-2026-12-27.md) · [Biography draft](calder-corswood-croftmalloch-2026-12-27.wiki)
+
+**12 December 2026.** The month in the death clause of CC8/8/8, image 355, begins with the looped initial seen in the preceding death wording. December 1578 is distinct from the November 1580 marginal date. The day in the margin cannot be established from the cropped opening. The index supplies 8 November. The opening and confirmation on image 356 support Kaddell and Keddell as readings for [Cuthbert](https://www.wikitree.com/wiki/Edstoun-4). They establish his mother independently of his surname and give no father.
+
 Current father assessment (22 October 2026): **22% (uncertain)** for [Glasgow-1096](https://www.wikitree.com/wiki/Glasgow-1096). Uncertain retained attachment; Margaret’s spouse, son and death evidence are not repurposed as proof of her own parents. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 [Margaret Glasgow (Glasgow-3613)](https://www.wikitree.com/wiki/Glasgow-3613)
@@ -52,16 +68,9 @@ remain uncertain.
 - James Edstoun/Estoun/Eastoun variants returned no profile. The record does
   not define him well enough for safe profile creation.
 
-## Recommended WikiTree amendments
+## Live-profile delta
 
-1. Use the complete draft in `Glasgow-3613.md`.
-2. Change the structured death month from November to **December 1578**;
-   retain Croftmalloch as the death location.
-3. Keep Edstoun-3 as Margaret's proved spouse.
-4. Keep Edstoun-4 as her confident son and correct that profile's surname to
-   Keddell.
-5. Retain Margaret's attached parents as uncertain.
-6. Do not attach James Easton or infer that John fathered Cuthbert.
+The live death field already gives December 1578. Keep the son and husband distinct, and treat Kaddell and Keddell as search variants pending a secure reading. No surname change or new father is established by this comparison.
 
 ## Unresolved priorities
 

@@ -3,8 +3,8 @@
   "scope": "Hugh’s probable parents: Hugh Glasgow and Margaret McCullough",
   "profiles": {
     "Glasgow-540": {
-      "current_sha256": "7a002c381d6639af03fb71560a7bf427b9d71300e5bf07e3fbb067119e036362",
-      "proposed_sha256": "c1372ff1591376e4f9b2fc63909285fea1f1ece64f1270d7e5fcac097eb0e600",
+      "current_sha256": "a48ce6f6b8b77ca426c1250d2469d6adb48180bf433d552b38ad53f71ec6e853",
+      "proposed_sha256": "9bf5af9dcc5deab66f85d707bc158e64c3a4f8e294697606e5437c85dbac8b1f",
       "all_substantive_passages_accounted_for": true,
       "passages": [
         "Complete current capture and previous published proposal retained, with all source URLs.",
@@ -14,17 +14,26 @@
       "source_urls_retained": [
         "https://adamsfamilydna.com/wp-content/uploads/2013/02/1740-Protestant-Returns-Londonderry-County-Ireland.pdf",
         "https://arborealis.ca/records/newspapers/kilrea-news/1770-1779/",
+        "https://archive.org/details/reformedpresbyt10willgoog/page/n161/mode/1up",
+        "https://web.archive.org/web/20201003134102/https://sites.rootsweb.com/~iapage/families/glasgow/GLASGOW1.HTM",
         "https://www.ancestry.com/imageviewer/collections/8802/images/005537856_00276?pid=1733435",
         "https://www.familysearch.org/ark:/61903/3:1:3QS7-L991-GV6H?cc=1999196&wc=9PMK-MNG%3A268499101%2C281697201",
         "https://www.familysearch.org/ark:/61903/3:1:3QS7-L991-GVD7?cc=1999196&wc=9PMK-MNG%3A268499101%2C281697201",
         "https://www.familysearch.org/ark:/61903/3:1:3QS7-L991-GVS6?cc=1999196&wc=9PMK-MNG%3A268499101%2C281697201",
         "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G991-GV3K?cc=1999196&wc=9PMK-MNG%3A268499101%2C281697201",
         "https://www.igp-web.com/IGPArchives/ire/derry/census/cens-prot-tamlaght-1740.html",
-        "https://www.wikitree.com/photo.php/0/0a/Glasgow-590.pdf"
+        "https://www.wikitree.com/photo/pdf/Glasgow-590"
       ],
       "full_comparison_withheld_for_privacy": false,
       "private_source_urls_retained_count": 0,
-      "prior_instruction_note": "The former source file was an editing handoff rather than a complete biography. Its correct 29 March 1827 will date, 1831 probate, named household, original image URL and separate identity limits are present in the complete capture/replacement; no live correction of the already-correct date is claimed."
+      "prior_instruction_note": "The former source file was an editing handoff rather than a complete biography. Its correct 29 March 1827 will date, 1831 probate, named household, original image URL and separate identity limits are present in the complete capture/replacement; no live correction of the already-correct date is claimed.",
+      "live_biography_reconciliation": {
+        "reviewed_on": "2026-12-12",
+        "revision": 259347605,
+        "previous_current_sha256": "7a002c381d6639af03fb71560a7bf427b9d71300e5bf07e3fbb067119e036362",
+        "previous_proposed_sha256": "c1372ff1591376e4f9b2fc63909285fea1f1ece64f1270d7e5fcac097eb0e600",
+        "decision": "Retained the complete verified biography and its sources, including the incomplete marriage year, both birth accounts and the obituary. The October parentage proposal remains separate and unsaved."
+      }
     },
     "Glasgow-548": {
       "current_sha256": "d6000a62631bb3268386731dcf9f03571c400ea8788e1c284044165646c6034a",

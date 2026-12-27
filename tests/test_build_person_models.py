@@ -8,6 +8,13 @@ from tools import build_person_models as models
 
 
 class PersonModels(unittest.TestCase):
+    def test_an_assessment_preserves_its_qualified_date_even_if_the_raw_date_is_unchanged(self):
+        earlier = {'date': '1800', 'display_date': '1800', 'basis': 'imported_vital', 'country': 'scotland'}
+        reviewed = {'date': '1800', 'display_date': 'Probably 1800', 'provenance': {'assessment_id': 'review'}}
+        resolved = models.stage_three('example', {'vitals': {'death': reviewed}},
+                                      {'vitals': {'death': earlier}}, {'events': {}})
+        self.assertEqual(reviewed, resolved['vitals']['death'])
+
     def test_stage_one_fields_follow_the_inputs_and_the_rest_is_kept(self):
         with TemporaryDirectory() as directory:
             web = Path(directory)
@@ -80,6 +87,8 @@ class PersonModels(unittest.TestCase):
             self.assertEqual(created['url'], '/people/harrow-4.html')
             self.assertNotIn('harrow-5', changed)                                                    # likely living
             self.assertEqual(counts['models created'], 1)
+            selected, _ = models.build(web, only={'harrow-4'})
+            self.assertEqual({'harrow-4': created}, selected)
             models.main(['--web', str(web)])
             self.assertEqual(models.build(web)[0], {})
 

@@ -8,7 +8,7 @@ Reviewed: 17 October 2026. This is a local draft; no live profile has been creat
 
 - **Name:** Issobella Miral (literal transcript reading)
 - **Sex:** Female, inferred from recorded mother role
-- **Birth:** Before 26 November 1639; exact date unknown
+- **Birth:** Before 1624 if aged at least 16 at her daughter’s birth. Exact date unknown
 - **Birthplace:** Haddington, Scotland (uncertain inference from child’s baptism; origin unknown)
 - **Death:** Unknown
 - **Family:** Mother of Issobell Glasgow born 24 November 1639; Wm Glasgow is the recorded father, not a proved husband; no parents known
@@ -25,6 +25,8 @@ The exact Miral spellings returned no profiles in the 15 October and fresh 17 Oc
 Issobella Miral is the mother named in Findmypast’s transcript of Issobell Glasgow’s Haddington birth and baptism in November 1639. Her surname remains an unverified transcription.<ref>Findmypast/SGS, Issobell Glasgow, Haddington, born 24 and baptised 26 November 1639; OPR 709/1 p.208; https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4675742.</ref>
 
 == Research Notes ==
+Her daughter was born on 24 November 1639. If Issobella was at least 16 at the time, she was born before 1624. The baptism gives no age for her.
+
 Miral is the literal provider reading. It is not normalized to Muirhead or another surname without the original. The record proves the mother’s name within this event, not her origins or a marriage.
 Inspect the maternal surname in OPR 709/1 p.208 before expanding variants or preparing a new live profile.
 == Sources ==

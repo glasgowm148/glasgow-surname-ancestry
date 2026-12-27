@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**The two Manchester households.** The [Lancashire parish transcription](https://lan-opc.org.uk/Manchester/Manchester/cathedral/baptisms_1834i.html#2061), 1834, p. 259, entry 2071, describes Isabella’s father Robert as a millwright. Her baptism predates the iron founder’s September marriage. See [the 1841 household](../Glasgow-2603/findings.md).
+
 
 Current father assessment (completed 2026-11-05): **94% (confident)** for [Glasgow-2603](https://www.wikitree.com/wiki/Glasgow-2603).
 

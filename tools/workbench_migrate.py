@@ -124,13 +124,32 @@ def profile_directories(source: Path, profile_ids: list[str] | None = None) -> l
     return directories
 
 
+def study_files(source: Path, names: list[str] | None) -> list[Path]:
+    directory = source / "tools/study_stories"
+    files = {p.stem: p for p in directory.glob("*.json") if p.is_file() and not p.is_symlink()}
+    if names and (unknown := set(names) - files.keys()):
+        raise ValueError(f"unknown or invalid study: {sorted(unknown)[0]}")
+    return [files[name] for name in sorted(set(names or files))]
+
+
+def study_fields(story: dict, fallback: str) -> dict:
+    """Structured values stay in the original presentation stored in extra_json."""
+    def text(key):
+        value = story.get(key)
+        return value if isinstance(value, str) else None
+
+    return dict(title=text("title") or fallback, summary=text("standfirst"), conclusion=text("answer"),
+                rationale=text("question"), status=text("status") or "draft", updated_on=text("reviewed"))
+
+
 class Migration:
-    def __init__(self, project, source: Path, profile_ids: list[str] | None = None):
+    def __init__(self, project, source: Path, profile_ids: list[str] | None = None, *, study_ids=None):
         self.project = project
         self.store = project.store
         self.research = Research(self.store)
         self.source = source
         self.profile_ids = profile_ids
+        self.study_ids = study_ids
         self.commit = subprocess.run(["git", "-C", str(source), "rev-parse", "HEAD"], capture_output=True, text=True,
                                      check=True).stdout.strip()
         self.report: dict[str, Any] = {"source_commit": self.commit, "steps": {}, "conflicts": [], "unresolved": []}
@@ -1081,26 +1100,60 @@ class Migration:
         return dict(counts)
 
     # ---------------------------------------------------------------- studies
+    def study_people(self, story: dict) -> list[str]:
+        # Slugs in links and cluster lists are usually lowercase. Only link
+        # known people. A map filename such as Crossroads-1.png is not a person.
+        text = json.dumps(story, ensure_ascii=False)
+        slugs = {str(pid).casefold() for group in story.get("clusters") or [] if isinstance(group, dict)
+                 for pid in group.get("people") or []}
+        slugs.update(s.casefold() for s in re.findall(r"/people/([^/#?\s\"]+)\.html", text))
+        slugs.update(s.casefold() for s in re.findall(r"\b[A-Z][A-Za-z'’-]*-\d+\b(?!\.\w)", text))
+        if not slugs:
+            return []
+        matches = {}
+        for row in self.store.all("SELECT e.value, e.entity_id FROM external_id e JOIN person p ON p.id=e.entity_id "
+                                  "WHERE e.system IN ('wikitree','glasgow-local') AND e.status='current'"):
+            slug = row["value"].casefold()
+            if slug in slugs:
+                matches.setdefault(slug, set()).add(row["entity_id"])
+        return sorted({pid for ids in matches.values() if len(ids) == 1 for pid in ids})
+
     def step_studies(self) -> dict:
         counts = Counter()
-        for path in sorted(self.source.glob("tools/study_stories/*.json")):
+        for path in study_files(self.source, self.study_ids):
             relative = path.relative_to(self.source).as_posix()
-            story = json.loads(path.read_bytes())
+            raw = path.read_bytes()
+            story = json.loads(raw)
             with self.store.write(actor=ACTOR, tool="workbench_migrate studies", source=relative) as tx:
-                batch_id, _ = self.batch(tx, relative, path.read_bytes(), "glasgow-study-story")
                 study_id = stable_id("std", "glasgow", story.get("id") or path.stem)
-                if self.store.get("study", study_id):
-                    continue
-                mentioned = sorted(set(re.findall(r"[A-Z][A-Za-z'\-]*-\d+", json.dumps(story))))
-                people = [self.person(tx, pid) for pid in mentioned]
-                text = lambda value: value if isinstance(value, str) else None  # noqa: E731 (structured values stay in extra)
-                self.research.add_study(tx, id=study_id, title=text(story.get("title")) or path.stem, kind="family",
-                                        summary=text(story.get("standfirst")), conclusion=text(story.get("answer")),
-                                        rationale=text(story.get("question")), status=text(story.get("status")) or "draft",
-                                        updated_on=text(story.get("reviewed")), access="public",
-                                        links=[(p, "related") for p in people], extra={"legacy": story})
+                current = self.store.get("study", study_id)
+                fields = study_fields(story, path.stem)
+                batch_id, known = self.batch(tx, relative, raw, "glasgow-study-story")
+                if current:
+                    extra = json.loads(current["extra_json"] or "{}")
+                    previous = extra.get("legacy")
+                    if known and previous == story:
+                        continue
+                    if not isinstance(previous, dict) or current["access"] != "public":
+                        self.legacy(tx, batch_id, relative, f"/@{self.content_hash(story)[:12]}", "conflict",
+                                    "study is not a public presentation import", story, study_id)
+                        continue
+                    prior = study_fields(previous, path.stem)
+                    changes = {key: value for key, value in fields.items() if value != prior[key]}
+                    if any(current[key] != prior[key] and current[key] != value for key, value in changes.items()):
+                        self.legacy(tx, batch_id, relative, f"/@{self.content_hash(story)[:12]}", "conflict",
+                                    "study edited independently in the workbench", story, study_id)
+                        continue
+                    if previous != story:
+                        changes["extra_json"] = json.dumps({**extra, "legacy": story}, ensure_ascii=False)
+                        tx.update("study", study_id, changes, expected_revision=current["revision"])
+                else:
+                    self.research.add_study(tx, id=study_id, kind="family", access="public", **fields,
+                                            extra={"legacy": story})
+                for person in self.study_people(story):
+                    self.research.link(tx, study_id, person)
                 self.asset(tx, relative, kind="presentation", access="public", about=[study_id])
-                self.origin(tx, study_id, batch_id, relative, "/", None)
+                self.origin(tx, study_id, batch_id, relative, "/", story)
                 counts["studies"] += 1
         return dict(counts)
 
@@ -1250,6 +1303,8 @@ class Migration:
              "publication")
 
     def run(self, only: list[str] | None = None) -> dict:
+        if self.study_ids and only != ["studies"]:
+            raise ValueError("--study-id requires --only studies")
         if self.profile_ids:
             if only != ["profiles"]:
                 raise ValueError("--profile-id requires --only profiles")
@@ -1268,6 +1323,7 @@ def main(argv=None) -> int:
     parser.add_argument("--project", type=Path, default=ROOT, help="project directory holding genealogy.toml")
     parser.add_argument("--only", nargs="+", choices=Migration.STEPS)
     parser.add_argument("--profile-id", action="append", help="Research directory to refresh; repeat with --only profiles")
+    parser.add_argument("--study-id", action="append", help="Study story to refresh. Repeat with --only studies.")
     parser.add_argument("--report", type=Path, help="override the default complete or scoped migration receipt path")
     args = parser.parse_args(argv)
     if args.profile_id:
@@ -1277,8 +1333,15 @@ def main(argv=None) -> int:
             profile_directories(args.source_root, args.profile_id)
         except ValueError as exc:
             parser.error(str(exc))
+    if args.study_id:
+        if args.only != ["studies"]:
+            parser.error("--study-id requires --only studies")
+        try:
+            study_files(args.source_root, args.study_id)
+        except ValueError as exc:
+            parser.error(str(exc))
     with open_project(args.project, create=True) as project:
-        report = Migration(project, args.source_root.resolve(), args.profile_id).run(args.only)
+        report = Migration(project, args.source_root.resolve(), args.profile_id, study_ids=args.study_id).run(args.only)
     report_path = args.report
     if report_path is None:
         scope = "-" + "-".join(sorted(set(args.only))) if args.only else ""

@@ -5,9 +5,11 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+from html import unescape
 import re
 from dataclasses import dataclass
 from pathlib import Path
+from urllib.parse import urljoin
 
 
 VERSIONED_ASSET = re.compile(
@@ -15,6 +17,7 @@ VERSIONED_ASSET = re.compile(
     r"\?v=(?P<version>[^\"'&()\s#]+)(?P=quote)"
 )
 SOURCE_SUFFIXES = {".html", ".js"}
+BASE_HREF = re.compile(r"""<base\b[^>]*\bhref\s*=\s*["']([^"']*)["']""", re.I)
 
 
 @dataclass(frozen=True)
@@ -27,6 +30,8 @@ class Mismatch:
 
 def asset_path(site_root: Path, source: Path, url: str, cache: dict | None = None) -> Path | None:
     """Resolve a site-local URL, refusing paths outside the site root."""
+    if url.startswith('//') or '://' in url:
+        return None
     candidate = site_root / url.lstrip("/") if url.startswith("/") else source.parent / url
     if cache is not None and candidate in cache:return cache[candidate]
     try:
@@ -47,28 +52,40 @@ def content_hash(path: Path) -> str:
     return digest.hexdigest()[:10]
 
 
-def _excluded_sources(site_root: Path, excludes) -> set[Path]:
+def _selected_sources(site_root: Path, paths) -> set[Path]:
     result = set()
-    for value in excludes or ():
+    for value in paths or ():
         candidate = Path(value)
         if candidate.is_absolute() or ".." in candidate.parts:
-            raise ValueError(f"Excluded source must be a site-relative path: {value}")
+            raise ValueError(f"Selected source must be a site-relative path: {value}")
         resolved = (site_root / candidate).resolve()
         try:
             resolved.relative_to(site_root.resolve())
         except ValueError as exc:
-            raise ValueError(f"Excluded source is outside site root: {value}") from exc
+            raise ValueError(f"Selected source is outside site root: {value}") from exc
         if not resolved.is_file() or resolved.suffix not in SOURCE_SUFFIXES:
-            raise ValueError(f"Excluded source is not an existing .html/.js file: {value}")
+            raise ValueError(f"Selected source is not an existing .html/.js file: {value}")
         result.add(resolved)
     return result
 
 
-def _scan(site_root: Path, *, graph: bool = True, excludes=()):
+def _document_base(site_root: Path, source: Path, text: str) -> str | None:
+    if source.suffix == '.html':
+        head_end = text.find('</head>')
+        base = BASE_HREF.search(text, 0, head_end if head_end >= 0 else len(text))
+        if base:
+            return urljoin('/' + source.relative_to(site_root).as_posix(), unescape(base[1]))
+    return None
+
+
+def _scan(site_root: Path, *, graph: bool = True, excludes=(), only=None):
     """Stream source contents; retain hashes and compact references, never text."""
-    sources = sorted(path for path in site_root.rglob("*")
-                     if path.suffix in SOURCE_SUFFIXES and path.is_file())
-    excluded = _excluded_sources(site_root, excludes)
+    if only is None:
+        sources = sorted(path for path in site_root.rglob("*")
+                         if path.suffix in SOURCE_SUFFIXES and path.is_file())
+    else:
+        sources = sorted(_selected_sources(site_root, only))
+    excluded = _selected_sources(site_root, excludes)
     targets, hashes, mismatches = {}, {}, []
     resolved_assets = {}
     for source in sources:
@@ -79,9 +96,13 @@ def _scan(site_root: Path, *, graph: bool = True, excludes=()):
         text = data.decode("utf-8")
         del data
         refs = []
+        # Reader pages can set their base to the site root. Resolve their
+        # assets against that base, retaining the original URL for replacement.
+        base_url = _document_base(site_root, source, text)
         for match in VERSIONED_ASSET.finditer(text):
             url = match.group("url")
-            target = asset_path(site_root, source, url, resolved_assets)
+            resolved_url = urljoin(base_url, url) if base_url else url
+            target = asset_path(site_root, source, resolved_url, resolved_assets)
             if target is None or not target.is_file():
                 continue
             if target not in hashes:
@@ -104,15 +125,18 @@ def find_mismatches(site_root: Path, *, excludes=()) -> list[Mismatch]:
     return _scan(site_root, graph=False, excludes=excludes)[-1]
 
 
-def stamp(site_root: Path, write: bool, *, excludes=()) -> tuple[int, int]:
+def stamp(site_root: Path, write: bool, *, excludes=(), only=None) -> tuple[int, int]:
     """Return (changed sources, original stale references).
 
+    For a targeted build, pass every changed script and its consuming pages
+    in "only". Other assets are read for their hashes but never rewritten.
     Write dependencies before consumers, so an acyclic asset chain settles in
     one pass. Cycles cannot be assigned stable content hashes by this method;
     reject them before writing anything and leave the check failure visible.
     """
-    sources, targets, hashes, mismatches = _scan(site_root, graph=write, excludes=excludes)
-    excluded = _excluded_sources(site_root, excludes)
+    site_root = site_root.resolve()
+    sources, targets, hashes, mismatches = _scan(site_root, graph=write, excludes=excludes, only=only)
+    excluded = _selected_sources(site_root, excludes)
     sources = [source for source in sources if source.resolve() not in excluded]
     if not write:
         return len({m.source for m in mismatches}), len(mismatches)

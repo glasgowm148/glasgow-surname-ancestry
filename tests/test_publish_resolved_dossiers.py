@@ -12,6 +12,23 @@ spec.loader.exec_module(module)
 
 
 class ResolvedDossierTests(unittest.TestCase):
+    def test_merge_refreshes_only_unknown_family_names_on_surviving_pages(self):
+        family = [{'id': 'Fable-1', 'name': 'Unknown Fable', 'status': 'uncertain'},
+                  {'id': 'Fable-1', 'name': 'Andrew Fable'},
+                  {'id': 'Fable-1', 'name': 'Unknown Fable', 'withheld': True},
+                  {'id': 'Fable-2', 'name': 'Unknown Fable'}]
+        person = {'relationships': {'parents': family}, 'imported': deepcopy(family)}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'people').mkdir()
+            (root / 'people/fable-1.html').touch()
+            module.repair_external_family_links(person, root, merged_names={
+                'Fable-1': ('Adam', 'Fable'), 'Fable-2': ('Arthur', 'Fable')})
+        self.assertEqual(family[0]['name'], 'Adam Fable')
+        self.assertEqual(family[0]['status'], 'uncertain')
+        self.assertEqual(person['imported'][0]['name'], 'Unknown Fable')
+        self.assertEqual(family[1:], person['imported'][1:])
+
     def test_fresh_public_attachment_change_preserves_assessment_only_in_history(self):
         assertion = dict(assertion_id='shared-1', people=['Child-1', 'Father-2'],
                          publication_status='approved', assessment_date='2026-10-22',
@@ -21,6 +38,11 @@ class ResolvedDossierTests(unittest.TestCase):
         obs = {'profiles': {'Child-1': {'Father': 3, 'Touched': '20261204131624', 'Privacy': 60},
                             'Father-2': {'Id': 2, 'Privacy': 60}}}
         rows = module.observed_attachment_history([assertion], obs)
+        legacy = dict(assertion, provenance='Register entry 12')
+        history = module.observed_attachment_history([legacy], obs)[0]['provenance']
+        self.assertEqual('Register entry 12', history['original'])
+        self.assertIn('wikitree_attachment_supersession', history)
+        self.assertEqual('Register entry 12', legacy['provenance'])
         self.assertEqual('historical', rows[0]['display'])
         self.assertEqual('proved', rows[0]['status'])
         self.assertNotIn('display', assertion)

@@ -19,6 +19,7 @@ FEED_START, FEED_END = "<!-- release-readiness-feed:start -->", "<!-- release-re
 LATEST_RESEARCH = runpy.run_path(str(ROOT / "tools" / "build_latest_research.py"))
 entry = LATEST_RESEARCH["entry"]
 research_updates = LATEST_RESEARCH["research_updates"]
+SNAPSHOT_LINK = re.compile(r'(<a\b(?=[^>]*\bclass="[^"]*\bg-snapshot-link\b[^"]*")[^>]*>).*?</a>', re.S)
 
 
 def write(path: Path, value: str, changed: Counter) -> None:
@@ -34,14 +35,17 @@ def release_data() -> tuple[dict, dict, date]:
     return health, manifest, date.fromisoformat(health["generated"])
 
 
+def snapshot_title(generated: date, atlas_generated: date | None) -> str:
+    title = generated.strftime("Catalogue snapshot: %d %B %Y").replace(" 0", " ")
+    if atlas_generated:
+        return title + f". Atlas catalogue snapshot: {atlas_generated.day} {atlas_generated.strftime('%B %Y')}."
+    return title + ". Tree and DNA have separate snapshot dates."
+
+
 def snapshot(page: str, generated: date, built: datetime | None = None, *,
              atlas_generated: date | None = None) -> str:
     label = generated.strftime("Catalogue · %d %b %Y").replace(" 0", " ")
-    title = generated.strftime("Catalogue snapshot: %d %B %Y").replace(" 0", " ")
-    if atlas_generated:
-        title += f". Atlas catalogue snapshot: {atlas_generated.day} {atlas_generated.strftime('%B %Y')}."
-    else:
-        title += ". Tree and DNA have separate snapshot dates."
+    title = snapshot_title(generated, atlas_generated)
     if built:
         # The badge shows when the site was last built; the catalogue date stays in the title.
         label = f"Built {built.day} {built.strftime('%b %Y, %H:%M')}"
@@ -49,8 +53,38 @@ def snapshot(page: str, generated: date, built: datetime | None = None, *,
     def replace(match):
         opening = re.sub(r'\s+title=["\'][^"\']*["\']', '', match[1])
         return opening[:-1] + f' title="{escape(title, quote=True)}">{label}</a>'
-    return re.sub(r'(<a\b(?=[^>]*\bclass="[^"]*\bg-snapshot-link\b[^"]*")[^>]*>).*?</a>',
-                  replace, page, flags=re.S)
+    return SNAPSHOT_LINK.sub(replace, page)
+
+
+def refresh_snapshot_badges(web: Path, *, write: bool = False) -> int:
+    """Refresh stale catalogue dates after a partial build without inventing a full build time."""
+    generated = date.fromisoformat(json.loads((web / "health.json").read_bytes())["generated"])
+    atlas = web / "assets/research/atlas-model.json"
+    stamp = json.loads(atlas.read_bytes()).get("meta", {}).get("catalogueGenerated") if atlas.is_file() else None
+    atlas_date = date.fromisoformat(stamp[:10]) if stamp else None
+    changed = 0
+    for path in web.rglob("*.html"):
+        raw = path.read_bytes()
+        if b'g-snapshot-link' not in raw:
+            continue
+        atlas_generated = atlas_date if path.relative_to(web).parts[0] in {"onetree", "branches", "ydna"} else None
+
+        def refresh(match):
+            link = match[0]
+            # A standalone Atlas has its own import badge, independent of the catalogue.
+            if not link[len(match[1]):].startswith(("Catalogue · ", "Built ")):
+                return link
+            if ">Built " in link and snapshot_title(generated, atlas_generated) in link:
+                return link
+            return snapshot(link, generated, atlas_generated=atlas_generated)
+
+        page = raw.decode("utf-8", errors="surrogateescape")
+        updated = SNAPSHOT_LINK.sub(refresh, page)
+        if updated != page:
+            changed += 1
+            if write:
+                path.write_bytes(updated.encode("utf-8", errors="surrogateescape"))
+    return changed
 
 
 def about_dates(page: str, generated: date, manifest: dict) -> str:
@@ -113,12 +147,14 @@ def repair_counts(health: dict, manifest: dict, generated: date, changed: Counte
     people, records, places = counts["people"], counts["records"], counts["places"]
     pages = {
         "index.html": lambda page: homepage_count(page, people),
-        "about/index.html": lambda page: replace_once(page, r'(<td>Research catalogue</td><td>)[^<]+(</td>)', rf'\g<1>{people:,} people · {records:,} record entries linked to people · {places:,} places\2'),
+        "about/index.html": lambda page: replace_once(page, r'(<td>Research catalogue</td><td>)[^<]+(</td>)', rf'\g<1>{people:,} people · {records:,} record entries · {places:,} places\2'),
         "data/index.html": lambda page: replace_once(page, r'(<strong>people\.csv</strong><span>)[\d,]+ historical or deceased people(</span>)', rf'\g<1>{datasets["people"]:,} historical or deceased people\2'),
     }
     for relative, transform in pages.items():
         path = WEB / relative
         page = snapshot(path.read_text(encoding="utf-8"), generated)
+        if relative == "about/index.html":
+            page = about_dates(page, generated, manifest)
         write(path, transform(page), changed)
     for relative in ("catalogue/index.html",):
         path = WEB / relative

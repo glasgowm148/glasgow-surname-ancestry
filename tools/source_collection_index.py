@@ -8,6 +8,11 @@ import re
 from pathlib import Path
 from urllib.parse import urlparse
 
+try:
+    from tools.catalogue_location_regions import vital_region
+except ModuleNotFoundError:
+    from catalogue_location_regions import vital_region
+
 _YEAR = re.compile(r"(?<!\d)(1[0-9]{3}|20[0-9]{2})(?!\d|['’]?s\b)")
 _URL = re.compile(r"^https?://", re.I)
 _SIGNED = re.compile(r"(?:token|signature|sig|expires|secur|download|auth|credential|jwt)=", re.I)
@@ -34,7 +39,7 @@ _COUNTRIES = {
     "United States": r"\bunited states\b|\bu\.s\.?a?\.?\b|\bpennsylvania\b|\bohio\b|\bvirginia\b|\balabama\b|\btennessee\b|\btexas\b|\bnorth carolina\b|\bnew york\b",
     "Canada": r"\bcanada\b|\bontario\b|\bnova scotia\b|\bnew brunswick\b",
     "New Zealand": r"\bnew zealand\b",
-    "Australia": r"\baustralia\b|\bnew south wales\b|\bvictoria\b",
+    "Australia": r"\baustralia\b|\bnew south wales\b",
 }
 
 
@@ -273,7 +278,12 @@ def build_index(web: Path, *, source_ids: set[str] | None = None) -> list[dict]:
         places = _values(doc, "place")[:8]
         jurisdiction_text = " ".join([str(doc.get("title") or ""), *places, *_values(doc, "source"), *_values(doc, "reference"), str(doc.get("url") or "")])
         countries = [name for name, pattern in _COUNTRIES.items() if re.search(pattern, jurisdiction_text, re.I)]
-        if any(re.search(r"^glasgow(?:,|\s|$)", place, re.I) for place in places) and "Scotland" not in countries:
+        # A locality can share a name with a country, county or city abroad.
+        # Use the actual places when every one has a clear jurisdiction.
+        jurisdictions = [vital_region(place) for place in places]
+        if jurisdictions and all(region in _COUNTRIES for region in jurisdictions):
+            countries = sorted(set(jurisdictions))
+        elif any(place.casefold().strip() == 'glasgow' for place in places) and "Scotland" not in countries:
             countries.append("Scotland")
         year, year_basis = _years(doc, text, categories)
         recorded_years = _recorded_years(doc) if year_basis in {'record year', 'multiple record years'} else []

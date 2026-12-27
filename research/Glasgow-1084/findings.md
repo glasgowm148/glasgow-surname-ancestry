@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** [Paton’s Edinburgh marriage register, p. 267](https://archive.org/details/scottishrecordso16scotuoft/page/267/mode/2up) calls John Glasgow a whipman when it records him with Isobel Porteous on 30 June 1642. The Edinburgh [christening index](https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD) names Johnne Glasgo and Issobell Porteous as parents of Issobell, christened **9 April 1643**. The birth field contains only “4”. A birth on 4 April remains unverified. A record linking the whipman to his parents would help test the proposed Mid Calder identification.
+
 Reviewed: 2026-10-18. **The recorded father James-991 remains 98%; the possible adult identity, 42%, now supplies the preferred possible ancestry route for John-3610 at 40%.**
 
 The recorded father James-991 remains 98%; the possible adult identity, 42%, now supplies the preferred possible ancestry route for John-3610 at 40%. The linked household and childhood propositions have distinct scopes; no mother or downstream certainty is inherited from the new ancestry preference.
@@ -143,7 +145,7 @@ Prioritise a discriminating household link for the Easter Newtoun adult: compare
 - [Findmypast, John, 22 April 1649, father Johne at Easter Newtoune; transcript inspected 18 October 2026](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4473470)
 - [Findmypast, Annah, 20 June 1652, father Johne at Easter Newtoun; transcript inspected 18 October 2026](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4473604)
 - [Paton, Register of Marriages for the Parish of Edinburgh 1595–1700, printed p.267: John Glasgow, whipman, and Isobel Porteous, 30 June 1642; retained extract, no new page inspection](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/register_of_marriages_for_the_parish_of_edinburgh_1595-1700_~_1898.pdf)
-- [FamilySearch, Isobell, Edinburgh, 4 April 1643; parents John Glasgow and Issobell Porteous; retained citation](https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD)
+- [FamilySearch, Issobell Glasgo, Edinburgh, christened 9 April 1643, parents Johnne Glasgo and Issobell Porteous](https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD)
 
 <!-- BEGIN FMP-CACHED65-20261023 -->
 ## Saved Findmypast birth and baptism review — 23 October 2026

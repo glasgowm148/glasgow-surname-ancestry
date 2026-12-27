@@ -5,6 +5,10 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**12 December 2026.** The [1790 Newberry return, p. 54, right column](https://archive.org/details/populationsc17900011unit/page/n48/mode/1up) would accommodate Wilson among the three males aged at least sixteen with Mary, if his age on the cemetery record is close. The [1800 census](https://archive.org/details/populationsc18000050unit/page/n145/mode/1up) lists Wilson, Archibald and Robert consecutively in the G section. Wilson and Archibald each have a male under ten. The list is grouped by surname initial. Their order alone cannot establish adjoining farms or identify either boy.
+
+**12 December 2026.** The [Blalock conveyance](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK4-89KS-L) gives Wilson Crozar Glasgow twice in the [witness list and proof](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK4-89KS-1). Patrick Lowry swore the proof on 17 November 1794. [Anne Finley’s will, Newberry Book C, p. 365](https://www.familysearch.org/ark:/61903/3:1:939L-JF2D-8) calls Mary Glasgow her sister. Her nephews Robert, John, Archibald and Wilson Crosier Glasgow and nieces Margaret Kinnard and Rachel McCrackin match the six children in [James Glasgow’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-99G1-X97J-L). Anne appointed Robert sole executor. The date on [p. 366](https://www.familysearch.org/ark:/61903/3:1:939L-JF27-B) is 6 May 1797, recorded 4 October 1802. See the [Irish deeds and Newberry wills](../Glasgow-4090/innisrush-bay-1831.md#how-the-newberry-sixth-can-be-identified-in-ireland).
+
 James Glasgow's will and the 1817 equity case strongly support Wilson as a son of
 James and Mary. Mary McCracken is strongly supported as Wilson's wife. Mary's
 1837 will gives Ruth one-seventh, Mariah one-sixth of the remainder, and the

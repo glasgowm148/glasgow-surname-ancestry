@@ -7,12 +7,34 @@ import hashlib
 from collections import Counter
 try:
     from tools.site_identity import SITE_NAME, page_title
+    from tools.publish_clean_urls import with_page_metadata
+    from tools.record_exports import record_rows
 except ModuleNotFoundError:
     from site_identity import SITE_NAME, page_title
+    from publish_clean_urls import with_page_metadata
+    from record_exports import record_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'www'
 STATISTICS_ARTIFACT = WEB / 'data/catalogue-statistics.json'
+
+
+def _chart_rows(path, *, people=False):
+    """Keep the chart fields and map points without retaining whole dossiers."""
+    if not path.exists():
+        return []
+    fields = {'id', 'catalogue_id', 'map_key', 'likely_living', 'family_root'}
+    if people:
+        fields.update({'name', 'first_names', 'last_names_at_birth', 'gender', 'birth',
+                       'birth_location', 'death_location', 'profile_ids', 'wikitree_urls', 'regions'})
+    result = []
+    for row in record_rows(path, people_metadata={} if people else None):
+        data = {key: row[key] for key in fields if key in row}
+        if people and row.get('records'):
+            data['records'] = [{'latitude': entry.get('latitude'), 'longitude': entry.get('longitude')}
+                               for entry in row['records']]
+        result.append(data)
+    return result
 
 
 def _statistics_markup() -> str:
@@ -137,8 +159,7 @@ def _familysearch_registry():
 def _birth_century_label(year):
     if not year:
         return "Unknown birth"
-    century = year // 100 + 1
-    return f"{century}{'st' if century == 21 else 'th'} century"
+    return f"{year // 100 * 100}s"
 
 
 def catalogue_coverage_panel(people=None, registry=None):
@@ -202,35 +223,61 @@ def catalogue_coverage_panel(people=None, registry=None):
         '<h3>Catalogue coverage</h3>'
         '<div class="statistics-metric-grid">' + metrics + '</div>'
         '<div class="statistics-generations-table-wrap"><table>'
-        '<caption>Catalogue people with WikiTree and FamilySearch identities, by birth century</caption>'
-        '<thead><tr><th scope="col">Birth century</th><th scope="col">People</th>'
+        '<caption>Catalogue people with WikiTree and FamilySearch identities, by birth period</caption>'
+        '<thead><tr><th scope="col">Birth period</th><th scope="col">People</th>'
         '<th scope="col">WikiTree ID</th><th scope="col">WikiTree missing</th>'
         '<th scope="col">FamilySearch ID</th><th scope="col">FamilySearch missing</th></tr></thead>'
         '<tbody>' + rows + '</tbody></table></div>'
         '<details class="statistics-panel-method"><summary>About this chart</summary>'
         '<p>People in the public research catalogue with a WikiTree or FamilySearch identity. '
-        'Century rows use the first recorded birth year; missing or unusable birth dates are shown separately. '
-        'Table percentages are within each birth century; the cards are shares of the whole catalogue. Missing counts are people without that identity.</p>'
+        'The first year shown, including an estimate or bound, determines the period. The 1800s cover 1800–1899. '
+        'Missing or unusable dates appear separately. Table percentages refer to each row. The cards cover the whole catalogue. '
+        'A missing ID means this catalogue has no link to that service.</p>'
         '</details></section>'
     )
 
 
+def refresh_vital_panels(people):
+    """Refresh the saved tables too when rebuilding from an older catalogue."""
+    path = WEB / 'data/catalogue-statistics.json'
+    if not people or not path.is_file():
+        return
+    try:
+        from tools.build_research_catalog import _birth_period_panel, _regional_pairs_panel
+        from tools.catalogue_location_regions import regional_pairs
+    except ModuleNotFoundError:
+        from build_research_catalog import _birth_period_panel, _regional_pairs_panel
+        from catalogue_location_regions import regional_pairs
+    artifact = json.loads(path.read_text(encoding='utf-8'))
+    markup = artifact['html']
+    for headings, panel in (
+        ('Birth centuries|Birth years by period', _birth_period_panel(people)),
+        ('Most common recorded migrations|Birth and death regions', _regional_pairs_panel(regional_pairs(people))),
+    ):
+        markup = re.sub(rf'<section class="statistics-panel"><h3>(?:{headings})</h3>.*?</section>',
+                        lambda _: panel, markup, flags=re.S)
+    if markup != artifact['html']:
+        artifact['html'] = markup
+        path.write_text(json.dumps(artifact, ensure_ascii=False) + '\n', encoding='utf-8')
+
+
 def enrich_panels(markup, people=None, index=None):
-    """Supply complete denominators and full migration flows to reader charts."""
+    """Supply complete denominators and all birth and death pairs to reader charts."""
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(markup, 'html.parser')
     people_path = WEB / 'data/people.json'
     if people is None:
-        people = json.loads(people_path.read_text())['people'] if people_path.exists() else []
+        people = _chart_rows(people_path, people=True)
     index_path = WEB / 'data/catalogue-search-index.json'
     if index is None:
-        index = json.loads(index_path.read_text()) if index_path.exists() else []
+        index = _chart_rows(index_path)
     ids = {
         'People by region': 'regions', 'Most frequent given names': 'given-names',
         'Surnames joined by marriage to Glasgow': 'married-surnames',
         'Largest exported family branches': 'family-branches',
         'Most frequent mapped places': 'mapped-places', 'Birth centuries': 'birth-centuries',
-        'Most common recorded migrations': 'migration',
+        'Most common recorded migrations': 'migration', 'Birth and death regions': 'migration',
+        'Birth years by period': 'birth-centuries',
     }
     for panel in soup.select('.statistics-panel'):
         title = panel.find('h3')
@@ -243,24 +290,28 @@ def enrich_panels(markup, people=None, index=None):
             panel['data-total'] = str(len(people))
         if name == 'Largest exported family branches' and index:
             panel['data-total'] = str(sum(bool(row.get('family_root')) for row in index))
-        if name == 'Most common recorded migrations':
-            panel['class'].append('statistics-migration-panel')
-            if people:
-                try:
-                    from tools.build_research_catalog import _broad_place
-                except ModuleNotFoundError:
-                    from build_research_catalog import _broad_place
-                flows = Counter()
-                for person in people:
-                    origin = _broad_place(person.get('birth_location', ''))
-                    destination = _broad_place(person.get('death_location', ''))
-                    if origin and destination and origin != destination:
-                        flows[(origin, destination)] += 1
+        if panel.get('id') in {'birth-centuries', 'migration'} and people:
+            # A targeted rebuild can start from an older statistics artifact. Keep
+            # its static table, interactive chart and overview on the same cohort.
+            try:
+                from tools.build_research_catalog import _birth_period_panel, _regional_pairs_panel
+                from tools.catalogue_location_regions import regional_pairs
+            except ModuleNotFoundError:
+                from build_research_catalog import _birth_period_panel, _regional_pairs_panel
+                from catalogue_location_regions import regional_pairs
+            if panel['id'] == 'migration':
+                pairs = regional_pairs(people)
+                updated = BeautifulSoup(_regional_pairs_panel(pairs), 'html.parser').section
+                updated['class'].append('statistics-migration-panel')
                 data = soup.new_tag('script', type='application/json')
                 data['class'] = 'statistics-migration-data'
                 data.string = json.dumps([[a, b, count] for (a, b), count in
-                                          sorted(flows.items(), key=lambda row: (-row[1], row[0]))])
-                panel.append(data)
+                                          sorted(pairs.items(), key=lambda row: (-row[1], row[0]))])
+                updated.append(data)
+            else:
+                updated = BeautifulSoup(_birth_period_panel(people), 'html.parser').section
+            updated['id'] = panel['id']
+            panel.replace_with(updated)
     return str(soup)
 
 
@@ -295,6 +346,9 @@ def chart_views(panels, summary=None, people=None, index=None):
         from statistics_journeys import render_journeys_story
     migration_script = soup.select_one('.statistics-migration-data')
     flows = json.loads(migration_script.string) if migration_script and migration_script.string else []
+    if summary and migration_script:
+        summary = re.sub(r'(<strong>)[\d,]+(</strong><span>Cross-region life courses</span>)',
+                         lambda match: f'{match[1]}{sum(row[2] for row in flows):,}{match[2]}', summary)
     branch_detail = panel('family-branches')
     if branch_detail:
         branch_detail = '<details class="statistics-story-details"><summary>Compare all exported family branches</summary>' + branch_detail + '</details>'
@@ -322,7 +376,7 @@ def chart_views(panels, summary=None, people=None, index=None):
     known = {'given-names', 'birth-centuries', 'regions', 'family-branches', 'mapped-places', 'married-surnames', 'migration'}
     views['places'] += ''.join(str(item) for item in all_panels if item.get('id') not in known)
     tabs = [('names', 'Overview', 'statistics-view-names'), ('coverage', 'Catalogue', 'statistics-view-coverage'), ('time', 'Generations', 'statistics-view-time'),
-            ('places', 'Places &amp; families', 'statistics-view-places'), ('journeys', 'Journeys', 'statistics-view-journeys')]
+            ('places', 'Places &amp; families', 'statistics-view-places'), ('journeys', 'Birth &amp; death regions', 'statistics-view-journeys')]
     nav = '<nav class="statistics-view-tabs" id="statistics-detail-title" aria-label="Explore statistics">' + ''.join(
         '<a id="statistics-tab-' + key + '" href="#' + anchor + '" data-statistics-view="' + key + '">' + label + '</a>'
         for key, label, anchor in tabs) + '</nav>'
@@ -377,9 +431,10 @@ def repair():
         'All surnames, all years and all genders across the public historical catalogue. '
         'This panel does not follow the pie-chart filters; the pie includes only people whose surname at birth was Glasgow.')
     people_path = WEB / 'data/people.json'
-    public_people = json.loads(people_path.read_text())['people'] if people_path.exists() else []
+    public_people = _chart_rows(people_path, people=True)
+    refresh_vital_panels(public_people)
     index_path = WEB / 'data/catalogue-search-index.json'
-    public_index = json.loads(index_path.read_text()) if index_path.exists() else []
+    public_index = _chart_rows(index_path)
     panels = enrich_panels(panels, public_people, public_index)
     current_summary = rebase_catalogue_links(_current_catalogue_summary() or summary.group(0))
     main = (
@@ -388,19 +443,21 @@ def repair():
         '<a class="statistics-about-link" href="/coverage/">About the collection <span aria-hidden="true">↗</span></a></header>'
         + chart_views(panels, current_summary, public_people, public_index) +
         '<details class="statistics-method statistics-page-method"><summary>About these statistics</summary>'
-        '<p>Counts describe the public historical catalogue and its documented associations. '
+        '<p>The people total counts catalogue entries. Some entries group several profiles, '
+        'and a profile can appear in more than one entry. '
         'A person can appear in more than one place or marriage-surname category, so those charts are not parts of a single whole. '
         '<a href="/coverage/">About the data</a> · <a href="/status/">Catalogue status</a></p><p>' +
         caution + '</p></details></main>'
     )
     shell = re.sub(r'<title>.*?</title>', lambda _: f'<title>{page_title("Statistics")}</title>', shell, count=1, flags=re.S)
-    shell = re.sub(r'<meta content="The Glasgow surname (?:archive|project):[^"]*" name="description"\s*/?>', '<meta content="Statistics from the public historical catalogue: places, names, branches and recorded movement." name="description">', shell, count=1)
-    shell = re.sub(r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>',
-                   '<link rel="canonical" href="https://glasgow.phenotype.dev/statistics/">', shell, count=1)
+    shell = with_page_metadata(shell, '/statistics/',
+                               'Explore names, branches, places and birth and death regions in the public historical catalogue.')
     shell = shell.replace('data-g-path="/research/index.html"', 'data-g-path="/statistics/index.html"')
     shell = shell.replace('<strong>Research</strong>', '<strong>Statistics</strong>', 1).replace('data-g-path="/research/index.html"', 'data-g-path="/statistics/index.html"')
     shell = re.sub(r'<nav class="v3-view-nav" aria-label="Section views">.*?</nav>', '', shell, count=1, flags=re.S)
-    shell = re.sub(r'<main class="r-main" id="main">.*?</main>', main, shell, count=1, flags=re.S)
+    shell, count = re.subn(r'<main\b[^>]*>.*?</main>', lambda _: main, shell, count=1, flags=re.S)
+    if not count:
+        raise RuntimeError('Statistics page requires a reader shell with a main section')
     try:
         from tools.repair_primary_navigation import repair_nav_only_page, repair_site_identity_page
     except ModuleNotFoundError:

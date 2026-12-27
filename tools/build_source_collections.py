@@ -585,12 +585,22 @@ def collection_sections(web):
     return out
 
 
+def _scottish_summary(page, name, summary):
+    """Restore reviewed summaries when the family builder replaced the whole page."""
+    pattern = rf'<!-- {re.escape(name)}:start -->.*?<!-- {re.escape(name)}:end -->'
+    result, count = re.subn(pattern, lambda _: summary, page, flags=re.S)
+    if count or re.search(rf'''\bid=["']{re.escape(name)}["']''', page):
+        return result
+    if '</main>' not in page:
+        raise ValueError('Scottish families page lacks main close')
+    return page.replace('</main>', summary + '</main>', 1)
+
+
 def move_branch_tables(web, data, sections):
     branch = web / 'branches/scottish-families/index.html'
     text = branch.read_text()
     for kind in ('births', 'marriages', 'deaths'):
         name = f'opr-{kind}-to-1700'
-        pattern = rf'<!-- {name}:start -->.*?<!-- {name}:end -->'
         route = f'{kind}/scotland/opr-to-1700'
         target = master_query(coll=route)
         ids = re.findall(r'\bid="([^"]+)"', sections[route])
@@ -611,11 +621,11 @@ def move_branch_tables(web, data, sections):
                           for ident, row_id in targets.items())
         conclusion = '<p>' + e(metadata.get('conclusion','')) + '</p>'
         replacement = f'<!-- {name}:start --><section id="{name}"><h2>Scottish parish {kind} through 1700</h2>{conclusion}<p>The reviewed index, profile assessments, source links and record limitations are now in <a href="{e(target, quote=True)}">the source list: {e(SPECIAL_COLLECTIONS[route][0])}</a>. These index entries remain subject to original-register and identity checks.</p>{aliases}</section><!-- {name}:end -->'
-        text = re.sub(pattern, lambda _: replacement, text, flags=re.S)
+        text = _scottish_summary(text, name, replacement)
     counts = Counter(r['status'] for r in data['rows'])
     aliases = ''.join(f'<span id="newspaper-{e(str(r["image_id"]))}" data-source-target="/sources/newspapers/#newspaper-{e(str(r["image_id"]))}"></span>' for r in data['rows'])
     replacement = f'<!-- early-newspapers:start --><section id="early-newspapers"><h2>Glasgow newspaper records for our studies</h2><p>{counts["confirmed surname"]} verified surname pages and {counts["place study"]} separately labelled place-study pages are organised in <a href="/sources/newspapers/">Sources: Newspapers</a>, with saved clippings, original-page links and profile assessments.</p><p>{e(data["conclusion"])}</p>{aliases}</section><!-- early-newspapers:end -->'
-    text = re.sub(r'<!-- early-newspapers:start -->.*?<!-- early-newspapers:end -->', lambda _: replacement, text, flags=re.S)
+    text = _scottish_summary(text, 'early-newspapers', replacement)
     redirect = '<script id="source-collection-aliases">(()=>{const follow=()=>{const node=document.getElementById(location.hash.slice(1));if(node?.dataset.sourceTarget&&location.protocol!=="file:")location.replace(node.dataset.sourceTarget)};addEventListener("hashchange",follow);follow()})();</script>'
     if 'id="source-collection-aliases"' not in text: text = text.replace('</body>', redirect + '</body>', 1)
     write(branch, text)
@@ -816,6 +826,11 @@ def subpage_redirects(rows, newspaper, sections):
     return redirects
 
 
+def collection_scripts() -> str:
+    """Bundle the master list and collection filters in their execution order."""
+    return Path(__file__).with_name('source_master.js').read_text() + '\n' + Path(__file__).with_name('source_collections.js').read_text() + '\n'
+
+
 def repair(web=None):
     web = web or WEB
     config = json.loads((INPUT / 'coverage.json').read_text())
@@ -846,7 +861,7 @@ def repair(web=None):
     master = master_extras(config, build_master_rows(web, rows, ROOT), rows, sections, web)
     stats['master'] += write(web / 'assets/sources/master-index.json', json.dumps(master, ensure_ascii=False, separators=(',', ':')) + '\n')
     css = Path(__file__).with_name('source_collections.css').read_text() + '\n'
-    js = Path(__file__).with_name('source_master.js').read_text() + '\n' + Path(__file__).with_name('source_collections.js').read_text() + '\n'
+    js = collection_scripts()
     stats['assets'] += write(web / 'assets/sources/collections.css', css)
     stats['assets'] += write(web / 'assets/sources/collections.js', js)
     cv, jv = sha256(css.encode()).hexdigest()[:10], sha256(js.encode()).hexdigest()[:10]

@@ -245,18 +245,34 @@ class Views:
                 result[old] = target
         return result
 
-    def _legacy_participants(self, row: dict[str, Any]) -> dict[str, Any]:
+    def _legacy_participants(self, row: dict[str, Any], current=None) -> dict[str, Any]:
         """Normalize only current participant fields; history/provenance untouched."""
-        if not self._merged_public:
+        aliases = self._merged_public
+        links = _extra(current).get("verified_profile_links") if current else None
+        if links:
+            for local, profile in links.items():
+                if not self.store.one(
+                    "SELECT 1 FROM external_id a JOIN external_id b ON a.entity_id=b.entity_id "
+                    "WHERE a.system='glasgow-local' AND a.status='current' AND a.value=? "
+                    "AND b.system='wikitree' AND b.status='current' AND b.verified=1 AND b.value=?",
+                    (local, profile),
+                ):
+                    raise ValueError(f"Unverified catalogue identity: {local} and {profile}")
+            aliases = {**aliases, **links}
+            row = dict(row)
+            for field in ("profile_names", "profile_urls"):
+                if isinstance(row.get(field), dict):
+                    row[field] = {links.get(k, k): v for k, v in row[field].items()}
+        if not aliases:
             return row
         row = dict(row)
         for key in ("subject_id", "relative_id"):
-            if row.get(key) in self._merged_public:
-                row[key] = self._merged_public[row[key]]
+            if row.get(key) in aliases:
+                row[key] = aliases[row[key]]
         if isinstance(row.get("people"), list):
-            row["people"] = [self._merged_public.get(x, x) for x in row["people"]]
+            row["people"] = [aliases.get(x, x) for x in row["people"]]
         if isinstance(row.get("perspectives"), dict):
-            row["perspectives"] = {self._merged_public.get(k, k): v for k, v in row["perspectives"].items()}
+            row["perspectives"] = {aliases.get(k, k): v for k, v in row["perspectives"].items()}
         return row
 
     def revisions(self, claim_id: str) -> list[dict[str, Any]]:
@@ -273,6 +289,13 @@ class Views:
         """A relationship claim made in the database after migration (not imported from a file)."""
         return claim["origin"] == "research" and not self.store.one(
             "SELECT 1 FROM import_origin WHERE entity_id=? LIMIT 1", (claim["id"],))
+
+    def reviewed_import(self, claim: dict[str, Any], revision: dict[str, Any]) -> bool:
+        """An imported link with no legacy assessment can acquire a public grade in place."""
+        return (claim.get("origin") == "imported" and claim.get("access") == "public"
+                and claim["publication_status"] == "approved" and not self.migrated(revision)
+                and revision.get("estimate_percent") is not None
+                and _extra(revision).get("publish_estimate") is True)
 
     def person(self, person_id: str) -> str:
         person_id = self._merged_entities.get(person_id, person_id)
@@ -295,12 +318,13 @@ class Views:
             current = revisions[-1] if revisions else None
             if "legacy" in extra:
                 row = dict(extra["legacy"])
-                row = self._legacy_participants(row)
+                row = self._legacy_participants(row, current)
                 if not self.migrated(current):
                     row.update(self.derived_assessment(revisions, row))
                 legacy.append((extra.get("legacy_index", 0), _legacy_wording(row, corrections)))
             elif current is not None and (
-                    ("legacy_estimates" not in extra and self.researched_here(claim))
+                    ("legacy_estimates" not in extra and (
+                        self.researched_here(claim) or self.reviewed_import(claim, current)))
                     or ("legacy_estimates" in extra
                         and claim["publication_status"] == "approved"
                         and not self.migrated(current))):
@@ -449,7 +473,7 @@ class Views:
                     legacy.append((index, projected))
                     continue
                 corrected = dict(row)
-                corrected = self._legacy_participants(corrected)
+                corrected = self._legacy_participants(corrected, current)
                 if row.get("percent") != percent:
                     history = list(row.get("assessment_history") or [])
                     history.append({"percent": row.get("percent"), "assessment_status": row.get("assessment_status"),
@@ -468,8 +492,15 @@ class Views:
                 corrected = _legacy_wording(corrected, corrections)
                 originals[id(corrected)] = row
                 legacy.append((index, corrected))
-            if not extra.get("legacy_estimates") and "legacy" not in extra and current is not None \
-                    and percent is not None and self.researched_here(claim):
+            # An imported, previously unrated pair has no estimate row to update.
+            # A reviewed assessment can explicitly publish its first estimate
+            # without inventing a historical rating or a second relationship.
+            if extra.get("legacy_estimates") or current is None or percent is None:
+                continue
+            publish_first = ("legacy" in extra and claim["publication_status"] == "approved"
+                             and not self.migrated(current) and _extra(current).get("publish_estimate") is True)
+            if publish_first or ("legacy" not in extra and (
+                    self.researched_here(claim) or self.reviewed_import(claim, current))):
                 child, relative = self.person(claim["subject_person_id"]), self.person(claim["object_person_id"])
                 aid = (self.store.one("SELECT value FROM external_id WHERE entity_id=? AND system='glasgow-assertion'",
                                       (claim["id"],)) or {}).get("value") or claim["id"]

@@ -19,7 +19,6 @@ FAMILIES = re.compile(r'<a\b(?=[^>]*\bhref="/branches/")[^>]*>.*?</a>', re.S)
 RECORDS = re.compile(r'<a\b(?=[^>]*\bhref="/(?:sources|records)/")[^>]*>.*?</a>', re.S)
 RESEARCH = re.compile(r'<a\b(?=[^>]*\bhref="/research/")[^>]*>.*?</a>', re.S)
 TRANSCRIPTIONS = re.compile(r'<a\b(?=[^>]*\bhref="/research/transcriptions/")[^>]*>.*?</a>', re.S)
-STATISTICS = re.compile(r'<a\b(?=[^>]*\bhref="/statistics/")[^>]*>.*?</a>', re.S)
 RESOURCES = re.compile(r'<a\b(?=[^>]*\bhref="/resources/")[^>]*>.*?</a>', re.S)
 # Map is a view of the Atlas and Timeline part of Y-DNA; their sidebar entries
 # live in those sections' submenus (tools/section_submenus.js).
@@ -43,9 +42,10 @@ PRIMARY_NAV_ITEMS = (
 SECTION_SUBMENU_ITEMS = {
     '/catalogue/': (
         ('/catalogue/', 'People search'),
+        ('/statistics/', 'Statistics'),
         ('/catalogue/?missingProfile=1#catalogue-filters', 'No WikiTree link'),
         ('/catalogue/?needsUpdate=1#catalogue-filters', 'WikiTree updates'),
-        ('/catalogue/#research-queue', 'Held &amp; pending research'),
+        ('/research/queue/', 'Held &amp; pending research'),
         ('/notables/', 'Notables'),
         ('/early-records/', 'Early records'),
     ),
@@ -80,7 +80,6 @@ SECTION_SUBMENU_ITEMS = {
         ('/about/', 'About this project'),
         ('/evidence/', 'How to read the evidence'),
         ('/coverage/', 'About the data'),
-        ('/statistics/', 'Statistics'),
         ('/data/', 'Data &amp; downloads'),
         ('/resources/', 'Resources'),
         ('/changes/', 'Change log'),
@@ -92,9 +91,10 @@ SECTION_SUBMENU_ITEMS = {
 SECTION_ROOTS = {
     'about': '/about/', 'changes': '/about/', 'coverage': '/about/', 'data': '/about/',
     'evidence': '/about/', 'feedback': '/about/', 'privacy': '/about/', 'resources': '/about/',
-    'statistics': '/about/', 'status': '/about/', 'sitemap': '/about/',
+    'status': '/about/', 'sitemap': '/about/',
     'branches': '/branches/',
     'catalogue': '/catalogue/', 'early-records': '/catalogue/', 'people': '/catalogue/', 'notables': '/catalogue/',
+    'statistics': '/catalogue/',
     'map': '/onetree/', 'onetree': '/onetree/', 'places': '/branches/',
     'dna': '/ydna/', 'timeline': '/ydna/', 'ydna': '/ydna/',
     'candidate-matches': '/research/', 'compare': '/research/', 'connections': '/research/',
@@ -236,6 +236,13 @@ def repair_site_identity_page(page: str, relative: Path) -> str:
             page = IN_MAIN_CRUMB.sub('', page)
     page = re.sub(r'<footer\b(?=[^>]*\bclass="g-footer")[^>]*>.*?</footer>',
                   lambda _: identity.footer_html(), page, flags=re.S)
+    if relative.as_posix() == 'catalogue/index.html' and '<footer' not in page:
+        page = page.replace('</main>', '</main>' + identity.footer_html(), 1)
+    if relative.as_posix() == 'people/early-bearers/index.html':
+        # This reader also exists one directory higher as early-bearers.html.
+        # The original relative paths otherwise resolve to /people/people/.
+        page = re.sub(r'((?:href|src)=["\'])(?:\.\./)+people/(?=catalogue\.css|external-links\.js)',
+                      r'\1/people/', page)
     return page
 
 
@@ -374,7 +381,10 @@ def repair_reader_shell_page(page: str, relative: Path, template: str | None = N
                     result, count=1, flags=re.I)
     canonical = re.search(r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>', page, re.I | re.S)
     if canonical:
-        result = re.sub(r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>', canonical[0], result, count=1, flags=re.I | re.S)
+        result, found = re.subn(r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>',
+                                lambda _: canonical[0], result, count=1, flags=re.I | re.S)
+        if not found:
+            result = result.replace('</head>', canonical[0] + '</head>', 1)
     # Preserve page-specific styling and behaviour, especially forms, filter
     # tables, JSON-LD and correction/release scripts.
     base_styles = []
@@ -542,8 +552,6 @@ def repair():
             return ""
 
         updated = SECTION_NAV.sub(sections, updated)
-        if relative.as_posix() == 'catalogue/index.html' and 'href="/changes/"' not in updated:
-            updated = updated.replace('</main>', '<p><a href="/changes/">Change log</a></p></main>', 1)
         if relative.as_posix() in {'status/index.html', 'status.html'} and 'class="g-nav-link" href="/research/"' not in updated:
             links = '<a class="g-nav-link" href="/research/">Research</a><a class="g-nav-link" href="/about/">About</a>'
             updated = updated.replace('</nav>', links + '</nav>', 1)

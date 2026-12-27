@@ -96,6 +96,26 @@ The deed does not give her birth date. No compatible profile survived the docume
         self.assertFalse((self.root / "www/data/people.json").exists())
 
 
+    def test_confirmed_space_destination_survives_targeted_rebuild(self):
+        receipt = self.root / 'research' / self.slug / 'catalogue-profile-link.json'
+        receipt.parent.mkdir()
+        url = 'https://www.wikitree.com/wiki/Space:Jane_Glasgow'
+        receipt.write_text(json.dumps(dict(catalogue_id=self.slug, free_space_url=url,
+                                           evidence_note='Same deed', matched_at='2026-12-14')))
+        module.apply_creations(self.root, [self.slug])
+        for file in ('data/people.json', 'data/catalogue-search-index.json'):
+            data = self.read(file)
+            row = (data if isinstance(data, list) else data['people'])[0]
+            self.assertTrue(row['has_wikitree_destination'])
+            self.assertFalse(row['missing_profile'] or row['pending_profile_creation'])
+            self.assertEqual(row['wikitree_free_space_url'], url)
+        dossier = self.read('people/' + self.slug + '.json')
+        self.assertEqual(dossier['wikitree_url'], url)
+        self.assertFalse(dossier.get('wikitree_update'))
+        page = (self.root / 'www/people' / (self.slug + '.html')).read_text()
+        self.assertIn(url, page)
+        self.assertNotIn('New WikiTree profile to create', page)
+
     def test_comparison_source_is_retained_without_becoming_a_personal_event(self):
         comparison=deepcopy(self.entry["records"][0])
         comparison.update(year="1600",filter_year=1600,attribution_scope="comparison",
@@ -150,6 +170,20 @@ The deed does not give her birth date. No compatible profile survived the docume
         self.assertEqual('/people/example-2.html', soup.select_one('#archived-documentary-account a')['href'])
         self.assertIsNotNone(soup.select_one(f'a[href="{self.url}"]'))
 
+    def test_targeted_retirement_of_workbench_alias_predating_the_queue(self):
+        old = "record-early-household-1637"
+        target = "Example-2"
+        web = self.root / "www"
+        (web / "people/example-2.html").write_text("Existing profile")
+        with patch.object(module, "native_creation_merges", return_value=({old: target}, {})):
+            result = module.apply_creations(self.root, [old])
+        self.assertEqual(0, result["count"])
+        self.assertEqual("example-2", self.read("people/" + old + ".json")["native_merge_redirect"])
+        with self.assertRaisesRegex(ValueError, "Unknown requested"):
+            module.reviewed_people(self.root, [old], merge_state=({}, {}))
+        with self.assertRaisesRegex(ValueError, "Unknown requested"):
+            module.reviewed_people(self.root, [old], merge_state=({old: self.slug}, {}))
+
     def test_native_merge_into_existing_profile_does_not_recreate_duplicate(self):
         web = self.root / 'www'
         target = 'Example-2'
@@ -180,13 +214,38 @@ The deed does not give her birth date. No compatible profile survived the docume
         self.assertNotIn('native_merge_redirect', self.read('people/' + self.slug + '.json'))
         self.assertEqual(self.slug, self.read('assets/research/record-index.json')[0]['p'])
 
+    def test_new_region_has_a_reader_page_and_a_browse_card_on_replay(self):
+        web = self.root / 'www'
+        regions = web / 'people/locations'
+        regions.mkdir()
+        template = regions / 'earlier.html'
+        original = ('<title>People associated with Earlier</title>'
+                    '<body class="g-unified" data-g-path="/people/locations/earlier.html">'
+                    '<main><p class="kicker">Browse by location</p><h1>Earlier</h1></main></body>')
+        template.write_text(original)
+        browse = web / 'people/index.html'
+        browse.write_text('<details class="browse-section"><summary><span>Browse by country or region</span>'
+                          '<small>0 regions</small></summary><div class="browse-grid"></div></details>')
+        self.entry['records'][0]['region'] = 'Scotland'
+        self.save()
+        module.apply_creations(self.root)
+        page = regions / 'scotland.html'
+        self.assertIn('People associated with Scotland', page.read_text())
+        self.assertIn('data-g-path="/people/locations/scotland.html"', page.read_text())
+        self.assertIn('/people/' + self.slug + '.html', page.read_text())
+        module.refresh_creation_statistics(self.root)
+        self.assertEqual(1, browse.read_text().count('/people/locations/scotland.html'))
+        self.assertIn('1 region</small>', browse.read_text())
+        self.assertEqual(original, template.read_text())
+
     def test_targeted_statistics_refreshes_hero_panels_and_artifact_preserving_shell(self):
         web = self.root / 'www'
         for relative in ('catalogue.html', 'catalogue/index.html', 'catalogue/advanced.html'):
             path = web / relative
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text('<main><section class="catalogue-hero"><p class="lede">Search 9 people.</p>'
-                '<strong id="catalogue-total">9</strong></section><section id="statistics">Old counts</section>'
+            path.write_text('<main><section class="catalogue-hero"><p class="lede">Search historical people.</p>'
+                '<a class="browse-card" href="?missingProfile=1"><span>9 documentary identities without confirmed destinations</span></a>'
+                '</section><section id="statistics">Old counts</section>'
                 '<section id="catalogue-search-panel">Keep search controls</section></main>')
         stats = web / 'statistics/index.html'
         stats.parent.mkdir(parents=True)
@@ -197,15 +256,16 @@ The deed does not give her birth date. No compatible profile survived the docume
         module.apply_creations(self.root)
         for relative in ('catalogue.html', 'catalogue/index.html', 'catalogue/advanced.html'):
             soup = BeautifulSoup((web / relative).read_text(), 'html.parser')
-            self.assertIn('Search 1 historical people', soup.select_one('.lede').text)
-            self.assertEqual('1', soup.select_one('#catalogue-total').text)
+            self.assertEqual('Search historical people.', soup.select_one('.lede').text)
+            self.assertIsNone(soup.select_one('#catalogue-total'))
+            self.assertTrue(soup.select_one('.browse-card span').text.startswith('1 documentary identities'))
             self.assertIn('catalogue-statistics-compact', soup.select_one('#statistics')['class'])
             self.assertEqual('Keep search controls', soup.select_one('#catalogue-search-panel').text)
         self.assertIn('Keep statistics layout', stats.read_text())
         self.assertNotIn('>Old<', stats.read_text())
         artifact = BeautifulSoup(self.read('data/catalogue-statistics.json')['html'], 'html.parser')
         self.assertEqual('1', artifact.select_one('.statistics-summary strong').text)
-        mapped_label = artifact.find('span', string='Mapped records')
+        mapped_label = artifact.find('span', string='Record entries')
         self.assertEqual('2', mapped_label.find_previous_sibling('strong').text)
 
     def test_retired_context_removes_search_identity_preserves_record_event_rows(self):
@@ -218,6 +278,8 @@ The deed does not give her birth date. No compatible profile survived the docume
             'assets/v3/search-people.json': [[old, 'Old'], [current, 'Current']],
             'assets/v3/people-quick.json': [[old, 'Old'], [current, 'Current']],
             'assets/v3/registry-packed.json': {'fields': ['name', 'slug'], 'rows': [['Old', old], ['Current', current]]},
+            'data/records-index.json': [{'record_id': 'record-1', 'catalogue_id': old,
+                                        'catalogue_url': f'https://glasgow.phenotype.dev/people/{old}.html'}],
             'assets/research/record-index.json': [{'id': 'record-1', 'p': old, 'title': 'Original wording'}],
             'assets/research/event-index.json': [{'p': old, 'participants': [{'id': old, 'role': 'father'}]}],
         }
@@ -232,11 +294,15 @@ The deed does not give her birth date. No compatible profile survived the docume
         record = self.read('assets/research/record-index.json')[0]
         self.assertEqual(('record-1', current, 'Original wording'), (record['id'], record['p'], record['title']))
         self.assertEqual(old, record['native_merge_original_person'])
+        full = self.read('data/records-index.json')[0]
+        self.assertEqual(current, full['catalogue_id'])
+        self.assertEqual(f'https://glasgow.phenotype.dev/people/{current}.html', full['catalogue_url'])
         participant = self.read('assets/research/event-index.json')[0]['participants'][0]
         self.assertEqual(current, participant['id'])
         self.assertEqual(old, participant['native_merge_original_id'])
         self.assertIn(current, self.read('assets/research/people/' + old + '.json')['redirect_to'])
         module.retire_creation_context(web, {}, restored={old})
+        self.assertEqual(fixtures['data/records-index.json'], self.read('data/records-index.json'))
         self.assertEqual(old, self.read('assets/research/record-index.json')[0]['p'])
         self.assertEqual(old, self.read('assets/research/event-index.json')[0]['participants'][0]['id'])
 
@@ -593,7 +659,7 @@ The deed does not give her birth date. No compatible profile survived the docume
         path.write_text('window.GlasgowRoutes={"glasgow-1521":"glasgow-1521"}' + suffix)
         module.apply_creations(self.root)
         text = path.read_text()
-        routes, _ = json.JSONDecoder().raw_decode(text[len('window.GlasgowRoutes='):])
+        routes, _ = module.read_routes(text)
         self.assertEqual(routes[self.slug], self.slug)
         self.assertEqual(routes['glasgow-1521'], 'glasgow-1521')
         self.assertTrue(text.endswith(suffix))
@@ -628,7 +694,7 @@ The deed does not give her birth date. No compatible profile survived the docume
             'evidence_note': 'This mapping is limited to the first deed.',
         }}}))
         module.apply_creations(self.root)
-        routes, _ = json.JSONDecoder().raw_decode(path.read_text().removeprefix('window.GlasgowRoutes='))
+        routes, _ = module.read_routes(path.read_text())
         self.assertEqual(self.slug, routes[self.slug])
         self.assertTrue((self.root / f'www/people/{self.slug}.html').is_file())
 

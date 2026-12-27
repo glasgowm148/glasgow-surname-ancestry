@@ -18,7 +18,13 @@
 - **Status:** resolved to the profile created from this exact record; do not
   create another person
 
-## Paste-ready biography
+## Surname review, 27 December 2026
+
+The [FreeREG entry](https://www.freereg.org.uk/search_records/6847b5458655745405dcb653/robertus-stephens-burial-norfolk-holkham-1560-03-23) calls a Robert at this church on the same day Stephens. The [comparison](../ancestry-connections/earliest-isolated-profiles-2026-12-27.md) explains why the manuscript needs checking before deciding whether the names refer to the same man. The existing profile matches the Findmypast citation exactly. That match is unchanged.
+
+The [complete proposed biography](holkham-2026-12-27.wiki) retains the live text and adds this evidence. The text below is the historical draft.
+
+## Earlier biography
 
 == Biography ==
 

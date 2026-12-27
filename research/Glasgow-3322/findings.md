@@ -4,6 +4,8 @@ Last updated: 17 October 2026
 
 ## Current conclusion
 
+Reviewed 2026-12-14. Two deeds distinguish Daniel Glasgow junior of Moyock from his father. Daniel junior witnessed the Miller instruments on 15 and 16 September 1714 and joined his parents, Daniel and Mary, in acknowledging the Nicholls conveyance on 17 September. The [Nicholls conveyance](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9PX-XZZZ) identifies [his son Daniel](/people/glasgow-4527.html) explicitly. The eighty acres at Richford Swamp came through John Gamon, father of Mary. The Miller transaction concerned a different hundred acres. Daniel junior was probably born before 1694, assuming he was at least 21 when he joined his parents in conveying the land in September 1714. Neither deed states his age. Moyock is an estimate from his residence. The other Daniel account records Mary as his wife and a death in 1712. The attached Mary account gives a death in 1699, although the named mother acknowledged the deed in 1714. Neither unsourced date resolves the family.
+
 12 November 2026: a newly inspected 1736 Northwest River boundary names Daniel Glasgow junior; the 1737 assignment original is also checked. Neither supplies William’s parentage. See the original-deed review below.
 
 New title leads reviewed 4 November 2026: the 1737 White-to-Daniel assignment and 1768 Daniel boundary are unselected identity comparisons, not parent clauses. Existing father ratings remain unchanged; see the dated title-lead section below.

@@ -138,7 +138,7 @@ def home_page(page, health=None):
     example = re.sub(r'<section[^>]*>', '<section class="v3-feature" id="research-example" aria-labelledby="research-example-title">', example, count=1)
     example = replace_block(example, r'<span class="r-kicker">.*?</span>', '<span class="r-kicker">A question we are investigating · County Antrim</span>')
     example = replace_block(example, r'<h2[^>]*>.*?</h2>', '<h2 id="research-example-title">Who were Alexander Glasgow’s parents?</h2>')
-    example = replace_block(example, r'<p>.*?</p>', '<p>Alexander lived at Lisnagaver in County Antrim. Census returns and his children’s marriage records help trace his household. His parentage still needs proof. Read the findings, the source references and the next records to check.</p>')
+    example = replace_block(example, r'<p>.*?</p>', '<p>Alexander lived at Lisnagaver in County Antrim. Census returns and his children’s marriage records help trace his household. His parentage still needs proof.</p>')
     example = example.replace('Explore the main research questions', 'See all open questions').replace('Follow Alexander’s evidence', 'Read Alexander’s research').replace('Read the shared sources', 'Find his source records').replace('The leading Gortahar death identification', 'Probable death at Gortahar')
     example = replace_block(example, r'<div class="r-actions">.*?</div>',
                             '<div class="r-actions"><a class="r-button primary" href="/people/glasgow-951.html">Read Alexander’s research →</a>'
@@ -175,15 +175,6 @@ def home_page(page, health=None):
         page = page.replace(old, new)
     page = re.sub(r'<title>.*?</title>', lambda _: f'<title>{identity.page_title("Glasgow family history")}</title>', page, count=1)
     page = page.replace('<strong>Overview</strong>', '<strong>Home</strong>')
-    # Older repairs can append the study-map initializer repeatedly.
-    seen = set()
-    def single_script(match):
-        source = match[1].split('?')[0]
-        if source in seen:
-            return ''
-        seen.add(source)
-        return match[0]
-    page = re.sub(r'<script\b[^>]*src="([^"]*branches-directory\.js[^\"]*)"[^>]*>\s*</script>', single_script, page)
     return page
 
 
@@ -202,7 +193,7 @@ def about_page(page, health=None):
         # One set of totals (S3-07): the same health.json counts as status and statistics.
         people, records, places = headline_totals(health)
         page = re.sub(r'(<td>Research catalogue</td><td>)[^<]+(</td>)',
-                      lambda m: f'{m[1]}{people:,} people · {records:,} record entries linked to people · {places:,} places{m[2]}',
+                      lambda m: f'{m[1]}{people:,} people · {records:,} record entries · {places:,} places{m[2]}',
                       page, count=1)
     return re.sub(r'<title>.*?</title>', lambda _: f'<title>{identity.page_title("About this research")}</title>', page, count=1)
 
@@ -220,7 +211,7 @@ def coverage_totals(page, health):
                  if tree else '')
     strip = ('<div class="r-grid2 r-section">'
              f'<div><strong class="r-coverage-number">{people:,}</strong><p>People in the index</p></div>'
-             f'<div><strong class="r-coverage-number">{records:,}</strong><p>Record entries linked to people</p></div>'
+             f'<div><strong class="r-coverage-number">{records:,}</strong><p>Record entries</p></div>'
              f'<div><strong class="r-coverage-number">{places:,}</strong><p>Places</p></div>' + tree_card + '</div>')
     page = re.sub(r'<div class="r-grid2 r-section">(?:<div><strong class="r-coverage-number">.*?</p></div>){3,4}</div>',
                   lambda _: strip, page, count=1, flags=re.S)
@@ -231,13 +222,12 @@ def coverage_totals(page, health):
         mapped = mapped or re.search(r'of which <strong>([\d,]+)</strong> matched', section[1])
         geo = re.search(r'<strong>([\d,]+)</strong> associations with a matched supplied coordinate\. The other <strong>([\d,]+)</strong>', section[1])
         geo = geo or re.search(r'<strong>([\d,]+)</strong> record entries had a matched location; the other <strong>([\d,]+)</strong>', section[1])
-        body = (f'<p>The people index contains <strong>{people:,} people</strong>, the same total shown on About, '
-                f'Catalogue status and Statistics (catalogue compiled {escape(reader_date(health.get("generated")))}). '
-                'The Source Library has a separate collected-reference total because references and person–record '
-                'entries are different units: one document may produce several entries, and several references may '
-                'describe the same document. '
-                'The family tree is compiled separately and counts WikiTree profiles rather than index entries: '
-                f'when it was last counted, on {TREE_COUNT_DATE}, it held <strong>{tree[1]} public profile IDs</strong>'
+        body = (f'<p>The people index contains <strong>{people:,} entries</strong> in the catalogue compiled '
+                f'on {escape(reader_date(health.get("generated")))}. Some entries group several profiles. '
+                'A profile can also appear in more than one entry, so the number of distinct people may differ.</p>'
+                '<p>One document can support several record entries, and several references in the Source Library '
+                'can describe the same document.</p>'
+                f'<p>On {TREE_COUNT_DATE} the family tree held <strong>{tree[1]} public profile IDs</strong>'
                 + (f', of which <strong>{mapped[1]}</strong> matched index entries' if mapped else '')
                 + '. Combined source entries and records without a public profile remain separately addressable.</p>'
                 + ''.join(kept)
@@ -288,11 +278,10 @@ def coverage_page(page, health=None):
     return page
 
 
-def repair():
+def repair(*, introductions_only=False):
     changed = Counter()
-    # Person regeneration also rebuilds its shell. Keep its WikiTree action,
-    # Latest research link and shared footer before applying reader wording.
-    changed.update(repair_navigation())
+    if not introductions_only:
+        changed.update(repair_navigation())
 
     def write(path, content):
         if not path.exists() or path.read_text() != content:
@@ -318,9 +307,12 @@ def repair():
     path = WEB / 'research/index.html'
     page = replace_block(path.read_text(), r'<header class="v3-page-head">.*?</header>',
                          '<header class="v3-page-head"><span class="r-kicker">Research in progress</span><h1>Questions we are working on</h1>'
-                         '<p>These are the family relationships and identities we are still investigating. Each question links to the evidence collected so far, our current conclusion and the records still needed.</p></header>')
+                         '<p>Each question links to the evidence, our current conclusion and the records we still need.</p></header>')
     page = re.sub(r'<title>.*?</title>', lambda _: f'<title>{identity.page_title("Research questions")}</title>', page, count=1)
     write(path, page)
+    if introductions_only:
+        return changed
+
     path = WEB / 'coverage/index.html'
     write(path, coverage_page(path.read_text(), health))
     path = WEB / 'onetree/index.html'
@@ -340,10 +332,7 @@ def repair():
         page = path.read_text()
         match = re.search(r'<section class="catalogue-hero[^\"]*">.*?</section>', page, re.S)
         if match:
-            total = re.search(r'Search ([\d,]+) historical people', match[0])
-            if not total:
-                raise ValueError(f'Catalogue count missing in {relative}')
-            page = page.replace(match[0], hero_html(int(total[1].replace(',', ''))), 1)
+            page = page.replace(match[0], hero_html(), 1)
             page = compact_statistics(page)
             page = re.sub(r'<title>.*?</title>', lambda _: f'<title>{identity.page_title("Find a person")}</title>', page, count=1)
             page = re.sub(r'(<div class="g-crumbs">.*?<strong>).*?(</strong>)', r'\1Find a person\2', page, count=1, flags=re.S)

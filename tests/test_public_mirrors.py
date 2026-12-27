@@ -8,6 +8,15 @@ class PublicMirrorTests(unittest.TestCase):
     def setUp(self):
         self.policy = PublicPrivacy({"Example-200": {"BirthDate": "2000-01-01"}})
 
+    def test_privacy_projection_preserves_the_single_existing_managed_block(self):
+        from tools.site_analytics import analytics_current, with_analytics
+        raw = '<html><head><title>Public</title></head><body><p>Example-200</p></body></html>'
+        first = project_html(with_analytics(raw), self.policy)
+        self.assertNotIn('Example-200', first)
+        self.assertTrue(analytics_current(first))
+        self.assertEqual(project_html(first, self.policy), first)
+        self.assertNotIn('site-analytics', project_html(raw, self.policy))
+
     def test_cached_html_withholds_name_beside_private_url_and_embedded_json(self):
         raw = '<p>Historic account</p><p>Private Name <a href="https://www.wikitree.com/wiki/Example-200">Example-200</a></p><script type="application/json">' + json.dumps({"relations": [{"id": "Example-200", "name": "Private Name"}]}) + '</script>'
         rendered = project_html(raw, self.policy)

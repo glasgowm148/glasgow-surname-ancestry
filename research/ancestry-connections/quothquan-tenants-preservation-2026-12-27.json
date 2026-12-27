@@ -1,0 +1,46 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Trace the shared court lists, the 1560 sasine and the later families associated with the weaver.",
+  "profiles": {
+    "Glasgow-4531": {
+      "current_sha256": "19a1df16135f7187945341022e905d25836890673a600af4c39586189541d877",
+      "proposed_sha256": "9cde1ad6796fc4c108ec35e833c8783b6440579b159135e80b89356df3612eae",
+      "public_read_sha256": "19a1df16135f7187945341022e905d25836890673a600af4c39586189541d877",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-4531/quothquan-tenants-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Identify the twelve recurring names in the Carnwath court lists and the 44 acres at Newmains in the deed of 1560.",
+      "capture_sources": 3,
+      "checked_public_sources": 3,
+      "proposed_sources": 4
+    },
+    "Glasgow-4528": {
+      "current_sha256": "d4963c8c7215f425b6f40cbcca527d7737b0a34a581af929876fb4834a58638d",
+      "proposed_sha256": "9db7dc623b75f235bc1bcdd2fd117ee53aaaa37d5464697562df3c41d1c1d702",
+      "public_read_sha256": "d4963c8c7215f425b6f40cbcca527d7737b0a34a581af929876fb4834a58638d",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-4528/quothquan-tenants-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Identify the twelve recurring names in the Carnwath court lists and the 44 acres at Newmains in the deed of 1560.",
+      "capture_sources": 2,
+      "checked_public_sources": 2,
+      "proposed_sources": 3
+    },
+    "Glasgow-3910": {
+      "current_sha256": "3550180b2f9dc8775820e8cc536ea1b17c583570717d377d291a678ed66ba290",
+      "proposed_sha256": "0fc65baf2d27d7c8061d8f4d7c695ba75ee2e7cf18b1552244f8f3ffe65bf82e",
+      "public_read_sha256": "3550180b2f9dc8775820e8cc536ea1b17c583570717d377d291a678ed66ba290",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3910/quothquan-tenants-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the existing biography, sources and qualifications. Distinguish the Biggar Kello and Threipland marriage from James’s own household and trace the earlier Newmains association.",
+      "capture_sources": 7,
+      "checked_public_sources": 7,
+      "proposed_sources": 9
+    }
+  }
+}

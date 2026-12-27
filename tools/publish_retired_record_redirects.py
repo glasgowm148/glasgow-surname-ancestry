@@ -126,7 +126,153 @@ def publish_verified_legacy_routes(root: Path = ROOT) -> int:
     return written
 
 
+def bookmark_issues(web: Path) -> list[str]:
+    """Check public bookmarks even when the last inbound link was retired."""
+    listed = web.parent / PUBLISHED
+    verified = web.parent / VERIFIED_ALIASES
+    published = set(json.loads(listed.read_text())['published']) if listed.is_file() else set()
+    aliases = json.loads(verified.read_text())['aliases'] if verified.is_file() else {}
+    issues = []
+    for old in sorted(published | aliases.keys()):
+        page = web / 'people' / f'{old}.html'
+        if not page.is_file():
+            issues.append(f'Missing published bookmark: {page.name}')
+            continue
+        # A restored dossier or a retained evidence archive can replace a redirect.
+        with page.open(encoding='utf-8') as handle:
+            head = handle.read(8192).split('</head>', 1)[0]
+        if 'http-equiv="refresh"' not in head:
+            if not page.with_suffix('.json').is_file():
+                issues.append(f'Bookmark without a redirect or dossier: {page.name}')
+            continue
+        match = re.search(r'content="0; url=([\w-]+)\.html"', head)
+        if (not match or match[1] == old or (old in aliases and match[1] != aliases[old])
+                or not (page.parent / f'{match[1]}.html').is_file()):
+            issues.append(f'Invalid bookmark destination: {page.name}')
+    return issues
+
+
+MERGED_BLOCK = re.compile(r'<!-- merged-findings:start -->.*?<!-- merged-findings:end -->', re.S)
+ARCHIVE_OPEN = re.compile(r'<details\b(?=[^>]*\bid="archive-tools")[^>]*>.*?<div class="archive-body">', re.S)
+
+
+def archived_findings_html(old, findings, survivor):
+    """Render earlier notes in the existing archive, outside current conclusions and actions."""
+    from tools.repair_person_hierarchy import _finding_entries, _safe_markdown_html, _wrap_tables
+    entries = _finding_entries(old, {'research_findings': findings})
+    if not entries:
+        return ''
+    blocks = [f'<details id="merged-notes-{escape(old)}"><summary>Research before the entries were merged</summary>'
+              '<div class="archive-copy"><p>These notes came from an earlier catalogue entry. '
+              'Its conclusions and proposed changes may be out of date. See the current profile for the latest assessment.</p>']
+    for entry in entries:
+        title = entry['title']
+        if title.casefold() == 'current conclusion':
+            title = 'Conclusion at the time'
+        rendered = _wrap_tables(_safe_markdown_html(
+            entry['markdown'], entry['base_url'], current_page=f'/people/{survivor}.html'))
+        blocks.append(f'<details id="{entry["anchor"]}"><summary>{escape(title)}</summary>'
+                      f'<div class="archive-copy">{rendered}</div></details>')
+    return ''.join(blocks) + '</div></details>'
+
+
+def merged_accounts(root, web, active):
+    """A current workbench decision and its published redirect must agree."""
+    from tools.queue_catalogue_creations import native_creation_merges
+    merges, _ = native_creation_merges(root)
+    confirmed = {}
+    for old, survivor in merges.items():
+        target = survivor.casefold()
+        if (old in active or target not in active or not re.fullmatch(r'record-[a-z0-9_-]+', old)
+                or not re.fullmatch(r'[a-z0-9_-]+', target)):
+            continue
+        site = web / 'people'
+        path = site / (old + '.json')
+        if not (path.is_file() and path.with_suffix('.html').is_file() and (site / (target + '.html')).is_file()):
+            continue
+        receipt = json.loads(path.read_text())
+        if (receipt.get('id') == old and receipt.get('native_merge_redirect') == target
+                and receipt.get('redirect_to') == f'/people/{target}.json'):
+            confirmed[old] = target
+    return confirmed
+
+
+def publish_merged_findings(root=ROOT, *, web=None, policy=None, only=None):
+    """Keep notes from retired accounts accessible without reviving an old identity."""
+    from tools import build_research_catalog as catalogue
+    from tools.project_paths import atomic_write_text
+    from tools.public_privacy import from_sources
+    from tools.record_exports import record_rows
+
+    web = web or root / 'www'
+    index = web / 'data/people-index.json'
+    if not index.is_file() or not (root / 'genealogy.toml').is_file():
+        return 0
+    active = {row['catalogue_id'] for row in record_rows(index) if row.get('catalogue_id')}
+    merged = merged_accounts(root, web, active)
+    cases_path = root / 'data/wikitree/research-catalogue-cases.json'
+    cases = json.loads(cases_path.read_text()).get('cases', {}) if cases_path.exists() else {}
+    site = web / 'people'
+    updates = {}
+    blocks = {}
+    # Rebuild the complete archive for each affected survivor, including when
+    # several separately researched drafts have moved to the same person.
+    for old, target in sorted(merged.items()):
+        if only is not None and target not in only:
+            continue
+        path = site / (old + '.json')
+        receipt = json.loads(path.read_text())
+        excluded = {'internal', 'withheld', 'covered'}
+        findings = [] if cases.get(old, {}).get('status') in excluded else [
+            item for item in catalogue._load_research_findings([old])
+            if cases.get(item['profile_id'], {}).get('status') not in excluded]
+        if findings:
+            if policy is None:
+                policy = from_sources()
+            findings = policy.project(findings)
+        if not findings and not receipt.get('research_findings'):
+            continue
+        if findings != receipt.get('research_findings', []):
+            # Leave the original superseded_documentary_account intact. These
+            # are the current public sections for this source, just as on a dossier.
+            receipt['research_findings'] = findings
+            updates[path] = json.dumps(receipt, ensure_ascii=False, separators=(',', ':')) + '\n'
+        if findings:
+            block = archived_findings_html(old, findings, target)
+            if policy.contains_private_id(block):
+                raise ValueError(f'Withheld identifier in earlier findings for {old}')
+            blocks.setdefault(target, []).append(block)
+
+    # Remove stale blocks on reversal or reassignment. Never replace any
+    # existing part of the survivor's current research or editorial copy.
+    targets = set(only) & active if only is not None else active
+    for target in sorted(targets):
+        if not re.fullmatch(r'[a-z0-9_-]+', target):
+            continue
+        path = site / (target + '.html')
+        if not path.is_file():
+            continue
+        raw = path.read_bytes()
+        if target not in blocks and b'<!-- merged-findings:start -->' not in raw:
+            continue
+        original = raw.decode('utf-8')
+        page = MERGED_BLOCK.sub('', original)
+        if target in blocks:
+            opening = ARCHIVE_OPEN.search(page)
+            if not opening:
+                raise ValueError(f'No original notes archive for {target}')
+            block = '<!-- merged-findings:start -->' + ''.join(blocks[target]) + '<!-- merged-findings:end -->'
+            page = page[:opening.end()] + block + page[opening.end():]
+        if page != original:
+            updates[path] = page
+    for path, text in updates.items():
+        atomic_write_text(path, text)
+    return len(updates)
+
+
 def publish(root: Path = ROOT) -> int:
+    from tools.site_analytics import with_analytics
+
     site = root / "www" / "people"
     people = root / "www" / "data" / "people.json"
     current = {row.get("catalogue_id") for row in json.loads(people.read_text(encoding="utf-8"))["people"]} \
@@ -144,11 +290,21 @@ def publish(root: Path = ROOT) -> int:
                 continue
             if alias_name == old and old not in published and not (site / f"{old}.html").is_file():
                 continue   # never had a public URL: nothing to keep
-            page = redirect_page(alias_name, new)
             alias = site / f"{alias_name}.html"
+            # A reviewed archive keeps the original evidence and links forward.
+            # Replace it only when the surviving identity has changed.
+            metadata = alias.with_suffix(".json")
+            if alias.is_file() and metadata.is_file():
+                account = json.loads(metadata.read_text(encoding="utf-8"))
+                if (account.get("native_merge_redirect") == new.lower()
+                        and account.get("superseded_documentary_account")
+                        and 'id="archived-documentary-account"' in alias.read_text(encoding="utf-8")):
+                    continue
+            page = with_analytics(redirect_page(alias_name, new))
             if not alias.exists() or alias.read_text(encoding="utf-8") != page:
                 alias.write_text(page, encoding="utf-8")
                 written += 1
+    publish_merged_findings(root)
     return written + publish_verified_legacy_routes(root)
 
 

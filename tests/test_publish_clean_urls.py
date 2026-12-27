@@ -8,6 +8,40 @@ from tools.publish_clean_urls import publish_clean_urls
 
 
 class PublishCleanUrlsTest(unittest.TestCase):
+    def test_catalogue_refresh_keeps_the_shared_rail_and_current_search(self):
+        with tempfile.TemporaryDirectory() as directory:
+            web = Path(directory)
+            (web / 'resources').mkdir()
+            (web / 'resources/index.html').write_text(
+                '<html><head><title>Resources</title></head><body><aside id="g-navigation">'
+                '<nav class="g-nav"></nav></aside><main>Resources</main></body></html>')
+            (web / 'catalogue.html').write_text(
+                '<html><head></head><body><main><a href="people/example.html">Ada</a></main>'
+                '<script defer src="people/search.js?v=abc"></script></body></html>')
+            (web / 'status.html').write_text(
+                '<html><head></head><body><main><h1>Catalogue status</h1><p>Current totals</p></main></body></html>')
+            for route in ("changes", "feedback"):
+                (web / f'{route}.html').write_text(
+                    f'<html><head></head><body><main>{route}</main><script id="{route}-context"></script></body></html>')
+            publish_clean_urls(web)
+            for route in ("changes", "feedback"):
+                shell = (web / route / 'index.html').read_text()
+                self.assertIn('href="/about/" aria-current="page"', shell)
+                self.assertEqual(shell.count(f'id="{route}-context"'), 1)
+            status = (web / 'status/index.html').read_text()
+            self.assertIn('data-g-path="/status/index.html"', status)
+            self.assertIn('Current totals', status)
+            self.assertEqual(status.count('id="g-navigation"'), 1)
+            page = web / 'catalogue/index.html'
+            first = page.read_text()
+            self.assertIn('href="/catalogue/" aria-current="page"', first)
+            self.assertIn('href="/people/example.html"', first)
+            self.assertIn('src="/people/search.js?v=abc"', first)
+            self.assertEqual(first.count('id="g-navigation"'), 1)
+            publish_clean_urls(web)
+            self.assertEqual(first, page.read_text())
+
+
     def test_normalized_redirect_is_replaced_and_existing_readers_keep_their_route(self):
         with tempfile.TemporaryDirectory() as directory:
             web = Path(directory)
@@ -45,6 +79,18 @@ class PublishCleanUrlsTest(unittest.TestCase):
             self.assertIn('data-local-file-links', clean)
             self.assertIn('href="index.html"', clean)
             self.assertIn("/catalogue.html  /catalogue  301", (web / "_redirects").read_text(encoding="utf-8"))
+
+    def test_clean_timeline_keeps_anchor_and_skip_links_on_the_same_document(self):
+        from tools.publish_clean_urls import _with_base
+        source = ('<head><base href="../"/><script data-local-file-links="">obsolete()</script></head>'
+                  '<a href="#main">Skip</a><a href="#R-U106">Timeline</a>')
+        first = _with_base(source, '/timeline')
+        self.assertEqual(first, _with_base(first, '/timeline'))
+        self.assertEqual(first.count('data-local-file-links'), 1)
+        self.assertNotIn('obsolete', first)
+        self.assertIn('location.href.split("#")[0]+h', first)
+        self.assertIn('href="#R-U106"', first)
+        self.assertIn('href="#main"', first)
 
     def test_root_index_stays_open_and_keeps_local_links_under_file_scheme(self):
         with tempfile.TemporaryDirectory() as directory:

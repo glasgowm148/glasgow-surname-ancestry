@@ -30,6 +30,10 @@ class ReaderGuidanceTests(unittest.TestCase):
         self.assertEqual(revised, guidance.home_page(revised))
         soup = BeautifulSoup(revised, 'html.parser')
         self.assertEqual(1, len(soup.select('.reader-start')))
+        self.assertIn('Imported / unassessed', soup.select_one('.reader-start').get_text())
+        self.assertEqual(['/catalogue/', '/branches/', '/records/'],
+                         [a['href'] for a in soup.select('.reader-way')])
+        self.assertEqual(1, len(soup.select('link[href*="branches-directory.css"]')))
         self.assertEqual(1, len(soup.select('#study-map')))
         self.assertEqual(1, len(soup.select('#r-home-canopy')))
         self.assertEqual(1, len(soup.select('script[src*="branches-directory.js"]')))

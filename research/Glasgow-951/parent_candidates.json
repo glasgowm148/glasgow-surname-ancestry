@@ -210,15 +210,23 @@
   },
   {
     "id": "father-john-lisnagaver-branch",
-    "candidate": "John Glasgow, farmer: recorded father of John-867 and probable father of Alexander-951",
+    "candidate": "John Glasgow, farmer, recorded father of John and inferred father of Alexander",
     "person_ids": [
       "Glasgow-4090"
     ],
     "state": "working",
-    "assessment": "John Glasgow, farmer, remains Alexander’s probable father after the 29 September independent tests. John-867’s 1846 marriage names him; Nancy’s reconstructed sibling group and recorded Glasgow birth surnames favour common fatherhood. Alexander’s own father is not directly named. A mother marrying two Glasgow men remains an unsupported alternative, and the Desertoghill identity is a separate unproved step.",
-    "supports": "The 1846 marriage names John-867's father John, farmer. The 1851 census documents John and Samuel as brothers. Nancy's inspected 1892 notice and her explicit niece/nephew terms in the will, compared with Irish household records, support the probable sibling network. Lizzie and the Ballydonnelly residence remain identity checks.",
-    "objections": "The citation does not prove full rather than half blood or exhaust all relatives. Lizzie and Ballydonnelly remain identity checks. Glasgow-4090 represents the record-defined father; identification with the 1796 Desertoghill occupier and the Larne joining generation is unproved.",
+    "assessment": "John Glasgow, farmer, is confidently inferred as Alexander’s father (96%). In his sworn petition of 14 January 1892, § IV, Hiram Walworth explicitly calls both Alexander and John brothers of Nancy Glasgow. Robert Dysart’s letter puts Alexander’s children James, Robert, Mary and Ann in Tecumseh, Glasgow, Rasharkin and Newcastle respectively. James G. Glasgow of Lisnagaver identifies his father John as Nancy’s brother and names Ann Bellingham and Lizzie Madden. Elizabeth’s 1884 marriage independently confirms Lisnagaver and her father John, farmer. That fixes the branch of the younger John whose 1846 marriage names his own father John Glasgow, farmer. The sibling testimony, common surname and matching families strongly favour a shared father.",
+    "supports": "The 1892 petition expressly names Alexander and John as Nancy’s brothers. Their families’ letters identify both households. John’s marriage names their inferred father John Glasgow, farmer (96% for Alexander).",
+    "objections": "The petition reports information and belief. It does not distinguish full from half siblings. Neither the executor nor the family letters name Alexander’s father directly. The 1846 entry names his brother’s father. A maternal link through different Glasgow fathers has no positive evidence. This assessment identifies neither a mother nor the 1796 flax grower. Baladonly remains an uncertain address.",
     "source_links": [
+      {
+        "href": "https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court",
+        "label": "Clinton County Surrogate’s Court, estate of Nancy Glasgow, Plattsburgh, 1892. Petition, scan pp. 1–3, §§ IV–VI. Family letters, scan pp. 3, 6–9."
+      },
+      {
+        "href": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1884/10914/5987073.pdf",
+        "label": "General Register Office of Ireland, Ballymena, Cullybackey, 17 December 1884, p. 169, entry 31, group 2306469"
+      },
       {
         "href": "https://www.nyshistoricnewspapers.org/?a=d&d=plts18920226-01.1.6",
         "label": "Plattsburgh Sentinel, 26 February 1892, p. 6: probate citation, estate of Nancy Glasgow"
@@ -238,12 +246,12 @@
     ],
     "source_path": "research/Glasgow-951/findings.md",
     "score_profile_id": null,
-    "score_label": "Leading hypothesis",
-    "score_note": "The father is a record-named man represented by the placeholder Glasgow-4090; the chain is citation structure plus John-867’s marriage return.",
+    "score_label": "Confident inference (96%)",
+    "score_note": "Revised from 90% on recovery of the petition and family letters.",
     "research_tier": "primary local explanation",
     "father_profile_id": "Glasgow-4090",
-    "verdict_label": "Probable father; not directly proved",
-    "assessment_date": "2026-09-29"
+    "verdict_label": "Confident father inference (96%)",
+    "assessment_date": "2026-12-11"
   },
   {
     "id": "glenleslie-john-1022",

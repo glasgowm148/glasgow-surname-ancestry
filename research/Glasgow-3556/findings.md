@@ -1,15 +1,19 @@
 # Findings: [Thomas Glasgow (Glasgow-3556), born 1670, County Donegal, Ireland](https://www.wikitree.com/wiki/Glasgow-3556)
 
-Last updated: 2026-10-17
+Last updated: 2026-12-13
 
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**13 December 2026.** The [revised biography](https://www.wikitree.com/wiki/Glasgow-3556) distinguishes three questions. [Betham’s abstract](https://catalogue.nli.ie/Record/vtls000540633), manuscript p. 90, names Archibald’s eldest son Thomas. The Lifford estate account, PRONI D1939/21/3, records Thomas’s purchase from Hugh Hamill. That purchase supplies no evidence of inheritance. The recurring William Humphrys helps identify Jane’s husband in the [1713 Exchequer suit](https://search.findmypast.co.uk/record?id=IRE%2FCOURT%2FEXCHEQUER%2F007635140%2F00583&parentid=IRE%2FCOURT%2FEXCHEQUER%2F0001416171). The 1695 date on WikiTree remains a conservative lower bound for Thomas’s death.
+
+**12 December 2026.** The Edinburgh comparison concerns the [graduate in the 1671 class](/people/glasgow-3413.html). The [University of Edinburgh, *Catalogue of the Graduates*, pp. 100–101](https://archive.org/details/catalogueofgr10600univuoft/page/100/mode/2up) gives no later residence. A record connecting him to Lifford is still needed.
+
 **21 October 2026: new probable wife [Jane](/people/record-jane-thomas-glasgow-1713.html), 88%, from the original 1713 Exchequer entry; the husband identification is 89%. Archibald remains the probable father at 86%. No mother or child is inferred from the spouse wording.**
 
-**Identity review, 17 October 2026:** retain Archibald as probable father at **86%**. [Thomas Glasgow M.A. (Glasgow-3413)](https://www.wikitree.com/wiki/Glasgow-3413), Edinburgh graduate in 1670, is a **22% possible identity candidate** for this Lifford man; preserve the two profiles and all existing parent assessments. These are separate subjective judgments, not evidence for a merge or a father replacement.
+**Identity review, 17 October 2026:** retain Archibald as probable father at **86%**. [Thomas Glasgow M.A. (Glasgow-3413)](https://www.wikitree.com/wiki/Glasgow-3413), Edinburgh graduate in 1671, is a **22% possible identity candidate** for this Lifford man; preserve the two profiles and all existing parent assessments. These are separate subjective judgments, not evidence for a merge or a father replacement.
 
 
 
@@ -173,11 +177,11 @@ Sources: [House of Commons, Finance Accounts for 1825 ended 5 January 1826, Clas
 
 ## Edinburgh graduate identity comparison — 17 October 2026
 
-[Thomas Glasgow M.A. (Glasgow-3413)](https://www.wikitree.com/wiki/Glasgow-3413), recorded as an Edinburgh graduate in 1670, is a **22% possible identity candidate** for [Thomas of Lifford (Glasgow-3556)](https://www.wikitree.com/wiki/Glasgow-3556). The uncommon name, educated adult generation and compatible sequence before the 1684–1701 Donegal legal/property records support keeping the comparison active. No Donegal locality, estate, associate or named relative joins the graduate to Lifford. His attachment to [Edinburgh Thomas (Glasgow-3187)](https://www.wikitree.com/wiki/Glasgow-3187) is explicitly unproved and cannot exclude Archibald’s fatherhood. This is an identity candidate, not a selected father replacement or permission to merge.
+[Thomas Glasgow M.A. (Glasgow-3413)](https://www.wikitree.com/wiki/Glasgow-3413), recorded as an Edinburgh graduate in 1671, is a **22% possible identity candidate** for [Thomas of Lifford (Glasgow-3556)](https://www.wikitree.com/wiki/Glasgow-3556). The uncommon name, educated adult generation and compatible sequence before the 1684–1701 Donegal legal/property records support keeping the comparison active. No Donegal locality, estate, associate or named relative joins the graduate to Lifford. His attachment to [Edinburgh Thomas (Glasgow-3187)](https://www.wikitree.com/wiki/Glasgow-3187) is explicitly unproved and cannot exclude Archibald’s fatherhood. This is an identity candidate, not a selected father replacement or permission to merge.
 
 The possible 24 July 1679 Carstairs banns/marriage with Gyles Spence is separately indexed at OPR 633/10 /37; neither that couple’s identification with the graduate nor a connection to Lifford is established. An event in Scotland in 1679 would not itself contradict Donegal activity from 1684. Preserve it as a separate candidate event, without transferring a wife to the Lifford man. The older [Thomas baptised in 1612 (Glasgow-1103)](https://www.wikitree.com/wiki/Glasgow-1103) would be about 89 in 1701, so the graduate has the better generational fit; age alone does not prove or absolutely exclude either identity.
 
-Sources: *A Catalogue of the Graduates in the Faculties of Arts, Divinity, and Law of the University of Edinburgh*, [p.100, 1670 graduate list](https://archive.org/details/catalogueofgr10600univuoft/page/100/mode/2up), existing profile citation; Scotland’s People, [Old Parish Registers, Carstairs banns/marriages, 24 July 1679, OPR 633/10 /37](https://www.scotlandspeople.gov.uk/), supplied index, original image not inspected. The graduate citation and prior parent assessment are reused from the maintained accounts; no new original record was inspected.
+Sources: *A Catalogue of the Graduates in the Faculties of Arts, Divinity, and Law of the University of Edinburgh*, [p.100, 1671 graduate list](https://archive.org/details/catalogueofgr10600univuoft/page/100/mode/2up), existing profile citation; Scotland’s People, [Old Parish Registers, Carstairs banns/marriages, 24 July 1679, OPR 633/10 /37](https://www.scotlandspeople.gov.uk/), supplied index, original image not inspected. The graduate citation and prior parent assessment are reused from the maintained accounts; no new original record was inspected.
 
 The existing **86% probable father** assessment for Archibald is retained. PRONI D1939/21/3 describes Thomas’s **purchase** of the Lifford interest; it does not establish inherited Ramelton property. Betham GO MS 225 p.90/image 97 names an eldest son Thomas but gives no age, residence, spouse or estate. No new father connection, confidence upgrade or maternity follows from the graduate comparison.
 
@@ -227,3 +231,17 @@ Role in this account: established Thomas of Lifford/Raphoe; 1684 defendant and 1
 
 Dates retain their source roles: register ranges are not event dates, and a later-born child can supply evidence for an earlier Glasgow parent. Candidate links do not assign the event or parents to the candidate. Existing vital fields, family attachments and relationship grades are retained. [Shared current account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800).
 <!-- END FMP-CACHE-NEXT-20261023 -->
+
+### Sibling comparison with Margaret (13 December 2026)
+
+[Betham's uncropped diagram](https://catalogue.nli.ie/IIIF/000550000/000540633/vtls000540633_097.jp2/1700,4820,1800,620/full/0/default.jpg) shows Margaret's two matches, Cairns and Sinclair, and son Thomas Cairns under the Cairns side. The historical Thomas Glasgow's 15 May 1701 suit names both Margaret and Archibald Sinclair, but no identified family relationship. It supplies a potentially discriminating personal connection for Archibald-to-Thomas, not independent proof. Betham's faint descriptor preceding 'son' on the other side is not relied on; 'son Thomas' is sufficient. See Glasgow-4499 findings. No change to live Thomas profile.
+
+### The 1689 attainder section describes alleged absentees, 14 December 2026
+
+Read the signed-out [EEBO–TCP transcription A47446](https://raw.githubusercontent.com/textcreationpartnership/A47446/master/A47446.xml) of William King's 1691 printed *State of the Protestants of Ireland*, appendix pp. 275, 278. Thomas Glasgow of Lifford, County Donegal, Esq., is in the category alleged to have left Ireland for England or elsewhere overseas around or after 5 November 1688 and not returned after proclamation. The list sets a 1 September 1689 return/surrender deadline. The allegation does not prove his departure, his destination, or where he physically was in 1689; Lifford is the designation in the list. Hugh Hamill of Lifford, Esq., appears separately on p. 252 in a different category and cannot be used as a joint appearance. No father or family is named. Seek refugee aid, correspondence, or a transaction dating any return before using this entry as residence evidence. No live change.
+
+Verified the signed-out printed page scans [King p. 275](https://archive.org/download/bim_early-english-books-1641-1700_the-state-of-the-protest_king-william-abp_1691/page/n302_w800.jpg) and [p. 278](https://archive.org/download/bim_early-english-books-1641-1700_the-state-of-the-protest_king-william-abp_1691/page/n305_w800.jpg), not just the EEBO–TCP text. Limited the live claim on sole Mark-managed Glasgow-3556 to the Act's stated allegation and 1 September return deadline; did not claim that Thomas supported William of Orange, actually went abroad, or personally lost property. Saved and canonically reopened; verified both exact links, revised paragraph, vitals and confident father indicator unchanged. No family changes.
+
+### Separate Leitrim conveyance and Donegal residence, 14 December 2026
+
+*Genealogy of the Earls of Erne*, appendix VIII, item 9, [NLS scan printed p. 95, PDF page 113](https://deriv.nls.uk/dcn23/9551/95510320.23.pdf#page=113), scanned printed abstract inspected, underlying deed not inspected. Deed dated 25 May 1693 describes Thomas Glascow as of Ballindrait, County Donegal, but the property conveyed by Abraham Creichtoun was in County Leitrim. It recites a 2 March 1692 Chancery bill and lands including Kinlough, Glangarnee, Shally, Gorbally and Clinelly, formerly possessed by Capt. James Galbraith. £150 was the earlier clear annual rent, not the consideration. Do not conflate the property with the nearly contemporaneous Raphoe lease or borrow relatives from item 8. The held Chancery Bill Book 11 p. 36 image 507 is an index, not the underlying pleading. Neither source ties Thomas to a named Glasgow parent, heir or other relative. No live change for this item.

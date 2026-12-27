@@ -277,7 +277,7 @@ The next discriminators are the original1737 entry,1762 marriage, full James/Jan
 
 - [Donna Jean Glasgow, Life’s Weaving, archived Kilwaughter/Larne chronology, 1737 and1762 entries; reread18 October2026; derivative reconstruction, original register and reported stone not inspected](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
 - [Registry of Deeds memorial97407, mortgage6 November1749, FamilySearch image449; original reading of21 September2026 reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-7XCG)
-- [Registry of Deeds,10 September1760 Gardenmore ropewalk lease, registered24 November1763; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
+- [Registry of Deeds,10 October 1760 Gardenmore ropewalk lease, registered 24 November 1763, p. 332, checked 12 December 2026](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8)
 - [Registry affidavit27 October1773, registered15 November: James of Larne aged upwards of thirty; maintained original reading reused](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M72W-M)
 - [Bigger and Hughes, Larne churchyard inscriptions, Ulster Journal of Archaeology, second series6, pp.47–48; previously inspected published monument transcription reused](https://archive.org/details/ulsterjournalofa06ulstiala/page/47/mode/1up)
 
@@ -298,3 +298,10 @@ This reviews an existing father; it adds no father attachment. The source basis 
 Held source basis: [Classon Porter, “Congregational Memoirs—Larne and
 Kilwaughter,” The Christian Unitarian, vols. 2–3 (1863–1864),
 transcript of the congregational records for 1699–1700.](https://www.wikitree.com/wiki/Glasgow-1505)
+
+### Paired Miller leases, witness still unidentified, 13 December 2026
+James Faries swore to the 12 May 1772 lease; William Glasgow was named as a deed witness without a trade. The adjacent holding appears in the second lease of 14 May 1772, memorial 202089, vol. 304, pp. 349–350, FamilySearch DGS 008093378. The second manuscript image has not been inspected. Neither witness attribution is secure. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-1505&diff=259350407).
+
+### The 1737 house beside John Moore, 14 December 2026
+
+The signed-out [published abstract of memorial 67416](https://www.irishdeedsindex.net/mem.php?memorial=67416), Registry of Deeds vol. 95 p. 540, deed 1 August 1737, registered 8 November 1739, names William Glassgow alone as a party to a Larne house lease, with John Moore to the east and William White to the west. The signed-out [1736 Moore abstract, memorial 62131](https://www.irishdeedsindex.net/mem.php?memorial=62131) puts William Glasgow immediately west of the Moores. This supports one neighbour/property connection and distinguishes these descriptions from the two 1736 Hugh–William joint tenements, which name different neighbours. The 1737 manuscript image (DGS 007905902 image 592) was located, not inspected. No relationship, exact plot, or particular link to the ropemaker follows. A lessee in 1737 was not William born in 1730. No live save.

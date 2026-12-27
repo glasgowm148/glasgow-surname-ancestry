@@ -4,18 +4,19 @@
 > possible close kinship, not probable brotherhood between Alexander and
 > Thomas. See the maintained profile findings.
 
-Last updated: 2026-07-17
+Last updated: 2026-12-14
 
 ## Answer
 
 The Robert Glasgow listed with Daniel Glasgow at Gortereghy in Griffith's
-Valuation should **not presently be identified as Robert `Glasgow-1367` of
-Glenleslie**. A younger Robert, `Glasgow-938`, is the materially better
-candidate. He was Alexander `Glasgow-951`'s ten-year-old son at Lisnagaver in
-1851 and his original 1866 marriage records him as a 25-year-old farmer of
-Lisnagaver, son of Alexander Glasgow, farmer. His bride Jane Graham was of
-Gortereghy. This gives that younger man a direct, independently identified link
-to both adjoining townlands at the right date.
+Valuation is not independently identified with either Robert `Glasgow-1367`
+of Glenleslie or Robert `Glasgow-938` of Lisnagaver. The latter was Alexander
+`Glasgow-951`'s ten-year-old son at Lisnagaver in 1851. His original 1866
+marriage calls him a 25-year-old labourer, son of Alexander Glasgow, farmer.
+Both spouses resided at Lisnagaver. This corrects the previous reading that
+placed Jane at Gortereghy and removes the purported direct link of their
+household to both townlands. The live Glasgow-938 biography already had
+the corrected reading when reopened on 14 December.
 
 Daniel at Gortereghy is probably Daniel `Glasgow-3896`, but the printed
 valuation names no age, occupation or relative, so this is a strong identity
@@ -29,7 +30,7 @@ inference rather than a direct proof.
 | [William Macafee, North and Mid Antrim Griffith transcript](https://www.billmacafee.com/1860griffiths/northmidantrimgriffiths.pdf), p. 210 | Records 13636 and 13637 are Daniel and Robert at Gortereghy; records 13838-13840 are Alexander, John and Thomas at Lisnagaver. The valuation was published for Antrim in 1861-62. | Confirms the index reading. The consecutive record numbers are surname-sorted database numbers, not proof of adjoining plots. |
 | [Townlands.ie, Gortereghy](https://www.townlands.ie/antrim/kilconway/rasharkin/killoquin-upper/gortereghy/) | Gortereghy directly adjoins Lisnagaver to the north. | Makes a single extended Glasgow farming network plausible; it does not prove a relationship. |
 | [1851 Lisnagaver household 35](https://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Rasharkin/Lisnagaver/35/) | Robert, aged 10, was the son of Alexander and Mary Glasgow at Lisnagaver. | Directly identifies a Robert `Glasgow-938` who was about 20-22 when Griffith's Valuation was made. |
-| [Marriage of Robert Glasgow and Jane Graham, 5 April 1866](https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1866/11531/8240963.pdf), original register | Robert was 25, bachelor, farmer, resident at **Lisnagaver**, and named his father as **Alexander Glasgow, farmer**. Jane Graham, 20, was resident at **Gortereghy** and named Thomas Graham, farmer, as her father. | Directly identifies the younger Robert and connects his household to both Lisnagaver and Gortereghy. It materially favours him over the elderly Glenleslie Robert as the Griffith occupier. |
+| [Marriage of Robert Glasgow and Jane Graham, 5 April 1866](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf), Ballymoney, Churchtown Presbyterian, p. 187 no. 142, register image | Robert, 25, bachelor and labourer, names Alexander Glasgow, farmer, as father. Jane, 26, spinster, names Thomas Graham, labourer. Both give Lisnagaver. Witnesses John Black and Robert Lappin. | Confirms father and residence for the groom; does not identify the Griffith occupier at Gortereghy. |
 | [1834 North Antrim tithe transcript](https://www.billmacafee.com/182030stithe/tithenorthantrim.pdf) | Only Alexander and Robert Glasgow are listed in Rasharkin, consecutively at Lisnagaver (records 7501-7502). | This Robert cannot be `Glasgow-938`, who was not yet born. The 1834 and circa-1861 Robert entries must not be merged merely because both are near Lisnagaver. |
 | [1851 Glenleslie household 23](https://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Dunaghy/Glenleslie/23/) | Robert `Glasgow-1367`, 72, Antrim-born farmer, lived at Glenleslie with Catherine. | Directly places the older Robert at Glenleslie, not Gortereghy, ten years before Griffith. |
 | Same 1851 census, Glenleslie households 21-23 | John `Glasgow-1022` headed household 21; Patrick Hamill headed 22; Robert `Glasgow-1367` headed 23. Both Glasgow heads were Antrim-born farmers. | They formed a close Glenleslie residential cluster, but were not literally consecutive households. Enumeration proximity is relationship evidence only at a low-to-moderate level. |
@@ -47,10 +48,10 @@ The most coherent tentative reconstruction is:
 - Alexander `Glasgow-951` and Thomas: **probable brothers**, based on the
   same small farming cluster, similar ages, movements between Gortereghy and
   Lisnagaver, and later family testimony; not directly proved.
-- Robert `Glasgow-938`: **proved son of Alexander** and the best candidate for
-  the Griffith Gortereghy Robert.
-- Therefore the Griffith pairing is most likely Daniel with his probable
-  nephew Robert, not Daniel with Robert `Glasgow-1367`.
+- Robert `Glasgow-938`: **documented son of Alexander** and a possible
+  candidate for the Griffith Gortereghy Robert.
+- The Griffith occupiers cannot be called uncle and nephew without
+  independently confirming identities and Alexander's relationship to Daniel.
 - John `Glasgow-867` and Samuel `Glasgow-2908`: proved brothers within the
   Lisnagaver cluster. They were probably relatives of Alexander and Thomas,
   but even `cousin` is not a proved minimum; surname and townland clustering

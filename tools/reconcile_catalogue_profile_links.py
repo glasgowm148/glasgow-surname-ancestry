@@ -572,16 +572,25 @@ def plan(root: Path, catalogue_ids: list[str]) -> dict[str, bytes]:
                 for edge in routing['edges']:
                     edge[1], edge[2] = index_map[edge[1]], index_map[edge[2]]
                 put(routing_path, routing)
+        early_path = web / 'assets/v3/early-entries.json'
+        if early_path.is_file():
+            # The entry ID identifies the historical occurrence. Only retarget its dossier.
+            entries = read(early_path)
+            for entry in entries:
+                if entry.get('slug') == old:
+                    entry['slug'] = slug
+            put(early_path, entries)
         routes_path = web / 'assets/unified/routes.js'
         if routes_path.exists():
-            prefix = 'window.GlasgowRoutes='
+            try:
+                from tools.site_routes import read_routes, render_routes
+            except ModuleNotFoundError:
+                from site_routes import read_routes, render_routes
             original = changes.get(str(routes_path.relative_to(root)), routes_path.read_bytes()).decode()
-            if not original.startswith(prefix):
-                raise ValueError('Unsupported unified route schema')
-            routes, end = json.JSONDecoder().raw_decode(original[len(prefix):])
+            routes, suffix = read_routes(original)
             if routes.get(old) == old:
                 routes[old] = slug
-                put(routes_path, (prefix + json.dumps(routes, ensure_ascii=False, separators=(',', ':')) + original[len(prefix) + end:]).encode())
+                put(routes_path, render_routes(routes, suffix).encode())
             elif old in routes and routes[old] != slug:
                 raise ValueError(f'{old}: conflicting existing unified route target')
         collection_path = web / 'assets/sources/collection-index.json'

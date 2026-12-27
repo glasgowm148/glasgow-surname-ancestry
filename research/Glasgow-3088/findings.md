@@ -1,8 +1,10 @@
 # Findings: Jean (Glasgow-3088)
 
-Last updated: 2026-09-10
+Last updated: 26 December 2026
 
 ## Current conclusion
+
+**26 December 2026.** The strongest adult comparison is [the Jean Glasgow recorded with Mr James Hall in 1705](/people/glasgow-3528.html). At about 28 she fits the weaver’s daughter and the [surgeon’s sister](/people/glasgow-4124.html). Treat this as one likely life in two accounts. The 1677 child’s parents remain unchanged.
 
 The original will of [naval surgeon James Glasgow-4124](/people/glasgow-4124.html), made 15 June 1716 and proved 21 August 1719, expressly names his mother Isabell Duff and sister Jean. This Jean’s 13 April 1677 Edinburgh index names James Glasgow and Issobell Duff, making her a **strong candidate for the sister** on the combined parental-household and Edinburgh evidence. The will gives the sister no age, surname or husband, so it does not prove that she is this indexed child or establish a marriage identity. The sister’s maternity cannot be inferred solely because both women occur in the will: the original 1677 entry is the maternal source for this child. Existing father 98% and other assessed links are unchanged.
 
@@ -52,4 +54,8 @@ The original will of [naval surgeon James Glasgow-4124](/people/glasgow-4124.htm
 
 ## Marion Hall or Bathgate comparison
 
-A supplied FamilySearch reading calls [the *Swift* surgeon James Glasgow](/people/glasgow-4124.html#research-findings) an uncle of Marion Hall or Bathgate, wife of William Bathgate in Saltoun. It supplies no parent for Marion. The surgeon’s will names his sister Jean, and this new excerpt gives no evidence that Jean was Marion’s mother. [FamilySearch image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y15F?view=fullText).
+A supplied FamilySearch reading calls [the *Swift* surgeon James Glasgow](/people/glasgow-4124.html#research-findings) an uncle of Marion Hall or Bathgate, wife of William Bathgate in Saltoun. It supplies no parent for Marion. The surgeon’s will names his sister Jean, and this excerpt alone leaves the route open. The separate baptism comparison below supplies a possible mother. [FamilySearch image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y15F?view=fullText).
+
+## The adult Jean in South South-East parish — 26 December 2026
+
+The [1705 marriage entry](https://archive.org/details/scottishrecordso23scotuoft/page/236/mode/1up), Paton p. 236 (PDF p. 246), names Jean’s father as James Glasgow, weaver and burgess, the same description used in the [1733 testament index](https://www.electricscotland.com/history/records/scottishrecordso03scotuoft.pdf#page=116). The [1716 will](https://discovery.nationalarchives.gov.uk/details/r/D682397) names the surgeon’s mother Isabell Duff and sister Jean. The [baptism index](https://www.ancestry.co.uk/search/collections/60143/records/4009701) puts Jean and James Hall in the parent fields for Marion Hall. A [second extract](https://www.ancestry.co.uk/search/collections/60143/records/8134207) repeats this family without a date or place. The identification of this child with [Marion Hall or Bathgate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y15F?view=fullText) remains probable. See [the full comparison with the minister’s Hall family](/people/glasgow-3528.html) and check the original Hall baptism and Bathgate marriage for witnesses.

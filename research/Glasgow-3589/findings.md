@@ -2,7 +2,7 @@
 
 ## Current conclusion
 
-Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3181](https://www.wikitree.com/wiki/Glasgow-3181). Confident paternity for Marjory in this testament; her estimated birth, later identity and the widow’s maternity remain separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
+Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3181](https://www.wikitree.com/wiki/Glasgow-3181). Confident paternity for Marjory in this testament; her estimated birth, later identity and the identity of Margaret’s profile remain separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The accepted human reading of John Glasgow's `CC8/8/5` testament names
 Katherine and **Marjory** (`m[ar]iory`) as John's lawful children and
@@ -12,9 +12,7 @@ named lawful child of
 [John Glasgow (Glasgow-3181)](https://www.wikitree.com/wiki/Glasgow-3181).
 
 The record does not establish a later adult identity, a birth or death date, or
-a birth/death place for Marjorie, and the possessive before *lauchfull barnis*
-is not securely distinguished as *his* or *thair*, so Margaret's maternity is
-not securely proved.
+a birth or death place for Marjorie. Margaret, John’s widow, is the presumed mother of both sisters. Her surname and identification with the attached profile remain open.
 
 Because no evidenced replacement parents are available, retain the attached
 [John Glasgow (Glasgow-3181)](https://www.wikitree.com/wiki/Glasgow-3181) and
@@ -61,7 +59,7 @@ establish her later identity, dates and place.
 
 The accepted reading of John’s 1577 testament names Katherine and Marjory (m[ar]iory) as his lawful children and executors-dative. The accepted human reading explicitly establishes the named daughter’s relationship to this record-defined John. It supersedes the earlier Andrew reading.
 
-Scope: Confident paternity for Marjory in this testament; her estimated birth, later identity and the widow’s maternity remain separate.
+Scope: Confident paternity for Marjory in this testament; her estimated birth, later identity and the identity of Margaret’s profile remain separate.
 
 Next useful test: Use the accepted full passage if a new reading is proposed.
 

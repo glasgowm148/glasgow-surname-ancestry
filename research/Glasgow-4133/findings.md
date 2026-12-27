@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+Reviewed 2026-12-14. The two indexes for Agnis or Agnes Glasgow at Libberton on 21 August 1720 refer to the baptism already represented by Agnes Glasgow. The detailed transcript names Robert Glasgow and Katherine Wilson at Gladhaimb. The [transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4033335&tab=this) identifies her parents by name. The 94% assessment for the recorded father on [Robert’s profile](/people/glasgow-4168.html) stands. [The other Robert account](/people/glasgow-3407.html) is a competing identification through the Wilson household. The older account uses Watson. The separate 1718 baptism of Janet has conflicting Gibson and Wilson readings. Check the original pages before changing those maternal identities. The two Robert accounts overlap, but the 1722 baptism of John is already recorded in the Carnwath marriage household. The records do not by themselves establish one man across all three baptisms.
+
 Reviewed: 2026-11-01. Re-read against the later dated sections below; this conclusion already includes them, so no change.
 
 Reviewed 30 October 2026: **Select [Katherine Wilson-127539](https://www.wikitree.com/wiki/Wilson-127539) as Agnes’s mother at 95% confidence.** Her own 1720 baptism and the matching 1722 Wilson couple connect her to the existing mother account. This supersedes the earlier holding position that left the mother unidentified. The current father and his 94% assessment remain unchanged.

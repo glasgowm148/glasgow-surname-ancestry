@@ -1,0 +1,5 @@
+# Covington John Gray namesakes
+
+The 1834 Deming directory p. 200 identifies the wagon maker on Fifth Street. The [1880 Covington census](https://archive.org/download/10thcensus0425unit/page/n568_w1800.jpg), stamped p. 281C, lines 11–15, names Irish-born John Grey and his wife Jane at 25 Fifth, with daughter Mary; the 1880 directory independently corroborates the address. Census ages conflict with 1870 and do not replace the independently documented birth dates.
+
+The historical society’s [June 1994 reprint, PDF pp. 5–6](https://kentoncountyhistoricalsociety.org/data/documents/June-1994.pdf#page=5) names R. H. Gray’s grandfather as the early grocer and lists civic offices. [The 1896 Kentucky Biographical Cyclopedia, p. 243](https://archive.org/download/biographicalcycl00gres/page/243_w1000.jpg) explicitly gives that grandfather’s birthplace as Erie, Pennsylvania. This distinguishes the early grocer from the Irish-born wagon maker. It does not identify the 1861 grocer or prove that the wagon maker previously lived at Boveedy. No live edits.

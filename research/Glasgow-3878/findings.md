@@ -4,6 +4,10 @@
 
 ## Current conclusion
 
+Reviewed 2026-12-14. Margaret Glasgow married Andrew Smith of Todholes on 20 March 1764. Paterson describes her as the youngest daughter of Dr Robert Glasgow of Puddockholm, favouring the Kilbirnie baptism of 21 August 1743. The two index entries dated 21 January 1734 describe one earlier baptism to the same parents. They belong to the older Margaret. The later reuse of the name suggests an early death, but the baptism dates alone cannot date that death. See [her older sister](/people/glasgow-3007.html) and [Paterson, vol. I, pp. 429–430](https://archive.org/details/historyofcountyo01pateuoft/page/429/mode/2up).
+
+## Earlier interpretation, superseded for this identification
+
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-1075](https://www.wikitree.com/wiki/Glasgow-1075). Recorded Margaret→Robert the surgeon; no exact date resolution. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->

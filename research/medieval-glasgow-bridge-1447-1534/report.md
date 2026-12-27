@@ -286,13 +286,11 @@ do not prove that the 1447 and 1455 witness owned either parcel.
   [collection guide](https://www.gla.ac.uk/myglasgow/archivespecialcollections/discover/university/features/blackhouse/),
   [selected images](https://www.flickr.com/photos/uofglibrary/sets/72157637150636673/).
 
-The alias should separate identities, not be silently discarded. Cuthbert
-Simon's protocol 137 (31 May 1505, pp. 102–104, fol. 35) names William Smith's
-eldest son Andrew and younger children Patrick, James, Allan and Mariota; it
-does not name John. Allan Smith appears as a priestly witness in 1513. This
-makes Sir Allan plausibly the son named in 1505, but does not establish how
-alias John belonged to the family. The inspected source was [*Liber
-Protocollorum M. Cuthberti Simonis*, vol. II](https://archive.org/details/liberprotocollor02bain).
+**Revised 27 December 2026.** On 31 May 1505 William Smyth, a Glasgow burgess, secured £20 each to Patrick, James, Alan and Mariota after the death of their mother Margaret Burell. Andrew, his eldest son and apparent heir, consented. Payment was due in each child’s eighteenth year or sooner, with provision for maintenance to eighteen. That makes the young Alan a poor fit for a man styled Sir Allan eleven months later. The usual age for priestly ordination was twenty-four, although dispensations were possible. The style alone does not prove ordination. A priest named Alan Smyth appears in 1513, eight years after the provision. The ages leave more room for that identification. Sir Allan was alive in 1506 and cannot be the Alan Glasgw already dead in 1495. The charter abstract gives no relationship to his co-buyer John de Glasgow alias Smith.
+
+The 1513 protest names Andrew as William Smyth’s son. The western title then passes through Andrew’s sister Merren, who married another William Smyth. The deeds distinguish two generations of Williams. John Smyth witnessed the 1513 transaction. No deed identifies him as a relative, as John de Glasgow alias Smith in 1506 or as the Saltmarket owner in 1527.
+
+[Cuthbert Simon, Liber Protocollorum II, no. 137, pp. 102–104, provision for the Smyth children](https://archive.org/details/liberprotocollor02bain/page/102/mode/1up) · [Cuthbert Simon, Liber Protocollorum II, no. 137, p. 103, payments and age](https://archive.org/details/liberprotocollor02bain/page/103/mode/1up) · [Eila Williamson, Glasgow PhD, 1998, I, p. 154, age and dispensations](https://theses.gla.ac.uk/2540/1/1998williamson1phd.pdf#page=154) · [Cuthbert Simon, Liber Protocollorum II, no. 638, p. 490, Alan Smyth](https://archive.org/details/liberprotocollor02bain/page/490/mode/1up) · [Cuthbert Simon, Liber Protocollorum II, no. 656, pp. 502–503, two annual rents](https://archive.org/details/liberprotocollor02bain/page/502/mode/1up) · [Cuthbert Simon, Liber Protocollorum II, no. 657, p. 503, Andrew’s protest](https://archive.org/details/liberprotocollor02bain/page/503/mode/1up) · [Renwick, Abstracts of Protocols IV, no. 1151, p. 59, inheritance of Merren Smytht](https://archive.org/details/abstractsprotoc07scogoog/page/n71/mode/1up) · [Renwick, Abstracts of Protocols IV, no. 1290, p. 108, Marion Smyth’s annual rent](https://archive.org/details/abstractsprotoc08robegoog/page/n120/mode/1up) · [Renwick, Abstracts of Protocols V, no. 1367, pp. 18–19, grandson William](https://archive.org/details/abstractsofproto05glas/page/18/mode/1up) · [Full comparison](../ancestry-connections/jedburgh-stirling-high-street-2026-12-27.md)
 
 ### 3.6 The older John's exact tenement, 1527
 

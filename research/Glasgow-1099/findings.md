@@ -1,10 +1,17 @@
 # Findings: [George Glasgow (Glasgow-1099), estimated born about 1569, Glasgow, Lanarkshire, Scotland](https://www.wikitree.com/wiki/Glasgow-1099)
 
-Record every useful result and negative search here as it is found.
-Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**26 December 2026.** George’s 1598 provision for Margaret Steward probably included the holding that [John](/people/glasgow-1093.html) had conveyed to [William](/people/glasgow-3522.html) in 1565. The July 1586 protocol names William as George’s father.
+
+**14 December 2026.** The baptisms of [Margrat](/people/glasgow-1100.html) on [6 May 1610](https://www.ancestry.co.uk/search/collections/60143/records/14141966), [Archibald](/people/glasgow-1101.html) on [19 June 1614](https://www.ancestry.co.uk/search/collections/60143/records/13228082) and [Barbara](/people/glasgow-1102.html) on [21 October 1617](https://www.ancestry.co.uk/search/collections/60143/records/12135771) all name George Glasgow and Margaret Steuart, with variations in spelling. The corresponding father entries describe these same baptisms. The marriage of [Georg Glasgow and Isobell Young](https://www.ancestry.co.uk/search/collections/60144/records/2210310) at Kilwinning in 1680 concerns a later household. The 1617 baptism provides no evidence for the parentage of that groom. The [1867 High Church marriage](https://www.ancestry.co.uk/search/collections/60144/records/3640329) to Margaret Turley concerns another George.
+
+**12 December 2026.** A comparison of witness lists reduces the weight of the proposed link to [Jonet Glasgow](/people/glasgow-3917.html). Archibald Herbertsone and Robert Herbertsone, notary, also witnessed [a Murheid conveyance on 29 November 1600, no. 3718, p. 175](https://archive.org/details/abstractsprotoc04renwgoog/page/n201/mode/2up). Andrew Huchesone’s own kiln was charged with a separate six merks in item 3 of the Lennox succession. [His November settlement, no. 3710, p. 172](https://archive.org/details/abstractsprotoc04renwgoog/page/n198/mode/2up), places a kiln beside John Lennox’s land. The witness list fits a transfer involving several properties. It does not identify the merchant uniquely or establish siblinghood. See the [Scottish branches study](/free-space/glasgow-branches-in-15th-and-16th-century-scotland-068bd5/).
+
+**12 December 2026.** The [Lennox succession, 16 January 1600, no. 3620, pp. 138–139](https://archive.org/details/abstractsprotoc04renwgoog/page/n154/mode/2up) includes a citizen called George Glasgw among the witnesses. Archibald Herbertsone and the notary Robert Herbertsone also witnessed the [marriage settlement, 13 November 1598, no. 3492, pp. 86–87](https://archive.org/details/abstractsprotoc04renwgoog/page/n102/mode/2up). The fourth item matches the annual payments created by the [feu grant, 20 June 1598, no. 3459, pp. 74–75](https://archive.org/details/abstractsprotoc04renwgoog/page/n90/mode/2up) to [Jonet Glasgow](/people/glasgow-3917.html) and the other Pady grantees. The merchant is a plausible witness, but the act names no relative of George.
+
+[Protocol 3586, p. 126](https://archive.org/details/abstractsprotoc04renwgoog/page/n142/mode/1up), 15 October 1599, places land of a George Glasgw west of a property on the road from the market cross to the South Nether Port. The boundary does not identify the owner’s wife or occupation. The Mureistoun identity remains a separate question.
 
 
 **Murieston comparison, 17 October 2026:** This merchant remains a **possible identity** for the George now preferred as James Glasgow-991’s probable father. The merchant’s own documented parents stay confident. His minor status in 1586 and James’s unsupported circa-1575 date are an explicit constraint; no dates or identity are changed to force the match.
@@ -136,3 +143,9 @@ One possible identity for George is the George Glasgw named at Mureistoun in the
 
 The probable association between that man and the adult George who witnessed James Glasgow’s child’s baptism on 17 February 1605 is separate from identifying either occurrence with this Glasgow merchant. The merchant’s minority in 1586 is a real age constraint, while James’s circa-1575 birth is an unsupported estimate. Neither a Mureistoun holding nor movement between Calder and Glasgow is proved for the merchant.
 <!-- queue-record-integration-2026-10-17:end -->
+
+## Which William held land beside the Patersones — 26 December 2026
+
+In [1565, no. 847](https://archive.org/details/abstractsprotoc06scogoog/page/n85/mode/1up), Patrick Patersoune was east of the plot and David Lyndesay north. Patrick also used the surname Schelis, confirmed with his wife Agnes Bargille in [no. 655](https://archive.org/details/abstractsprotoc06scogoog/page/n24/mode/1up) and [no. 2241](https://archive.org/details/abstractsprotoc00robegoog/page/n145/mode/1up). In [1598, no. 3492](https://archive.org/details/abstractsprotoc04renwgoog/page/n102/mode/1up), late Patrick Schelis and late David Lindsaye lie in the corresponding directions. In [1600, no. 3700](https://archive.org/details/abstractsprotoc04renwgoog/page/n192/mode/1up), late William Glasgu is the western neighbour of Patrick’s heir. See [the six-entry comparison](/people/glasgow-3522.html) for the limits on this identification.
+
+[No. 2903, 15 July 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/1up) identifies George’s late father William. The [September sale, no. 2916](https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/1up) leaves the given name blank. That back waste lay on the cathedral to market cross route. The sale cannot be used to disprove the later Briggate holding.

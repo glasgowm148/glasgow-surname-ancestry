@@ -1,0 +1,5 @@
+# Robert Gray’s biography and the Covington household
+
+R. S. Dills, History of Greene County, Ohio (1881), Cedarville Township, [p. 565](https://archive.org/download/oh-greene-1882-dills/page/565.jpg?download=1), Robert Gray, grocer. Original printed page inspected signed out. Robert was born in Covington, Kentucky, in 1844 to John and Jane Gray, both natives of the north of Ireland. The named parents’ dates of birth (25 December 1798 and 5 October 1802) match Gray-53944 and Glasgow-3929. This corroborates the Covington identification independent of the descendant account, but does not give Jane's maiden name, parents or an Irish townland. Boveedy remains a candidate, not a proved origin.
+
+Added to Glasgow-3929 biography and verified live. No structured fields or family links changed. A signed original giving Jane’s maiden surname or the townland remains the goal; the Cincinnati church inventory’s film 1954690 contains trustee minutes, not member transfers, and skips 1893. Robert’s 1902 Greene County death entry remains uninspected because the county viewer blocked access.

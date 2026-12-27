@@ -1,0 +1,46 @@
+{
+  "reviewed": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "scope": "Add the Hanover and Beaver evidence to two pending profiles and one previously completed public biography.",
+  "profiles": {
+    "Glasgow-1134": {
+      "current_sha256": "87a38ecd7bae8a59c952469e9690f0c1b7a9f44a4dcc8cc2511a3abc935e0082",
+      "proposed_sha256": "94e7ff47ce3d0bd661e41ffa8779bca7577b4bf391c9b9628ada0c849e34064c",
+      "public_read_sha256": "87a38ecd7bae8a59c952469e9690f0c1b7a9f44a4dcc8cc2511a3abc935e0082",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-1134/hanover-and-beaver-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the previously reviewed evidence and citations. Reconsider the Hanover justice using the 1803 district list, the 1810 and 1820 households and the survey of Encouragement. Keep the Cecil and Ohio identifications open.",
+      "capture_sources": 2,
+      "checked_public_sources": 2,
+      "proposed_sources": 47
+    },
+    "Glasgow-3175": {
+      "current_sha256": "7aafe1d575400c29cbecdca02cd5a774e7f06ca8eb358ad4a1b6f898f1c1a11e",
+      "proposed_sha256": "37cc2ef99f1164f0f650440e3fe71676b6ad820358e8340848f04d077403decb",
+      "public_read_sha256": "7aafe1d575400c29cbecdca02cd5a774e7f06ca8eb358ad4a1b6f898f1c1a11e",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-3175/hanover-and-beaver-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the complete public biography and old case distinctions. Reopen the 1791 justice identification. A Samuel still appears in the district list in 1803, two years after this man’s reported death.",
+      "capture_sources": 7,
+      "checked_public_sources": 7,
+      "proposed_sources": 18
+    },
+    "Glasgow-1135": {
+      "current_sha256": "3470ebc878a76e185800345f1f5a661e7315aec265e712756b8b3c48d87eb63d",
+      "proposed_sha256": "dcecbcd71d2c0633f64215230084ab13188e0c2af82434cf5f0bc955e3ed0fd6",
+      "public_read_sha256": "3470ebc878a76e185800345f1f5a661e7315aec265e712756b8b3c48d87eb63d",
+      "all_substantive_passages_accounted_for": true,
+      "reviewed_on": "2026-12-27",
+      "draft_path": "research/Glasgow-1135/hanover-and-beaver-2026-12-27.wiki",
+      "private_comparison": false,
+      "retained": "Retained the previously reviewed evidence and citations. Confirm the death date and original burial ground. Compare the conflicting birth and installation dates with the church histories, epitaph and Beaver will index. Superseded the possible identification as the 1775 postal addressee because the epitaph excludes it. The notice, date, name and original citation remain.",
+      "capture_sources": 1,
+      "checked_public_sources": 1,
+      "proposed_sources": 16
+    }
+  }
+}

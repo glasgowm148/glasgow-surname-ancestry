@@ -1,0 +1,5 @@
+# Derryloran baptism citation page check
+
+14 December 2026. [James Glasgow of Ballynasollus](https://www.wikitree.com/wiki/Glasgow-1702) cites a possible baptism in the Representative Church Body Library publication *Parish Registers of Derryloran*, volume 1, baptisms 1796–1842. The live link currently opens PDF page 11, printed page 2. The correct [PDF page 12, printed page 3](https://www.churchofireland.org/cmsfiles/pdf/AboutUs/library/AngRecord/DerryloranVol1.pdf#page=12) records James, William and Mary Glasgow, 21 August 1799, without a residence. The published transcript was inspected; not the original manuscript. The 1851 marriage independently names William Glasgow, farmer, as the adult James’s father, but does not establish which William or confirm this baptism.
+
+Live page reopened: it has no listed profile manager. No adoption or edit. The existing text correctly calls the identification probable rather than conclusive; only the page locator needs correction when an authorized edit is possible.

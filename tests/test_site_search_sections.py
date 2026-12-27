@@ -49,6 +49,72 @@ def fixture_site(root: Path) -> Path:
 
 
 class SectionIndexTests(unittest.TestCase):
+    def test_quick_search_preserves_boundaries_and_estimates(self):
+        for status, date, expected in [("uncertain", "1827", "1827 (uncertain)"),
+                                       ("before", "1831", "Before 1831"),
+                                       ("estimated", "c. 1827", "c. 1827"),
+                                       ("probable", "1711", "Probably 1711")]:
+            self.assertEqual(expected, site_search._result_date({"date": date, "status": status}, None))
+
+    def test_people_search_includes_published_cases_and_keeps_reviewed_qualifiers(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            people = []
+            for i in range(1, 7):
+                slug = f"test-{i}"
+                person = dict(catalogue_id=slug, id=f"Test-{i}", name=f"Name {i}",
+                              html_url=f"/people/{slug}.html", alternate_ids=["Alias-8"])
+                people.append(person)
+                if i != 3:
+                    write(root, f"people/{slug}.html", "<main></main>")
+                if i == 4:
+                    person["withheld"] = True
+                if i == 5:
+                    person["html_url"] = "//external.example/"
+                write(root, f"people/{slug}.json", dict(catalogue_id=slug, id=person["id"], withheld=i == 6,
+                      vitals={"death": {"date": "1845-01-13", "display_date": "By 13 January 1845",
+                                        "provenance": {"assessment_id": "burial"}}}))
+            write(root, "data/people-index.json", people)
+            write(root, "assets/research/assessments.json", {"assessments": [
+                {"subject": "Test-1", "status": "approved", "project_tree_vitals": True}]})
+            old = dict(kind="person", id="Test-1", name="Name 1", url="/people/test-1.html",
+                       life="c. 1800 – 13 January 1845", search="Historic spelling",
+                       meta="c. 1800 – 13 January 1845 · Parish · Family group · Test-1")
+            other = dict(old, kind="record")
+            write(root, "assets/research/search-people.json", [old, {"withheld": True}])
+            write(root, "assets/research/search-index.json", [old, other])
+            write(root, "assets/v3/search-people.json", [["Test-1", "Name 1", old["url"], old["life"], old["search"]]])
+            write(root, "assets/v3/people-quick.json", [["Test-1", "Name 1", old["life"], "", "test-1"]])
+            self.assertEqual({"search_people_added": 1, "search_people_updated": 1},
+                             site_search.refresh_people_results(root))
+            self.assertEqual({}, site_search.refresh_people_results(root))
+            combined = json.loads((root / "assets/research/search-index.json").read_text())
+            self.assertEqual(other, combined[1])
+            self.assertEqual("c. 1800 – By 13 January 1845", combined[0]["life"])
+            self.assertEqual(combined[0]["life"] + " · Parish · Family group · Test-1", combined[0]["meta"])
+            for filename in ("search-people", "people-quick"):
+                rows = json.loads((root / f"assets/v3/{filename}.json").read_text())
+                self.assertEqual(["Test-1", "Test-2"], [r[0] for r in rows])
+                self.assertIn("By 13 January 1845", str(rows[0]))
+            self.assertEqual("Historic spelling", combined[0]["search"])
+            self.assertIn("Alias-8", combined[-1]["search"])
+
+    def test_search_requires_an_existing_local_destination_without_reconstructing_private_urls(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = ["ID", "A name", "/people/name.html#life", "1800", "alias"]
+            source = ["record", "Source", "/sources/item/", "1800"]
+            write(root, "assets/v3/search-people.json", [page, ["id", "Name", "Private family details withheld."],
+                  ["gone", "Name", "/people/gone.html"], ["invalid", "Name", "//external.example/"]])
+            write(root, "assets/v3/search-records.json", [source, ["r", "/sources/item/", "Shifted title"]])
+            self.assertEqual(0, site_search.clean_result_links(root))  # Partial build
+            for path in ("people/index.html", "people/name.html", "sources/index.html", "sources/item/index.html"):
+                write(root, path, "<main></main>")
+            self.assertEqual(4, install_search(root)["unlinked_results_removed"])
+            self.assertEqual([page], json.loads((root / "assets/v3/search-people.json").read_text()))
+            self.assertEqual([source], json.loads((root / "assets/v3/search-records.json").read_text()))
+            self.assertEqual({}, install_search(root))
+
     def test_fixture_rows_carry_type_url_and_short_description(self):
         with tempfile.TemporaryDirectory() as directory:
             site = fixture_site(Path(directory))
@@ -104,7 +170,7 @@ class SectionIndexTests(unittest.TestCase):
             path = row[2].split("#")[0]
             target = WEB / (path.strip("/") + "/index.html" if path.endswith("/") else path.lstrip("/"))
             self.assertTrue(target.exists(), row[2])
-        size = len(json.dumps({"rows": rows}, ensure_ascii=False, separators=(",", ":")).encode())
+        size = len(json.dumps(site_search.pack_sections(rows), ensure_ascii=False, separators=(",", ":")).encode())
         # Coverage findings retain every distinct public subject/ID.  The
         # section index grows with reviewed coverage; keep a modest 625 KB
         # ceiling rather than dropping searchable identifiers.
@@ -153,7 +219,7 @@ const datasets={
  '/assets/v3/search-records.json':[],'/assets/v3/search-places.json':[['lisnagaver','Lisnagaver','/places/lisnagaver.html','','']],
  '/assets/research/free-space-index.json':[],'/assets/v3/search-sections.json':sections};
 let response;
-const ctx={URL,importScripts:()=>{},globalThis:{},fetch:async url=>({ok:true,json:async()=>datasets[new URL(url).pathname]}),
+const ctx={URL,importScripts:()=>{},globalThis:{},fetch:async url=>({ok:true,json:async()=>datasets[new URL(url,'https://fixture.test').pathname]}),
  self:{location:{href:'https://fixture.test/assets/research/search-worker.js'},postMessage:r=>response=structuredClone(r)}};
 vm.runInNewContext(fs.readFileSync(path.join(process.argv[1],'assets/research/search-worker.js'),'utf8'),ctx);
 (async()=>{const out={};

@@ -5,6 +5,8 @@ Last updated: 2026-09-26
 
 ## Current conclusion
 
+**15 December 2026.** [Walter of Leithford](/people/glasgow-4555.html), son of William Glasgow, was [buried on 4 June 1647](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBUR%2F1625437). Both readings of the September baptism, 1647 and 1649, follow this burial. The earlier death is recorded separately. Whether the same family used the name again remains open.
+
 Current father assessment (22 October 2026): **72% (probable)** for [Glasgow-1087](https://www.wikitree.com/wiki/Glasgow-1087). Probable adult identity, with unresolved 1647/1649 event date. The June burial and September baptism are separate occurrences, and a narrative use of merged 2453 is not an additional father. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Reviewed: 2026-10-15

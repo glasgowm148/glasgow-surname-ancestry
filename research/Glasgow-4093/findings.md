@@ -1,8 +1,14 @@
 # Findings: Glasgow-4093
 
-Last updated: 2026-09-29
+Last updated: 2026-12-13
 
-## Current conclusion and candidate tests — 29 September 2026
+## Current conclusion
+
+**13 December 2026.** In the [sworn petition, § IV, scan p. 3](https://www.wikitree.com/photo/jpg/Glasgow-4090), Hiram Walworth calls Mary Thompson a deceased sister of [Nancy Glasgow](/people/glasgow-4070.html). He knew neither the names nor the addresses of her children. On [p. 2](https://www.wikitree.com/photo/jpg/Glasgow-951-2) he names [John of Lisnagaver](/people/glasgow-867.html) as Nancy’s brother. John’s [1846 marriage, entry 13](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf) names his father as [John Glasgow, farmer](/people/glasgow-4090.html). The siblings probably shared that father. The petition does not distinguish full siblings from half siblings.
+
+This is the first numerical estimate for Mary’s father, **90%**. We still do not know her husband’s given name, which children survived her or where she lived. Neither proposed household is needed to identify the sister in Nancy’s estate.
+
+## Candidate tests — 29 September 2026
 
 **Mary Thompson remains a citation-defined research subject, probably Nancy Glasgow’s sister; no household, spouse forename, birth date or birthplace is established.** Glasgow as her birth surname and John farmer as her father are inferred from the family reconstruction. No residence in County Londonderry is established for her. The live WikiTree profile has a blank birth date (API checked 29 September). The local catalogue’s estimated 1874 and estimated Derry birthplace have no record basis and are withdrawn from the current presentation; no live date or relationship change was made.
 

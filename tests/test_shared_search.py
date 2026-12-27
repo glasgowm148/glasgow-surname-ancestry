@@ -23,10 +23,11 @@ const datasets={
  '/assets/v3/search-people.json':Array.from({length:400},(_,i)=>['person-'+i,(i<200?'Aaron':'James')+' Glasgow '+i,'/people/p-'+i+'.html','','']),
  '/assets/v3/search-records.json':Array.from({length:400},(_,i)=>['record-'+i,(i<200?'Glasgow':'James')+' register '+i,'/sources/r-'+i+'/','','']),
  '/assets/v3/search-places.json':[['place-1','Glasgow','/places/glasgow.html','','']],
- '/assets/research/free-space-index.json':[]
+ '/assets/research/free-space-index.json':[],
+ '/assets/v3/search-sections.json':{fields:[],rows:[]}
 };
 let response;const loaded=[];
-const ctx={URL,importScripts:()=>{},globalThis:{},fetch:async url=>{loaded.push(new URL(url).pathname);return{ok:true,json:async()=>datasets[new URL(url).pathname]}},
+const ctx={URL,importScripts:()=>{},globalThis:{},fetch:async url=>{loaded.push(new URL(url,'https://fixture.test').pathname);return{ok:true,json:async()=>datasets[new URL(url,'https://fixture.test').pathname]}},
  self:{location:{href:'https://fixture.test/assets/research/search-worker.js'},postMessage:r=>response=structuredClone(r)}};
 vm.runInNewContext(fs.readFileSync(path.join(process.argv[1],'assets/research/search-worker.js'),'utf8'),ctx);
 (async()=>{const queries={};
@@ -154,6 +155,107 @@ const tick=()=>new Promise(resolve=>setImmediate(resolve));
 })().catch(e=>{console.error(e);process.exitCode=1});
 ''')
         self.assertEqual(result, "/people/current.html")
+
+    def test_unavailable_worker_uses_the_same_index_and_ranking(self):
+        result = self.run_node(r'''
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const body={dataset:{},classList:{contains:()=>false}};
+const ctx={window:{addEventListener(){},GlasgowResearch:{search:async()=>{throw Error('blocked')}}},
+ document:{body,querySelector:()=>null,querySelectorAll:()=>[],addEventListener(){}},
+ localStorage:{getItem:()=>null},MutationObserver:class{observe(){}},
+ fetch:async url=>({ok:true,json:async()=>url==='/assets/v3/search-people.json'?
+   [['Glasgow-4','Anne Glasgow','/people/anne.html','',''],
+    ['Glasgow-4','Anne','Private family details withheld.'],
+    ['Glasgow-4','Anne','//external.example/'],
+    ['Glasgow-4','Anne','data:text/plain,invalid']]:[]})};
+vm.runInNewContext(fs.readFileSync(path.join(process.argv[1],'assets/unified/site.js'),'utf8'),ctx);
+ctx.window.GlasgowSite.search('Glasco-4','people').then(rows=>console.log(JSON.stringify(rows)));
+''')
+        self.assertEqual(['Glasgow-4'], [row['id'] for row in result])
+
+    def test_single_tab_pages_reach_every_match_once_and_reuse_the_ranking(self):
+        result = self.run_node(r'''
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+let rows,loads=0,scored=0;
+const people=Array.from({length:201},(_,i)=>['Glasgow-'+i,'A Glasgow','/people/'+i+'.html','','']);
+const ctx={importScripts(){},fetch:async()=>{loads++;return {ok:true,json:async()=>people}},
+ self:{postMessage:m=>{if(m.error)throw Error(m.error);rows=structuredClone(m.result)}}};
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(process.argv[1],'assets/research/search-worker.js'),'utf8'),ctx);
+const score=ctx.score;ctx.score=(...args)=>{scored++;return score(...args)};
+(async()=>{
+ const hits=[];
+ for(let offset=0;offset<201;offset+=35){
+  await ctx.self.onmessage({data:{id:1,type:'search',q:'Glasgow',tab:'people',offset}});
+  assert.equal(rows.total,201);assert.equal(rows.offset,offset);
+  assert.equal(rows.length,Math.min(35,201-offset));
+  hits.push(...rows.map(row=>row.id));
+ }
+ assert.deepEqual(hits,people.map(p=>p[0]));
+ const firstScores=scored;
+ await ctx.self.onmessage({data:{id:2,type:'search',q:'Glasgow-10',tab:'people',offset:0}});
+ assert.equal(rows[0].id,'Glasgow-10');
+ console.log(JSON.stringify({loads,firstScores}));
+})().catch(e=>{console.error(e);process.exitCode=1});
+''')
+        self.assertEqual({'loads': 1, 'firstScores': 201}, result)
+
+    def test_worker_reuses_page_versions_across_requests(self):
+        result = self.run_node(r'''
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const requests=[];
+const ctx={importScripts(){throw Error('redundant version fetch')},
+ fetch:async url=>{requests.push(url);return {ok:true,json:async()=>[]}},
+ self:{postMessage:m=>{if(m.error)throw Error(m.error)}}};
+vm.runInNewContext(fs.readFileSync(path.join(process.argv[1],'assets/research/search-worker.js'),'utf8'),ctx);
+(async()=>{
+ const versions={'/assets/v3/search-people.json':'abcdef1234','/assets/v3/search-records.json':'789abcdef0'};
+ await ctx.self.onmessage({data:{id:1,type:'search',q:'Anne',tab:'people',versions}});
+ await ctx.self.onmessage({data:{id:2,type:'search',q:'Anne',tab:'records'}});
+ console.log(JSON.stringify(requests));
+})().catch(e=>{console.error(e);process.exitCode=1});
+''')
+        self.assertEqual(['/assets/v3/search-people.json?v=abcdef1234',
+                          '/assets/v3/search-records.json?v=789abcdef0'], result)
+
+    def test_overlap_partial_indexes_retry_and_exact_ids(self):
+        result = self.run_node(r'''
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const responses={}, loads={};let prepared=0;
+const ctx={importScripts(){},fetch:async url=>{
+ loads[url]=(loads[url]||0)+1;
+ if(url.endsWith('search-people.json'))return {ok:true,json:async()=>[
+  ['Glasgow-4','Anne Glasgow','/people/anne.html','',''],
+  ['Glasgow-5','Glasgow 4','/people/other.html','','']
+ ]};
+ if(url.endsWith('search-sections.json')){
+  if(loads[url]===1)return {ok:false,status:503};
+  return {ok:true,json:async()=>({fields:[],rows:[],pages:['/latest-findings/page/3/'],dates:['1 May 1900'],
+   findings:[['ann','Found Ann',0,0,'Ann Brown','Brown-25']]})};
+ }
+ return {ok:true,json:async()=>[]};
+},self:{postMessage:m=>responses[m.id]=structuredClone(m.result)}};
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(process.argv[1],'assets/research/search-worker.js'),'utf8'),ctx);
+const prepare=ctx.prepareRow;ctx.prepareRow=row=>{prepared++;return prepare(row)};
+const ask=(id,q,tab)=>ctx.self.onmessage({data:{id,type:'search',q,tab}});
+(async()=>{
+ await ask(0,'...','all');
+ if(Object.keys(loads).length)throw Error('empty terms loaded indexes');
+ await Promise.all([ask(1,'Glasgow-4','people'),ask(2,'Anne','people')]);
+ const personRows=prepared;
+ await ask(3,'Anne','all');await ask(4,'Brown-25','pages');
+ console.log(JSON.stringify({personRows,first:responses[1][0].id,partial:responses[3].unavailable,
+  retained:responses[3].counts.person,retry:responses[4][0],loads}));
+})().catch(e=>{console.error(e);process.exitCode=1});
+''')
+        self.assertEqual(2, result['personRows'])
+        self.assertEqual('Glasgow-4', result['first'])
+        self.assertEqual(['sections'], result['partial'])
+        self.assertEqual(1, result['retained'])
+        self.assertEqual(2, result['loads']['/assets/v3/search-sections.json'])
+        self.assertEqual('/latest-findings/page/3/#finding-ann', result['retry']['url'])
+        self.assertEqual('Latest finding · 1 May 1900 · Ann Brown', result['retry']['meta'])
 
     def test_registry_is_unique_and_installation_is_idempotent(self):
         routes = search_routes()

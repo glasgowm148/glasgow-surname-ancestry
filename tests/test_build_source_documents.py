@@ -1,5 +1,6 @@
 """Source library documents are produced from the dossiers (fictional data)."""
 import json
+from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -58,6 +59,57 @@ class SourceDocuments(unittest.TestCase):
             self.put(f'assets/v3/sources/{sid}.json', doc)
         self.put('assets/v3/source-index.json', rows)
         self.assertEqual(sources.build(self.web)[0], {})
+
+    def test_scoped_refresh_preserves_other_dossiers_and_their_citations(self):
+        sid = 's-0000000000000001'
+        old = json.loads((self.web / 'assets/v3/sources' / (sid + '.json')).read_text())
+        changed, rows, counts = sources.build(self.web, only={'harrow-2'})
+        self.assertEqual({sid}, set(changed))
+        self.assertEqual([old['citations'][0], old['citations'][1]],
+                         [c for c in changed[sid]['citations'] if c['person'] != 'harrow-2'])
+        self.assertEqual(['harrow-1', 'harrow-2'], changed[sid]['members'])
+        self.assertEqual(0, counts['stale dossier citations dropped'])
+        self.put(f'assets/v3/sources/{sid}.json', changed[sid])
+        self.put('assets/v3/source-index.json', rows)
+        self.assertEqual({}, sources.build(self.web, only={'harrow-2'})[0])
+
+    def test_revives_a_matching_empty_text_document_and_rejects_an_unrelated_one(self):
+        key = ('text', 'harrow-1', 'Family bible')
+        sid = 's-' + sha256(json.dumps(key).encode()).hexdigest()[:16]
+        path = f'assets/v3/sources/{sid}.json'
+        doc = {'id': sid, 'title': key[2], 'grouping_basis': sources.BASIS_TEXT, 'citations': [], 'records': []}
+        self.put(path, doc)
+        changed, _, counts = sources.build(self.web)
+        self.assertEqual(0, counts['new sources'])
+        self.assertEqual(['harrow-1'], changed[sid]['members'])
+        self.put(path, {**doc, 'title': 'Unrelated text'})
+        with self.assertRaisesRegex(ValueError, 'source id collision'):
+            sources.build(self.web)
+
+    def test_two_established_pages_keep_their_own_citations_after_session_removal(self):
+        base = 'https://www.scotlandspeople.gov.uk/virtual-volumes/example'
+        original = base + '?search_token=-&image_number=17'
+        stable = base + '?image_number=17'
+        index = []
+        for suffix, url in [('a', original), ('b', stable)]:
+            sid = 's-' + sha256(json.dumps(('url', url)).encode()).hexdigest()[:16]
+            slug, eid = 'case-' + suffix, 'E-' + suffix * 12
+            self.put(f'people/{slug}.json', {'name': 'Example', 'evidence': [evidence(eid, url)]})
+            self.put(f'assets/v3/sources/{sid}.json', {
+                'id': sid, 'title': slug, 'url': stable, 'grouping_basis': sources.BASIS_URL,
+                'citations': [{'person': slug, 'evidence_id': eid}], 'members': [slug]})
+            index.append({'id': sid, 'title': slug})
+        self.put('assets/v3/source-index.json', index)
+        changed, rows, _ = sources.build(self.web)
+        for entry in index:
+            doc = changed[entry['id']]
+            self.assertEqual([entry['title']], [c['person'] for c in doc['citations']])
+            self.assertEqual(stable, doc['citations'][0]['source']['url'])
+        self.assertNotIn('search_token', json.dumps(changed))
+        for sid, doc in changed.items():
+            self.put(f'assets/v3/sources/{sid}.json', doc)
+        self.put('assets/v3/source-index.json', rows)
+        self.assertEqual({}, sources.build(self.web)[0])
 
 
 if __name__ == '__main__':

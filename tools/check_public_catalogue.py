@@ -129,7 +129,7 @@ def deployed_checks(base_url: str) -> list[str]:
     expected = {
         "health.json": lambda body: json.loads(body).get("status") == "ok",
         "catalogue.html": lambda body: page_matches(body, "Find a person"),
-        "records/": lambda body: page_matches(body, "Research records"),
+        "records/": lambda body: page_matches(body, "Search records and references"),
         "places/": lambda body: page_matches(body, "Research places"),
         # The free-space H1 is now the menu's name; the old heading is accepted
         # until the release that renames it has been deployed.

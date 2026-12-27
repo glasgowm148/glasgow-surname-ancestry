@@ -63,9 +63,11 @@ def main() -> None:
         assert "wikitree.com/wiki/" in wikitree_link.get_attribute("href")
         assert wikitree_link.get_attribute("target") == "_blank"
         assert {"noopener", "noreferrer"} <= set(wikitree_link.get_attribute("rel").split())
-        page.locator("#catalogue-group-locations").check()
-        assert page.locator("#catalogue-location-level").is_enabled()
-        assert not page.locator("#catalogue-group-families").is_checked()
+        assert page.locator("table caption #catalogue-result-sort").is_visible()
+        assert page.locator(".catalogue-result-toolbar #catalogue-result-sort").count() == 0
+        page.select_option("#catalogue-group-by", "location")
+        assert page.locator("table caption #catalogue-location-level").is_enabled()
+        assert page.input_value("#catalogue-group-by") == "location"
         page.locator("#catalogue-location-level").select_option("2")
         location_groups = page.locator(".catalogue-location-path-group", has_text="County Antrim")
         assert location_groups.count() > 0
@@ -73,9 +75,11 @@ def main() -> None:
         assert page.locator(".catalogue-country-group, .catalogue-area-group").count() == 0
         assert "groupLocation=1" in page.url and "locationLevel=2" in page.url
         page.screenshot(path=str(ROOT / "artifacts" / "catalogue-table-desktop.png"), full_page=False)
-        page.locator("#catalogue-group-families").check()
-        assert not page.locator("#catalogue-group-locations").is_checked()
-        assert page.locator("#catalogue-location-level").is_disabled()
+        page.select_option("#catalogue-group-by", "family")
+        assert page.input_value("#catalogue-group-by") == "family"
+        assert page.locator("#catalogue-location-level").count() == 0
+        assert page.locator("table caption #catalogue-group-sort").is_visible()
+        assert page.locator("table caption #catalogue-result-sort").is_visible()
         assert page.locator(".catalogue-family-group").count() > 0
         assert page.locator(".catalogue-family-root-vitals", has_text="Born").count() > 0
         ancestor_link = page.locator('.catalogue-family-group a[href^="https://www.wikitree.com/wiki/"]').first
@@ -86,10 +90,10 @@ def main() -> None:
         assert page.locator('#catalogue-result-sort option[value="family:asc"]').count() == 0
         assert "groupFamily=1" in page.url and "groupLocation" not in page.url
         page.screenshot(path=str(ROOT / "artifacts" / "catalogue-family-group-desktop.png"), full_page=False)
-        page.locator("#catalogue-group-tree").check()
-        assert not page.locator("#catalogue-group-locations").is_checked()
-        assert not page.locator("#catalogue-group-families").is_checked()
-        assert page.locator(".catalogue-one-tree").is_visible()
+        page.select_option("#catalogue-group-by", "tree")
+        assert page.input_value("#catalogue-group-by") == "tree"
+        assert page.locator(".catalogue-one-tree #catalogue-result-sort").is_visible()
+        assert page.locator(".catalogue-one-tree #catalogue-tree-ancestors").is_visible()
         assert page.locator(".catalogue-tree-person > ol .catalogue-tree-person").count() > 0
         tree_toggle = page.locator(".catalogue-tree-toggle").first
         assert tree_toggle.get_attribute("aria-expanded") == "true"
@@ -99,6 +103,8 @@ def main() -> None:
         page.screenshot(path=str(ROOT / "artifacts" / "catalogue-one-tree-desktop.png"), full_page=False)
         assert page.locator("#statistics .statistics-summary > div").count() == 9
         assert page.locator("#statistics details").count() == 0
+        assert page.locator("#statistics .statistics-summary").is_visible()
+        assert page.locator("#statistics + #catalogue-search-panel").count() == 1
         page.locator("#statistics .catalogue-statistics-link").click()
         page.wait_for_url("**/statistics/")
         assert page.locator(".statistics-panel").count() == 7

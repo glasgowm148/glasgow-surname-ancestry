@@ -60,3 +60,6 @@ One very uncertain father is newly selected, with no mother. This is a speculati
 - [FamilySearch, Patrick Glasgow/Helen Fairbarne, Eccles,1 July 1707; existing marriage-index citation](https://familysearch.org/ark:/61903/1:1:XTL4-LPT)
 - [Findmypast, Kilclone memorial index, James Glasco, IRE/MEMDEAD/008199; prior finding of incompatible 1736 death-year field](https://www.findmypast.co.uk/transcript?id=IRE%2FMEMDEAD%2F008199)
 - [Findmypast, Kilclone memorial index, Patrick Glasco, IRE/MEMDEAD/008202; prior derivative index finding](https://www.findmypast.co.uk/transcript?id=IRE%2FMEMDEAD%2F008202)
+
+### Exact date in printed Kilclone transcription, 12 December 2026
+The [1892 Journal of the Association for the Preservation of the Memorials of the Dead in Ireland, vol. II, no. I, p. 174](https://archive.org/download/journalforyear21asso/page/n468_w1000.jpg) was read visually and says Patrick Glasco died **1 May 1754**, aged 60. The later Meath History Hub transcription omits the day, not a conflicting date. The original stone was not inspected. WikiTree now gives this date as uncertain, while retaining both accounts; no place or relationship was changed. [Verified live edit](https://www.wikitree.com/index.php?title=Glasgow-3920&diff=259344255&oldid=259334539).

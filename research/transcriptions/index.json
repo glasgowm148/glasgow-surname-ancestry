@@ -7,14 +7,14 @@
    "id": "john-1577",
    "testator_profile": "Glasgow-3181",
    "title": "John Glasgow, Hirmenschelis",
-   "date": "4 May 1577 (court/index date; death month March, year unresolved)",
-   "updated": "8 September 2026",
+   "date": "4 May 1577 (court date), death date under review",
+   "updated": "2026-12-12",
    "status": "Full saved working transcription",
    "record": "NRS Edinburgh Commissary Court CC8/8/5, images 276\u2013277",
    "source": "research/free-space-pages/pages/001-1577-glasgw-johne.wiki",
    "start": "== Working transcription ==",
    "end": "== Genealogical assessment ==",
-   "summary": "Names widow Margaret [Cochrane?/Hochaine?] and lawful children Katherine and Marjory (accepted human reading m[ar]iory; the earlier Androw reading is superseded). Margaret's maternity is not stated.",
+   "summary": "Names widow Margaret [Cochrane?/Hochaine?] and lawful children Katherine and Marjory (preferred reading m[ar]iory, with Marioun an alternative). Margaret is the presumed mother.",
    "profiles": [
     [
      "Glasgow-3181",
@@ -81,7 +81,7 @@
    "testator_profile": "Glasgow-3163",
    "title": "Andrew Glasgow, [Corsoun?], Calder Cleir",
    "date": "Will 6 February; death 7 February 1597/8; confirmed 10 July 1598",
-   "updated": "8 September 2026",
+   "updated": "2026-12-12",
    "status": "Full saved working reading",
    "record": "NRS Edinburgh Commissary Court CC8/8/32, images 123\u2013124",
    "source": "research/free-space-pages/pages/028-glasgow-wills-testaments.wiki",
@@ -234,13 +234,13 @@
    "testator_profile": "Glasgow-4152",
    "title": "John Glasgow, sailor in Saltcoats",
    "date": "Died December 1636; court proceeding 1637",
-   "updated": "8 September 2026",
+   "updated": "2026-12-12",
    "status": "Full saved working transcription",
    "record": "NRS Glasgow Commissary Court CC9/7/27, register pages 478\u2013480",
    "source": "research/free-space-pages/pages/036-john-glasgw-s-testament-testamentar-1637.wiki",
    "start": "== Working transcription ==",
    "end": "== Identity and research cautions ==",
-   "summary": "The higher-resolution correction names widow Isobell Gray and lawful children Katherine and Agnes. It does not name Mary/Marie Glasgow; the April court day is tentatively [21?].",
+   "summary": "The higher-resolution correction names widow Isobell Gray and lawful children Katherine and Agnes. It does not name Mary/Marie Glasgow; the indexed court date is 11 April 1637.",
    "profiles": [
     [
      "Glasgow-1030",
@@ -633,7 +633,7 @@
    "reference": "CC14/5/5",
    "record_type": "",
    "record": "Lanark Commissary Court, CC14/5/5",
-   "summary": "Reviewed manuscript case for John Glasgow, Quodquen.",
+   "summary": "John Glasgow’s lawful sister Bessie Glasgow acted as his executor. The confirmation calls John her brother.",
    "source_files": [
     "testaments/Glasgow/Lanark/1650_John/1650_Glasgow.pdf"
    ],
@@ -660,7 +660,7 @@
    "reference": "CC14/5/6",
    "record_type": "TD&Inventory",
    "record": "Lanark Commissary Court, CC14/5/6",
-   "summary": "Reviewed manuscript case for John Glasgow, Quodquen.",
+   "summary": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
    "source_files": [
     "testaments/ScotlandsPeople_CC001400005-00006-00138-.jpg",
     "testaments/ScotlandsPeople_CC001400005-00006-00139.jpg"
@@ -741,10 +741,10 @@
    "testator_profile": "Glasgow-3910",
    "title": "James Glesgow, weaver in Quothquan",
    "date": "1624-07-26 (register date)",
-   "updated": "2026-11-30",
+   "updated": "2026-12-12",
    "status": "Original reviewed; selected manuscript excerpts",
    "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, register images 737–738",
-   "summary": "Original testament names an eldest son and wife as executors, gives his wife lifetime use, and provides for division among three sons after her death. Confirmation names Margaret Threipland as his widow.",
+   "summary": "Original testament names an eldest son and wife as executors, gives his wife lifetime use, and provides for division between two sons after her death. Confirmation names Margaret Threipland as his widow.",
    "profiles": [
     [
      "Glasgow-3910",
@@ -839,7 +839,7 @@
     {
       "id": "peter-broun-thankertoun-1628",
       "title": "Peter Broun of Thankertoun",
-      "date": "Confirmed 11 September 1628; conflicting January and February dates in the entry",
+      "date": "Will 1 February 1628, probable death 2 February 1628, confirmed 11 September 1628",
       "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/3, images 3–4",
       "profiles": [
         [
@@ -854,9 +854,9 @@
       "source_files": [
         "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00003-00003-.pdf"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "status": "Original reviewed; selected manuscript excerpts",
-      "summary": "Peter Broun named his wife as sole executrix and referred to his children collectively. His inventory named John Broun in Biggar as a witness.",
+      "summary": "Peter Broun appointed his wife Bessie [Lepar?] sole executrix. He directed payment of debts and left a gift to William [Bo…]’s children. John Broun of Biggar witnessed the inventory.",
       "evidence_basis": "original"
     },
     {
@@ -877,9 +877,9 @@
       "source_files": [
         "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00002-00033-.pdf"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "status": "Original reviewed; selected manuscript excerpts",
-      "summary": "Helen Howisone’s original testament names Thomas Threipland in Quodquen as her spouse and records him as sole executor.",
+      "summary": "Helen Howisone of Quothquan nominated her husband Thomas Threipland and her son John Threipland together. A gift to Agnes appears to call her Helen’s daughter.",
       "evidence_basis": "original"
     }
  ]

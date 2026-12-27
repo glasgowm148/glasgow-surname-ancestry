@@ -1,10 +1,64 @@
 # Findings: [Hartshorne-320](https://www.wikitree.com/wiki/Hartshorne-320)
 
-Last updated: 2026-10-16
+Last updated: 2026-12-26
 
 <!-- nir-2026-10-06-scotland-misc+us-1785-1799 -->
 
 ## Current conclusion
+
+Reviewed 26 December 2026. Two sons identify their mother directly. [Ezekiel](https://www.wikitree.com/wiki/Glasgow-3293) named Ann in December 1780. [Adam](https://www.wikitree.com/wiki/Glasgow-3292) named both [James](https://www.wikitree.com/wiki/Glasgow-2868) and Ann in August 1782 and referred to the earlier provision for Sally in Ezekiel’s will. Both sons name William, James, Samuel, Hannah and Elizabeth Mary among their siblings.
+
+## Maryland originals, 26 December 2026
+
+James’s will of 7 January 1784 calls for a widow’s third without naming her. The Ann named with Samuel is his daughter. Ann Glasgow appears with James Daugherty among the nearest kin in the inventory. The account calls her the widow, records care by the Daugherty household and allows her funeral expenses by 10 February 1789. It gives no exact date of death.
+
+Her birth surname needs independent evidence. Joshua Hartshorn calls Jonathan and William Glasgow cousins and names his own parents Jonathan and Ann Hartshorn. He does not explain how they were related. [Robert](https://www.wikitree.com/wiki/Glasgow-395) is best placed as the eldest son of William Glasgow. His service as executor for James provides no secure evidence that Ann was his mother.
+
+A similar name in print may explain the confusion. Johnston calls the wife of Jonathan Hartshorne “Ann Glasgow”. The account identifies the family by eight children and two tracts of land. The children correspond to those in Jonathan’s will and the grants for Cornucopia and Spotswood. John left his estate to Agnes, and the younger Jonathan’s will names Mary Gillespie. Joshua identifies his own mother as Ann. The evidence points to a Glasgow who married a Hartshorn. It supplies no maiden name for James’s wife.
+
+### Relationship evidence
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Robert Glasgow, husband of Apphia](https://www.wikitree.com/wiki/Glasgow-395) · uncertain → **3%** (alternative only). Ann was James’s widow and Adam and Ezekiel name her as mother. Neither sibling list includes Robert. The named sons of William and Jonathan’s nearest-kin designation supply a stronger family for Robert. Joshua’s cousin clause cannot identify the mother of those sons. Withdraw the former working selection. William’s wife and the mother of Robert remain unidentified. A prior marriage or a collateral link is possible.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Hannah Glasgow Slicer Orrick](https://www.wikitree.com/wiki/Glasgow-3289) · 50% → **94%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. The codicil about Hannah’s first child and her place beside the same three surviving siblings support the transition from Slicer to Orrick. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. Common maternity is inferred. A half-sibling relationship has not been excluded.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [James Glasgow, son of James](https://www.wikitree.com/wiki/Glasgow-3290) · 50% → **93%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Both sibling wills name James and his father names his daughter Elenor. No separate maternal clause for James the son has been located. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. Common maternity is inferred. A half-sibling relationship has not been excluded.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Elizabeth Mary Glasgow Daugherty](https://www.wikitree.com/wiki/Glasgow-3291) · 50% → **94%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Adam gives her married and birth surnames. The account records the Daugherty household’s care for Ann. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. Common maternity is inferred. A half-sibling relationship has not been excluded.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3292) · 50% → **99%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Adam expressly names Ann as his mother. His reference to his late brother Ezekiel’s provision for Sally independently identifies the family. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Ezekiel Glasgow](https://www.wikitree.com/wiki/Glasgow-3293) · 50% → **98%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Ezekiel expressly names his mother Ann. Adam links himself to the earlier will and names the same mother. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1134) · uncertain → **54%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Samuel belongs to that group and received Adam’s tools. In January 1784 James names a granddaughter Ann by his son Samuel. The Ohio account identifies the couple but lacks a document connecting both households. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. Verify a daughter Ann living by 7 January 1784 and follow the 1789 share before assigning the Ohio man to this mother. The Ohio identity controls this estimate.
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [William Glasgow, son of James](../../surname-research/new-people/1780_United_States_Maryland_Cecil_County_William_Glasgow_son_of_James.md) · new proposal → **93%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Both brothers name William, and the account identifies William as James’s son. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. This is an inference from the sibling wills. Half-siblings remain possible.
+
+### Sources and limits
+
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 3, pp. 6–9, images 8–9](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 46, pp. 141–144, images 70–71](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, James Glasgow Sr, Cecil County EE 5, will and codicil of 7 January 1784, proof 5 February 1784](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-5)
+- [Maryland State Archives, Cecil County Register of Wills, Inventories, CM335-10, vol. 8, no. 45, pp. 91–92, images 47–48. Another register copy in CM335-13, pp. 188–189, image 97](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM335-10)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, account 228, pp. 311–314, images 159–161](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-6, FF 6, no. 207, pp. 383–385, images 194–195, especially p. 384](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-6)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 55, pp. 168–171, images 83–85, especially pp. 169–170](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Inventories, CM335-13, no. 46, pp. 336–338, images 171–172, especially p. 337. G index, image 182](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM335-13)
+- [George Johnston, History of Cecil County, Maryland (Elkton, 1881), The Hartshorne Family, pp. 535–536](https://archive.org/details/historyofcecilco00john/page/n554/mode/1up)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-5, EE 5, no. 53, pp. 87–88, images 48–49](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-5)
+- [Maryland State Archives, Land Office, Patent Record, SE23-143, IC M, pp. 549–551, images 303–304, Cornucopia and Spotswood](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000143/pdf/mdsa_se23_143.pdf#page=303)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-6, FF 6, no. 75, pp. 133–134, images 70–71](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-6)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-6, FF 6, no. 261, pp. 482–483, image 244](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-6)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, distribution 80, p. 395, image 201](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Pennsylvania Gazette,15 February 1786,p.1: Cecil plantation notice, previously inspected original; no kinship stated](https://www.newspapers.com/image/41024006/)
+- [Maryland State Archives,Samuel Glasgow,MSA SC 3520-17195,Owen Lourie 2016: authored probate summary,read 16 October 2026; original wills not inspected](https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/017100/017195/html/17195bio.html)
+- [Baltimore Gazette & Daily Advertiser,23 June 1837,p.4,col.5,as cited in the captured Robert/Apphia biographies; image reference Find a Grave 105585399,not newly inspected](https://www.findagrave.com/memorial/105585399)
+
+The Baltimore clipping is cited in the existing biographies. The cause index supplies an independent check on the parties only. The fold at page 169 of DD 4 obscures part of the daughter-in-law clause. The full register supersedes the earlier extract. The date is 7 January 1784. The widow’s name comes from the account.
+
+## Previous assessment and research history
+
+Keep the earlier evidence for comparison. The review above supersedes conflicting dates, selections and readings.
 
 Reviewed: 2026-10-16
 

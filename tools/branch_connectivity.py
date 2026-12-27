@@ -112,6 +112,73 @@ def has_named_father(dossier):
     return False
 
 
+def _reviewed_child_context(site_root, index, nodes, children):
+    """Expose reviewed children with a different surname to the family viewer.
+
+    A child's records can identify their mother even when the child is outside
+    the paternal study. Require matching claims on both sides of both links.
+    These entries supply dossier routes only. They cannot expand the measured
+    population or bring an unrelated paternal line into the surname graph.
+    """
+    def current(row):
+        return (row.get("current") is True and row.get("display") == "current"
+                and row.get("lifecycle") == "current" and not row.get("withheld")
+                and row.get("publication_status") == "approved" and row.get("assertion_id")
+                and row.get("status") in CONFIDENT and row.get("source_ids")
+                and (row.get("attachment_status") == "attached"
+                     or (row.get("allow_new_relationship") is True and row.get("working_selection") is True)))
+
+    routes = {r["id"]: r for r in index if r.get("id")}
+
+    def account(ident):
+        row = routes.get(ident)
+        if not row or not re.fullmatch(r"[A-Za-z0-9_]+-\d+", ident):
+            return {}
+        route = "/people/" + ident.lower()
+        path = site_root / (route[1:] + ".json")
+        if (row.get("json_url") != route + ".json" or row.get("html_url") != route + ".html"
+                or not path.is_file() or path.is_symlink()):
+            return {}
+        try:
+            dossier = json.loads(path.read_text())
+        except (OSError, ValueError):
+            return {}
+        if dossier.get("id") != ident or any(v.get(k) for v in (row, dossier)
+                for k in ("private", "living", "likely_living", "withheld", "redirect_to")):
+            return {}
+        return dossier
+
+    def confirmed_by_parent(child, row):
+        relationships = account(row["id"]).get("relationships") or {}
+        return any(current(r) and r.get("relationship") == "child" and r.get("id") == child
+                   and r["assertion_id"] == row["assertion_id"] and r["status"] == row["status"]
+                   for r in relationships.get("children", []))
+
+    for child in sorted(children - nodes.keys()):
+        dossier = account(child)
+        vitals = dossier.get("vitals") or {}
+        birth = vitals.get("birth") or {}
+        year = _year(birth.get("date"))
+        if not year or year >= date.today().year - 120:
+            continue
+        parents = [r for r in (dossier.get("relationships") or {}).get("parents", [])
+                   if r.get("current") is not False and r.get("relationship") in ("mother", "father")]
+        if len(parents) != 2 or not all(current(r) for r in parents):
+            continue
+        pair = {r["relationship"]: r.get("id") for r in parents}
+        mother, father = pair.get("mother"), pair.get("father")
+        if (not mother or not father or len({mother, father, child}) != 3
+                or mother not in nodes or father in nodes):
+            continue
+        if not all(confirmed_by_parent(child, r) for r in parents):
+            continue
+        nodes[child] = dict(id=child, name=dossier.get("name") or child, url=routes[child]["html_url"],
+                            gender=(dossier.get("identity") or {}).get("gender") or "",
+                            birth_year=year, death_year=_year((vitals.get("death") or {}).get("date")),
+                            birth_status=birth.get("status"), year=year, year_basis="birth",
+                            year_status=birth.get("status"), first_record_year=None, cohort_member=False)
+
+
 def load_public_nodes(site_root: Path, variants: set[str], *, retained_fathers: list | None = None):
     """Load the surname graph, optionally collecting selected fathers before its boundary.
 
@@ -123,6 +190,7 @@ def load_public_nodes(site_root: Path, variants: set[str], *, retained_fathers: 
     index = json.loads((site_root / "data/people-index.json").read_text())
     allowed = {x.casefold() for x in variants}
     nodes, aliases, raw, paths = {}, {}, [], {}
+    reviewed_children = set()
     pending_documentary_accounts = {}
     father_names = {}
     quality = {
@@ -171,6 +239,10 @@ def load_public_nodes(site_root: Path, variants: set[str], *, retained_fathers: 
             year_status=status,
             first_record_year=first_record,
         )
+        # A pending record's slug describes the event, not the person's surname.
+        # Give the family tree the same surname used to admit this public row.
+        if dossier.get('pending_profile_creation') is True:
+            nodes[ident]['birth_surnames'] = list(row.get('birth_surnames') or [])
         historical = dossier.get('historical_basis') or {}
         latest_birth = historical.get('latest_birth_year')
         source = urlsplit(historical.get('source_url') or '')
@@ -187,6 +259,9 @@ def load_public_nodes(site_root: Path, variants: set[str], *, retained_fathers: 
                 and type(latest_birth) is int and latest_birth < date.today().year - 120
                 and source.scheme in {'http', 'https'} and source.netloc):
             pending_documentary_accounts[ident] = dossier['creation_status']
+        reviewed_children.update(r["id"] for r in (dossier.get("relationships") or {}).get("children") or []
+                                 if r.get("id") and r.get("current") is True and r.get("status") in CONFIDENT
+                                 and r.get("publication_status") == "approved" and not r.get("withheld"))
         for relation in (dossier.get("relationships") or {}).get("parents") or []:
             if str(relation.get("relationship", "")).casefold() != "father":
                 continue
@@ -328,6 +403,7 @@ def load_public_nodes(site_root: Path, variants: set[str], *, retained_fathers: 
         retained_fathers.extend(sorted(coverage_edges, key=lambda e: (e['child'], e['father'])))
     quality["undated_people"] = sorted(i for i, n in nodes.items() if n["year"] is None)
     quality["outside_cohort_fathers"] = sorted(set(quality["outside_cohort_fathers"]))
+    _reviewed_child_context(site_root, index, nodes, reviewed_children - aliases.keys())
     return nodes, sorted(edges, key=lambda e: (e["child"], e["father"])), quality
 
 

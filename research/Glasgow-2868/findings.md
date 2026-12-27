@@ -1,8 +1,93 @@
 # Findings: James Glasgow (Glasgow-2868), Glencorse, 1720
 
-Last updated: 2026-10-16
+Last updated: 2026-12-26
 
 ## Current conclusion
+
+Reviewed 26 December 2026. The 1720 child and the Cecil testator remain distinct propositions. The earlier parental ratings apply to the baptism only.
+
+In Cecil County James Glasgow made his will and a codicil on 7 January 1784. His widow was to receive a third. He named his brother Samuel, Elenor daughter of his son James, and Ann daughter of his son Samuel. The codicil provided for Hannah’s first child. His son James renounced the executorship on 5 February. His friends [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-395) and Joshua Hartshorn qualified.
+
+## Maryland originals, 26 December 2026
+
+The widow’s name appears in other records. [Ann Glasgow](https://www.wikitree.com/wiki/Hartshorne-320) and James Daugherty appear as nearest kin on the inventory. The executor’s account calls her the widow, names a deceased son William and includes care by the Daugherty household. The inventory valued 260 improved acres at £325. Robert and Joshua advertised the property and accounted for £130 on the sale. Their £196 12s loss includes 32 shillings in expenses.
+
+Seven children can be distinguished across the wills. [Ezekiel](https://www.wikitree.com/wiki/Glasgow-3293) and [Adam](https://www.wikitree.com/wiki/Glasgow-3292) made their wills before their father. William was also deceased. The four shares in February 1789 went to the representatives of [James](https://www.wikitree.com/wiki/Glasgow-3290), to Samuel, to James Orrick and [Hannah](https://www.wikitree.com/wiki/Glasgow-3289), and to James Daugherty and [Elizabeth](https://www.wikitree.com/wiki/Glasgow-3291). Robert’s part as executor and the evidence of his own father William explain why the earlier proposal to include him as an eighth child has been withdrawn.
+
+An earlier Susquehannah Manor lease names a James Glasgow as lessee and John, William and James Glasgow junior as the three lives measuring its term. It gives no relationships. Establishing a chain of title to the 260 acres and a record linking the testator to the Glencorse baptism remain separate questions.
+
+The 1783 assessment puts James Glascow on 260 acres under Mannor in district five, on the same page as Thomas Cord. That acreage matches both the inventory and the sale. The earlier lease was for 120 acres. On 12 March 1753 James Glasgow of Cecil County took title to 427 acres in Augusta County, Virginia. The onward deed abstract locates him in Susquehanna Hundred. The three records place the name in a small area, but the intervening title history needs proof.
+
+Two licences help explain the married names of his daughters. The 1781 entry names James Daugherty and Mary Glasgow, probably Elizabeth Mary. The 1783 entry pairs James Orick and Hannah Slycer. Each licence falls between the corresponding wills, and the two husbands reappear in the distribution.
+
+A James Glasgow witnessed the will of William McClure with William and James Cord in 1775. This connects two circles of witnesses. The instrument does not distinguish the older from the younger James Glasgow.
+
+The endorsement on the lease of 11 June 1750 gives No. 49. The certificate index gives the same name, number and 120 acres six days later. John Glasgo appears separately with 140 acres under No. 51 in 1747. The sum equals the later 260 acres, but no transfer joining the two holdings has been found. George Cathor also had 260 acres on the assessment. His Barnstable survey names the late James Glasgow at its starting corner.
+
+The name Ann Glasgow also occurs as the wife of Jonathan Hartshorn in a later family history. His son Joshua names his parents as Jonathan and Ann. The five sons and three daughters can be checked against Jonathan’s will and the patent for Cornucopia and Spotswood. These references supply no birth surname for James’s widow.
+
+A James Glasgow and a William Glasgow appear together as kin in the 1769 inventory of a Cecil farmer named John Glasgow. John had signed a joint bill with a James Glasgow on 3 March. James senior appears among the debtors and James junior in the account. The kin entry gives neither a suffix nor the degree of relationship.
+
+The bond for a James Glasgow as administrator of Elizabeth Armstrong occurs in the return of 28 August 1760. Her property was valued in October that year. James returned the inventory in November 1772. William McClure and Jonathan Hartshorn occur in the papers. The relationship, if any, between James and Elizabeth is unknown.
+
+### Relationship evidence
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [Robert Glasgow, husband of Apphia](https://www.wikitree.com/wiki/Glasgow-395) · 18% → **2%** (alternative only). James distinguished his son James from his friends Robert Glasgow and Joshua Hartshorn. Their appointment explains the sale notice. Robert is absent from the four shares. William expressly named an eldest son Robert whose brother group matches the estate. Robert could still be related to James. Neither the sale nor the shared witnesses define the degree. No link to a Scottish baptism follows.
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [Hannah Glasgow Slicer Orrick](https://www.wikitree.com/wiki/Glasgow-3289) · 95% → **98%**. Both brothers name Hannah Slicer. James names Hannah Orrick and adds a provision for her first child. James Orrick and wife Hannah receive one of the four shares. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open.
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [James Glasgow, son of James](https://www.wikitree.com/wiki/Glasgow-3290) · 94% → **98%**. The will names son James, father of Elenor. He renounced the executorship in February 1784. His representatives received his share by February 1789. Both brothers appoint James. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open.
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [Elizabeth Mary Glasgow Daugherty](https://www.wikitree.com/wiki/Glasgow-3291) · 95% → **98%**. Ezekiel gives both forenames. Adam identifies Elizabeth Mary Daugherty as formerly Glasgow. James names the married daughter and the distribution pairs Elizabeth with James Daugherty. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open.
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-3292) · 96% → **99%**. Adam expressly names James his father and Ann his mother. The list of brothers and sisters agrees with Ezekiel’s will and James’s surviving children. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open.
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [Ezekiel Glasgow](https://www.wikitree.com/wiki/Glasgow-3293) · 96% → **98%**. Ezekiel names his father without a forename. Adam identifies both parents, expressly names deceased brother Ezekiel and refers to his disposition concerning Sally. Their siblings agree. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open.
+
+**Father** · [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) as father of [William Glasgow, son of James](../../surname-research/new-people/1780_United_States_Maryland_Cecil_County_William_Glasgow_son_of_James.md) · new proposal → **99%**. The executor’s account allows funerals for James and his son William. Adam and Ezekiel separately name William as brother. James’s role in William’s estate explains the absence from the later distribution. The father is the Cecil testator. The separate proposal identifying him with a Glencorse child remains open. Keep distinct from the son of William senior.
+
+### Sources and limits
+
+- [Maryland State Archives, James Glasgow Sr, Cecil County EE 5, will and codicil of 7 January 1784, proof 5 February 1784](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-5)
+- [Maryland State Archives, Cecil County Register of Wills, Inventories, CM335-10, vol. 8, no. 45, pp. 91–92, images 47–48. Another register copy in CM335-13, pp. 188–189, image 97](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM335-10)
+- [Pennsylvania Gazette,15 February 1786,p.1: Cecil plantation notice, previously inspected original; no kinship stated](https://www.newspapers.com/image/41024006/)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, account 228, pp. 311–314, images 159–161](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 3, pp. 6–9, images 8–9](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 46, pp. 141–144, images 70–71](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, distribution 80, p. 395, image 201](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 55, pp. 168–171, images 83–85, especially pp. 169–170](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Inventories, CM335-13, no. 46, pp. 336–338, images 171–172, especially p. 337. G index, image 182](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM335-13)
+- [Maryland State Archives, S1005-25-9, Maryland State Papers, Scharf Collection, lease, images 1–2, including the endorsement for No. 49](https://guide.msa.maryland.gov/pages/item.aspx?ID=S1005-25-9)
+- [Maryland State Archives, Assessment of 1783, Cecil, S1161-4-3, district 5, pp. 1, 3–4 and S1161-4-4, district 6, pp. 2, 6–7](https://msa.maryland.gov/msa/stagser/s1400/s1437/html/1437ce.html)
+- [Augusta County Circuit Court Archive, ACCH-D-020, Borden to Glasgow, 1753, PDF images 2–4, especially the opening, granting clause and proof](https://acch.omeka.net/items/show/88)
+- [Lyman Chalkley, Chronicles of the Scotch-Irish Settlement in Virginia, III, abstracts, Augusta deed book 5, pp. 148, 152, 483 and book 10, p. 243](https://archive.org/details/bub_gb_wk8PAAAAYAAJ)
+- [Maryland State Archives, Cecil County Court, Marriage Licenses, C632-1, p. 26, first entry, PDF image 25](https://msa.maryland.gov/megafile/msa/coagser/c600/c632/000000/000001/pdf/mdsa_c632_1.pdf#page=25)
+- [Maryland State Archives, Cecil County Court, Marriage Licenses, C632-1, p. 30, after John Allen and Mary Allen, PDF image 29](https://msa.maryland.gov/megafile/msa/coagser/c600/c632/000000/000001/pdf/mdsa_c632_1.pdf#page=29)
+- [Maryland State Archives, S538-59, Prerogative Court, Wills, liber 40, WF 1, pp. 628–629, images 270–271. The McClure will begins at the foot of p. 628.](https://guide.msa.maryland.gov/pages/item.aspx?ID=S538-59)
+- [Maryland State Archives, S1217-328, Cecil County unpatented certificate 308, No. 49](https://guide.msa.maryland.gov/pages/item.aspx?ID=S1217-328)
+- [Maryland State Archives, S1217-330, Cecil County unpatented certificate 310, No. 51](https://guide.msa.maryland.gov/pages/item.aspx?ID=S1217-330)
+- [Maryland State Archives, S1005-24-71, Maryland State Papers, Scharf Collection, property lease agreement](https://guide.msa.maryland.gov/pages/item.aspx?ID=S1005-24-71)
+- [Maryland State Archives, Land Office, Patent Record, SE23-147, IC Q, pp. 25–27, images 16–17, Barnstable](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000147/pdf/mdsa_se23_147.pdf#page=16)
+- [George Johnston, History of Cecil County, Maryland (Elkton, 1881), The Hartshorne Family, pp. 535–536](https://archive.org/details/historyofcecilco00john/page/n554/mode/1up)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-6, FF 6, no. 207, pp. 383–385, images 194–195, especially p. 384](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-6)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-5, EE 5, no. 53, pp. 87–88, images 48–49](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-5)
+- [Maryland State Archives, Land Office, Patent Record, SE23-143, IC M, pp. 549–551, images 303–304, Cornucopia and Spotswood](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000143/pdf/mdsa_se23_143.pdf#page=303)
+- [Maryland State Archives, Prerogative Court, Inventories, SM11-105, liber 104, pp. 82–84, SR 4365-3, PDF images 42–43](https://msa.maryland.gov/megafile/msa/stagserm/sm1/sm11/000100/000105/pdf/mdsa_sm11_105.pdf#page=43)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-4, vol. 4, no. 78, pp. 92–94, images 50–51](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-4)
+- [Maryland State Archives, Prerogative Court, Inventories, SM11-109, liber 108, pp. 197–199, SR 4367-1, PDF images 118–119](https://msa.maryland.gov/megafile/msa/stagserm/sm1/sm11/000100/000109/pdf/mdsa_sm11_109.pdf#page=118)
+- [Maryland State Archives, TE1-81, Prerogative Court, Testamentary Proceedings, liber 38, p. 13, image 517, upper right](https://guide.msa.maryland.gov/pages/item.aspx?ID=TE1-81)
+- [Maryland State Archives, Prerogative Court, Inventories, SM11-111, liber 110, pp. 379 and 387–388, Cecil County returns, compare CM335-8 pp. 232–233, image 119, PDF images 210 and 214](https://msa.maryland.gov/megafile/msa/stagserm/sm1/sm11/000100/000111/pdf/mdsa_sm11_111.pdf#page=214)
+- [Maryland State Archives, TE1-83, Prerogative Court, Testamentary Proceedings, liber 45, p. 41, image 248](https://guide.msa.maryland.gov/pages/item.aspx?ID=TE1-83)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-6, vol. 6, account 48, pp. 80–82, images 44–45](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-6)
+- [Maryland State Archives, S1005-5-15, Maryland State Papers, Scharf Collection, images 1–3. Joint answer, oath and commissioners’ return](https://guide.msa.maryland.gov/pages/item.aspx?ID=S1005-5-15)
+- [Maryland State Archives,Samuel Glasgow,MSA SC 3520-17195,Owen Lourie 2016: authored probate summary,read 16 October 2026; original wills not inspected](https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/017100/017195/html/17195bio.html)
+- [Baltimore Gazette & Daily Advertiser,23 June 1837,p.4,col.5,as cited in the captured Robert/Apphia biographies; image reference Find a Grave 105585399,not newly inspected](https://www.findagrave.com/memorial/105585399)
+
+The Baltimore clipping is cited in the existing biographies. The cause index supplies an independent check on the parties only. The fold at page 169 of DD 4 obscures part of the daughter-in-law clause. The full register supersedes the earlier extract. The date is 7 January 1784. The widow’s name comes from the account.
+
+## Previous assessment and research history
+
+Keep the earlier evidence for comparison. The review above supersedes conflicting dates, selections and readings.
 
 Reviewed: 2026-10-16
 

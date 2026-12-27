@@ -4,6 +4,8 @@ Last updated: 2026-08-09
 
 ## Current conclusion
 
+**12 December 2026.** The [christening index](https://www.familysearch.org/ark:/61903/1:1:VQ4K-8Q5) dates Margreat Glassgow’s christening to 22 December 1643 and identifies William Glassgow as father. The birth field contains only “12”. Check the original for a separate birthday and for evidence identifying William.
+
 Current father assessment (22 October 2026): **74% (probable)** for [Glasgow-1087](https://www.wikitree.com/wiki/Glasgow-1087). Probable childhood-to-adult identification, not a literal birth-to-father bridge. The father-only record and Kirknewton/Mid Calder parish presentation remain qualified. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 FamilySearch `VQ4K-8Q5` indexes Margreat **Glassgow**, 22 December 1643, under

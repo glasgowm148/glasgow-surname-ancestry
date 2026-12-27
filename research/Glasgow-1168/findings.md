@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+On 14 December 2026 the WikiTree profiles were checked together. [Katherine Campbell](/people/campbell-84306.html) is linked as wife of [James elder](/people/glasgow-1168.html) and as the uncertain mother of [James younger](/people/glasgow-3921.html). The record does not establish John’s or Matthew’s mother. See the [Corsankell household study](/branches/research-corsankell-household/#chapter-katie-campbell-household).
+
 Sanderson places Corsankell under **Parish of Stevenston** in the 1559–60 teind list. She lists Katherine Campbell, James Glasgow younger and James Glasgow elder there. The 9 February 1571 reversion places Corsinkell in the barony of Stevenston and names the elder James and his sons James and John among its occupiers. Transport Scotland preserves the place-name in its inventory of the A78 Corsankell Farm underpass. [Teind list, p. 331](https://aanhs.org/wp-content/uploads/2018/05/people-of-ayrshire.pdf#page=36) · [NRS, GD39/5/59, catalogue abstract](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F5%2F59) · [A78 structures inventory, p. 105](https://www.transport.gov.scot/media/550lgit4/nmc-schedule-2-appendix-4-structures-south-west.pdf#page=105).
 
 **12 November 2026:** Katherine Campbell, called Katie in the historical study, shared a Corsankell holding with James Glasgow elder. Cross identifies her as his wife and describes the younger James as their son. The spouse relationship is strongly supported at 93%; maternity of James younger is probable at 86%, pending the original account’s precise wording. The earlier co-tenant-only conclusion is superseded by this published historical account; original manuscript wording remains uninspected. All existing father assessments remain unchanged.
@@ -75,7 +77,7 @@ This dating makes John-1093 a much less comfortable father than William-1098 und
 | --- | --- | --- |
 | [James Glasgow younger (Glasgow-3921), Corsankell](https://www.wikitree.com/wiki/Glasgow-3921) | Son | **Confirmed by record and already attached.** |
 | [John Glasgow (Glasgow-3193), Kilwinning/Corsinkell survivor](https://www.wikitree.com/wiki/Glasgow-3193) | Son | **Corsinkell son documented by GD39/5/59; confident father setting saved and verified 27 September 2026.** Former record-only Glasgow-4061 merged into this survivor; its additional Kilwinning occurrences remain probable, without a direct residence bridge. Those event attributions are separate from the documented parentage. |
-| [Katherine (Katie) Campbell](/people/record-katherine-campbell-corsankell.html), at Corsankell | Wife, 93% strongly supported | The earlier bare list gives co-tenancy; Cross’s newly inspected history reports wife and joint holder from TD77/135 fol.6r. Original manuscript wording uninspected. |
+| [Katherine (Katie) Campbell](/people/campbell-84306.html), at Corsankell | Wife, 93% strongly supported | The earlier bare list gives co-tenancy; Cross’s newly inspected history reports wife and joint holder from TD77/135 fol.6r. Original manuscript wording uninspected. |
 | Christian Campbell, at Corsankell in 1571 | Unknown | The catalogue states no marriage or kinship. Do not assume she is Katherine under another name without the original deed or corroboration. |
 | [Matthew Glasgow (Glasgow-3908), Ardeer Nether](https://www.wikitree.com/wiki/Glasgow-3908) and [Michael Glasgow (Glasgow-3911), Brakpleuch/Dubbs](https://www.wikitree.com/wiki/Glasgow-3911) | Possible local collateral kin | The same 1559-60 Stevenston list places them in the immediate parish cluster, but supplies no relationship. |
 
@@ -226,7 +228,7 @@ The historical study describes James Glasgow younger as the son of James elder a
 
 The publisher’s full historical section was read on 12 November 2026; the underlying TD77/135 folio 6r and NRS GD103/2/22 transcription were not inspected. The archival list is dated 1561–1563 in this study, whereas Sanderson’s printed appendix is labelled 1559–1560; overlapping teind accounts must not be counted as independent family witnesses. The study’s wording could summarize or infer biological maternity, and Katie could instead have been a stepmother. Exact percentages are subjective judgments. Christian Campbell of 1571 remains distinct unless further evidence identifies her. No mother is selected for John-3193, and James elder’s possible William-1098 father at 38% and both sons’ existing father assessments are unchanged.
 
-Source: [Atkinson, Brown, Cross, Taylor and Franklin, A late medieval farmstead at Corsankell, Scottish Archaeological Journal 36–37 (2014–15), 197–215, Historical Evidence section by Morag Cross](https://www.euppublishing.com/doi/full/10.3366/saj.2014.0056), Historical Evidence. [Katherine’s complete account](/people/record-katherine-campbell-corsankell.html).
+Source: [Atkinson, Brown, Cross, Taylor and Franklin, A late medieval farmstead at Corsankell, Scottish Archaeological Journal 36–37 (2014–15), 197–215, Historical Evidence section by Morag Cross](https://www.euppublishing.com/doi/full/10.3366/saj.2014.0056), Historical Evidence. [Katherine’s complete account](/people/campbell-84306.html).
 
 ### Next source test
 

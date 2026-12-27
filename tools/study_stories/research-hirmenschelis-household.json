@@ -1,14 +1,52 @@
 {
   "id": "research-hirmenschelis-household",
-  "reviewed": "2026-11-18",
+  "reviewed": "2026-12-27",
   "kicker": "Calder testament study",
   "title": "Hirmenschelis: John's testament family",
   "standfirst": "John's 1577 estate administration identifies his widow and two children. His place in the burgh pedigree remains open. The Huchesoun strip supplied with the testament has an unresolved date, archival reference and family connection.",
   "status": {"label": "Household documented; identities open", "tone": "supported"},
-  "facts": [{"value": "1563–1577", "label": "comparison span"}, {"value": "1", "label": "profile anchor"}, {"value": "2", "label": "children named"}, {"value": "1", "label": "associated fragment"}],
+  "facts": [{"value": "1563–1613", "label": "comparison span"}, {"value": "1", "label": "profile anchor"}, {"value": "2", "label": "children named"}, {"value": "1", "label": "associated fragment"}],
   "question": "Was the Hirmenschelis testator the John in the burgh protocols, and can the Huchesoun fragment help identify Margaret?",
   "answer": "The testament records Margaret as John's widow and identifies Katherine and Marjory as his lawful children and executors-dative. Their inheritance shares, Margaret's surname and the children's maternity remain unresolved. The burgh identity and the fragment's connection to the family remain open.",
-  "chapters": [{"id": "testament", "period": "1577", "title": "A small family at administration", "body": ["The Edinburgh Commissary Court index records the testament on 4 May 1577 and describes John as being in Hirmenschelis. The testament says he died in March. The year is unresolved, and the registration supplies only an upper bound.", "Margaret submitted the inventory on behalf of Katherine and Marjory, John's lawful children and court-appointed executors-dative. That appointment establishes their administrative role. Their inheritance shares remain unresolved. The widow could be the woman represented by [Margaret Hutcheson](/people/hutcheson-1656.html). Her surname remains unresolved. The unclear possessive in the lawful-children clause leaves their maternity unresolved."], "cluster": "john-household", "evidence": [{"label": "John’s profile and identity evidence", "url": "/people/glasgow-3181.html"}, {"label": "Margaret Hutcheson, possible identity of John’s widow", "url": "/people/hutcheson-1656.html"}, {"label": "Accepted reading of the widow and children", "url": "/research/transcriptions/john-1577/#passage-john-widow-children"}]}, {"id": "fragment", "period": "Undated fragment, supplied with the 1577 testament", "title": "The undated Huchesoun strip", "body": ["Strip 396A was supplied with images of John’s testament. Its heading identifies Andro Huchesoun’s confirmation. The body includes the word bairnis (children) and a provisional reading of Johne Huchesoun.", "The strip’s own archival reference and date are unresolved. The wording read so far leaves the children’s parentage and any connection with John or Margaret open."], "cluster": "huchesoun-fragment", "evidence": [{"label": "Associated fragment reading", "url": "/research/transcriptions/john-1577/#associated-fragment"}]}],
+  "chapters": [{"id": "testament", "period": "1577", "title": "A small family at administration", "body": ["The Edinburgh Commissary Court registered [John Glasgow’s testament](/research/transcriptions/john-1577/) on 4 May 1577. He had died by then. An earlier transcription read March. The ending of the month on image 276 of CC8/8/5 is consistent with November. The suggested date of November 1576 still needs an independent reading of the year.", "Margaret submitted the inventory on behalf of Katherine and Marjory, John's lawful children and court-appointed executors-dative. That appointment establishes their administrative role. Their inheritance shares remain unresolved. The widow could be the woman represented by [Margaret Hutcheson](/people/hutcheson-1656.html). Her surname remains unresolved. The unclear possessive in the lawful-children clause leaves their maternity unresolved.", "One proposed identification fails on dates. In January 1613 [Ninian Glasgow](/people/glasgow-3188.html) left a bequest to a brother named John (CC9/7/9, image 144). [John of Hirmenschelis](/people/glasgow-3181.html) had been dead for more than 35 years. The bequest concerns a different John.", "There is a contemporary check on the rent creditor’s name. On 21 February 1575/76, [Margaret Douglas’s testament index entry](/sources/s-8105a38d6b041e50/) described her as sometime wife of James Stevinston of Hirmenschels. The surname and place support the reading of [John’s inventory](/people/glasgow-3181.html). Margaret Douglas and the Margaret who presented John’s inventory are two separate references. The second woman’s surname and relationship to the children remain open.",
+    "In 1565 the two names appear in reverse order. On 3 December John Sandelandis of Calder directed a precept to James Stensoun of Heidmontschelis. The record of possession on 6 December names Corswoid Burne, also called Estir Corswoid, and the tower at Corswoidhill. Joanna Flemyng had the life interest and her son James Sandelandis the underlying title. A second deed, dated 10 May 1564, puts James Stensoun of Hirdmontscheles alongside Adam Murray, servant to the laird of Calder. The 1575/76 testament index names Margaret Douglas as the wife of James Stevinston of Hirmenschels. In 1577 John Glasgow owed rent to a James whose surname is difficult to read. The same holding connects Elizabeth to an official with a name and territorial designation close to those of John’s possible landlord. The identification of James remains open. The two Glasgow households cannot be joined on that evidence."], "cluster": "john-household", "evidence": [{"label": "John’s profile and identity evidence", "url": "/people/glasgow-3181.html"}, {"label": "Margaret Hutcheson, possible identity of John’s widow", "url": "/people/hutcheson-1656.html"}, {"label": "Accepted reading of the widow and children", "url": "/research/transcriptions/john-1577/#passage-john-widow-children"},
+    {
+      "label": "Register of the Great Seal IV, no. 739, p. 165",
+      "url": "https://archive.org/details/registrummagnisi04scot/page/165/mode/1up"
+    },
+    {
+      "label": "Thomas Johnsoun, Linlithgow protocols, no. 479, p. 96",
+      "url": "https://archive.org/details/scottishrecordso39scotuoft/page/96/mode/1up"
+    },
+    {
+      "label": "Thomas Johnsoun, Linlithgow protocols, no. 698, p. 140",
+      "url": "https://archive.org/details/scottishrecordso39scotuoft/page/140/mode/1up"
+    },
+    {
+      "label": "Francis J. Grant, Edinburgh testaments I, p. 80, Margaret Douglas",
+      "url": "https://archive.org/details/scottishrecordso01scotuoft/page/80/mode/1up"
+    },
+    {
+      "label": "Edinburgh Commissary Court, CC8/8/5, John Glasgow, 4 May 1577, images 276–277 and the separate strip marked 396A",
+      "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+    }]}, {"id": "fragment", "period": "Undated fragment, supplied with the 1577 testament", "title": "The undated Huchesoun strip", "body": ["Strip 396A was supplied with images of John’s testament. Its heading identifies Andro Huchesoun’s confirmation. The body includes the word bairnis (children) and a provisional reading of Johne Huchesoun.", "The strip’s own archival reference and date are unresolved. The wording read so far leaves the children’s parentage and any connection with John or Margaret open.",
+    "The Edinburgh testaments give the lorimer Andro Huchesoune a separate entry on 8 July 1577. The Hammermen record the death of Andro Huthsoun, a lorimer, in April 1577. The matching trade, town and dates make the July estate a good candidate for the strip. Its full entry and the register sequence still need to be compared. The word bairnis on the strip cannot supply John with more children. The main testament identifies Katherine and Marjory. There is no secure basis for using the strip to rename their mother or add a son."], "cluster": "huchesoun-fragment", "evidence": [{"label": "Associated fragment reading", "url": "/research/transcriptions/john-1577/#associated-fragment"},
+    {
+      "label": "Francis J. Grant, Edinburgh testaments I, p. 139, Andro Huchesoune",
+      "url": "https://archive.org/details/scottishrecordso01scotuoft/page/139/mode/1up"
+    },
+    {
+      "label": "Francis J. Grant, Edinburgh testaments I, p. 108, Glasgow",
+      "url": "https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up"
+    },
+    {
+      "label": "Edinburgh Hammermen, p. 175, April 1577",
+      "url": "https://archive.org/details/hammermenofedinb00edinuoft/page/175/mode/1up"
+    },
+    {
+      "label": "Edinburgh Commissary Court, CC8/8/5, John Glasgow, 4 May 1577, images 276–277 and the separate strip marked 396A",
+      "url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+    }]}],
   "clusters": [{"id": "john-household", "title": "John, Margaret, Katherine and Marjory", "place": "Hirmenschelis / Hirdmanschiels", "period": "1577", "status": "proved", "status_label": "Testament-defined household", "summary": "John is named as father of Katherine and Marjory, his lawful children and executors-dative. Margaret presents the inventory as his widow.", "boundary": "Margaret’s surname and maternity, John’s parentage and the children’s inheritance shares remain unresolved.", "people": ["glasgow-3181"]}, {"id": "huchesoun-fragment", "title": "Andro Huchesoun confirmation", "place": "Edinburgh Commissary record context", "period": "Undated fragment, supplied with the 1577 testament", "status": "unresolved", "status_label": "Associated archival fragment", "summary": "The fragment has been partially transcribed. Its reference, date and family relationships remain unresolved.", "boundary": "The reason the archive supplied the strip with John’s testament is still unclear.", "people": []}],
   "links": [{"from": "john-household", "to": "huchesoun-fragment", "status": "unresolved", "label": "supplied together; archival and family connection unproved"}],
   "ladder": {"proved": ["John was father of Katherine and Marjory"], "supported": ["Margaret as widow presenting the inventory"], "hypothesis": ["a burgh-protocol identity for John"], "unresolved": ["Margaret's surname and the fragment's relation"]},

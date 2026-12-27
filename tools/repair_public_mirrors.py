@@ -10,8 +10,10 @@ from bs4 import BeautifulSoup
 
 try:
     from tools.public_ydna_research import approved_document
+    from tools.site_analytics import with_analytics
 except ModuleNotFoundError:
     from public_ydna_research import approved_document
+    from site_analytics import with_analytics
 
 NOTICE = "Private family or tester details withheld."
 
@@ -53,7 +55,10 @@ def project_html(raw, policy):
         # Scripts and prose above have already undergone structured projection.
         if comment.parent and comment.parent.name not in {"script", "pre"} and policy.contains_private_id(comment):
             comment.replace_with(NOTICE)
-    return str(soup)
+    # The HTML parser changes the spelling of the shared script's attributes.
+    # Keep the existing managed block intact without adding one to fragments.
+    projected = str(soup)
+    return with_analytics(projected) if '<!-- site-analytics:start -->' in raw else projected
 
 
 def project_csv(raw, policy):

@@ -172,6 +172,23 @@ def write(path, text, changed):
         changed['regional_study_maps'] += 1
 
 
+def scottish_counties(counties, branches):
+    """Give each Scottish county study its own historic boundary and link."""
+    by_name = {f['properties']['name']: f for f in counties}
+    result = []
+    for study in branches:
+        name = study.get('county')
+        if not name or 'scottish-families' not in study.get('topic_ids', []):
+            continue
+        feature = copy.deepcopy(by_name[name])
+        feature['properties'].update(
+            id=study['id'], label=study['label'], studies=[study['id']],
+            boundary_label='Historic county', parishes=[name], why=study['description'],
+            study_count=study['count'])
+        result.append(feature)
+    return result
+
+
 def repair(directory=None, renderer=None):
     helper = runpy.run_path(str(ROOT / 'tools/build_branches_directory.py'))
     renderer = renderer or helper['render_study_map']
@@ -188,12 +205,27 @@ def repair(directory=None, renderer=None):
         if rid in {'early-ireland', 'scottish-families'}:
             country = 'ie' if rid == 'early-ireland' else 'sct'
             territories = copy.deepcopy([f for f in local if f['properties']['country'] == country])
+            if rid == 'scottish-families':
+                # Draw large polygons first so they never intercept parish clicks.
+                studies = scottish_counties(counties, branches)
+                if studies:
+                    territories = helper['rank_territories'](studies) + territories
             for rank, feature in enumerate(territories, 1):
                 feature['properties']['priority'] = rank
             groups = directory['groups']
             intro = f'Explore the main maintained study areas in {region["label"]}, ranked by research notes, sources and recorded people. ' + CONTROLS
             attribution = helper['DEFAULT_MAP_ATTRIBUTION']
             method = 'Maintained parish studies ranked by research notes, source material and documented people.'
+            if rid == 'scottish-families' and studies:
+                intro = ('Select a county to open its family study. The smaller areas open local studies. '
+                         'Counties and local areas are ranked separately. ' + CONTROLS)
+                method = 'Historic counties first, then civil parish groups. Each layer is ranked by research notes, sources and documented people.'
+                for feature in studies:
+                    metrics = feature['properties']['metrics']
+                    metrics['evidence_text'] = (
+                        f"{metrics['people']:,} people have mapped records in the wider county, "
+                        f"including {metrics['leads']:,} with family tree leads. "
+                        "The study directory follows the people named in the study.")
         else:
             territories, groups = coverage_territories(rid, boundaries, rows, directory['groups'], branches, helper['_inside'])
             intro = 'Explore this region’s leading study areas. People with documentary records are ranked ahead of people from the family tree who are not yet checked against records. ' + CONTROLS
@@ -203,21 +235,13 @@ def repair(directory=None, renderer=None):
             raise ValueError(f'No mapped study areas for {rid}')
         section = renderer(groups, territories, counties, bbox=fit_frame(MAP_FRAMES[rid]),
                            label=region['label'], intro=intro, attribution=attribution, region_id=rid, overseas=False)
-        section = section.replace('<span class="r-kicker">Priority studies</span>', '<span class="r-kicker">Regional study areas</span>', 1)
         path = WEB / region['url'].strip('/') / 'index.html'
         page = re.sub(MAP_RE, '', path.read_text(), count=1, flags=re.S)
         page, count = re.subn(r'(<main\b[^>]*>.*?<header\b[^>]*>.*?</header>)',
                              lambda match: match[1] + section, page, count=1, flags=re.S)
         if count != 1:
             raise ValueError(f'Regional page header missing: {rid}')
-        for asset, tag in [
-            ('css', '<link rel="stylesheet" href="/assets/research/branches-directory.css?v=14">'),
-            ('js', '<script defer src="/assets/research/branches-directory.js?v=7"></script>'),
-        ]:
-            pattern = r'<(?:link|script)\b[^>]*(?:href|src)="/assets/research/branches-directory\.' + asset + r'(?:\?[^\"]*)?"[^>]*>(?:</script>)?'
-            page = re.sub(pattern, '', page)
-            page = page.replace('</head>' if asset == 'css' else '</body>', tag + ('</head>' if asset == 'css' else '</body>'), 1)
-        write(path, page, changed)
+        write(path, helper['directory_assets'](page), changed)
         metadata[rid] = {'label': region['label'], 'method': method, 'source': '/map/data/records.csv',
                          'areas': [f['properties'] for f in territories]}
     write(WEB / 'assets/research/regional-study-maps.json', json.dumps(metadata, ensure_ascii=False, indent=2) + '\n', changed)

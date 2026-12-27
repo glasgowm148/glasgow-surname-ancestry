@@ -23,6 +23,26 @@ EXPECTED = {
 
 
 class RegionalStudyTests(unittest.TestCase):
+    def test_targeted_region_refresh_retains_county_navigation_and_other_edits(self):
+        from tools import repair_site_experience as helper
+        with tempfile.TemporaryDirectory() as directory:
+            web = Path(directory)
+            path = web / 'assets/research/branches.json'
+            path.parent.mkdir(parents=True)
+            rows = [{'kind': 'region', 'id': 'scottish-families'},
+                    {'kind': 'research', 'id': 'research-ayrshire', 'county': 'Ayrshire',
+                     'url': '/branches/research-ayrshire/', 'label': 'Ayrshire'}]
+            path.write_text(json.dumps(rows))
+            page = web / 'branches/scottish-families/index.html'
+            page.parent.mkdir(parents=True)
+            page.write_text('<main><header>Scotland</header><p>Edited summary</p></main>')
+            with patch.object(helper, 'WEB', web):
+                helper.repair_local_study_navigation(Counter(), branch_ids={'scottish-families'})
+                helper.repair_local_study_navigation(Counter(), branch_ids={'scottish-families'})
+            self.assertEqual(page.read_text().count('href="/branches/research-ayrshire/"'), 1)
+            self.assertIn('<p>Edited summary</p>', page.read_text())
+            self.assertEqual(path.read_text(), json.dumps(rows))
+
     def test_local_navigation_refresh_accepts_legacy_and_current_headings(self):
         spec = importlib.util.spec_from_file_location('experience', ROOT / 'tools/repair_site_experience.py')
         helper = importlib.util.module_from_spec(spec)

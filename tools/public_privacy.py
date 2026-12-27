@@ -1,15 +1,19 @@
 """Output-only privacy projection. Raw research captures stay outside www."""
 from __future__ import annotations
 
-from copy import deepcopy
+from copy import copy, deepcopy
 from datetime import date
 import functools
 import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+if __package__ in (None, ""):
+    sys.path.insert(0, str(ROOT))
+NON_PUBLIC_RECORD = ("private", "living", "likely_living", "withheld", "withdrawn", "IsLiving")
 WITHHELD = {"id": "", "name": "Living person (details withheld)", "withheld": True, "outside_export": False}
 RAW_FIELDS = {"biography_text", "biography_wikitext", "record_passages"}
 WITHHELD_TEXT = "Private family details withheld."
@@ -37,12 +41,18 @@ def safe_href(value) -> str:
 PROFILE_TOKEN = re.compile(r"\b[A-Za-z][A-Za-z_'’]*(?:-[A-Za-z][A-Za-z_'’]*)*-\d+\b")
 
 
-@functools.lru_cache(maxsize=1 << 20)
+@functools.lru_cache(maxsize=32768)
+def _short_profile_tokens(text: str) -> frozenset:
+    return frozenset(token.casefold() for token in PROFILE_TOKEN.findall(text))
+
+
 def profile_tokens(text: str) -> frozenset:
-    """Profile-id-like tokens in ``text``, case-folded (cached: the same strings recur across thousands of files)."""
+    """Reuse short labels without retaining entire public pages and bulk exports."""
     if "-" not in text:   # every profile id has a hyphen before its number
         return frozenset()
-    return frozenset(token.casefold() for token in PROFILE_TOKEN.findall(text))
+    if len(text) <= 512:
+        return _short_profile_tokens(text)
+    return frozenset(match[0].casefold() for match in PROFILE_TOKEN.finditer(text))
 
 
 def tester_identifier_pattern(identifiers):
@@ -138,25 +148,87 @@ class PublicPrivacy:
                     self.private_names.update(str(name).casefold() for name in names if len(str(name).split()) >= 2)
         self.tester_ids = frozenset()
         self.allow_approved_dna = False
+        self.withheld_references = frozenset()
+        self.reviewed_records = set()
+        self.reviewed_summaries = set()
+
+    def load_record_reviews(self, web, *, canonical=None, index=None):
+        """Identify unassigned historical records independently of a shared name.
+
+        An empty catalogue link is intentional for a reviewed source without a
+        resolved person. Match the publication decision and evidence, including
+        the source and date bound. Public record IDs can be earlier aliases.
+        """
+        canonical = canonical or Path(web).parent / 'research/canonical_records.json'
+        index = index or Path(web) / 'data/records-index.json'
+        self.reviewed_records.clear()
+        self.reviewed_summaries.clear()
+        if not canonical.is_file() or not self.private_names:
+            return
+        from tools.ingest_canonical_records import historical_date
+        from tools.record_exports import record_rows
+        from tools.source_collection_index import _safe_url
+        for row in record_rows(canonical):
+            name = row.get('person') or row.get('association')
+            url = row.get('source_url')
+            if (row.get('publish_to_record_index') is not True or not row.get('record_id')
+                    or not name or name.casefold() not in self.private_names
+                    or any(row.get(k) for k in NON_PUBLIC_RECORD)
+                    or not row.get('status') or not row.get('provenance')
+                    or not url or _safe_url(url) != url):
+                continue
+            try:
+                date.fromisoformat(row.get('reviewed_on', ''))
+                year, undated, label = historical_date(row, row['record_id'])
+            except (TypeError, ValueError):
+                continue
+            basis = row.get('historical_basis') if undated or year > 1900 else None
+            self.reviewed_records.add((name, row.get('association') or row['record_id'], url,
+                                       row['provenance'], year, label, row['status'],
+                                       json.dumps(basis, sort_keys=True)))
+        if index.is_file() and self.reviewed_records:
+            for row in record_rows(index):
+                if (not row.get('catalogue_id') and row.get('document_id') and self._reviewed_detail(row)
+                        and not self.private_subject(row)):
+                    self.reviewed_summaries.add((row['record_id'], row['person'], row.get('filter_year'),
+                                                 row['year'], row['association'], row['document_id']))
+
+    def _reviewed_detail(self, row):
+        return (bool(row.get('record_id')) and row.get('source_type') == 'Reviewed canonical record'
+                and not any(row.get(k) for k in NON_PUBLIC_RECORD)
+                and (row.get('person'), row.get('association'), row.get('source_url'), row.get('provenance'),
+                     row.get('filter_year'), row.get('year'), row.get('evidence'),
+                     json.dumps(row.get('historical_basis'), sort_keys=True)) in self.reviewed_records)
+
+    def apply_case_decisions(self, cases):
+        """Protect reviewed citations that lack a WikiTree ID in older exports."""
+        references = set()
+        for key, case in cases.items():
+            if case.get("status") != "withheld":
+                continue
+            self.blocked.add(key.casefold())
+            # Only explicitly reviewed strings. Surnames, inferred relatives
+            # and names shared with historical profiles are unsafe guesses.
+            reviewed = case.get("withheld_references", [])
+            if not isinstance(reviewed, list):
+                raise ValueError("Expected a list of withheld references")
+            for reference in reviewed:
+                if not isinstance(reference, str) or not reference.strip():
+                    raise ValueError("Expected a nonempty withheld reference")
+                references.add(reference.strip().casefold())
+        self.withheld_references = frozenset(references)
 
     def contains_private_id(self, value, *, include_testers=True):
         text = str(value)
-        # The same strings are checked millions of times in one repair; remember each
-        # answer while the withheld list and tester settings stay as they are.
-        state = (id(self.blocked), len(self.blocked), self.tester_ids, self.allow_approved_dna,
-                 id(getattr(self, 'tester_pattern', None)))
-        cache = self.__dict__.get('_private_cache')
-        if cache is None or self.__dict__.get('_private_state') != state:
-            cache = self.__dict__['_private_cache'] = {}
-            self.__dict__['_private_state'] = state
-        key = (text, include_testers)
-        found = cache.get(key)
-        if found is None:
-            found = cache[key] = self._contains_private_id(text, include_testers)
-        return found
-
-    def _contains_private_id(self, text, include_testers):
-        return not self.blocked.isdisjoint(profile_tokens(text)) or bool(
+        if self.withheld_references:
+            folded = text.casefold()
+            if any(reference in folded for reference in self.withheld_references):
+                return True
+        # A policy may be updated in place. Cache tokens, never an allow/withhold
+        # decision or the page text used to reach it.
+        tokens = (profile_tokens(text) if len(text) <= 512 else
+                  (match[0].casefold() for match in PROFILE_TOKEN.finditer(text)))
+        return not self.blocked.isdisjoint(tokens) or bool(
             include_testers and not self.allow_approved_dna
             and self.tester_ids and self.tester_pattern.search(text))
 
@@ -173,7 +245,14 @@ class PublicPrivacy:
         own_keys = [key for key in ('catalogue_id', 'p') if key in row]
         own_keys = own_keys or [key for key in ('id', 'profile_id', 'Name', 'slug') if key in row]
         orphan = bool(own_keys) and all(row.get(key) in (None, '', WITHHELD_TEXT) for key in own_keys)
-        return orphan and any(str(row.get(key, '')).casefold() in self.private_names for key in ('name', 'person'))
+        if not orphan or not any(str(row.get(key, '')).casefold() in self.private_names for key in ('name', 'person')):
+            return False
+        if row.get('catalogue_id') == '' and self._reviewed_detail(row):
+            return False
+        if row.get('p') == '' and not any(row.get(k) for k in NON_PUBLIC_RECORD):
+            return (row.get('id'), row.get('person'), row.get('y'), row.get('year'),
+                    row.get('association'), row.get('document_id')) not in self.reviewed_summaries
+        return True
 
     def relation(self, row):
         key = identifier(row).casefold()
@@ -269,8 +348,17 @@ class PublicPrivacy:
                 return ""
             # A free-text paragraph can carry the name alongside its ID. Keep
             # other paragraphs, but omit the complete sensitive paragraph.
-            return "\n\n".join(WITHHELD_TEXT if self.contains_private_id(paragraph) else paragraph
-                                 for paragraph in re.split(r"\n\s*\n", value))
+            def redact(paragraph):
+                if not self.contains_private_id(paragraph):
+                    return paragraph
+                # A single citation in a Markdown table must not suppress
+                # every unrelated record in the table.
+                rows = paragraph.splitlines()
+                if len(rows) > 2 and all(row.lstrip().startswith("|") for row in rows):
+                    if not self.contains_private_id("\n".join(rows[:2])):
+                        return "\n".join(row for row in rows if not self.contains_private_id(row))
+                return WITHHELD_TEXT
+            return "\n\n".join(redact(paragraph) for paragraph in re.split(r"\n\s*\n", value))
         return value
 
     def project_search_table(self, value):
@@ -348,6 +436,9 @@ def from_sources(evidence=None, profiles=None, *, all_exports=False):
         for relatives in (capture.get("relations") or {}).values():
             rows.extend((identifier(relative), relative) for relative in relatives if identifier(relative))
     policy = PublicPrivacy(rows)
+    decisions = ROOT / "data/wikitree/research-catalogue-cases.json"
+    if decisions.exists():
+        policy.apply_case_decisions(json.loads(decisions.read_text()).get("cases", {}))
     try:
         from tools.repair_public_dna import private_tester_ids
     except ModuleNotFoundError:
@@ -391,6 +482,39 @@ def remove_withheld_subject_routes(web, people, policy):
                 removed += 1
     return removed
 
+PACKED_ATLAS = "assets/research/atlas-model-packed.json"
+
+
+def project_document(policy, relative, raw):
+    """Decode once and return the original and privacy-filtered JSON for either pass."""
+    from tools.public_ydna_research import APPROVED_ATLAS_MODELS, approved_document
+
+    value = json.loads(raw)
+    if not approved_document(relative, raw):
+        return value, policy.project(value)
+
+    approved = copy(policy)
+    approved.tester_ids = frozenset()
+    approved.tester_pattern = re.compile(r"(?!)")
+    approved.allow_approved_dna = True
+    if relative not in APPROVED_ATLAS_MODELS and relative != PACKED_ATLAS:
+        return value, approved.project(value)
+
+    # Only the original DNA section has a tester exception. Newly imported people,
+    # notes and metadata in the same Atlas file always get the ordinary checks.
+    from tools.site_payloads import pack_model, unpack_model
+    model = unpack_model(value) if relative == PACKED_ATLAS else value
+    dna = model["dna"]
+    projected = policy.project({**model, "dna": None})
+    if "dna" in projected:
+        if (policy.contains_private_id(json.dumps(dna, ensure_ascii=False), include_testers=False)
+                or approved.project(dna) != dna):
+            projected["dna"] = policy.project(dna)
+        else:
+            projected["dna"] = dna
+    return value, (pack_model(projected) if relative == PACKED_ATLAS else projected)
+
+
 def repair_orphaned_subjects(web, policy):
     """Recover older redacted index/detail objects without dropping safe namesakes."""
     changed = removed = 0
@@ -405,8 +529,7 @@ def repair_orphaned_subjects(web, policy):
         if clean.get(key) == digest:   # already projected under this policy and unchanged since
             seen[key] = digest
             continue
-        value = json.loads(raw)
-        projected = policy.project(value)
+        value, projected = project_document(policy, key, raw)
         if isinstance(projected, dict) and projected.get('withheld'):
             path.unlink()
             removed += 1
@@ -426,7 +549,8 @@ def refresh_positional_search_mirrors(web, policy):
     if not source.exists():
         return {'positional_search_mirrors': 0}
     people = [row for row in policy.project(json.loads(source.read_text()))
-              if row.get('id') and not row.get('withheld')]
+              if row.get('id') and row.get('name') and not row.get('withheld')
+              and safe_href(row.get('url')).startswith('/people/')]
     outputs = {
         'assets/v3/search-people.json': [[r['id'], r['name'], r.get('url', ''), r.get('meta', ''), r.get('search', '')] for r in people],
         'assets/v3/people-quick.json': [[r['id'], r['name'], r.get('life', ''), r.get('place', ''),
@@ -502,7 +626,9 @@ def remove_withheld_model_nodes(web):
 def _policy_fingerprint(policy) -> str:
     """Everything a projection decision can depend on besides the file itself."""
     parts = [sorted(policy.blocked), sorted(policy.tester_ids or ()), bool(policy.allow_approved_dna),
-             sorted(getattr(policy, "private_names", ())), getattr(policy, "rows", {})]
+             sorted(getattr(policy, "private_names", ())), sorted(getattr(policy, "withheld_references", ())),
+             getattr(policy, "rows", {}), sorted(getattr(policy, "reviewed_records", ()), key=repr),
+             sorted(getattr(policy, "reviewed_summaries", ()), key=repr)]
     return hashlib.sha256(json.dumps(parts, ensure_ascii=False, sort_keys=True, default=str).encode()).hexdigest()
 
 
@@ -514,7 +640,13 @@ def _clean_cache(web, policy, name="public-privacy-clean.json"):
         data = json.loads(path.read_text())
     except (OSError, ValueError):
         data = {}
-    return (data.get("files", {}) if data.get("policy") == fingerprint else {}), path, fingerprint
+    files = data.get("files", {}) if data.get("policy") == fingerprint else {}
+    # Recheck these separately approved sections even if the document digest is
+    # unchanged. A restoration approval can be withdrawn between builds.
+    from tools.public_ydna_research import APPROVED_ATLAS_MODELS
+    for relative in (*APPROVED_ATLAS_MODELS, PACKED_ATLAS):
+        files.pop(relative, None)
+    return files, path, fingerprint
 
 
 def _save_clean_cache(path, fingerprint, files):
@@ -527,6 +659,7 @@ def _save_clean_cache(path, fingerprint, files):
 
 def repair(web=ROOT / "www", *, json_directories=("people", "assets", "data", "onetree", "map/data")):
     policy = from_sources()
+    policy.load_record_reviews(web)
     changed = 0
     people_path = web / "data/people.json"
     payload = json.loads(people_path.read_text())
@@ -563,19 +696,7 @@ def repair(web=ROOT / "www", *, json_directories=("people", "assets", "data", "o
             if not policy.contains_private_id(raw) and '"profile_id"' not in raw and not any('"' + field + '"' in raw for field in RAW_FIELDS) and '\\u' not in raw:
                 seen[key] = digest
                 continue
-            value = json.loads(raw)
-            try:
-                from tools.public_ydna_research import approved_document
-            except ModuleNotFoundError:
-                from public_ydna_research import approved_document
-            page_policy = policy
-            if approved_document(path.relative_to(web).as_posix(), raw):
-                from copy import copy
-                page_policy = copy(policy)
-                page_policy.tester_ids = frozenset()
-                page_policy.tester_pattern = re.compile(r"(?!)")
-                page_policy.allow_approved_dna = True
-            projected = page_policy.project(value)
+            value, projected = project_document(policy, key, raw)
             if projected != value:
                 write(path, projected)
                 raw = path.read_text()

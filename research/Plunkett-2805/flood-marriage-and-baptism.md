@@ -1,0 +1,7 @@
+# Teresa Glasco and Teresa Plunkett in the Flood registers
+
+St Andrew's Roman Catholic parish, Dublin, National Library of Ireland microfilm 09490/03, [frame 232](https://registers.nli.ie/static/high/000633469/vtls000633469_232.jpg), right page, third entry dated **13 December 1772**: Jeremiah Flood and Teresa Glascow, witnesses Jacobus Tute, Maria Plunket and Juditha Crow. The original supplies the third witness absent from the IrishGenealogy transcript 18457. No marital status, address or kin relationship is stated.
+
+St Michael and John's Roman Catholic parish, Dublin, NLI 07358/01, [frame 054](https://registers.nli.ie/static/high/000633571/vtls000633571_054.jpg), bottom of right page, **8 February 1775**: John, son of Jerome Flood and Teresa Plunkett, sponsors Nugent Flood and Mary Plunkett. The IrishGenealogy index 49020 incorrectly groups the entry under 1774; the original shows January and February 1775. The date is baptism, not birth. Original scans inspected signed out.
+
+Teresa's married surname Glasco in 1772, her Plunkett surname in 1775, the compatible Jeremiah/Jerome name and repeat Maria/Mary Plunket(t) support identification as Teresa Plunkett, wife of Philip Glasco junior. It is strong evidence of remarriage, not an express original statement of widowhood; neither record gives her age, parents or street. Do not assume Mary Plunkett was her sister or the Andrew Fogarth bride. No family field changes.

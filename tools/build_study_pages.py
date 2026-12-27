@@ -119,6 +119,27 @@ def story_date(path):
     return result.stdout.strip() if long_date(result.stdout.strip()) else ''
 
 
+def refresh_study_findings(web, subjects):
+    """Keep dated findings in existing studies current without replacing the narrative."""
+    block = re.compile(r'<h3 class="sp-subhead" id="study-findings">[^<]*</h3>\s*'
+                       r'<ul class="sp-findings">.*?</ul>'
+                       r'(?:\s*<p class="sp-caption sp-keep"><a href="/latest-findings/studies/[^"]+">[^<]*</a></p>)?',
+                       re.S)
+    changed = 0
+    for path in (web / 'branches').glob('*/index.html'):
+        page = path.read_text(encoding='utf-8')
+        if 'id="study-findings"' not in page:
+            continue
+        sid = path.parent.name
+        rows = [subjects['findings'][fid] for fid in subjects['studies'].get(sid, [])]
+        replacement = findings_block(rows, subjects['study_pages'].get(sid))
+        updated = block.sub(lambda _: replacement, page, count=1)
+        if updated != page:
+            path.write_text(updated, encoding='utf-8')
+            changed += 1
+    return changed
+
+
 def findings_block(findings, page_url=None, limit=3):
     """The newest dated findings about the people in this study."""
     if not findings:
@@ -625,6 +646,19 @@ def render(branch, group, families, authored, registry, rows, geo, places=None, 
         values = story['ladder'].get(t)
         story['ladder'][t] = [v for v in values if isinstance(v,str)] if isinstance(values,list) else []
     sid = branch['id']; members = branch.get('members',[])
+    if group.get('county') and story.get('map'):
+        import county_studies
+        content = county_studies.render(
+            branch, group, story, registry, lambda slug: person(slug, registry), people_list(members, story['clusters'], registry),
+            timeline(story, rows), study_place_links.render_study_places(places or []),
+            findings_block(findings or [], findings_url), inline=inline)
+        return finish_study(content)
+    return render_standard(branch, group, story, registry, rows, geo, places, findings, findings_url, study_label)
+
+
+def render_standard(branch, group, story, registry, rows, geo, places, findings, findings_url, study_label):
+    sid = branch['id']
+    members = branch.get('members', [])
     period = '–'.join(str(year(v) or '?') for v in group.get('years') or [branch.get('from'),branch.get('to')])
     place = group.get('place') or branch['label']
     status = story.get('status') or {'label':'Evidence-led study · connections under review','tone':'unresolved'}
@@ -693,8 +727,12 @@ def render(branch, group, families, authored, registry, rows, geo, places=None, 
         evidence += '<p>' + link('Send evidence about this question', '/feedback/?' + urlencode(params)) + '</p>'
 
     evidence += f'<p class="sp-caption">{inline(story.get("sources_note") or "Source provenance and individual uncertainties are retained in the linked profiles and dated record entries.")}</p>'
+    return finish_study(body + section('evidence', 'Sources & people', evidence))
+
+
+def finish_study(content):
     from bs4 import BeautifulSoup
-    page = BeautifulSoup('<main class="sp-page">'+body+section('evidence','Sources & people',evidence)+'</main>', 'html.parser')
+    page = BeautifulSoup('<main class="sp-page">'+content+'</main>', 'html.parser')
     # Prefer the household card. Some register-based studies have only a list
     # of people in the evidence section.
     anchored = set()
@@ -716,6 +754,30 @@ def render(branch, group, families, authored, registry, rows, geo, places=None, 
         if not empty.select('article'): empty.decompose()
     for boundary in page.select('aside.sp-boundary'):
         if not boundary.select('p'): boundary.decompose()
+    return str(page)
+
+
+def keep_member_bookmarks(original, main, web):
+    """Carry existing record anchors across a documented merge without listing the person twice."""
+    anchors = re.compile(r'\sid="study-person-(record-[a-z0-9_-]+)"')
+    retired = set(anchors.findall(original)) - set(anchors.findall(main))
+    if not retired:
+        return main
+    from bs4 import BeautifulSoup
+    page = BeautifulSoup(main, 'html.parser')
+    for old in sorted(retired):
+        receipt = web / 'people' / (old + '.json')
+        if not receipt.is_file() or not receipt.with_suffix('.html').is_file():
+            continue
+        account = json.loads(receipt.read_text())
+        target = account.get('native_merge_redirect')
+        if (account.get('id') != old or account.get('withheld') or not isinstance(target, str)
+                or not re.fullmatch(r'[a-z0-9_-]+', target)
+                or account.get('redirect_to') != f'/people/{target}.json'):
+            continue
+        link = page.find('a', id='study-person-' + target, href=f'/people/{target}.html')
+        if link:
+            link.insert_before(page.new_tag('span', id='study-person-' + old))
     return str(page)
 
 
@@ -748,10 +810,12 @@ def repair(study_ids=None):
             authored = {**authored, 'reviewed': story_date(story_path)}
         rows = [r for r in records if r.get('profile_id','').lower() in b.get('members',[])]
         group = curated.get(b['id'],{})
+        study_place_links.include_county_dossiers(registry, group, WEB)
         label = study_place_links.study_type(b, curated_status(group) if group.get('boundary') else None)
         places = study_place_links.places_for_people(b.get('members',[]), places_by_person, place_exists=place_exists, names=place_names)
         found = [dict(subjects['findings'][fid], id=fid) for fid in (subjects.get('studies') or {}).get(b['id'], []) if fid in (subjects.get('findings') or {})]
         main = render(b,group,local.get(b['id'],[]),authored,registry,rows,geo,places=places,findings=found,findings_url=(subjects.get('study_pages') or {}).get(b['id']),study_label=label)
+        main = keep_member_bookmarks(original, main, WEB)
         match = re.search(r'<main\b[^>]*>',original)
         if not match: raise ValueError(f'Missing main: {path}')
         tag = match[0]
@@ -763,6 +827,12 @@ def repair(study_ids=None):
             updated = re.sub(rf'/assets/research/study-page\.{ext}\?v=[0-9A-Za-z._-]+', f'/assets/research/study-page.{ext}?v=2', updated)
             if f'/assets/research/study-page.{ext}' not in updated: updated = updated.replace('</head>',markup+'\n</head>')
         updated = re.sub(r'<style id="sp-links-style">.*?</style>', '', updated, flags=re.S).replace('</head>', LINKS_STYLE+'</head>', 1)
+        if group.get('county'):
+            import county_studies
+            county_studies.publish_map(authored['map'], WEB)
+            css = (ROOT / 'tools/county_studies.css').read_text()
+            updated = re.sub(r'<style id="county-study">.*?</style>', '', updated, flags=re.S)
+            updated = updated.replace('</head>', f'<style id="county-study">{css}</style></head>', 1)
         title = site_identity.page_title(b.get('label') or authored.get('title') or b['id'])
         updated = re.sub(r'<title>.*?</title>', lambda _: f'<title>{esc(title)}</title>', updated, count=1, flags=re.S)
         summary = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>|[*_`]', '', re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', str(authored.get('standfirst') or b.get('description') or '')))).strip()

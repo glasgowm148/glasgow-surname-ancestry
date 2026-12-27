@@ -18,7 +18,6 @@ const statusNames={unknown:'Imported / unassessed',possible:'Possible',uncertain
 function badge(status,label){status=String(status||'unknown');const icon=['proved','direct'].includes(status)?'✓':['possible','uncertain'].includes(status)?'?':['contradicted','superseded'].includes(status)?'×':'·';return `<span class="r-chip" data-status="${esc(status)}"><span class="r-status-icon" aria-hidden="true">${icon}</span>${esc(label||statusNames[status]||status.replace(/_/g,' '))}</span>`}
 function country(k){const p=palette[k]||palette.other;return `<span class="r-country" style="--c:${p.color}">${esc(p.label)}</span>`}
 function dates(m){return [m.vitals?.birth?.display_date||'Not recorded',m.vitals?.death?.display_date||'Not recorded'].join(' – ')}
-function paragraph(s){return '<p>'+esc(s).replace(/\n\n/g,'</p><p>').replace(/\n/g,' ')+'</p>'}
 let context=null,contextVersion=0;const params=new URLSearchParams(location.search);
 function contextQuery(c=context){const p=new URLSearchParams();if(!c)return p;p.set(c.kind,c.id);if(c.scope==='family')p.set('scope','family');for(const key of ['from','to','country'])if(c[key])p.set(key,c[key]);return p}
 function scoped(path,c=context){const u=new URL(path,location.origin);contextQuery(c).forEach((v,k)=>u.searchParams.set(k,v));return u.pathname+u.search+u.hash}
@@ -38,7 +37,12 @@ function renderContext(){let host=$('#r-context');if(!host){host=document.create
  // Global navigation intentionally clears scope; context links above preserve it.
 }
 async function setPersonContext(id,scope='person',extras={}){const n=++contextVersion;try{const m=await person(id);if(n!==contextVersion)return;context={kind:'person',id:m.selection_id||m.id,name:m.name,atlas:m.atlas,scope,...extras};storage.sessionSet('glasgow-context-v2',context);renderContext();document.dispatchEvent(new CustomEvent('glasgow:context',{detail:context}));return context}catch(e){console.warn('Context:',e.message)}}
-async function initContext(){const extras={};for(const k of ['from','to','country'])if(params.get(k))extras[k]=params.get(k);
+async function initContext(){
+ // The corrections form uses the person parameter to address a message.
+ // It does not need a dossier or a change to the reader's selected family.
+ if($('#feedback-template'))return null;
+ const extras={};
+ for(const k of ['from','to','country'])if(params.get(k))extras[k]=params.get(k);
  if(params.get('person'))return setPersonContext(params.get('person'),params.get('scope')||'person',extras);
  if(document.body.dataset.rPerson)return setPersonContext(document.body.dataset.rPerson,params.get('scope')||'person',extras);
  if(params.get('branch')||document.body.dataset.rBranch){try{const b=(await branches()).find(x=>x.id===(params.get('branch')||document.body.dataset.rBranch));if(b){context={kind:'branch',id:b.id,name:b.label,root:b.rootId||b.root,scope:'group',...extras};storage.sessionSet('glasgow-context-v2',context);renderContext()}}catch(e){console.warn(e.message)}}
@@ -49,8 +53,42 @@ const ready=initContext();
 async function scopeIds(c=context){if(!c)return null;if(c.kind==='place')return new Set(c.members||[]);if(c.kind==='branch'){const b=(await branches()).find(b=>b.id===c.id);return new Set(b?.members||[])}const m=await person(c.id);const ids=new Set([m.catalogue_id]);if(c.scope==='family')for(const rr of Object.values(m.relationships))for(const r of rr)if(r.id&&!r.withheld)ids.add(canonical(r.id));return ids}
 // Workers keep name / record search and large filters off the UI thread.
 let worker,sequence=0;const jobs=new Map();
-function request(type,payload={}){return new Promise((resolve,reject)=>{try{if(!worker){worker=new Worker('/assets/research/search-worker.js?v=1399f9d5af');worker.onmessage=e=>{const job=jobs.get(e.data.id);if(!job)return;jobs.delete(e.data.id);clearTimeout(job.timer);e.data.error?job.reject(Error(e.data.error)):job.resolve(e.data.result)};worker.onerror=e=>{jobs.forEach(j=>{clearTimeout(j.timer);j.reject(Error(e.message||'Search worker unavailable.'))});jobs.clear();worker?.terminate();worker=null}}const id=++sequence,timer=setTimeout(()=>{jobs.delete(id);reject(Error('Search took too long. Please retry.'))},12000);jobs.set(id,{resolve,reject,timer});worker.postMessage({id,type,...payload})}catch(e){reject(e)}})}
-async function search(q,tab='all'){return request('search',{q,tab})}
+function request(type,payload={}){
+ return new Promise((resolve,reject)=>{
+  let versions;
+  if(!worker){
+   worker=new Worker('/assets/research/search-worker.js?v=1');
+   // Use this page's version map so the worker sees the same release.
+   versions=globalThis.GlasgowDataVersions;
+   worker.onmessage=({data})=>{
+    const job=jobs.get(data.id);
+    if(!job)return;
+    jobs.delete(data.id);
+    clearTimeout(job.timer);
+    if(data.error)job.reject(Error(data.error));
+    else job.resolve(data.result);
+   };
+   worker.onerror=event=>{
+    for(const job of jobs.values()){
+     clearTimeout(job.timer);
+     job.reject(Error(event.message||'Search worker unavailable.'));
+    }
+    jobs.clear();
+    worker.terminate();
+    worker=null;
+   };
+  }
+  const id=++sequence;
+  const timer=setTimeout(()=>{
+   jobs.delete(id);
+   reject(Error('Search took too long. Please retry.'));
+  },12000);
+  jobs.set(id,{resolve,reject,timer});
+  try{worker.postMessage({id,type,...payload,versions})}
+  catch(error){clearTimeout(timer);jobs.delete(id);reject(error)}
+ });
+}
+async function search(q,tab='all',offset){return request('search',{q,tab,offset})}
 let preview,returnFocus,previewSeq=0;
 function createPreview(){if(preview)return preview;preview=document.createElement('dialog');preview.className='r-preview';preview.id='r-preview';preview.setAttribute('aria-labelledby','r-preview-title');preview.innerHTML='<div class="r-preview-head"><span id="r-preview-kind">Research preview</span><button class="r-preview-close" aria-label="Close preview">Close ×</button></div><div class="r-preview-body"></div>';document.body.append(preview);$('.r-preview-close',preview).onclick=()=>preview.close();preview.addEventListener('close',()=>{previewSeq++;returnFocus?.focus?.()});preview.addEventListener('click',e=>{if(e.target!==preview)return;const r=preview.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right)preview.close()});return preview}
 function showPreview(kind){const d=createPreview();returnFocus=document.activeElement;for(const other of $$('dialog[open]'))if(other!==d)other.close();$('#r-preview-kind').textContent=kind;$('.r-preview-body',d).innerHTML='<div class="r-loading" role="status">Loading the research…</div>';if(!d.open)d.showModal();return ++previewSeq}

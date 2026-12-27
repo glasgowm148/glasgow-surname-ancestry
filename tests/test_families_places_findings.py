@@ -20,6 +20,42 @@ ATOM = '{http://www.w3.org/2005/Atom}'
 
 
 class StudyPlaceLinkTests(unittest.TestCase):
+    def test_study_refresh_preserves_the_story_and_removes_an_obsolete_count(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / 'branches/coast/index.html'
+            page.parent.mkdir(parents=True)
+            row = dict(date='1840-03-30', summary='An earlier notice', url='/latest-findings/#finding-1')
+            url = '/latest-findings/studies/coast/'
+            story = '<p>Existing account</p>{}<section>Local edits</section>'
+            page.write_text(story.format(studies.findings_block([row], url)))
+            subjects = dict(findings={'a': row, 'b': dict(row, summary='Another notice')},
+                            studies={'coast': ['a', 'b']}, study_pages={'coast': url})
+            self.assertEqual(1, studies.refresh_study_findings(root, subjects))
+            self.assertEqual(0, studies.refresh_study_findings(root, subjects))
+            self.assertEqual(story.format(studies.findings_block(list(subjects['findings'].values()), url)),
+                             page.read_text())
+            subjects['studies'].clear()
+            self.assertEqual(1, studies.refresh_study_findings(root, subjects))
+            self.assertEqual(story.format(''), page.read_text())
+
+    def test_findings_refresh_only_changes_the_generated_paragraph(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'places').mkdir()
+            page = root / 'places/kilwaughter.html'
+            original = '<header>Local heading</header><section id="place-studies"><p>Edited text</p></section><footer>Notes</footer>'
+            page.write_text(original)
+            self.assertEqual(1, links.refresh_place_findings(root, {'kilwaughter': ['a']}))
+            self.assertIn('1 recent finding about', page.read_text())
+            places = {'kilwaughter': ['a', 'b']}
+            self.assertEqual(1, links.refresh_place_findings(root, places))
+            self.assertEqual(0, links.refresh_place_findings(root, places))
+            self.assertEqual(1, page.read_text().count('/latest-findings/places/#place-kilwaughter'))
+            self.assertIn('2 recent findings about', page.read_text())
+            self.assertEqual(1, links.refresh_place_findings(root, {}))
+            self.assertEqual(original, page.read_text())
+
     records = [
         {'catalogue_id': 'glasgow-1', 'location_id': 'kilwaughter', 'record_location': 'Kilwaughter', 'region': 'Ireland', 'record_category': 'Marriages | Church records'},
         {'catalogue_id': 'glasgow-2', 'location_id': 'kilwaughter', 'record_location': 'Kilwaughter', 'region': 'Ireland', 'record_category': 'Wills and probate'},

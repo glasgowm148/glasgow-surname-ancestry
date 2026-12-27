@@ -1,8 +1,20 @@
 # Findings: Glasgow-938
 
-Last updated: 2026-10-07
+Last updated: 2026-12-15
 
 ## Current conclusion
+
+**15 December 2026. Who was John Black?** The [civil return, Churchtown, 5 April 1866, p. 187, entry 142](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf) names John Black as a witness to the marriage of Robert Glasgow and Jane Graham. His surname was once read as Marks. Neither residence nor kinship is entered. The next couple on the same page had the same second witness as Robert and Jane.
+
+Two farmers at Drumoolish could have attended. The first was a son of [Mary Glasgow](/people/record-mary-glasgow-black.html), a sister of [Thomas Glasgow of Lisnagaver](/people/glasgow-987.html). He married [Martha Savage in 1862](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1862/09627/5491449.pdf) and gave his father’s name as Robert. [C298, p. 477](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLG-LQTY-K) names John, his wife Martha and his sister Rose Ann. Those three lived together in [house 5 in 1901](https://api-census.nationalarchives.ie/census/image/nai000610702.pdf).
+
+The second [married Margaret Nelson at Churchtown in 1869](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1869/11407/8188808.pdf). John was 22 and a son of James Black. He would have been about 19 at Robert’s wedding. He signed his [1901 return for house 1](https://api-census.nationalarchives.ie/census/image/nai000610699.pdf) as junior. The two men farmed [different land in Drumoolish](/branches/lisnagaver-rasharkin/#chapter-prescott-john-mary-siblings). A fuller church entry or a family account identifying the witness would decide more than comparisons of the handwriting in copies of civil returns.
+
+**11 December 2026.** Robert Dysart names Robert among Alexander’s children at Gallowgate, Glasgow (letters pp. 9 then 8). This supplies the son omitted from the January petition. The number appears to be 542, differing from 534 in the 1891 household and Jane’s death notice.
+
+[Nancy Glasgow estate, Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court), petition § IV and family correspondence, February 1892, scans inspected 11 December 2026. [Evidence and citations](/people/glasgow-951.html#nancy-probate-connection).
+
+## Earlier evidence and assessments
 
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 
@@ -25,7 +37,7 @@ The newly inspected 6 January 1892 newspaper names Jane Graham as Robert Glasgow
 | Source | Finding | Assessment |
 | --- | --- | --- |
 | [1851 census, Lisnagaver house 35](https://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Rasharkin/Lisnagaver/35/) | Robert, 10, was explicitly the son of Alexander and Mary Glasgow; Alexander was a farmer. | Direct parent and residence evidence. |
-| [Original marriage of Robert Glasgow and Jane Graham, 5 April 1866](https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1866/11531/8240963.pdf); [saved copy](sources/robert_glasgow_jane_graham_marriage_1866.pdf) | Robert was 25, a bachelor farmer residing at Lisnagaver, and named father Alexander Glasgow, farmer. Jane Graham resided at Gortereghy. | Direct identity continuity and a link to both adjoining townlands. |
+| [Original marriage of Robert Glasgow and Jane Graham, 5 April 1866](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf); [saved copy](sources/robert_glasgow_jane_graham_marriage_1866.pdf) | Robert was 25, a bachelor labourer of Lisnagaver, and named his father Alexander Glasgow, farmer. Jane Graham also resided at Lisnagaver. | Direct father statement and residence at marriage; no Gortereghy address in this entry. |
 | [Griffith's Valuation, Rasharkin](https://www.failteromhat.com/griffiths/antrim/rasharkin.htm) | A Robert Glasgow was an occupier at Gortereghy, beside a Daniel Glasgow entry in the same townland list. | Strong candidate match, not direct identification. |
 | PRONI revision books `VAL/12/B/4/17A`, Gortereghy folio 21, and `17B`, folio 22; [1864 scan](sources/proni_VAL-12-B-4-17A_gortereghy_folio21.jpg), [1865-84 scan](sources/proni_VAL-12-B-4-17B_gortereghy_folio22.jpg) | Robert Glasgow occupied the separate house at map reference `18c` in 1864 and was carried into the next volume. The neighbouring `18b` house was Daniel McCochrane's. | Strong continuation evidence for the valuation occupier. Robert's age, occupation and 1866 marriage make this profile the probable identity, but the revision entries give no age or father and do not locate Daniel Glasgow's 1862 holding. |
 | [Townlands.ie, Gortereghy](https://www.townlands.ie/antrim/kilconway/rasharkin/killoquin-upper/gortereghy/) | Gortereghy adjoins Lisnagaver. | Geographic support for a local move or holding; no relationship evidence. |
@@ -46,7 +58,7 @@ The copied brief cites [James Glasgow’s 10 July 1869 Bridgeton birth](https://
 The alleged 27 November 1902 death has a copied Camlachie reference **644/2/849**, but that citation appears under daughter Mary’s biography in the brief. Verify subject, spouse, parents and informant before using it as evidence for Robert or Alexander. The FamilySearch reference VQQ8-5MB is reused inconsistently for birth/census claims and cannot stand for original census inspection. Original 1871, 1881 and 1891 households remain checks after the birth-record bridge. See [Alexander’s ranked tests](/people/glasgow-951.html#next-research).
 ### New 1911 Gortereghy Graham household lead, 17 September 2026
 
-The 1911 Gortereghy census browse lists **James Graham**, aged 26, as head of household with **Etta Graham**, aged 23, as his wife. This exact household is absent from the associated Glasgow-938/Jane Graham catalogue. Because Jane Graham, wife of [[Glasgow-938|Robert Glasgow]], was resident at Gortereghy before her 1866 marriage, the household is a useful local Graham-family lead, but no record yet connects James or Etta to Jane's parents or siblings. The source is a derivative census presentation and requires the original 1911 forms for final verification.
+The 1911 Gortereghy census browse lists **James Graham**, aged 26, as head of household with **Etta Graham**, aged 23, as his wife. This exact household is absent from the associated Glasgow-938/Jane Graham catalogue. The 1866 marriage gives Jane Graham’s address as Lisnagaver, not Gortereghy. The Gortereghy household remains a contextual lead but no record connects James or Etta to Jane. The source is a derivative census presentation and requires the original 1911 forms for final verification.
 
 Source: [Down the Road, Gortereghy 1911 census browse](https://downtheroad.dev/de/census?county=Antrim&tab=browse&townland=Gortereghy&year=1911), accessed 17 September 2026.
 
@@ -69,10 +81,10 @@ Compare the coroner’s inquest and subsequent reporting for an age, address or 
 [Belfast News-Letter, 6 January 1892, p.1](https://www.newspapers.com/image/388125998/), GRAHAM death notice: Jane Graham, wife of Robert Glasgow, died on 28 December at her residence, 534 Gallowgate, Glasgow, aged 51; the notice says “formerly of Rasharkin” after Robert's name. Original enlarged passage inspected 4 October 2026. The live [Jane profile](https://www.wikitree.com/wiki/Graham-21720) agrees on spouse, exact address, death date 28 December 1891 and age. This is supporting evidence for an existing marriage, not a parent confidence upgrade; the location wording is not assigned exclusively to Jane.
 
 <!-- nir-2026-10-06-ireland-1800-1829+ireland-1830-1839+ireland-1840-1849+ireland-1850-on+ireland-to-1799+us-to-1784 -->
-## Current conclusion — newspaper identity review, 6 October 2026
+## Earlier assessment — newspaper identity review, 6 October 2026
 
-- [Belfast News-Letter, 1861-01-07, p.4](https://www.newspapers.com/image/387764534/): Robt. Glasgow (neighbour at Lisnagaver) — **probable** match. Glasgow-938 (b. c.1840) was in his father Alexander's Lisnagaver household in the 1851 census (age 10), and his 5 Apr 1866 civil marriage calls him a bachelor farmer of Lisnagaver. Lisnagaver residence is documented on both sides of 1861. Competitors: Glasgow-3449 (b. c.1797, married labourer, died in Ballymoney Workhouse 1868) is linked to Lisnagaver only by an unproved 1834 tithe candidacy; Robert Irvine Glasgow-3897 (b. 1827) belongs to Daniel's Kilrea family. Probable, not strong: no age or father is given. Sources: [WikiTree Glasgow-938 (1851 census Lisnagaver; 1866 marriage of Lisnagaver)](https://www.wikitree.com/wiki/Glasgow-938)
-- [Belfast News-Letter, 1892-01-06, p.1](https://www.newspapers.com/image/388125998/): Robert Glasgow (husband) — **strong** match. Spouse of Graham-21720 by their 5 Apr 1866 civil marriage (bachelor farmer of Lisnagaver, Rasharkin). He was in Glasgow from 1867 and died at 58 East Rose St, Glasgow, in 1902. 'Formerly of Rasharkin' fits. Sources: [WikiTree Glasgow-938](https://www.wikitree.com/wiki/Glasgow-938)
+- [Belfast News-Letter, 1861-01-07, p.4](https://www.newspapers.com/image/387764534/): Robt. Glasgow (neighbour at Lisnagaver) — **probable** match. Glasgow-938 (b. c.1840) was in his father Alexander's Lisnagaver household in the 1851 census (age 10), and his 5 Apr 1866 civil marriage calls him a bachelor labourer of Lisnagaver. Lisnagaver residence is documented on both sides of 1861. Competitors: Glasgow-3449 (b. c.1797, married labourer, died in Ballymoney Workhouse 1868) is linked to Lisnagaver only by an unproved 1834 tithe candidacy; Robert Irvine Glasgow-3897 (b. 1827) belongs to Daniel's Kilrea family. Probable, not strong: no age or father is given. Sources: [WikiTree Glasgow-938 (1851 census Lisnagaver; 1866 marriage of Lisnagaver)](https://www.wikitree.com/wiki/Glasgow-938)
+- [Belfast News-Letter, 1892-01-06, p.1](https://www.newspapers.com/image/388125998/): Robert Glasgow (husband) — **strong** match. Spouse of Graham-21720 by their 5 Apr 1866 civil marriage (bachelor labourer of Lisnagaver, Rasharkin). He was in Glasgow from 1867 and died at 58 East Rose St, Glasgow, in 1902. 'Formerly of Rasharkin' fits. Sources: [WikiTree Glasgow-938](https://www.wikitree.com/wiki/Glasgow-938)
 
 ## Relationship assessment — newspaper identity review, 6 October 2026
 
@@ -115,3 +127,8 @@ No new record lies behind that change. The evidence above (the 1866 marriage lin
 Next record: the year in which Robert's 18c entry was struck out of the 1865–84 revision book.
 
 Recorded in `research/Glasgow-951/findings.md` (correction note, 23 September 2026); carried into this file on 7 October 2026.
+
+
+### Original 1866 marriage reread, 14 December 2026
+
+Signed-out [Churchtown Presbyterian civil marriage, Ballymoney p. 187 no. 142](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1866/11531/8240963.pdf), original register copy inspected: both Robert Glasgow and Jane Graham were of Lisnagaver on 5 April 1866; Robert was a labourer, his father Alexander a farmer, and Jane’s father Thomas Graham a labourer. The Gortereghy valuation occupier is a possible namesake, not proved to be the groom. Corrected the sole managed Glasgow-938 biography and updated the exact citation. Reopened the live profile and verified the correction, citation and unchanged fields and relationships. Glasgow-951’s live summary already does not assert the wrong address.

@@ -128,6 +128,15 @@ class PersonDossierPresentationTests(unittest.TestCase):
         self.assertEqual("current biography", result["Glasgow-1"]["draft_wikitext"])
         self.assertFalse(result["Glasgow-1"]["pending"])
 
+    def test_completed_comparison_preserves_explicit_withholding(self):
+        from tools.public_privacy import PublicPrivacy
+        from tools.sync_catalogue_research import completed_comparisons
+
+        evidence = {"profiles": {"Example-100": {"privacy": 60, "biography_wikitext": "Full text"}}}
+        queue = {"completed_live_profiles": ["Example-100"],
+                 "entries": {"Example-100": {"private_comparison": True}}}
+        self.assertEqual({}, completed_comparisons(evidence, queue, PublicPrivacy({})))
+
     def test_completed_comparison_withholds_private_paragraphs(self):
         from tools.public_privacy import PublicPrivacy
         from tools.sync_catalogue_research import completed_comparisons

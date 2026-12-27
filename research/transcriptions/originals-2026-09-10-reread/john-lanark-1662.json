@@ -2,8 +2,8 @@
   "id": "john-lanark-1662",
   "title": "John Glasgow in Quothquan, Lanark testament dative: name reread",
   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/6, images 138-139; indexed 13 January 1662",
-  "date": "1662-01-13 (court/index date; death in 1661, month unresolved)",
-  "reviewed_at": "2026-09-10",
+  "date": "13 January 1662, death in 1661, month uncertain",
+  "reviewed_at": "2026-12-12",
   "index_confirmation": {
     "status": "confirmed_by_index",
     "source": "User-supplied ScotlandsPeople index excerpt",
@@ -22,9 +22,9 @@
   ],
   "reviewed_pages": [
     "NRS image 138 (John entry begins in the lower part)",
-    "NRS image 139 (John entry concludes at the head; following testament excluded)"
+    "NRS image 139, confirmation and 13 January court act through the caution, ending before the next testament"
   ],
-  "coverage": "Both supplied pages were inspected in full and the John entry was enlarged across its page break. The preceding and following testaments were excluded. Names, roles, localities, and possible kinship words were audited throughout; damaged accounting and legal text remains bracketed rather than reconstructed.",
+  "coverage": "Opening, confirmation and associated court act checked together. The next testament begins below the act on image 139. Some sums and account names remain unreadable.",
   "provenance": {
     "previous_review": "research/transcriptions/originals-2026-09-10/john-lanark-1662.json",
     "walkthrough": "research/transcriptions/walkthroughs/john-lanark-1662.json",
@@ -38,9 +38,9 @@
         "The testament dative and inventar of the guidis geir soumes of",
         "money and debtis perteining to umquhile John Glasgow in Quodquen within the",
         "parochin of Libbertoun and sheriffdome of Lanark the tyme of his deceis",
-        "quha deceist in the moneth of [illegible] the yeir of God 1661 yeiris",
-        "faithfullie maid and givin up be Thomas Glasgow [descriptor illegible]",
-        "in name of executour dative [appointment wording illegible]",
+        "quha deceist in the moneth of [October?] the yeir of God 1661 yeiris",
+        "faithfullie maid and givin up be Johne",
+        "Glasgow Law[fu]ll sone and ex[ecuto]r dative [appointment wording partly unresolved]",
         "[inventory, debts, and sums mostly illegible]",
         "James Hamiltoun commissar of Lanark [confirmation formula continuing]"
       ]
@@ -48,39 +48,50 @@
     {
       "page": "NRS image 139",
       "lines": [
-        "[continuation of confirmation and executor-dative authority]",
-        "[the said] John Glasgow [following descriptor and grammatical subject unresolved]",
-        "[administration, caution, and closing formula partly illegible]",
-        "[separate following testament beginning 13 January 1662 excluded]"
+        "[confirmation continues]",
+        "[…] confirme the said Johne Glasgow in ex[ecuto]r dative to",
+        "the said umq[uhil]e Johne Glasgow his fay[r] […]",
+        "At Lanerk the threttene day of Jan[ua]rij […] 1662 […]",
+        "[…] the said Johne Glasgow […] [inventory produced]",
+        "[…] umq[uhil]e Jon Glasgow his fay[r] […]",
+        "[…] And fand James Glasgow his",
+        "broy[r] […] [caution and closing formula]",
+        "[next testament excluded]"
       ]
     }
   ],
   "plain_english": [
-    "This is the testament dative and inventory of John Glasgow in Quothquan, Libberton parish, Lanarkshire. It places his death in 1661 but the month remains unreadable.",
-    "Thomas Glasgow is readable in the giver-up/executor-dative passage. The ink immediately after his name does not securely read 'lawful son', and the page-break continuation does not safely establish its grammatical subject.",
-    "James Hamilton is the commissary confirming the estate. His presence is official rather than familial.",
-    "No parent-child relationship is created from Thomas's participation or from the later occurrence of John Glasgow in the legal continuation."
+    "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father.",
+    "James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
+    "James Hamiltoun is the commissary of Lanark."
   ],
   "findings": [
-    "Newly improved reading: Thomas Glasgow can be named in the giver-up/executor-dative context, but his exact capacity and descriptor remain unresolved.",
-    "Excluded reading: the marks after Thomas and around the page-break occurrence of John do not prove 'lawful son'.",
-    "Confirmed: deceased John Glasgow lived in Quodquen within Libberton parish and the sheriffdom of Lanark and died in 1661.",
-    "Confirmed: James Hamilton acts as commissary of Lanark, not as executor or kin.",
-    "The 1661/1662 John is kept distinct from the 1650 and 1685 Quothquan Johns unless another record bridges them."
+    "The opening crosses a line after Johne. The next line begins Glasgow and calls him lawful son and executor dative.",
+    "Image 139 repeats the father wording in the confirmation and again below the Lanark date. The act names James as cautioner.",
+    "The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates."
   ],
   "changes_from_previous": [
-    "The previous review left the giver-up wholly unnamed. This reread promotes Thomas Glasgow as a probable-to-secure personal-name reading while retaining brackets around his descriptor and exact executorial capacity.",
-    "The former proposed sonship remains rejected: neither proximity nor expected confirmation wording substitutes for visible kinship ink.",
-    "No WikiTree identity is assigned from name and locality alone."
+    "12 December 2026. Replaces the September reading of Thomas. The dated act on image 139 continues this inventory and was previously excluded."
   ],
   "unresolved": [
-    "John's exact death month in 1661",
-    "The words immediately following Thomas Glasgow and whether Thomas personally held the executor-dative office or acted in another representative capacity",
-    "The grammatical subject and descriptor around the page-break occurrence of John Glasgow",
-    "Inventory goods, values, debtors, creditors, totals, cautioner, and closing names",
-    "A secure WikiTree match or relationship to either the 1650 or 1685 John"
+    "Exact death month and the deputy’s surname",
+    "Some account names, amounts and closing words",
+    "The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates."
   ],
-  "profiles": [["Glasgow-3331", "Earlier possible identification; the claimed sonship is unsubstantiated"]],
-  "confidence_statement": "High for the deceased's name, Quodquen/Libberton locality, 1661 death year, entry boundaries, and James Hamilton's office. Moderate for the name Thomas Glasgow. Low for Thomas's following descriptor and any claimed sonship; no kinship is asserted.",
+  "profiles": [
+    [
+      "Glasgow-3331",
+      "Candidate for the son and executor"
+    ],
+    [
+      "Glasgow-3332",
+      "Possible match for James, the probable brother"
+    ],
+    [
+      "Glasgow-1086",
+      "1685 decedent, possibly the living executor in 1662"
+    ]
+  ],
+  "confidence_statement": "High for the father and son, the executorship and the January court date. The death month is unclear. The brother wording and the implied second son are probable. Profile assignments remain open.",
   "reviewer": "Codex fresh original-image name, role, and locality audit"
 }

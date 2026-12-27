@@ -2,6 +2,9 @@
 
 ## Current conclusion
 
+Reviewed 2026-12-15. Andrew Glasgow is identified in the documented adult couple in the [6 May 1750 Kirknewton baptism](https://www.findmypast.co.uk/transcript?id=R_686207645&tab=this) of a son Andrew. The same full couple are named in the [19 November 1731 marriage index](https://www.ancestry.co.uk/search/collections/60144/records/2584199) and separate Kirknewton baptisms. The original images are uninspected. The 1750 child is unidentified and Andrew of Deanfoot remains a comparison. The earlier hold below is retained as research history for these source entries.
+
+
 Reviewed 30 October 2026: William baptised 6 April 1739 Kirknewton and East Calder, Andrew Glasgow and Isobell Clerk. Exact event and couple match Glasgow-1320. No explicit birthday. Father 76%, mother ungraded; child identification does not prove the adult Andrew childhood. Inspected provider derivative; original record/image uninspected. Companion entries are not independent witnesses. No new person, family attachment or relationship assessment change. Earlier search-only/deferred-field statements are superseded for these exact IDs; other holds and prior family assessments remain.
 
 

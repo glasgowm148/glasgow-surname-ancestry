@@ -2,28 +2,55 @@
 [[Category:Glasgow Name Study]]
 
 == Biography ==
-Jhone was born in 1608. He is the son of [[Glasgow-1030|John Glasgow (bef.1590-)]].<ref>"Scotland Births and Baptisms, 1564-1950", database, FamilySearch (https://familysearch.org/ark:/61903/1:1:X1BL-X8B : 12 February 2020), Jhone Glasgow in entry for Jhone Glasgow, 1608.</ref>
+John Glasgow lived at Quothquan in the parish of Libberton, Lanarkshire. His testament dative came before the Lanark Commissary Court on 25 March 1685. It records that he died intestate the previous February. His widow Jonet acted as executrix. Her surname appears to read Kinnie, but the reading is uncertain.<ref name="Lanark1685">National Records of Scotland, Lanark Commissary Court, testament dative of John Glasgow in Quodquan, parish of Libertoun, 25 March 1685, CC14/5/12, images 67–68, especially the opening on 67. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People, wills and testaments].</ref> The record identifies his home. It does not give Biggar as his place of death.
 
-Probably a nephew of [[Glasgow-991|James Glasgow (abt.1575-)]]
-
-
-
-
-'''John Glasgow''' lived in Lanarkshire, Scotland, during the seventeenth century.
-
-His estate appears to have been recorded by the Commissary Court of Lanark, but the original testament still needs to be re-read before his residence, family relationships and exact death date can be stated confidently.
-
-The published Lanark testament index includes separate entries for men named John Glasgow dated:
-
-* 27 May 1650;
-* 13 January 1662;
-* 25 March 1685.
-
-The 1650 entry belongs to [[Glasgow-3296|John Glasgow of Quothquan]]. This profile is more likely connected with either the 1662 or 1685 estate.
-
-Further details should be added once the original records CC14/5/6 and CC14/5/12 have been transcribed.
+A possible earlier record is the baptism of Jhone Glasgow at Mid Calder on 26 June 1608. It names his father as Jhone Glasgow.<ref name="MidCalder">FamilySearch, Scotland, Births and Baptisms, 1564–1950, [https://www.familysearch.org/ark:/61903/1:1:X1BL-X8B Jhone Glasgow], Mid Calder, 26 June 1608.</ref><ref>National Records of Scotland, Old Parish Registers, births and baptisms, Mid Calder 694, 10/12. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Jhone Glasgow, 26 June 1608, Jhone Glasgow.</ref> The 1608 date on this profile depends on the two men being the same person.
 
 == Research Notes ==
+=== Family and identity evidence ===
+{| class="wikitable"
+! scope="col" | Relative
+! scope="col" | Status
+! scope="col" | Evidence
+|-
+! scope="row" | Mid Calder child and Quothquan resident
+| style="background-color:#fff0c9;color:#202122" | Possible
+| The chronology fits. Neither the baptism nor the testament supplies a family or property link between the parishes.<ref name="MidCalder" /><ref name="Lanark1685" />
+|-
+! scope="row" | Father of the 1608 child
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| The record names Jhone. It gives no mother.<ref name="MidCalder" />
+|-
+! scope="row" | [[Glasgow-3296|John of Quothquan]], proposed father
+| style="background-color:#fff0c9;color:#202122" | Possible
+| A shared name and locality are insufficient to identify the father in the Mid Calder entry. The alternative [[Glasgow-1030|John Glasgow]] also needs independent evidence.
+|-
+! scope="row" | Jonet, widow
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| Named as relict and executrix in the 1685 estate.<ref name="Lanark1685" />
+|-
+! scope="row" | [[Unknown-717333|Isobel]], proposed wife
+| style="background-color:#eeeeee;color:#202122" | Unknown
+| The 1685 record calls the widow Jonet. Whether Isobel represents her or another person is unresolved.<ref name="Lanark1685" />
+|-
+! scope="row" | [[Glasgow-3331|John Glasgow]], proposed son
+| style="background-color:#eeeeee;color:#202122" | Unknown
+| The 1662 executor’s father had already died. He cannot be the man who died in 1685.<ref name="Lanark1662">National Records of Scotland, Lanark Commissary Court, testament dative of John Glasgow in Quothquan, 13 January 1662, CC14/5/6, images 138–139, opening inventory, confirmation and act of court. [https://www.scotlandspeople.gov.uk/search-records/legal-records/wills Scotland’s People, wills and testaments].</ref>
+|-
+! scope="row" | [[Glasgow-3332|James Glasgow]], proposed son
+| style="background-color:#eeeeee;color:#202122" | Unknown
+| James may be the executor’s brother. The 1685 testament names no child.<ref name="Lanark1662" /><ref name="Lanark1685" />
+|}
+
+=== Three Quothquan estates ===
+The earlier testament confirmed on 27 May 1650 belongs to [[Glasgow-3296|another John Glasgow of Quothquan]].<ref>National Records of Scotland, Lanark Commissary Court, CC14/5/5, images 65–66, 27 May 1650. Francis J. Grant, ''The Commissariot Record of Lanark, Register of Testaments, 1595–1800'', p. 38, entries for John Glasgow in 1650, 1662 and 1685.</ref>
+
+The inventory opens with John Glasgow as the lawful son and executor of the late John Glasgow in Quothquan. In the court act of 13 January 1662 the younger John again calls the deceased his father. James Glasgow stood surety for the executor. The word continuing on the next line appears to describe James as his brother.<ref name="Lanark1662" />
+
+The executor was alive in January 1662. He could have been the man whose estate was confirmed in March 1685. If so, those two roles belong to one man, while the father who died in 1661 was a different John. A deed naming the brothers or tracing their tenancy at Quothquan could settle the identification.
+
+The suggestion that John was a nephew of [[Glasgow-991|James Glasgow]] depends on an unproved identification of his father.
+
 === Whitecastle and Quothquan review — 17 October 2026 ===
 
 '''Whitecastle working family, 17 October 2026:''' John is selected as uncertain working father of James-1376 only through that man’s possible identity with the already attached James-3332/Lindsaylands account. This is one conditional family placement across possible duplicate profiles, not a second documented son.
@@ -40,69 +67,5 @@ There are two dependent gaps: Whitecastle James is not proved to be the Lindsayl
 
 [https://glasgow.phenotype.dev/branches/early-scottish-records/#chapter-whitecastle-quothquan-working-family Full comparison and remaining questions].
 
-
-=== Earlier maintained research retained ===
-
-The dated Whitecastle review gives the current conclusion; earlier material remains available below.
-
-<blockquote>
-# Complete proposed WikiTree biography: Glasgow-1086
-
-Needs update on WikiTree. Live biography checked 10 September 2026. Existing sources and any pending update material are preserved; structured-field changes are not proposed by this index review.
-
-<pre>
-
-* Francis J. Grant, ''Commissariot Record of Lanark: Register of Testaments, 1595–1800'', p. 38, entries for John Glasgow dated 27 May 1650, 13 January 1662 and 25 March 1685.
-* Lanark Commissary Court, CC14/5/6, testament indexed in 1662.
-* Lanark Commissary Court, CC14/5/12, testament indexed in 1685.
-</pre>
-</blockquote>
-
-
-=== Record identification ===
-
-The previous biography on this profile described the 1650 testament of [[Glasgow-3296|John Glasgow of Quothquan]], including his daughters Issobell and Jonet and the estate recorded in CC14/5/5.
-
-Those details have been removed because they belong to the separate 1650 profile.
-
-This profile appears to concern either:
-
-* the John Glasgow whose estate was recorded on 13 January 1662, probably in CC14/5/6; or
-* the John Glasgow whose estate was recorded on 25 March 1685, probably in CC14/5/12.
-
-The original documents must be checked before choosing between them.
-
-=== Attached family ===
-
-The attached child [[Glasgow-3331|John Glasgow]] has elsewhere been associated with the 1662 estate as an executor.
-
-That relationship should be retained only after the original wording of CC14/5/6 has been verified.
-
-=== Death date ===
-
-The profile has used a death year of 1685, but that date has not yet been matched securely to this individual.
-
-Until CC14/5/12 is transcribed, the death date should remain uncertain.
-
-=== Further research ===
-
-* Transcribe CC14/5/6.
-* Transcribe CC14/5/12.
-* Identify each man’s residence and occupation.
-* Identify executors, spouse, children and other relatives.
-* Match the correct testament to this profile.
-* Reassess the attached family once the original wording is available.
-
-=== Supplied parish index comparison ===
-
-The supplied Scotland’s People index records '''JHONE GLASGOW''' on '''26/06/1608''' at Mid Calder, with parent text “JHONE GLASGOW/”.<ref name="OPRBirth095">Scotland’s People, [https://www.scotlandspeople.gov.uk/ Old Parish Registers, births and baptisms], exact surname Glasgow through 1700, index text supplied 10 September 2026: JHONE GLASGOW, 26/06/1608, JHONE GLASGOW/, indexed gender U, Mid Calder, parish 694, reference 10 / 12. Original register image not inspected for this review.</ref>
-
-This supplies a more precise index date than the profile’s existing birth year of 1608. The combined births and baptisms collection does not establish whether 26 June is a birthday or a baptism date. It does not connect this child to either of the later testament identities discussed above. A parent’s name alone does not uniquely identify an attached historical person, and the index does not establish an unnamed parent.
-
 == Sources ==
 <references />
-
-
-* Francis J. Grant, ''Commissariot Record of Lanark: Register of Testaments, 1595–1800'', p. 38, entries for John Glasgow dated 27 May 1650, 13 January 1662 and 25 March 1685.
-* Lanark Commissary Court, CC14/5/6, testament indexed in 1662.
-* Lanark Commissary Court, CC14/5/12, testament indexed in 1685.

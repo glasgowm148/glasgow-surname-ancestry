@@ -1,6 +1,6 @@
 # Findings: William Glasgow (Glasgow-428)
 
-Last updated: 2026-10-20
+Last updated: 2026-12-14
 
 ## Current conclusion
 
@@ -8,7 +8,7 @@ Last updated: 2026-10-20
 
 New title leads reviewed 4 November 2026: the 1737 White-to-Daniel assignment and 1768 Daniel boundary are unselected identity comparisons, not parent clauses. Existing father ratings remain unchanged; see the dated title-lead section below.
 
-Reviewed: 2026-11-01. Re-read against the later dated sections below; this conclusion already includes them, so no change.
+Reviewed 2026-12-14. The will identifies Sarah as William’s daughter. The later title comparisons leave William’s own parentage open.
 
 **Original acquisition located,30October2026:** The original conveyance of 16 May 1692, acknowledged in Norfolk court on 17 May, names Daniel Glascock of Norfolk County as purchaser of 100 acres from Thomas Miller and Elizabeth his wife. It identifies Miller’s 800-acre patent of 20 April 1689 and land on the Northwest River between the two Indian Creeks. The inspected 1714 lease repeats that patent, acreage, deed date, acknowledgment and particular land description for Daniel Glasgow’s earlier acquisition. These linked title particulars identify the 1692 Glascock purchaser with the 1714 Glasgow senior, rather than relying on surname resemblance alone. Reinspection of the 1714 original also confirms Thomas Miller: the earlier Willson reading is corrected. Elizabeth is Miller’s wife, not Daniel’s. The 1692 deed names neither Daniel’s father nor a wife or son of Daniel. It does not connect the separate Gamon 80-acre tract or Slade 100-acre tract, identify junior’s later family, establish Scottish origin or resolve whether Glasgow-1158 duplicates the senior account Glasgow-3322. Existing father ratings and all vital fields remain unchanged.
 
@@ -24,7 +24,7 @@ Reviewed: 2026-10-20
 
 Reviewed: 18 October 2026. **Daniel-1158 remains the selected possible father, 42%; this first individual estimate does not add or replace a father. The 1718–1719 returns distinguish two Daniels, and neither is automatically William’s parent.**
 
-**Sarah’s missing family connection, 17 October 2026:** The [record-defined Sarah](/people/record-queue-currituck-1746-sarah-glasgow.html) is now connected locally as William’s daughter, with a 99% father assessment from his explicit 1746 will. Her sourced draft already named William; this adds the omitted tree edge. It is separate from the four existing-profile confidence reviews below. Her mother and later identity remain unknown.
+**Sarah’s family connection, 14 December 2026.** [Sarah Glasgow](/people/glasgow-4525.html) is now [on WikiTree](https://www.wikitree.com/wiki/Glasgow-4525) as William’s daughter. The [will](https://www.ncgenweb.us/currituck/wills/glasgowwilliam1746.html) names her directly. The 99% father assessment recorded in October stands. Susannah remains a possible mother at 43%, and the grandfather mentioned in the cattle bequest is unnamed.
 
 **Father review, 17 October 2026:** William Glasgow-428 is the documented father of Abiah Glasco-39 and Elizabeth Glasco-40, and the probable father for the two potentially duplicate Caleb accounts, Glasgow-363 and Glasgow-830. The will directly identifies the child roles; the Caleb adult identities remain qualified.
 

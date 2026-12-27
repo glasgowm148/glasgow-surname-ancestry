@@ -3,6 +3,10 @@
 
 ## Current conclusion
 
+**14 December 2026**
+
+The Eccles family includes [Marrion](/people/glasgow-4533.html) and [Isobel](/people/glasgow-4534.html). The [1782 baptism index](https://www.ancestry.co.uk/search/collections/60143/records/24069213) names Robert Glasgow and Agnus Whitehead. The [1795 register transcription](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4833144) names Robert, a wright at Leitholm, and Agnes Whitehead. It distinguishes Isobel’s birth on 13 February from her baptism on 2 March. The [1779 marriage](https://www.familysearch.org/ark:/61903/1:1:XTL4-YMH) and the [Eccles family monument](https://www.findmypast.co.uk/transcript?id=PRS%2FSCOTLAND%2FMI%2FADD%2F5%2F00542644) identify the same couple. The trade and address support identifying them as the parents of both girls. Confidence for each parent rises from 83% for Robert and 85% for Agnes to 92% for Marrion and 95% for Isobel. Both parent links were verified as confident on each child’s WikiTree profile. These assessments concern the parents in the Eccles records. Neither daughter’s later identity has been established.
+
 Reviewed 30 October 2026: Eccles/Birgham family monument names Robert Glasgow, joiner and feuar at Leitholm, death 8 October 1800 or 1809 aged 55; wife Agnes Whitehead died 21 May 1840 aged 84. One son Thomas died April 1790 aged 8, another 27 April 1791 aged 3; Euphans died 7 April 1791 aged 5. These are two explicitly recorded sons with different deaths/ages, unlike merely repeated baptism names. Reuse the held Robert/Agnes family comparison already supported by Euphans companion 00352695. Neither son is separately created: the bounded Thomas review has not established decisive exclusions. Birth years are age-derived; ambiguous Robert year retained. Inspected provider derivative; original record/image uninspected. Companion entries are not independent witnesses. No new person, family attachment or relationship assessment change. Earlier search-only/deferred-field statements are superseded for these exact IDs; other holds and prior family assessments remain.
 
 
@@ -51,7 +55,7 @@ Birth, baptism, death and burial retain their distinct source roles. Comparison 
 
 Role in this account: Compatible adult-family comparison only: existing Eccles/Leitholm Robert household account; the transcript’s father identity with this profile is not separately proved.. The detailed OPR transcript gives birth 13 Feb 1795 and baptism 2 Mar, father Robt Glasgow, wright, mother Agnes Whitehead, residence Leitholm, Eccles (OPR 737/4, item 4, pp.113–113 A). Companion index spells Robert. This is a new record-defined child event; no child profile match. The Eccles monument is related family context, not the same event.
 
-Next question: Compare the original Eccles register and existing Robert/Agnes family events; preserve source roles without creating or attaching a child.
+Next question: Check the original Eccles register for additional witnesses and spelling detail. The 14 December review above resolves the earlier child-profile question.
 
 - [Findmypast SCOT/OPR/BAP/4833144](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F4833144&tab=this), derivative transcript inspected 23 October 2026.
 - [Findmypast R_691583592](https://www.findmypast.co.uk/transcript?id=R_691583592&tab=this), derivative transcript inspected 23 October 2026.

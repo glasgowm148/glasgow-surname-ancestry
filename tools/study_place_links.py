@@ -86,6 +86,16 @@ def region_slug(region: str) -> str:
     return re.sub(r'[^a-z0-9]+', '-', str(region or '').lower()).strip('-')
 
 
+def include_county_dossiers(registry, group, web):
+    """Supplement the older registry only from complete public dossiers."""
+    if not group.get('county'):
+        return
+    for slug in group['members']:
+        dossier = web / 'people' / (slug + '.json')
+        if slug not in registry and dossier.is_file() and dossier.with_suffix('.html').is_file():
+            registry[slug] = json.loads(dossier.read_text())
+
+
 def study_type(branch: dict, curated_status: str | None = None) -> str:
     """Return the public label for a group of people.
 
@@ -98,7 +108,7 @@ def study_type(branch: dict, curated_status: str | None = None) -> str:
         return TREE_GROUP
     if kind == 'region':
         return REGION
-    if kind == 'place':
+    if kind == 'place' or branch.get('county'):
         return PLACE_STUDY
     status = (curated_status or '').casefold()
     if 'household' in status:
@@ -328,6 +338,31 @@ def refresh_group_places(web: Path = WEB) -> list[str]:
     return changed
 
 
+def place_findings_link(slug: str, count: int) -> str:
+    if not slug or not count:
+        return ''
+    return (f'<p class="place-findings"><a href="/latest-findings/places/#place-{esc(slug)}">'
+            f'{_count(count, "recent finding", "recent findings")} about people recorded here →</a></p>')
+
+
+def refresh_place_findings(web: Path, places: dict) -> int:
+    """Refresh just the findings paragraph when the discovery log changes."""
+    section = re.compile(r'(<section id="place-studies">)(.*?)(</section>)', re.S)
+    paragraph = re.compile(r'<p class="place-findings">.*?</p>', re.S)
+    changed = 0
+    for path in (web / 'places').glob('*.html'):
+        page = path.read_text(encoding='utf-8')
+        match = section.search(page)
+        if not match:
+            continue
+        link = place_findings_link(path.stem, len(places.get(path.stem) or []))
+        body = paragraph.sub('', match[2]) + link
+        if body != match[2]:
+            path.write_text(page[:match.start(2)] + body + page[match.end(2):], encoding='utf-8')
+            changed += 1
+    return changed
+
+
 def render_place_studies(studies, tree_groups, collections, *, tree_limit: int = 8, findings: int = 0, slug: str = '') -> str:
     """'Families studied here' and source-library links for a place page."""
     parts = []
@@ -345,9 +380,7 @@ def render_place_studies(studies, tree_groups, collections, *, tree_limit: int =
                      'These follow WikiTree family-tree links, which have not all been checked against records.</p>')
     if not parts:
         parts.append('<p class="empty-state">No family study covers the people recorded here yet.</p>')
-    if findings and slug:
-        parts.append(f'<p class="place-findings"><a href="/latest-findings/places/#place-{esc(slug)}">'
-                     f'{_count(findings, "recent finding", "recent findings")} about people recorded here →</a></p>')
+    parts.append(place_findings_link(slug, findings))
     html = '<section id="place-studies"><h2>Families studied here</h2>' + ''.join(parts) + '</section>'
     if collections:
         items = ''.join(f'<li><a href="{esc(c["url"])}">{esc(c["label"])}</a></li>' for c in collections)

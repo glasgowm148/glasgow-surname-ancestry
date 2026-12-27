@@ -1,19 +1,10 @@
 # Findings: Glasgow-2981
 
-Last updated: 2026-08-25
+Last updated: 2026-12-12
 
 ## Current conclusion
 
-Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
-
-The Glenleslie evidence now establishes a further family chain. In 1851,
-[[Glasgow-3168|Ann Glasgow]], aged eighteen, was explicitly recorded as a
-granddaughter of [[Glasgow-1022|John Glasgow]]. Her 1869 marriage names her
-father as James Glasgow, weaver. Of the documented local candidates,
-[[Glasgow-2981|James Glasgow]] is the James already tied to Glenleslie through
-his family's 1847 Ballymena workhouse entries and to the adjoining Dunaghy
-cluster in 1851. The combined records support James as John's son and Ann as
-James's daughter. James's mother and Ann's mother remain unidentified.
+[John of Glenleslie](https://www.wikitree.com/wiki/Glasgow-1022) is a **possible father, 35%**, revised from 98% on 12 December 2026. The 1847 workhouse entries support a family association with Glenleslie. The case for a specific father depended on the wrong identification of [John’s granddaughter Ann](../Glasgow-3168/findings.md). Her father remains unknown. No mother is assigned to James.
 
 [[Glasgow-2981|James Glasgow]] is directly identified as the fifty-year-old
 Antrim-born head of household 29 at Ballycregagh in the surviving 1851 Dunaghy
@@ -42,9 +33,11 @@ is probably Peggy's son.
 
 ## Source findings
 
+- [National Archives of Ireland, original 1851 census, Ballycregagh 29](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246513_00246&c19=true) and [absentees and deaths](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246513_00247&c19=true). James is a day labourer. His son John, also aged 18, is a linen weaver elsewhere in the county.
+
 - [1851 Irish census detailed transcription](https://durrushistory.com/wp-content/uploads/2012/10/1851irishcensusreturnscommadelimitedtextfilejul24_071.pdf), Dunaghy, Ballycregagh, household 29: James, Peggy, Hamilton in-laws, seven named children and deceased family members.
 - [Ballymena Workhouse admissions, 13 May–8 July 1847](https://www.billmacafee.com/otherrecords/ballymenaworkhouse.pdf), registrations 4406–4410: Mary, Boyd, William James, Mary Jane and Margaret Glasgow of Glenleslie.
-- [National Archives of Ireland 1851 census household URL](http://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Dunaghy/Ballycregagh/29/): the link already cited on the profile is preserved; the public detailed transcription above currently supplies the accessible household data.
+- [National Archives of Ireland 1851 census household URL](http://www.census.nationalarchives.ie/pages/1851/Antrim/Kilconway/Dunaghy/Ballycregagh/29/): the link already cited on the profile is preserved; both original schedules are now accessible above.
 - PRONI FIN/5/A/128, Dunaghy tithe applotment, 1825, manuscript p. 25; [Macafee document-order transcription](https://www.billmacafee.com/182030stithe/tithenorthantrimrevisionorder.pdf), entries 6001–6002: separate Ballybogy entries for James Glasgow and James Glasgow junior.
 
 ## Relationship corrections
@@ -61,11 +54,9 @@ is probably Peggy's son.
 
 ## Parentage and cluster placement
 
-James is now identified as a son of [[Glasgow-1022|John Glasgow]]. The decisive
-relationship chain is John's granddaughter Ann in the 1851 Glenleslie census,
-Ann's father James in her 1869 marriage, and James's independently documented
-Glenleslie/Dunaghy household network. No source identifies James's mother, so
-he is not attached to [[Alexander-16967|Rose Alexander]].
+John’s granddaughter Ann was 18 in [1851](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246515_00418&c19=true). The [1869 bride](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1869/11434/8200208.pdf) was 23, and fits the [Kildowney baptism](https://cullybackeyhistory.co.uk/wp-content/uploads/2016/02/CRAIGS_PARISH_CHURCH_BAPTISMAL_1839-1925.pdf#page=11) of Anne Jane, daughter of James and Agnes. The [weaver who died at Kildowney in 1890](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1890/06108/4743393.pdf) was about twenty years younger than this James. The marriage cannot identify the parent of the older Ann, nor can it establish this James’s father. See the [sibling statement and Russell family reconstruction](../Glasgow-3168/findings.md).
+
+The first marriage year above 1848 on the [original household return](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246513_00246&c19=true) appears to read 1821. It is a reason to look for an earlier marriage, without naming a wife from the year alone. The [continuation](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246513_00247&c19=true) lists two absent sons and three deceased children. Neither schedule mentions Ann. The 1825 Ballybogy entries still allow related men from more than one household.
 
 The two existing similar-person leads, [[Glasgow-1702]] and [[Glasgow-1573]],
 remain separate profiles. No record inspected in this pass establishes a
@@ -83,6 +74,8 @@ duplicate identity.
 - Leave Mary as an unresolved probable first wife until a record naming her husband distinguishes her safely; a HOLD draft records the duplicate audit.
 
 ## WikiTree changes
+
+The August attachment described below was based on the superseded identification. Both links now require uncertain status.
 
 On 25 August 2026, James was attached as a confident son of
 [[Glasgow-1022|John Glasgow]], and [[Glasgow-3168|Ann Jane Glasgow]] was
@@ -132,14 +125,6 @@ A possible identification concerns James Glasgow, plaintiff in Dublin Exchequer,
 A possible identification concerns James Glasgow, plaintiff in Dublin Exchequer, 1820. A report in the Freeman’s Journal and Daily Commercial Advertiser states that the parties in cause and cross-cause included Robert Thompson of Newry, the Rev. Mr Walsh of Ballymena, and Mr Barbour of Lisburn; it then says “The following were the Jury” and lists James Glasgow. (Freeman's Journal and Daily Commercial Advertiser, 3 November 1823, p. 3, trial report and jury list; [record](https://www.newspapers.com/image/1050060364/).) The original page confirms James Glasgow’s jury role in this reported trial. The newspaper issue is from Dublin, but the inspected passage does not show a court heading or venue. Newry, Ballymena and Lisburn describe other named parties, not the juror. The occurrence is compatible with, but not proved to be the same person as, the James Glasgow on the 1828 Belfast petty jury; identity with the 1820 Exchequer plaintiff is also unproved. The identification remains uncertain.
 <!-- queue-record-integration-2026-10-17:end -->
 
-## Father confidence review, second batch — 22 October 2026
+## Earlier assessment, superseded 12 December 2026
 
-[Glasgow-1022](https://www.wikitree.com/wiki/Glasgow-1022) remains the selected father, assessed **98% (proved)**. Previous selected-tree status: **confident**, without an individual percentage.
-
-The 1851 Glenleslie census calls Ann John’s granddaughter; her 1869 marriage names father James, weaver. James-2981’s 1847 Glenleslie family and 1851 neighbouring Dunaghy household identify the specific local James. The combined generation and household records support James as John’s son with confidence.
-
-Scope: Confident inferred father98%; John’s own father and both unknown mothers are not proved by the granddaughter chain. The 1825 junior suffix alone is not a son clause.
-
-Next useful test: Use the 1847/1851 household records to resolve the remaining child and maternal questions.
-
-This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
+The 22 October assessment of 98% treated the 1869 bride as the granddaughter recorded in 1851. The original age, Craigs transcript and Carnlea and Drumfin records show why that inference was withdrawn. The household evidence for James’s own seven named children remains in force.

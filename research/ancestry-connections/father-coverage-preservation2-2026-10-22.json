@@ -685,7 +685,9 @@
     },
     "Glasgow-424": {
       "current_sha256": "5f8997062e6d7215fc31752480466a726c56703f13dc988565d726fb911c7496",
-      "proposed_sha256": "59abc8a36e75bfb3566f058ffb48483d454076fb8ab0fdab3a9ad89dffe05fab",
+      "proposed_sha256": "0079bd3f05b1d9d84884755b011ba990e8f009b6d6e548d5cc3114e5900a6b46",
+      "replaced_source_keys_sha256": ["0e889972a9f5de843401f89ed353ddc300825f87f0b0a1450812f3d709b1811a", "327f16d775f2716e338ddb9e9d58fe31e2764a5a2ff1dba1f0d63e06dedab324", "ca6fcc219048d19e3bea81d40510248a824b62281d8e6bc858b4f292fc348b1e"],
+      "citation_review_2026-12-10": "Expired Scotland’s People saved search replaced by a homepage link and source locator. The prior effective proposal was rechecked against the revised text and no substantive passages were removed.",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-424/father-confidence-2026-10-22b.wiki",
       "private_comparison": false,

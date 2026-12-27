@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**14 December 2026.** The [baptism index](https://www.ancestry.co.uk/search/collections/60143/records/12460868) names [Issobell Glasgow](/people/glasgow-3336.html) with [William Symington](/people/symington-721.html) and their [son William](/people/symington-724.html). This matches the Edinburgh baptism of 2 May 1620 (685/1, 20/284, frame 527). The mother link rises from 35% possible to **98% confident**. The identification of the Edinburgh mother with Andrew’s daughter at Corsoun remains probable.
+
 The Edinburgh register dates Issobell Glasgow's marriage entry with William
 Symountoun, a tailor, to 10 June 1619. The exact ceremony date has not been
 checked against the original OPR image. A son William was baptised there on

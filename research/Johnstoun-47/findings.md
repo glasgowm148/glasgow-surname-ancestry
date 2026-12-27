@@ -2,7 +2,9 @@
 
 ## Current conclusion
 
-The father relationship with [George Johnstoun](https://www.wikitree.com/wiki/Johnstoun-29) is assessed as **uncertain**. Marion's profile is expressly Unsourced; no baptism or other father statement is cited.
+**14 December 2026.** The Scottish baptism index names Marione Johnstoun with [George Johnstoun](https://www.wikitree.com/wiki/Johnstoun-29) and [Barbara Glasgow](/people/glasgow-3302.html) (Ancestry 60143, [18359854](https://www.ancestry.co.uk/search/collections/60143/records/18359854) and [19493717](https://www.ancestry.co.uk/search/collections/60143/records/19493717)). Both parent links are **95% confident**. George was previously uncertain and Barbara 60% probable. The two extracts describe one family entry and supply no baptism date. The couple’s [1616 Edinburgh marriage](https://www.familysearch.org/ark:/61903/1:1:XYMH-HZJ) and five other indexed children distinguish this household. Whether Barbara was also the mother of Catharine Little remains open.
+
+On 14 December 2026 the [WikiTree profile](https://www.wikitree.com/wiki/Johnstoun-47) was updated with the baptism citation. Both parents are now marked confident.
 
 ## Source findings
 

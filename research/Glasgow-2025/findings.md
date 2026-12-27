@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**14 December 2026.** John Senior left money to Charles Glasgow of Killycurragh and George, whom he expressly called Charles’s son. James Charles Glasgow and George of Philadelphia are candidates. The will gives no residence for George and no relationship to John. [Armagh will book 28, p. 388](https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/A-0028-0388-0.png). Compare [John’s family](/people/glasgow-2056.html) and [George in Philadelphia](/people/glasgow-2032.html). The bequest does not identify Charles’s father.
+
 Current father assessment (22 October 2026): **69% (probable)** for [Glasgow-2044](https://www.wikitree.com/wiki/Glasgow-2044). Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 George’s 1892 death return identifies a son Charles, while James Charles is an appropriately aged Glasgow in nearby Killycurragh. The specific informant link is meaningful, but the held material does not prove the Ballynagilly informant was this Charles. Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate.

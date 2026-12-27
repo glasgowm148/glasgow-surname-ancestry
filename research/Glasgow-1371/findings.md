@@ -2,6 +2,12 @@
 
 ## Current conclusion
 
+**11 December 2026.** Her brother James G. Glasgow gives Ann Bellingham’s address as Vow, County Antrim, and identifies their father John as Nancy’s brother (letters pp. 3, 6–7).
+
+[Nancy Glasgow estate, Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court), petition § IV and family correspondence, February 1892, scans inspected 11 December 2026. [Evidence and citations](/people/glasgow-951.html#nancy-probate-connection).
+
+## Earlier evidence and assessments
+
 Current father assessment (22 October 2026): **96% (proved)** for [Glasgow-867](https://www.wikitree.com/wiki/Glasgow-867). Held citation and associated historical narrative address this selected father-child identity; no original was newly inspected. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Ann’s 1851 Lisnagaver family placement and 1875 marriage naming John Glasgow, farmer as father provide two compatible stages of identity. The locality, age and named father strongly connect the bride to John’s household, despite unresolved age/death details for John himself. Held citation and associated historical narrative address this selected father-child identity; no original was newly inspected.

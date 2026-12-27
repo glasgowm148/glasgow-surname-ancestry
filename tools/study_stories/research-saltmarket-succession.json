@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-01",
+  "reviewed": "2026-12-27",
   "id": "research-saltmarket-succession",
   "kicker": "Scottish property study",
   "title": "Saltmarket: a probable earlier generation",
@@ -96,7 +96,7 @@
           "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/register_of_marriages_for_the_parish_of_edinburgh_1595-1700_~_1898.pdf"
         },
         {
-          "label": "FamilySearch, Isobell, Edinburgh, 4 April 1643; parents John Glasgow and Issobell Porteous; retained citation",
+          "label": "FamilySearch, Edinburgh, Issobell Glasgo, christened 9 April 1643, parents Johnne Glasgo and Issobell Porteous",
           "url": "https://www.familysearch.org/ark:/61903/1:1:X1YN-JHD"
         }
       ]
@@ -114,7 +114,8 @@
         "Earlier priority: Glasgow-3296 → Glasgow-1029 had 316 measured profiles on the child’s side and 719 on the other side in this review. Stephen became an unselected uncertain alternative on 30 November 2026 when James Glasgow-3910 was selected as John’s uncertain father. These older counts refer to the former link.",
         "Early priority: Glasgow-3610 → Glasgow-3296; 278 measured profiles on the child’s side and 757 on the other side. The current grade is uncertain. These counts set research priority, not evidential confidence.",
         "Early priority: Glasgow-3163 → Glasgow-1093; 236 measured profiles on the child’s side and 799 on the other side. The current grade is uncertain, 25%. These counts set research priority, not evidential confidence.",
-        "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father."
+        "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
+        "The court lists anchor the Quothquan John among the same twelve neighbours found with Thomas in 1528. The 1560 sasine traces the lands of Newmains. Neither source names the Saltmarket tenement or connects the weaver’s family to it."
       ],
       "evidence": [
         {
@@ -136,6 +137,18 @@
         {
           "label": "Renwick, protocols 809–810, pp.58–59: Eufame Craig’s unnamed Glasgow husband and retained rear-tenement liferent, 16 November 1564",
           "url": "https://archive.org/details/abstractsprotoc06scogoog/page/n71/mode/2up"
+        },
+        {
+          "label": "W. C. Dickinson, ed., The Court Book of the Barony of Carnwath (1937), pp. 40–42, 15 May 1526",
+          "url": "https://deriv.nls.uk/dcn23/1271/7974/127179749.23.pdf#page=169"
+        },
+        {
+          "label": "W. C. Dickinson, ed., The Court Book of the Barony of Carnwath (1937), pp. 64–65, 7 February 1527/28",
+          "url": "https://deriv.nls.uk/dcn23/1271/7974/127179749.23.pdf#page=193"
+        },
+        {
+          "label": "R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, II, William Hegait, no. 578, p. 90, 20 August 1560",
+          "url": "https://archive.org/details/abstractsprotoc04robegoog/page/n104/mode/1up"
         }
       ]
     },
@@ -246,7 +259,8 @@
       "title": "William and John's documented generation",
       "body": [
         "In 1534 William and Esbell conveyed a tenement to their son John and his wife Jonet Spreull, while retaining its benefit for their lives.",
-        "In 1564 John was served heir of William, expressly his father. That is the secure generation in this study."
+        "In 1564 John was served heir of William, expressly his father. That is the secure generation in this study.",
+        "One neighbour helps trace the property for a generation. [Patrick Patersoune or Schelis](/sources/s-815e13aa4ae42ff6/) appears under both surnames with Agnes Bargille. On 24 August 1565 [John Glasgow](/people/glasgow-1093.html) conveyed a holding to [his son William](/people/glasgow-3522.html). Patrick Patersoune lay to the east and David Lyndesay to the north. In [George Glasgow’s](/people/glasgow-1099.html) [marriage settlement of 1598](/sources/s-556e93923f0c2fd0/) the eastern neighbour was the late Patrick Schelis and the northern one the late David Lindsaye. Read from the adjoining frontage, [the boundary in 1600](/sources/s-950e3286ce3f444a/) puts the late William to the west. The agreement on two boundaries makes continuity likely. The separate [protocol of 15 July 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/1up) supplies the explicit father and son relationship between William and George."
       ],
       "cluster": "william-john",
       "evidence": [
@@ -386,5 +400,5 @@
     }
   ],
   "sources_note": "Working assessments: research/Glasgow-1098/findings.md, research/Glasgow-1093/findings.md and the maintained Saltmarket free-space page.",
-  "reviewed_on": "2026-11-01"
+  "reviewed_on": "2026-12-26"
 }

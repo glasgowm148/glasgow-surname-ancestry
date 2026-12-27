@@ -1,0 +1,140 @@
+{
+  "id": "research-ayrshire",
+  "reviewed": "2026-12-27",
+  "standfirst": "A deed names a farmer and his two sons. Sixty-six years later, a sailor’s will names two daughters on the same stretch of coast. Can we trace the family from one document to the other?",
+  "chapters": [
+    {
+      "place": "Stevenston & Kilwinning",
+      "period": "1559–1571",
+      "title": "The two sons at Corsankell",
+      "body": [
+        "The tenants of Kilwinning Abbey paid a share of their produce to the church. The list of those payments puts the Glasgows at Corsankell in Stevenston parish. A deed dated 9 February 1571 tells us how three of them were related.",
+        "James Glasgow the elder held the land with his sons James and John. Two other Johns appear at Burrowland and Dalgarven. The entries give us places to look for the sons as adults, but neither identifies his father.",
+        "The same parish names recur more than a century later. The [Kilwinning banns of 1719](/sources/s-6856bc7a1fe89e37/) describe [Janet Glasgow](/people/record-ancestry-glasgow-9a70c20aa0b5.html) as coming from Stevenson. Tracing that couple to Corsehill would still leave a gap back to the tenants of 1571.",
+        "The Stevenston connection is clearer in two estates confirmed on 9 May 1605. The end of William Craufurd’s estate appears on the same page as the start of [Katherine Glasgow’s testament](/people/glasgow-1495.html). A Craufurd in Glen guaranteed her estate. The name of the man who guaranteed William’s may read Thomas Weir, the man who acted for Katherine’s young executors. If that reading holds, the two households stood surety for each other. Neither record names Katherine’s father."
+      ],
+      "source": "corsankell-in-stevenston-parish"
+    },
+    {
+      "place": "Saltcoats",
+      "period": "1636–1637",
+      "title": "What the sailor left on record",
+      "body": [
+        "John Glasgow, a sailor at Saltcoats, died in December 1636. In April his family took his affairs to court. The testament names his widow Isobell Gray and his two daughters, Katherine and Agnes.",
+        "The clerk tells us whose daughters they were but leaves their mother unnamed. The family lived close to Corsankell. To connect the two households we still need a record naming the sailor’s father."
+      ],
+      "source": "from-stevenston-to-saltcoats-1600-1637"
+    },
+    {
+      "place": "Kilbirnie",
+      "period": "1688–1723",
+      "title": "Two families at the manse",
+      "body": [
+        "The Rev. John Glasgow became minister at Kilbirnie in 1688. He married Jean Cunningham in 1690. Their son John was baptised that December. Another son, Robert, became a surgeon at Paddockholm.",
+        "In 1699 the minister married Margaret Scott. Their son James was baptised the following year. The [catalogue entry for a court action in 1723](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD20%2F1%2F512) names Margaret, Janet and Jean as the late minister’s daughters. His widow and his son James acted as their guardians.",
+        "Who was [the minister’s father](/people/glasgow-1073.html)? The [1685 testament of John of Boog](/research/transcriptions/john-boog-1685/) calls George his second lawful son. That wording suggests an elder son, but leaves him unnamed. It cannot identify him as the minister."
+      ],
+      "source": "from-kilbirnie-manse-to-irvine-and-montgreenan"
+    },
+    {
+      "place": "Irvine",
+      "period": "1740–1766",
+      "title": "The captain of the Prosperity",
+      "body": [
+        "When Captain James Glasgow became a burgess of Irvine in September 1740, the town clerk named the ship he commanded, the Prosperity. John Glasgow, a bailie, appears in the same minute.",
+        "A 1766 inheritance record names Isobel and Mary as nieces of a deceased Irvine shipmaster called James Glasgow. Was he the captain of the Prosperity? The two records give the same name, trade and port, but only the later one names relatives.",
+        "The mothers’ names distinguish several Ayrshire households. The entries for [Alexander in 1710](/people/glasgow-2712.html) and [Matthew in 1715](/people/glasgow-2466.html) give Jean Wylie or Wyllie. [William’s baptism in 1723](/people/glasgow-4120.html) names Marion Rae, and [Robert’s in 1728](/people/glasgow-1132.html) names Agnes Ferguson. These maternal identifications stand independently of the more distant paternal comparisons."
+      ],
+      "source": "from-kilbirnie-manse-to-irvine-and-montgreenan"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-0",
+      "title": "Stevenston & Kilwinning",
+      "people": [
+        "glasgow-1168",
+        "glasgow-3921",
+        "glasgow-3193"
+      ],
+      "roles": {
+        "glasgow-1168": "Father, James the elder",
+        "glasgow-3921": "Son at Corsankell",
+        "glasgow-3193": "Son at Corsankell"
+      }
+    },
+    {
+      "id": "group-1",
+      "title": "Saltcoats",
+      "people": [
+        "glasgow-4152",
+        "glasgow-4153",
+        "glasgow-4151"
+      ],
+      "roles": {
+        "glasgow-4152": "Sailor, died 1636",
+        "glasgow-4153": "Daughter of John",
+        "glasgow-4151": "Daughter of John"
+      }
+    },
+    {
+      "id": "group-2",
+      "title": "Kilbirnie",
+      "people": [
+        "glasgow-1073",
+        "cunningham-20924",
+        "glasgow-1075",
+        "scott-40313",
+        "glasgow-1140"
+      ],
+      "roles": {
+        "glasgow-1073": "Minister of Kilbirnie",
+        "cunningham-20924": "Married John in 1690",
+        "glasgow-1075": "Son of John and Jean",
+        "scott-40313": "Married John in 1699",
+        "glasgow-1140": "Son of John and Margaret"
+      }
+    },
+    {
+      "id": "group-3",
+      "title": "Irvine",
+      "people": [
+        "glasgow-1127"
+      ],
+      "roles": {
+        "glasgow-1127": "Niece in the 1766 record"
+      }
+    }
+  ],
+  "related": [
+    {
+      "label": "Corsankell household",
+      "url": "/branches/research-corsankell-household/"
+    },
+    {
+      "label": "Stevenston estates",
+      "url": "/branches/research-stevenston-estate-network/"
+    },
+    {
+      "label": "Kilbirnie minister",
+      "url": "/branches/research-kilbirnie-minister/"
+    },
+    {
+      "label": "Kilwinning in 1736 and the Beith marriage 45 years earlier",
+      "url": "/people/glasgow-1469.html"
+    },
+    {
+      "label": "Which John Glasgow lived at Byres in 1750?",
+      "url": "/people/glasgow-2467.html"
+    },
+    {
+      "label": "The Glasgows of Lanarkshire",
+      "url": "/branches/research-lanarkshire/"
+    }
+  ],
+  "map": {
+    "source": "free-space-pages/assets/The_Ayrshire_Crossroads-1.png",
+    "alt": "Glasgow families by Ayrshire parish, from Kilbirnie to Ayr",
+    "caption": "The map groups the original 203 profiles by parish. The directory below also includes later additions and people compared with those families. Two Symington entries on the map belong in Lanarkshire."
+  }
+}

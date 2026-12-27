@@ -1,0 +1,3 @@
+# Shared marriage corrected and verified
+
+On 14 December 2026 replaced the former “before 1899” with the exact 12 March 1885, Rasharkin, County Antrim, Ireland, from [original Ballymoney marriage return p. 204, no. 124](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1885/10855/5963591.pdf), already cited in the profiles. The shared marriage date and place were verified on fresh loads of [Charles Taylor](https://www.wikitree.com/wiki/Taylor-134227) and [Sarah Glasgow](https://www.wikitree.com/wiki/Glasgow-3975), both managed by Mark. No relationship was added or removed; other fields were not edited.

@@ -31,7 +31,7 @@ ADDITIONAL_QUESTIONS = (
     ('Donegal: Ramelton & Lifford', 'Archibald’s named eldest son',
      'What distinctive evidence would confirm the probable identification of Archibald’s named son with Thomas of Lifford/Raphoe?',
      'Betham GO MS 225 p.90/viewer image 97 explicitly names Thomas as eldest son of Archibald of Rathmalton. The 17 October 2026 assessment already prefers the Lifford/Raphoe man at 86%, probable. The literal son clause and the adult identity inference are separate conclusions. Held abstract images and Lifford purchase/litigation evidence do not supply a distinctive inherited-estate or family recital. A complete will has not been located in the checked local holdings; the limited will-book index search does not prove its absence or destruction. The live father field remains uncertain.',
-     '/branches/research-irish-belfast-donegal/#ramelton'),
+     '/branches/research-irish-belfast-donegal/#chapter-ramelton'),
     ('Larne, Inishrush & South Carolina', 'Where Alexander’s paternal family joins',
      'Who was the father of John Glasgow, farmer (Alexander’s assessed father), and is the documented Kilwaughter family inside R-FT20271?',
      'Alexander’s existing 90% father assessment identifies the record-defined John Glasgow-4090; it does not establish John’s ancestry or identify the Desertoghill flax grower. John’s own upstream John-4179 hypothesis remains possible at 37%. Separately, the held public-safe SNP matrix leaves the Kilwaughter lines unresolved at FT20271 and its child branches. A verified male-line pedigree and actual SNP evidence are required; STR grouping and ancestor labels do not supply either missing connection.',

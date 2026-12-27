@@ -25,8 +25,6 @@
 
 /* Sections */
 .pd-section{margin:0 0 34px;scroll-margin-top:72px}
-.pd-section-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:12px}
-.pd-section-head h2{margin:0;font-size:1.55rem}
 .pd-sub{margin:0;color:var(--pd-muted);font-size:.9rem}
 .pd-foot,.pd-count{color:var(--pd-muted);font-size:.85rem;line-height:1.5}
 .pd-hint{margin:0;color:var(--pd-ink-2);font-size:.9rem;max-width:620px}
@@ -214,7 +212,4 @@
 
 /* On the Latest findings page the dashboard sits inside the findings layout. */
 .latest-findings-page .ancestry-progress{max-width:none!important;margin:0 0 36px;padding:0;scroll-margin-top:72px}
-.latest-findings-page .ancestry-progress .pd-head h2{margin:.2rem 0 .3rem;font-size:clamp(1.6rem,3vw,2.2rem)}
 .latest-findings-page .pd-findings-section{margin:28px 0 0}
-.lf-feed-intro{border-top:1px solid #d6dccc;padding-top:22px;scroll-margin-top:72px}
-.lf-feed-intro .lf-feed-title{margin:0 0 .4rem;font-size:clamp(1.5rem,2.6vw,2rem)}

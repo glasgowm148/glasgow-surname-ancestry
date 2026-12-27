@@ -25,7 +25,7 @@ McDougall's own parents.
 | [Michigan death certificate index](https://www.familysearch.org/ark:/61903/1:1:KFQH-RHR), 10 December 1945 | Jean Gilmour, born 31 May 1884 in Scotland, died in Dearborn aged 61; parents George Kerr and Margaret McDougall. | Direct indexed evidence connecting Jane/Jean to the existing parents. |
 | [1930 United States census](https://www.familysearch.org/ark:/61903/1:1:X7M2-32L), Dearborn, Wayne County, Michigan | William and Jean Gilmour were enumerated with children Ann, Margaret, George, Helen and Lilias (the last name is poorly rendered in the index). | Direct household evidence for spouse and five children. |
 | [Scotland's People statutory birth search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat_births), Bothwell | Seven Gilmour births with mother's maiden surname Kerr: John (1906, 625/1/145), Jane (1907, 625/1/681), Ann Todd (1909, 625/1/567), Margaret (1911, 625/1/542), George (1913, 625/1/586), Helen Young (1915, 625/1/371), and Lilias Sorbie (1916, 625/1/514). | Primary civil-index cluster; the distinctive Todd and Sorbie names support identification with William's known family. |
-| [Gilmour family history](https://www.sorbie.net/gilmour_family.htm) | Gives William's birth as 5 July 1883 at Stonehouse, his marriage to Jeanie Kerr on 31 October 1902 at Millside, Bothwell, and says they had seven children. | Secondary family history; useful corroboration, not a substitute for the civil entries. |
+| [Gilmour family history (archived)](https://web.archive.org/web/20210922052617/http://sorbie.net/gilmour_family.htm) | Gives William's birth as 5 July 1883 at Stonehouse, his marriage to Jeanie Kerr on 31 October 1902 at Millside, Bothwell, and says they had seven children. | Secondary family history; useful corroboration, not a substitute for the civil entries. |
 
 ## Duplicate assessment
 
@@ -56,7 +56,6 @@ Lanarkshire and a death after 1891. Its notes now link Jane/Jean and explain
 that Gilmour was her married surname rather than evidence for a middle name.
 
 Every save was acknowledged by WikiTree and checked on the rendered public
-profile. Manager `Glasgow-933` was verified before each save. The CC7 was 688
 before publication and had recalculated to 691 immediately afterwards; the
 full expected effect is nine additional connections, for 697, once WikiTree's
 twice-hourly calculation includes all seven degree-seven children.

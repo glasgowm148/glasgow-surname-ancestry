@@ -1,0 +1,5 @@
+# Original workhouse birth: James Glasgow
+
+GRO Ireland, civil births, Ballymena registration district, p. 112 no. 338, group registration 7598843, [original image](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1869/03387/2241656.pdf): James was born at Ballymena Workhouse 20 August 1869, to Ellen Glasgow; the father fields were blank. The chief resident officer registered the birth 30 August. GRONI U/1869/20/1004/5/338 gives the date as a birth, not the registration date. No specific Ellen profile is assigned and parent links were left blank.
+
+Mark-owned [Glasgow-4342](https://www.wikitree.com/wiki/Glasgow-4342) corrected on 14 December 2026. A fresh load verified the exact original reference, dates, maternal name in the biography, and unchanged family section. Existing birth date and place were made certain from the original; no relationship attached. The next test is the Ballymena Workhouse admission and discharge series BG/4/G, exact 1869 volume not established or inspected.

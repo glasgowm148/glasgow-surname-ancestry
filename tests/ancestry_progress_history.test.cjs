@@ -1,7 +1,7 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
 const {dailyHistory, historySeries, confidenceHistory, uncertaintyMeasurements} = require('../tools/ancestry_progress.js');
-const {researchHistory} = require('../tools/ancestry_progress.js');
+const {researchHistory, individualFindings} = require('../tools/ancestry_progress.js');
 
 const finding=(kind,before,after,extra={})=>({kind,before_percent:before,after_percent:after,cohorts:['1850'],baseline:true,date:'2026-10-23',assessment_status:after>=90?'proved':after>=60?'probable':'possible',research_event:kind==='first'?null:{type:kind==='new'?'father_attachment':'confidence_change',date:'2026-10-23'},...extra});
 test('first-time grading and new indexed people cannot inflate research gains',()=>{
@@ -15,6 +15,30 @@ test('five-grade research history retains downgrades and changes within a grade'
   assert.equal(result.increases,3);assert.equal(result.decreases,1);
   assert.deepEqual(Object.fromEntries(['confident','probable','possible','uncertain','unknown'].map(k=>[k,result.points.at(-1)[k]])),{confident:0,probable:0,possible:1,uncertain:-1,unknown:0});
   assert.equal(result.points[0].date,null); // No invented earlier measurement date.
+});
+test('daily changes and searchable findings distinguish levels from percentage adjustments', () => {
+  const day = '2026-10-23';
+  const rows = [
+    finding('change', 95, 98),
+    finding('change', 76, 71),
+    finding('change', 89, 90),
+    finding('change', 65, 55),
+    finding('first', null, 72, {research_event:{type:'confidence_change', date:day, before_grade:'possible', after_grade:'probable'}}),
+    finding('new', null, 26, {assessment_status:'uncertain'}),
+    finding('new', 90, 90, {research_event:{type:'father_replacement', date:day, before_grade:'confident', after_grade:'confident'}}),
+    finding('first', null, 95),
+    finding('change', 25, 60, {cohorts:['1650']})
+  ];
+  const expected = {major:[2,3,4,5,6], fathers:[5,6], levels:[2,3,4], all:[0,1,2,3,4,5,6]};
+  for (const [filter, indexes] of Object.entries(expected)) {
+    const history = researchHistory(rows, '1850', filter);
+    const daily = history.rowsByDate[day].map(item => item.row);
+    assert.deepEqual(daily, indexes.map(i => rows[i]));
+    assert.equal(daily.length, history.increases + history.decreases + history.newFathers + history.replacements);
+    assert.deepEqual(individualFindings(rows, filter === 'all' ? 'research' : filter, '1850'), daily);
+  }
+  assert.equal(individualFindings(rows, 'major', '1850', true).length, 6);
+  assert.deepEqual(researchHistory(rows.slice(0,2), '1850', 'major').rowsByDate, {});
 });
 test('an evidenced father attachment moves Unknown once; an unselected candidate score is not its earlier grade',()=>{
   const result=researchHistory([finding('new',18,38,{previous_assessment:{status:'uncertain',working_selection:false},research_event:{type:'father_attachment',date:'2026-10-16'}})],'fixed');

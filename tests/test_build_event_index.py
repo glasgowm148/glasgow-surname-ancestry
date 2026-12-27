@@ -8,6 +8,28 @@ from tools import build_event_index as index
 
 
 class EventIndex(unittest.TestCase):
+    def test_name_only_correction_and_qualified_review_retain_their_sources(self):
+        with TemporaryDirectory() as directory:
+            web = Path(directory)
+            (web / 'people').mkdir()
+            path = web / 'assets/research/event-index.json'
+            path.parent.mkdir(parents=True)
+            common = {'p': 'harrow-1', 'kind': 'personal', 'person': 'A Harrow', 'basis': 'imported_vital'}
+            path.write_text(json.dumps([{**common, 'id': 'birth', 'raw_date': '1801', 'note': 'From the register'},
+                                        {**common, 'id': 'death', 'raw_date': '1870'}]))
+            death = {'date': '1870', 'display_date': 'Probably 1870', 'note': 'Only a transcript survives.',
+                     'source_url': 'https://example.org/register', 'provenance': {'assessment_id': 'test-review'}}
+            dossier = {'id': 'Harrow-1', 'name': 'Ada Harrow', 'vitals': {'birth': {'date': '1801'}, 'death': death}}
+            (web / 'people/harrow-1.json').write_text(json.dumps(dossier))
+            rows, _ = index.build(web)
+            self.assertEqual([row['person'] for row in rows], ['Ada Harrow', 'Ada Harrow'])
+            self.assertEqual(rows[0]['note'], 'From the register')
+            self.assertEqual(rows[1]['date'], 'Probably 1870')
+            self.assertEqual(rows[1]['source_url'], death['source_url'])
+            self.assertEqual(rows[1]['vital_review'], 'test-review')
+            path.write_text(json.dumps(rows))
+            self.assertIsNone(index.build(web)[0])
+
     def test_vital_rows_are_updated_added_and_reviewed_rows_kept(self):
         with TemporaryDirectory() as directory:
             web = Path(directory)

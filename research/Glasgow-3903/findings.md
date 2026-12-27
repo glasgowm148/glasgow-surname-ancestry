@@ -1,8 +1,20 @@
 # Findings: Glasgow-3903
 
-Last updated: 2026-10-07
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+**The 1893 occupier, 12 December 2026.** [George Downing’s registered will](https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/L-0014-0133-0.png), first entry, 4 February 1893, identifies [Eliza](https://www.wikitree.com/wiki/Unknown-618872) as his daughter and [Adam Glasgow](https://www.wikitree.com/wiki/Glasgow-2419) as her husband. George bought the farm for Adam subject to payment of Stewart’s £200 mortgage. The [Glasgow sale](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-Q3CZ-3), [mortgage](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKM-XSH3-Q) and [reconveyance of 1916](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVT-CQG2-Q) identify the land by area, village share and the parties. The will explains how Adam succeeded to the farm without identifying his parents. The separate question is how John Glasgow and the grocer Adam Glasgow acquired their interests before 3 May 1892. See the [Inishrush title study](../Glasgow-4090/innisrush-bay-1831.md).
+
+[Henry in 1878](https://www.wikitree.com/wiki/Glasgow-3985) and [the brother in 1882](https://www.wikitree.com/wiki/Glasgow-4144) may be one man. Both lived in Inishrush and reported deaths recorded on the [same family stone](https://www.oneirishrover.com/tamlaght-graveyard/). In [1878, no. 138](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1878/020497/7192875.pdf), Henry made his mark. The 1882 copy bears no corresponding mark. Neither register gives his age. Only the 1882 entry states a kinship. It establishes a brother for William, without naming their parents.
+
+[Roseanne Glasgow’s return, no. 59](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1888/06180/4766942.pdf) gives 22 April 1888, age 65, widow of a farmer, with daughter Mary present. It does not name her husband. The ages 38 in 1851 and 84 in 1878 remain a serious conflict in the proposed identification of the two men called James.
+
+**The four acres, 12 December 2026.** [Ellis to Orr, 5 January 1856](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-H95M-C) and [continuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-H953-J) repeat James Glasgow and Washington Smythe as grantees in 1853. Neither appears as an occupier of the four acres confirmed to Orr. Three named occupants match the three households of [plot 33](https://griffiths.librariesireland.ie/page/179139). See the [title study](../Glasgow-4090/innisrush-bay-1831.md). This is a second recital of the same grant and gives no age or parent for James.
+
+**The excluded strip, 12 December 2026.** The [commissioners’ deed](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-W5SF) names James Glasgow and Washington Smythe among the grantees of 30 July 1853. [The continuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-W5MS) distinguishes the land sold to Andrew Orr. The [1853 map](https://www.familysearch.org/ark:/61903/3:1:9Q97-YSVV-5T7) excludes a narrow village strip. [In 1859](https://griffiths.librariesireland.ie/page/179139) James and Smith jointly let plot 47 there. Their [farms](https://griffiths.librariesireland.ie/page/179138) shared a boundary across the road. This identifies the holding, although the grant gives no age or father for James. [The two maps and the commissioners’ deed](../Glasgow-4090/innisrush-bay-1831.md).
+
+**Plot 47 and the farm, 12 December 2026.** The [first revision book](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_074/IRELBEL1D_VAL12B-34-10A/IRELBEL1D_VAL12B-34-10A_M_00021.jpg) names Smith and James Glasgow as joint lessors of Inishrush plot 47. The [1880–83 changes](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_074/IRELBEL1D_VAL12B-34-10C/IRELBEL1D_VAL12B-34-10C_M_00028.jpg) and [next book](https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_074/IRELBEL1D_VAL12B-34-10D/IRELBEL1D_VAL12B-34-10D_M_00028.jpg) connect it to Mrs Harris and James Coleman. The [1892 sale](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-Q3CZ-3) names both and also includes the 19a 2r 10p farm held by the late James. The area of the village holding, 0a 3r 10p, agrees with half an Irish acre. This identifies the James on plot 29 with the former holder of the Glasgow half of plot 47. That connects him to the property once shared by Adam and John. It does not distinguish the two proposed James identities by age or name either vendor as his son. [Both sides of the Wilson division](../Glasgow-4090/innisrush-bay-1831.md).
 
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3902](https://www.wikitree.com/wiki/Glasgow-3902). Confident for the older monument James. The 11/12 December date variation is separate from paternity, and the younger man’s marriage is not used as proof. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -16,11 +28,10 @@ civil-register date for the structured death. The live structured date is now
 does not state his relationship.
 
 James Glasgow is directly identified as Adam and Rose Glasgow's son by the family
-gravestone. He is no longer the best identity for the James in the 1847
-Barkly-child report. An original 1851 marriage instead proves that the younger
-James `Glasgow-1623`, also of Inishrush, married Rosanna Barkley, farm servant of
-Tyanee and daughter of Henry Barkley—the exact people and relationship described
-in the report. Do not attach the unnamed child to this older James.
+gravestone. A younger Inishrush namesake is the stronger candidate for the James in the 1847
+Barkly-child report. The 1851 marriage names James `Glasgow-1623` and Rosanna
+Barkley of Tyanee, daughter of Henry. It describes her as a farmer’s daughter,
+not as a farm servant. Do not attach the unnamed child to either James on this evidence.
 
 ## Source findings
 
@@ -28,7 +39,7 @@ in the report. Do not attach the unnamed child to this older James.
 | --- | --- | --- |
 | [Tamlaght O'Crilly Lower gravestone](https://www.oneirishrover.com/tamlaght-graveyard/) | The stone calls James the son of Adam and Rose Glasgow and transcribes his death as 11 December 1878 aged 84. | Direct relationship evidence for his parents and approximate birth; its date conflicts by one day with the civil register. |
 | [John Glasgow letter, 20 March 1847](https://www.hiltner.com/mckeown/documents/John%20Glasgow%20letter%20to%20Jane%20Glasgow%20Gray%203-20-1847.pdf) | John said that Irish news from McCaivey (not R. Mulhollan, as formerly read; corrected 21 July 2026) reported a belief that James Glasgow had an illegitimate heir by his servant, an unnamed daughter of Henry Barkly. | Near-contemporary but second-hand. The original 1851 marriage below now identifies a much stronger James and Barkley-daughter couple. The report should not be assigned to this older James. |
-| [Original marriage of James Glasgow and Rosanna Barkley, 17 March 1851](../Glasgow-1622/sources/irishgenealogy_1851_james_glasgow_rosanna_barkley_marriage.pdf) | James `Glasgow-1623`, 38, bachelor, farmer of Inishrush and son of Adam Glasgow, married Rosanna Barkley, about 25, farm servant of Tyanee and daughter of Henry Barkley. | The exact name, father/daughter, servant status and locality match make this younger couple the compelling subjects of the 1847 report. It is exclusionary evidence against assigning the report to `Glasgow-3903`; the child remains unnamed. |
+| [Original marriage of James Glasgow and Rosanna Barkley, 17 March 1851](../Glasgow-1622/sources/irishgenealogy_1851_james_glasgow_rosanna_barkley_marriage.pdf) | James `Glasgow-1623`, 38, bachelor, farmer of Inishrush and son of Adam Glasgow, married Rosanna Barkley, about 25, farmer’s daughter of Tyanee and daughter of Henry Barkley. | Names, father and locality make the younger couple a stronger candidate, but the register does not corroborate the servant description or identify the child. It does not rule out the older James. |
 | [IrishGenealogy indexed record](https://www.irishgenealogy.ie/view/?record_id=cide-5928386) and [original civil death return](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1878/020497/7192875.pdf) | James Glasgow, married farmer of Inishrush, reported age 84, died **12 December 1878**. Henry Glasgow of Inishrush was present at death. | Original-register date and residence. The return does not state Henry's relationship; the younger James's marriage removes the former reason for treating Henry as the leading 1847 child candidate. |
 | [PRONI valuation revision book `VAL/12/B/34/10D`](sources/val12b_34_10d_plot29_james_roseanne_adam.jpg) | James was struck out as occupier of Inishrush plot 29; Rose Anne was inserted with an 1884 annotation and later Adam with an 1893 annotation. | Direct occupancy succession, not stated kinship. |
 | [Irish civil death return for Roseanne Glasgow](sources/roseanne_glasgow_death_1888.pdf) | Roseanne, a farmer's widow aged 65, died at Inishrush on 22 April 1888; daughter Mary informed. | Her age and residence now fit Rosanna Barkley `Barkley-2097` and the valuation succession may belong to the younger couple, not this James. No inspected record explicitly names Roseanne's husband or maiden surname, so identity remains probable rather than proved. |
@@ -92,10 +103,10 @@ December 1878** and mark it certain from the original civil return. Birth about
 
 ### Suggested research note
 
-John Glasgow's 20 March 1847 letter should no longer be assigned to this profile.
-The original 1851 marriage of younger James `Glasgow-1623` of Inishrush to
-Rosanna Barkley, farm servant of Tyanee and daughter of Henry Barkley, matches
-the letter's identifying details. The child remains unidentified.
+John Glasgow's 20 March 1847 letter cannot be assigned securely to this profile.
+The 1851 marriage of younger James `Glasgow-1623` of Inishrush to Rosanna Barkley,
+a farmer’s daughter of Tyanee named as daughter of Henry, matches some identifying
+details but does not call her a servant. The child remains unidentified.
 
 Source: [John Glasgow letter, 20 March 1847](https://www.hiltner.com/mckeown/documents/John%20Glasgow%20letter%20to%20Jane%20Glasgow%20Gray%203-20-1847.pdf). The local identity audit is an internal research aid only, not a WikiTree source.
 
@@ -131,7 +142,7 @@ citation and acreage evidence were retained.
 <!-- repo-integration-audit-2026-10-07:L06-018 -->
 ## Recommended correction — source of the 1847 Barkly report, 21 July 2026
 
-The complete three-page original of [John Glasgow's letter of 20 March 1847](https://www.hiltner.com/mckeown/documents/John%20Glasgow%20letter%20to%20Jane%20Glasgow%20Gray%203-20-1847.pdf) separates three items: a letter from Adam dated 27 December 1846; R. Mulhollan's report about western Canada and the potato rot; and **McCaivey's** news that James Glasgow reportedly had a child by a servant who was a daughter of Henry Barkly. The report came from McCaivey, not R. Mulhollan, as the source table formerly said. McCaivey's identity is unresolved. The Adam of the 1846 letter cannot be this James's father, Adam of Inishrush, who died in 1844; the letter states no older-generation kinship. The assessment that the report concerns the younger James (Glasgow-1623), not this James, is unchanged.
+The complete three-page original of [John Glasgow's letter of 20 March 1847](https://www.hiltner.com/mckeown/documents/John%20Glasgow%20letter%20to%20Jane%20Glasgow%20Gray%203-20-1847.pdf) separates three items: a letter from Adam dated 27 December 1846; R. Mulhollan's report about western Canada and the potato rot; and **McCaivey's** news that James Glasgow reportedly had a child by a servant who was a daughter of Henry Barkly. The report came from McCaivey, not R. Mulhollan, as the source table formerly said. McCaivey's identity is unresolved. The Adam of the 1846 letter cannot be this James's father, Adam of Inishrush, who died in 1844; the letter states no older-generation kinship. The younger James (Glasgow-1623) remains a candidate, but the letter does not distinguish the two Jameses.
 
 Recorded in `research/latest-findings.json` (21 July 2026); carried into this file on 7 October 2026.
 
@@ -174,3 +185,23 @@ Next question: Compare the original entry and existing household sources for ide
 
 Birth, baptism, death and burial retain their distinct source roles. Comparison roles do not assign an event or parents to this profile. The approved birth refinements for Isabel-3482 and James-1573 are separate from unchanged relationship assessments; an additional index does not increase a percentage. [Shared current account](/branches/early-scottish-records/#chapter-findmypast-born-before-1800).
 <!-- END FMP-BIRTH-SCOPE-PAGES12-16-20261023 -->
+
+### Bounded probate-calendar search, 13 December 2026
+
+A reviewer searched the public PRONI will calendars for Belfast, Armagh and Londonderry, 1878–1895, under Glasgow, Glasgo, Glasco, Glascow, Glassgow and Glaskow, and reviewed the returned abstracts for Innisrush, Innishrush and Tyanee. No matching grant was found for James (death 1878), William (1882) or Roseanne (1888). Rev James Glasgow of Portadown (death 30 June 1890) and Maggie Glasgow of Donegal (delayed grant 1896) are different people. This does not establish intestacy or absence of a grant elsewhere. The National Archives of Ireland all-Ireland search was unavailable, and the annual volumes for 1879, 1888 and 1889 could not be inspected in FamilySearch collection 1921305. No live biography or relationship was changed on this basis.
+
+### Marriage image correction, 13 December 2026
+
+Rechecked the civil marriage return, Ballymena district, Portglenone, p. 153, entry 89 (17 March 1851), image 05405806. The bride’s Rank or Profession reads ‘Farmer Daughter’; Henry Barkley’s separate profession column reads ‘Farmer’. The servant wording comes from the 1847 letter alone. The register confirms neither the woman mentioned in that letter nor the child’s identity.
+
+The correction was saved and reopened on WikiTree on 13 December 2026. The existing IrishGenealogy record link opened the exact matching entry without a login. The biography now separates the two sources instead of attributing the letter’s servant description to the register; the vital fields, parents and existing relationship assessments were not changed.
+
+### Landowners return independently matches the plot areas
+
+The original printed [1876 Irish landowners return, Londonderry, p. 257 right column](https://www.failteromhat.com/lo1876/londonderry.pdf#page=4) reports James Glasgow of Ennisrush, Portglenone, 20a 1r 20p, £16. That acreage equals the 1859 valuation areas of Inishrush [farm 29](https://griffiths.librariesireland.ie/page/179138) (19a 2r 10p) plus all of [plot 47](https://griffiths.librariesireland.ie/page/179139) (0a 3r 10p), jointly let with Washington Smith. On [p. 265 left column](https://www.failteromhat.com/lo1876/londonderry.pdf#page=12) Anne Smyth of Ennisrush has 21a 0r 15p, £12, matching Smith’s 27A (14a 3r 35p) and 27B (6a 0r 20p) without plot 47. The return does not name plot numbers; the compiler instructed [proportionate allocations where practicable](https://www.failteromhat.com/lo1876/intro.pdf#page=4). These are acreage correlations and not proof of title, spouse, death or whether the 1851 groom was the man who died in 1878. The return was compiled in 1873–75 and published in 1876. Reviewer inspected printed pages; no live addition on this point.
+
+Root reopened the 1876 printed p. 257 and Griffith’s printed pp. 128–129 signed out and independently confirmed the acreage. Published the qualified comparison on the owned Five Glasgow Families study, reopened it and verified all three rendered links. The reviewer reread the held [3 May 1892 original registered memorial, no. 109, image 262](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-Q3CZ-3): “the said James Glasgow deceased” links the former possession of the 19a 2r 10p farm and attached 1a 2r bog to the village property, where the conveyance was only for an undivided half. [The 2 June 1892 mortgage, no. 191, image 75](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKM-XSH3-Q) repeats those interests. The 1876 total is not the deed acreage; the deed and mortgage give no death date or relationship.
+
+### Ballybriest James excluded from the 1878 Inishrush death, 14 December 2026
+
+Signed-out original [Moneymore civil birth return, Magherafelt Union, p. 717 entry 147](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1880/02866/2050162.pdf), visually inspected: on 30 August 1880 Alexander was born at Ballybriest to James Glasgow, farmer, and Rachel Glasgow formerly Bell. The informant was James of Ballybriest, explicitly marked father, registering that very day. He cannot be the married farmer James who died at Inishrush on 12 December 1878, Bellaghy death entry 138. This is a namesake exclusion; it does not resolve the identity of Rosanna Barkley's 1851 groom or assign the Ballybriest father to one of the two same-name Rachel Bell marriages. No live edit.

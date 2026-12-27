@@ -354,11 +354,12 @@
     },
     {
       "id": "later-larne-estate",
-      "period": "1784–1843",
-      "title": "A later estate question",
+      "period": "1784–1866",
+      "title": "Who paid for Mary Glasgow’s marriage?",
       "body": [
-        "The Larne monument explicitly names James Glasgow as a son of elder Hugh. The 1843 marriage settlement names property of a deceased Hugh Glasgow, but does not call that Hugh Mary’s father.",
-        "The current James–Hugh–Mary chain is a low-confidence working hypothesis. Mary may instead be William’s monument-recorded daughter, whose 1844 death conflicts with the candidate 1843 death."
+        "On 10 February 1843 Mary Glasgow of Larne was a spinster about to marry John McGavock, an innkeeper. On 6 May a second deed named her as his wife. It confirmed that Hugh Glasgow’s executors had paid the couple £250. John and Mary passed £150 to the marriage trustees to help free John’s property from a bank judgment.",
+        "Mary held a half share in each of two tenements, one on either side of Newtown. A field north of Pound Road also belonged to her. The buildings on the lane leading to Pound Road came from John. His trustees sold them in 1866. The recurring names of Betty Brown and Jane Bell tie that sale to the settlement.",
+        "The family monument names James as a son of the elder Hugh. Neither deed names the younger Hugh’s father or calls Mary his daughter. William’s daughter Mary died in October 1844 according to the monument. The innkeeper’s census return places his wife’s death in autumn 1843. Both women were said to be 37."
       ],
       "cluster": "james-hugh-mary",
       "evidence": [
@@ -369,6 +370,26 @@
         {
           "label": "1843 marriage settlement",
           "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-FQ3Q"
+        },
+        {
+          "label": "Settlement terms, 1843, book 3, no. 158",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-F3BZ"
+        },
+        {
+          "label": "Payment, 1843, book 8, no. 52",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H"
+        },
+        {
+          "label": "John’s will, Belfast book 9, p. 645",
+          "url": "https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/B-0009-0645-0.png"
+        },
+        {
+          "label": "Trustees’ sale, 1866, no. 207",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-4SJF-B"
+        },
+        {
+          "label": "Mary’s property and family",
+          "url": "/people/glasgow-4181.html"
         }
       ]
     },
@@ -480,10 +501,10 @@
       "id": "james-hugh-mary",
       "title": "James, Hugh and the 1843 bride Mary",
       "place": "Larne settlement and property",
-      "period": "1784–1843",
+      "period": "1784–1866",
       "status": "hypothesis",
       "status_label": "Two uncertain parent links",
-      "summary": "The monument documents James as elder Hugh’s son; the settlement documents a deceased Hugh’s estate connection with Mary.",
+      "summary": "The monument names James as a son of the elder Hugh. Two deeds show that the later Hugh’s executors paid Mary and John McGavock £250.",
       "boundary": "No inspected record states James was the later Hugh’s father or Hugh was Mary’s father. Mary may be William’s daughter, and the 1843/1844 death-year conflict is unresolved.",
       "people": [
         "glasgow-3991",
@@ -765,10 +786,10 @@
     },
     {
       "year": 1843,
-      "label": "Mary’s settlement refers to property of deceased Hugh Glasgow",
+      "label": "Mary married John McGavock. Hugh’s executors paid them £250.",
       "status": "proved",
       "cluster": "james-hugh-mary",
-      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-FQ3Q"
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H"
     }
   ],
   "evidence_log": {
@@ -802,6 +823,6 @@
     }
   ],
   "sources_note": "The public-safe original-image synthesis is maintained in research/larne-proof-2026-09-21/public-synthesis.md. Working captures and uninspected archive targets are not claims of proof. The 23 October 2026 Crossle update uses the inspected abstract image and retained 1832 lease-recital reading; earlier household and father assessments retain their separately stated review limits.",
-  "reviewed": "2026-11-11",
-  "reviewed_on": "2026-11-11"
+  "reviewed": "2026-12-15",
+  "reviewed_on": "2026-12-15"
 }

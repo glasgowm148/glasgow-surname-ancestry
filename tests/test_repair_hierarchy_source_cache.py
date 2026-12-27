@@ -8,6 +8,20 @@ from tools import repair_person_hierarchy as hierarchy
 
 
 class RepairSourceCacheTests(unittest.TestCase):
+    def test_superseded_timeline_entry_is_scoped_to_one_person(self):
+        record = {"record_id": "joint", "profiles": {
+            "One-1": {"superseded_timeline_ids": ["duplicate"]},
+            "Two-2": {"role": "second occupier"},
+        }}
+        with patch.object(hierarchy, "_canonical_records", return_value=[record]), patch.object(
+            hierarchy, "_relationship_assessments", return_value=[]
+        ):
+            for person, expected in (("One-1", {"duplicate"}), ("Two-2", set())):
+                excluded = set()
+                rows = hierarchy._canonical_record_rows(person, excluded=excluded)
+                self.assertEqual([row["record_id"] for row in rows], ["joint"])
+                self.assertEqual(excluded, expected)
+
     def test_content_and_parse_counts_with_invalidation(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

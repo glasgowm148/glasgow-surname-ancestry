@@ -81,7 +81,7 @@ def _corridors(rows, total):
             '<li class="statistics-journeys-corridor" data-count="' + str(count) + '">'
             '<div class="statistics-journeys-corridor-label"><span>' + escape(origin) +
             ' <i aria-hidden="true">→</i> ' + escape(destination) + '</span><strong>' +
-            f'{count:,}' + '</strong><small>' + f'{share:.1f}% of recorded journeys' +
+            f'{count:,}' + '</strong><small>' + f'{share:.1f}% of people in this comparison' +
             '</small></div><div class="statistics-journeys-track" aria-hidden="true"><i style="width:' +
             f'{count/maximum*100:.8f}%' + '"></i></div></li>')
     return '<ol class="statistics-journeys-corridors">' + ''.join(items) + '</ol>'
@@ -111,22 +111,22 @@ def render_journeys_story(flows, chart_html='', *, outline=None, web_root=None):
         name, count = counter.most_common(1)[0]
         return '<strong>' + escape(name) + '</strong><span>' + f'{count:,}' + ' people</span>'
     return (
-        '<section class="statistics-journeys-story" aria-label="Recorded journeys">'
+        '<section class="statistics-journeys-story" aria-label="Birth and death regions">'
         '<div class="statistics-story-hero statistics-journeys-hero"><div class="statistics-story-copy">'
-        '<span class="statistics-story-eyebrow">Across borders</span>'
-        '<h2>Journeys across<br>the globe.</h2>'
-        '<p>Follow broad birth and death regions recorded for the same people.</p>'
+        '<span class="statistics-story-eyebrow">Places in the records</span>'
+        '<h2>From birth<br>to death</h2>'
+        '<p>Each person counted here has a birth and a death recorded in different regions. These places alone cannot tell us when, why or how someone travelled.</p>'
         '<div class="statistics-story-metrics">' + numbers + '</div></div>' +
         _journey_map(rows, outline) + '</div>'
         '<section class="statistics-journeys-flow-section"><div class="statistics-story-section-head">'
-        '<div><span class="statistics-story-eyebrow">The complete picture</span>'
+        '<div><span class="statistics-story-eyebrow">Region pairs</span>'
         '<h3>How the regions connect</h3><p>Every recorded regional pair, with widths scaled to the number of people.</p></div>'
         '<span class="statistics-story-badge">' + f'{total:,}' + ' people · ' + str(len(rows)) + ' pairs</span></div>' +
         chart_html + '</section>'
         '<div class="statistics-journeys-detail-grid"><section class="statistics-journeys-leading">'
-        '<span class="statistics-story-eyebrow">The leading corridors</span><h3>Five connections, in focus</h3>' +
+        '<span class="statistics-story-eyebrow">Largest groups</span><h3>Most common pairs</h3>' +
         _corridors(rows, total) + '<p class="statistics-story-caption">Each person belongs to one recorded birth/death pair. '
-        'These bars compare the five largest pairs on a common count scale.</p></section>'
+        'These bars compare up to five pairs on a common count scale.</p></section>'
         '<aside class="statistics-journeys-endpoints"><span class="statistics-story-eyebrow">At either end</span>'
         '<div><span class="statistics-journeys-endpoint-label">Most common birth region</span>' +
         leader(origins) + '</div><div><span class="statistics-journeys-endpoint-label">Most common death region</span>' +

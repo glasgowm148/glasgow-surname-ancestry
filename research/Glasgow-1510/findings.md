@@ -54,3 +54,6 @@ Next useful test: Compare PRONI MIC/1B/6 against the monument.
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Armorial Sculptured Stones of the County Antrim, Ulster Journal of Archaeology, Glasgow stone at Larne (https://archive.org/stream/ulsterjournalofa06ulstiala/ulsterjournalofa06ulstiala_djvu.txt), pp. 47–48.](https://archive.org/stream/ulsterjournalofa06ulstiala/ulsterjournalofa06ulstiala_djvu.txt); [Larne/Kilwaughter congregation register chronology](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
+
+### Mother remains unidentified, 13 December 2026
+The published Larne inscription names two Janes, neither a possible mother: Hugh’s sister died in 1733, and James’s wife Jane would have been about four in 1745. Ann outlived the elder Hugh by nearly 19 years; the chronology’s Ann-then-Jane sequence conflicts with those dates. The inscription does not identify young Hugh’s mother. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-1510&diff=259350357).

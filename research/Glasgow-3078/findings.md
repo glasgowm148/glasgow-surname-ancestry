@@ -80,8 +80,8 @@ lawfull sones` and appoints them executors. **Agnes Watson** is explicitly his
 relict spouse in the opening and his spouse/tutor in the will. Thus sonship and
 spousal status are direct readings, not deductions from executor roles.
 
-Image 692 names **Captain George Cock** and **Thomas Glasgow, weaver in
-Edinburgh**, as overseers assisting Agnes during the children's minority.
+Images 692–693 give **Captain George [Lawtie?]** and **Thomas Glasgow, wryt in
+Edinburgh**, as overseers assisting Agnes during the children’s minority. The repeated designation distinguishes Thomas from the Leith weaver.
 Thomas is also named as writer of the will and in the confirmation/caution
 passage on image 693. **William Glasgow, weaver in Leith**, appears as a
 creditor. No securely read clause makes either Glasgow associate a brother or

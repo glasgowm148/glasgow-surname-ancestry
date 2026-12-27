@@ -2,15 +2,13 @@
 
 ## Current conclusion
 
-Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3181](https://www.wikitree.com/wiki/Glasgow-3181). Confident for the daughter; the wage-creditor Katherine need not be the same person, and maternity is not inferred from the uncertain pronoun. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
+Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3181](https://www.wikitree.com/wiki/Glasgow-3181). Confident for the daughter; the wage-creditor Katherine need not be the same person. Margaret is the presumed mother. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 [Katherine Glasgow (Glasgow-3590)](https://www.wikitree.com/wiki/Glasgow-3590)
 is the unique compatible profile for the Katherine Glasgow named in John
 Glasgow's `CC8/8/5` testament dative. The record directly identifies
 [John Glasgow (Glasgow-3181)](https://www.wikitree.com/wiki/Glasgow-3181) as
-her father. Margaret, John's widow, presented the inventory for the children,
-but the pronoun before “lawful bairns” is unresolved. The record therefore does
-not independently prove maternity, and Margaret's identity with the attached
+her father. Margaret, John’s widow, presented the inventory for both daughters and is their presumed mother. Her identity with the attached
 [Margaret Hutcheson (Hutcheson-1656)](https://www.wikitree.com/wiki/Hutcheson-1656)
 is not proved.
 
@@ -29,9 +27,7 @@ but the clause does not say that the servant was John's daughter.
 ## Relationship assessment
 
 - Father John Glasgow-3181: **proved**.
-- Mother Margaret/Hutcheson-1656: **unproved**. Retain the attachment as
-  uncertain; presenting the inventory for the children is consistent with but
-  not proof of maternity.
+- Mother Margaret, whose identification with Hutcheson-1656 remains uncertain.
 - Sibling Marjory ([Glasgow-3589](https://www.wikitree.com/wiki/Glasgow-3589)): named with Katherine as John's lawful child; probable full sibling (revised 7 October 2026: the earlier Androw/Andrew reading is superseded; see below).
 
 ## Duplicate audit — 8 September 2026
@@ -51,8 +47,7 @@ independent identity bridge to Hutcheson-1656.
 
 - Identify Katherine after 1577, including whether she was the wage creditor
   called a servant in her father's estate.
-- Determine whether Margaret was her mother and, if so, resolve that woman's
-  surname and profile identity.
+- Resolve Margaret’s surname and profile identity.
 - (Withdrawn 7 October 2026: the brother Andrew rested on the superseded reading of the testament; see below.)
 
 <!-- repo-integration-audit-2026-10-07:L17-026 -->
@@ -70,7 +65,7 @@ Recorded in `research/Glasgow-3589/Glasgow-3589.md` and `research/Glasgow-3589/f
 
 John’s 1577 testament names Katherine and Marjory as his lawful children and executors-dative. The named lawful child and executor clause directly establishes this Katherine’s father. The record-defined John is securely identified by the same estate.
 
-Scope: Confident for the daughter; the wage-creditor Katherine need not be the same person, and maternity is not inferred from the uncertain pronoun.
+Scope: Confident for the daughter; the wage-creditor Katherine need not be the same person. Margaret is the presumed mother.
 
 Next useful test: Keep the daughter and servant clauses separate when checking the manuscript.
 

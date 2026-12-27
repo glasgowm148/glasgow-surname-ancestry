@@ -20,7 +20,7 @@ try:
     from site_analytics import with_analytics
     from public_privacy import from_sources as privacy_from_sources, likely_living as privacy_likely_living, evidence_envelope, public_capture
     from records_page import records_body, records_assets
-    from about_pages import FEEDBACK_SCRIPT, render_feedback_body, render_status_body
+    from about_pages import FEEDBACK_SCRIPT, dossier_totals, render_feedback_body, render_status_body
     from site_identity import SITE_NAME
     import evidence_labels
     from catalogue_theme import CATALOGUE_ASSET_VERSION, write_catalogue_css
@@ -41,7 +41,7 @@ except ModuleNotFoundError:  # Imported as tools.build_research_catalog by tests
     from tools.site_analytics import with_analytics
     from tools.public_privacy import from_sources as privacy_from_sources, likely_living as privacy_likely_living, evidence_envelope, public_capture
     from tools.records_page import records_body, records_assets
-    from tools.about_pages import FEEDBACK_SCRIPT, render_feedback_body, render_status_body
+    from tools.about_pages import FEEDBACK_SCRIPT, dossier_totals, render_feedback_body, render_status_body
     from tools.site_identity import SITE_NAME
     from tools import evidence_labels
     from tools.catalogue_theme import CATALOGUE_ASSET_VERSION, write_catalogue_css
@@ -264,18 +264,6 @@ def _first_given_name(person: dict) -> str:
     return match.group() if match else "Unknown"
 
 
-def _broad_place(value: str) -> str:
-    patterns = (
-        ("Ireland", r"\b(?:ireland|antrim|armagh|cavan|derry|donegal|down|fermanagh|londonderry|monaghan|tyrone)\b"),
-        ("Scotland", r"\b(?:scotland|lanarkshire|ayrshire|lothian|fife|perthshire|renfrewshire)\b"),
-        ("England", r"\bengland\b"), ("Wales", r"\bwales\b"),
-        ("United States", r"\b(?:united states|usa|u\.s\.a\.)\b"),
-        ("Canada", r"\bcanada\b"), ("Australia", r"\baustralia\b"),
-        ("New Zealand", r"\bnew zealand\b"),
-    )
-    return next((label for label, pattern in patterns if re.search(pattern, value or "", re.I)), "")
-
-
 def _stat_bars(title: str, introduction: str, values: list[tuple[str, int, str]], limit: int = 12) -> str:
     values = values[:limit]
     maximum = max((count for _, count, _ in values), default=1)
@@ -401,6 +389,17 @@ def sync_generated_marriage_statistics() -> None:
             path.write_text(updated, encoding="utf-8")
 
 
+def profile_work_summary(counts, missing_count):
+    return (
+        f"{missing_count:,} documentary identities without confirmed destinations: "
+        f"{counts['creation_ready']:,} creation-ready, "
+        f"{counts['existing_profile_candidate']:,} possible existing-profile matches on HOLD, "
+        f"{counts['identity_hold']:,} identity-insufficient HOLD, "
+        f"{counts['free_space_only']:,} pre-1500 subjects missing an individual Space page, and "
+        f"{counts['unreviewed']:,} awaiting review"
+    )
+
+
 def sync_generated_profile_work_status() -> dict[str, int]:
     """Refresh profile-work classifications and their small public mirrors.
 
@@ -447,14 +446,7 @@ def sync_generated_profile_work_status() -> dict[str, int]:
         person["profile_work_status"] for person in people if not person.get("profile_ids")
     )
     missing_count = sum(count for status, count in counts.items() if status != "linked_free_space")
-    workbench = (
-        f"{missing_count:,} documentary identities without confirmed destinations: "
-        f"{counts['creation_ready']:,} creation-ready, "
-        f"{counts['existing_profile_candidate']:,} possible existing-profile matches on HOLD, "
-        f"{counts['identity_hold']:,} identity-insufficient HOLD, "
-        f"{counts['free_space_only']:,} pre-1500 subjects missing an individual Space page, and "
-        f"{counts['unreviewed']:,} awaiting review"
-    )
+    workbench = profile_work_summary(counts, missing_count)
     caution = (
         f"Profile work is consolidation-first: {missing_count:,} documentary identities lack a confirmed WikiTree destination, comprising "
         f"{counts['creation_ready']:,} creation-ready after duplicate review, "
@@ -508,6 +500,18 @@ def sync_generated_profile_work_status() -> dict[str, int]:
     return {"changed_people": len(changed_ids), "creation_ready": counts["creation_ready"]}
 
 
+def _birth_period_panel(people):
+    from tools.statistics_overview import birth_bins
+    values = [(f"{period * 100}s", count, "") for period, count in sorted(birth_bins(people).items())]
+    return _stat_bars("Birth years by period", "The first year shown for each person, including estimates and bounds. The 1800s cover 1800–1899.", values, 20)
+
+
+def _regional_pairs_panel(pairs):
+    values = [(f"{origin} → {destination}", count, "")
+              for (origin, destination), count in sorted(pairs.items(), key=lambda item: (-item[1], item[0]))]
+    return _stat_bars("Birth and death regions", "People whose recorded birth and death places fall in different regions. Missing and unresolved places are excluded.", values)
+
+
 def _catalogue_statistics(
     people: list[dict], family_memberships: dict[str, dict], location_to_slug: dict[str, str],
     place_count: int, record_count: int, profile_work_counts: Counter, original_count: int,
@@ -517,16 +521,10 @@ def _catalogue_statistics(
     region_people: dict[str, set[str]] = defaultdict(set)
     locality_people: dict[tuple[str, str], set[str]] = defaultdict(set)
     given_names = Counter()
-    centuries = Counter()
-    migrations = Counter()
+    from tools.catalogue_location_regions import regional_pairs
+    migrations = regional_pairs(people)
     for person in people:
         given_names[_first_given_name(person)] += 1
-        birth_year = next((int(match.group()) for match in [re.search(r"\b(?:1[0-9]|20)\d{2}\b", person.get("birth", ""))] if match), None)
-        if birth_year:
-            centuries[f"{birth_year // 100 + 1}{'th' if birth_year // 100 + 1 not in (21,) else 'st'} century"] += 1
-        birth_region, death_region = _broad_place(person.get("birth_location", "")), _broad_place(person.get("death_location", ""))
-        if birth_region and death_region and birth_region != death_region:
-            migrations[f"{birth_region} → {death_region}"] += 1
         locations = memberships(person)
         if not locations:continue
         regions = {r['region'] for r in locations if not unknown(r.get('region'))}
@@ -556,7 +554,7 @@ def _catalogue_statistics(
     summary = "".join(
         f'<div><strong>{value:,}</strong><span>{escape(label)}</span></div>'
         for label, value in (
-            ("Historical people", len(people)), ("Mapped records", record_count), ("Mapped places", place_count),
+            ("Historical people", len(people)), ("Record entries", record_count), ("Mapped places", place_count),
             ("Exported family roots", len(family_counts)), ("People linked to a root", linked_people),
             ("Cross-region life courses", cross_region), ("Creation-ready profiles", creation_ready_count),
             ("Linked pre-1500 Space pages", linked_free_space_count),
@@ -583,16 +581,14 @@ def _catalogue_statistics(
         root = family_roots[root_id]
         link = f'<a href="/people/{root["catalogue_id"]}.html">{escape(root["name"])}</a>' if root["catalogue_id"] else escape(root["name"])
         family_values.append((root["name"], count, f'{link}<small>{escape(root_id)}</small>'))
-    century_values = sorted(((label, count, "") for label, count in centuries.items()), key=lambda item: item[0])
-    migration_values = [(label, count, "") for label, count in migrations.most_common()]
     panels = "".join((
         _stat_bars("People by region", "Each person is counted once per associated region. Reviewed uncertain family associations are included; Unspecified means no usable association is held.", region_values),
         _stat_bars("Most frequent given names", "All surnames, all years and all genders across the public historical catalogue. This panel does not follow the pie-chart filters; the pie includes only people whose surname at birth was Glasgow.", name_values),
         _marriage_statistics_panel(people),
         _stat_bars("Largest exported family branches", "Primary earliest-ancestor groups from exported WikiTree parent links.", family_values),
         _stat_bars("Most frequent mapped places", "Unique people per associated place, including explicitly uncertain family context. Missing locations on individual records do not make an otherwise located person unspecified.", locality_values),
-        _stat_bars("Birth centuries", "People with a usable birth year; estimates remain estimates.", century_values, 20),
-        _stat_bars("Most common recorded migrations", "Different broad birth and death regions on the same profile.", migration_values),
+        _birth_period_panel(people),
+        _regional_pairs_panel(migrations),
     ))
     return f'''<section id="statistics" class="catalogue-statistics"><div class="catalogue-statistics-heading"><div><p class="kicker">Project overview</p><h2>Catalogue statistics</h2><p>Patterns across public historical people only; likely-living profiles remain withheld.</p><p class="catalogue-refresh">Updated {escape(refreshed)}</p></div></div><div class="statistics-summary">{summary}</div><details id="statistics-detail"><summary><span><strong>Open detailed statistics pane</strong><small>Names, spouse surnames, places, family branches and migration patterns</small></span><span class="statistics-open-label"><span class="statistics-closed-copy">View statistics</span><span class="statistics-open-copy">Hide statistics</span></span></summary><div class="statistics-grid">{panels}</div><p class="statistics-caution">Profile work is consolidation-first: {missing_profile_count:,} documentary identities lack a confirmed WikiTree destination, comprising {creation_ready_count:,} creation-ready after duplicate review, {candidate_hold_count:,} on HOLD with possible existing-profile matches, {identity_hold_count:,} on HOLD because the records do not yet define a safely distinct person, {free_space_only_count:,} pre-1500 subjects still lacking an individual Space page, and {unreviewed_count:,} awaiting identity review. {linked_free_space_count:,} pre-1500 subjects are already linked to their canonical individual Space pages and are excluded from that work queue. A record fact is not by itself a person to create. Family branches follow exported WikiTree parent links and organise research; they do not independently prove descent. Location totals count mapped associations, so one person may appear in several places or regions.</p></details></section>'''
 
@@ -3795,7 +3791,12 @@ def _build_people(records: list[dict], profiles: dict[str, dict], edges: list[li
                 for profile_id in profile_ids if profile_id in evidence_profiles
             ],
         }
-        people.append(privacy.project(person))
+        projected = privacy.project(person)
+        if projected.get("withheld"):
+            # A withheld subject is an anonymous placeholder, not a person
+            # row. Keep it countable and sortable until the public filter runs.
+            projected.update(likely_living=True, catalogue_id="", birth="", profile_ids=[])
+        people.append(projected)
     try:
         from tools.catalogue_gender import project_genders
     except ModuleNotFoundError:
@@ -3876,8 +3877,30 @@ def _unified_records_page(title: str, description: str, body: str) -> str:
 
 def write_csv_exports(public_people, public_records, generated, export_version):
     """Refresh public CSV downloads without rebuilding person dossiers."""
+    from tools.record_exports import write_records
+
+    write_people_csv(DATA_DIR, public_people, generated, export_version)
+    write_records(DATA_DIR, public_records)
+
+
+def write_people_csv(data_dir, public_people, generated, export_version):
+    """Publish a matched pair only after the entire person stream has validated."""
+    import filecmp
+    from tempfile import TemporaryDirectory
+
+    with TemporaryDirectory(dir=data_dir) as directory:
+        target = Path(directory) / "people.csv"
+        _write_people_rows(target, public_people, generated, export_version)
+        target.with_suffix(".csv.txt").write_bytes(target.read_bytes())
+        for path in target.parent.iterdir():
+            current = data_dir / path.name
+            if not current.exists() or not filecmp.cmp(path, current, shallow=False):
+                path.replace(current)
+
+
+def _write_people_rows(path, public_people, generated, export_version):
     csv_fields = ["catalogue_id", "name", "profile_ids", "wikitree_free_space_url", "profile_disposition", "has_wikitree_destination", "profile_work_status", "profile_work_candidate_count", "first_names", "last_names_at_birth", "last_names_current", "suffixes", "has_suffix", "gender", "birth", "birth_note", "birth_location", "birth_location_note", "death", "death_location", "spouses", "father", "mother", "children", "cluster", "clusters", "descendants", "evidence", "recorded_in", "regions", "location_associations", "record_count", "derived_children_count", "outside_export_parent_references", "relationship_warnings", "profile_created", "profile_last_updated", "profile_connected", "reported_children_count", "dna_flags", "wikitree_evidence_profiles", "wikitree_evidence_captured", "wikitree_record_passage_count", "wikitree_source_count", "wikitree_external_url_count", "wikitree_location_claims", "export_version", "catalogue_generated", "catalogue_url", "wikitree_urls"]
-    with (DATA_DIR / "people.csv").open("w", encoding="utf-8-sig", newline="") as handle:
+    with path.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=csv_fields)
         writer.writeheader()
         for person in public_people:
@@ -3908,37 +3931,6 @@ def write_csv_exports(public_people, public_records, generated, export_version):
                  *([person["wikitree_free_space_url"]] if person.get("wikitree_free_space_url") else [])]
             )
             writer.writerow(row)
-
-    record_fields = [
-        "record_id", "catalogue_id", "person", "profile_ids", "year", "filter_year",
-        "region", "family_group", "subcluster", "evidence", "association", "note",
-        "location_id", "record_location", "record_precision", "location_basis",
-        "latitude", "longitude", "source_title", "source_url", "source_type",
-        "source_status", "record_category", "place_url", "supporting_source_title",
-        "supporting_source_url", "supporting_source_quality", "supporting_source_status",
-        "supporting_source_reason", "export_version", "catalogue_generated", "catalogue_url",
-    ]
-    with (DATA_DIR / "records.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=record_fields)
-        writer.writeheader()
-        writer.writerows({field: record.get(field, "") for field in record_fields} for record in public_records)
-    with (DATA_DIR / "source-gaps.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=record_fields)
-        writer.writeheader()
-        writer.writerows(
-            {field: record.get(field, "") for field in record_fields}
-            for record in public_records if record["source_type"] != "explicit"
-        )
-    with (DATA_DIR / "source-review.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=record_fields)
-        writer.writeheader()
-        writer.writerows(
-            {field: record.get(field, "") for field in record_fields}
-            for record in public_records if record["supporting_source_status"] in {"candidate", "unresolved"}
-        )
-    for filename in ("people.csv", "records.csv", "source-gaps.csv", "source-review.csv"):
-        (DATA_DIR / f"{filename}.txt").write_bytes((DATA_DIR / filename).read_bytes())
-
 
 
 def _unified_data_page(body: str) -> str:
@@ -4154,11 +4146,28 @@ def _load_catalogue_profile_audit() -> dict:
 
 
 def _load_catalogue_profile_links() -> dict:
-    if not WIKITREE_CATALOGUE_PROFILE_LINKS.exists():
-        return {}
-    payload = json.loads(WIKITREE_CATALOGUE_PROFILE_LINKS.read_text(encoding="utf-8"))
-    entries = payload.get("entries")
-    return entries if isinstance(entries, dict) else {}
+    entries = {}
+    if WIKITREE_CATALOGUE_PROFILE_LINKS.exists():
+        payload = json.loads(WIKITREE_CATALOGUE_PROFILE_LINKS.read_text(encoding="utf-8"))
+        if isinstance(payload.get("entries"), dict):
+            entries.update(payload["entries"])
+    # Documentary studies outside the creation queue also keep published
+    # destinations in the per-account receipts. Preserve a later person link.
+    for path in (PROJECT_ROOT / "research").glob("record-*/catalogue-profile-link.json"):
+        receipt = json.loads(path.read_text(encoding="utf-8"))
+        if receipt.get("profile_disposition") != "free_space_only":
+            continue
+        slug = path.parent.name
+        if (receipt.get("catalogue_id") != slug or not receipt.get("evidence_note")
+                or not receipt.get("matched_at") or not str(receipt.get("wikitree_page_id", "")).isdigit()
+                or not re.fullmatch(r"https://www\.wikitree\.com/wiki/Space:[^\s?#]+", receipt.get("free_space_url", ""))):
+            raise ValueError(f"{slug}: invalid supporting WikiTree page receipt")
+        existing = entries.get(slug, {})
+        if not existing.get("profile_id") and not existing.get("record_profiles"):
+            if existing.get("free_space_url") and existing["free_space_url"] != receipt["free_space_url"]:
+                raise ValueError(f"{slug}: conflicting WikiTree destinations")
+            entries[slug] = {**existing, **receipt}
+    return entries
 
 
 def _profile_work_status(person: dict, audit: dict) -> str:
@@ -4772,6 +4781,15 @@ def _source_identity_keys(text: str, extra_urls: list[str] | None = None) -> dic
     return identities
 
 
+def _is_reviewed_source_replacement(key: str, review: dict | None) -> bool:
+    """Accept exact superseded source keys only after validating the full review."""
+    if not review:
+        return False
+    return sha256(key.encode()).hexdigest() in review.get(
+        "replaced_source_keys_sha256", ()
+    )
+
+
 def _is_recoverable_profile_source(url: str) -> bool:
     parsed = urlparse(url)
     host = (parsed.hostname or "").lower().removeprefix("www.")
@@ -4947,9 +4965,8 @@ def _registered_profile_updates(wikitree_evidence: dict, report: list | None = N
 
 def _validate_profile_preservation_review(profile_id: str, current: str, proposed: str, review: dict) -> None:
     """A previous preservation audit cannot approve changed source texts."""
-    import hashlib
     for field, text in (("current_sha256", current), ("proposed_sha256", proposed)):
-        digest = hashlib.sha256(text.strip().encode()).hexdigest()
+        digest = sha256(text.strip().encode()).hexdigest()
         if review.get(field) != digest:
             raise ValueError(f"Profile preservation review is stale for {profile_id}: {field}; reconcile the complete biographies again")
     if not review.get('all_substantive_passages_accounted_for'):
@@ -5260,6 +5277,7 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
             proposed_sources = _source_identity_keys(proposed)
             missing_sources = [
                 captured_sources[key] for key in captured_sources.keys() - proposed_sources.keys()
+                if not _is_reviewed_source_replacement(key, review)
             ]
             if missing_sources:
                 if newer_capture:
@@ -5269,6 +5287,10 @@ def _load_profile_updates(wikitree_evidence: dict, report: list | None = None,
                     f"Complete WikiTree draft drops captured source(s) for {profile_id}: "
                     + "; ".join(sorted(missing_sources))
                 )
+        # Keep the registered draft's control marker in the reviewed source
+        # file, but never put it in the text offered for pasting into WikiTree.
+        if specification.get("registered_update") and specification.get("draft_path"):
+            proposed = re.sub(r"(?m)^<!-- REVIEWED FULL REPLACEMENT:[^\r\n]* -->\r?\n?", "", proposed)
         if proposed == remote and not manual_update:
             if profile_id in reopened_profiles:
                 # A later capture can show that a reopened biography amendment
@@ -6400,25 +6422,19 @@ def _write_support_pages(
     changes_body = f'<p class="kicker">Release history</p><h1>Catalogue change log</h1><p class="lede">Material changes to the public research catalogue and its interpretation.</p><div class="question-grid">{change_sections or "<p>No change entries recorded.</p>"}</div>'
     (WEB_DIR / "changes.html").write_text(_page("Change log", "Changes to the Glasgow Surname Project public research catalogue.", changes_body, "/changes.html"), encoding="utf-8")
 
-    evidence_counts = Counter(item.get("source_quality") or "unknown" for dossier in dossiers.values() for item in dossier["evidence"])
+    findings_count, duplicate_leads, evidence_counts = dossier_totals(dossiers.values())
     source_counts = Counter(record.get("supporting_source_status") or "unresolved" for record in public_records)
-    findings_count = sum(bool(dossier.get("research_findings")) for dossier in dossiers.values())
-    duplicate_leads = len({
-        tuple(sorted((dossier["id"], candidate["id"])))
-        for dossier in dossiers.values() for candidate in dossier.get("similar_people", [])
-        if candidate.get("classification") == "possible duplicate"
-    })
     health = {
         "status": "ok", "generated": generated, "source_export": export_version,
         "counts": {"people": len(public_people), "records": len(public_records), "places": len(place_index),
                    "substantive_findings_files": findings_count, "possible_duplicate_comparisons": duplicate_leads},
-        "source_links": dict(source_counts), "evidence_quality": dict(evidence_counts),
+        "source_links": dict(source_counts), "evidence_quality": evidence_counts,
         "checks": {"living_people_withheld": True, "person_dossiers_generated": True, "record_search_generated": True, "place_pages_generated": True},
     }
     (WEB_DIR / "health.json").write_text(json.dumps(health, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     status_cards = "".join(
         f'<div class="status-card"><strong>{value:,}</strong><span>{escape(label)}</span></div>'
-        for label, value in (("Historical people", len(public_people)), ("Mapped records", len(public_records)), ("Research places", len(place_index)), ("Substantive case files", findings_count), ("Possible duplicate comparisons", duplicate_leads), ("Explicit source links", source_counts.get("explicit", 0)), ("Candidate source matches", source_counts.get("candidate", 0)), ("Unresolved citations", source_counts.get("unresolved", 0)))
+        for label, value in (("Historical people", len(public_people)), ("Record entries", len(public_records)), ("Research places", len(place_index)), ("Substantive case files", findings_count), ("Possible duplicate comparisons", duplicate_leads), ("Explicit source links", source_counts.get("explicit", 0)), ("Candidate source matches", source_counts.get("candidate", 0)), ("Unresolved citations", source_counts.get("unresolved", 0)))
     )
     status_body = render_status_body(health)
     (WEB_DIR / "status.html").write_text(_page("Catalogue status", "Build status and source-quality coverage for the Glasgow Surname Project.", status_body, "/status.html"), encoding="utf-8")
@@ -6613,19 +6629,7 @@ input.addEventListener('input',apply);scoreInput.addEventListener('input',apply)
         encoding="utf-8",
     )
 
-    def preview_rows(rows: list[dict], symbol: str) -> str:
-        return "".join(
-            f'<li><span>{person_link(row["subject_name"], row["subject_id"], row["subject_url"])} {symbol} '
-            f'{person_link(row["candidate"]["name"], row["candidate"]["id"], row["candidate"]["html_url"])}</span>'
-            f'<strong>{row["candidate"].get("score", 0)}</strong></li>'
-            for row in rows[:4]
-        )
-
-    preview_html = f"""<div class="strong-match-preview"><div class="strong-match-heading"><div><p class="kicker">Highest automated scores</p><h3>Profiles with strong candidate matches</h3></div><a class="button secondary" href="/candidate-matches.html">View ranked worklist</a></div>
-<div class="strong-match-grid"><article><h4>Potential parents</h4><p>{len(strong_parent_matches):,} missing parent roles have an unresolved lead scoring 40 or more; {pre1800_parent_matches:,} concern people born before 1800.</p><ol>{preview_rows(strong_parent_matches, "→")}</ol></article>
-<article><h4>Possible duplicates</h4><p>{len(duplicate_rows):,} unique profile pairs meet the duplicate threshold.</p><ol>{preview_rows(duplicate_rows, "↔")}</ol></article></div>
-<p class="legend-warning">Scores prioritise investigation only; they do not establish parentage or justify a merge.</p></div>"""
-    return {"parent_count": len(strong_parent_matches), "duplicate_count": len(duplicate_rows), "preview_html": preview_html}
+    return {"parent_count": len(strong_parent_matches), "duplicate_count": len(duplicate_rows)}
 
 
 def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges: list[list[str]], descendant_counts: dict[str, int], early_bearers: list[dict], ydna_timeline: list[dict], export_paths: list[Path], location_index: dict[str, list[str]] | None = None, root_links: dict[str, list[list[object]]] | None = None) -> dict[str, int]:
@@ -6684,7 +6688,8 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
                 f"{person['catalogue_id']}: invalid WikiTree free-space destination"
             )
         person["wikitree_free_space_url"] = (
-            configured_space_url or pre1500_space_urls.get(person["catalogue_id"], "")
+            person.get("wikitree_free_space_url") or configured_space_url
+            or pre1500_space_urls.get(person["catalogue_id"], "")
         )
         person["profile_disposition"] = str(
             destination.get("profile_disposition") or (
@@ -6799,6 +6804,7 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
         profile_updates_by_catalogue[person["catalogue_id"]] = update
         dossiers[person["catalogue_id"]]["wikitree_update"] = {
             "profile_id": update["profile_id"],
+            "pending": True,
             "significance": int(update.get("significance") or 0),
             "summary": update.get("summary") or "",
             "remote_captured_at": update.get("remote_captured_at") or "",
@@ -6818,7 +6824,7 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
         if creation:
             profile_updates_by_catalogue[person["catalogue_id"]] = creation
             dossiers[person["catalogue_id"]]["wikitree_update"] = creation
-    candidate_worklist = _write_candidate_match_worklist(dossiers)
+    _write_candidate_match_worklist(dossiers)
     location_to_slug = {
         record["location_id"]: _slug(record["location_id"])
         for person in public_people for record in person["records"] if record.get("location_id")
@@ -6932,42 +6938,24 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
         any(item.get("source_quality") == "original" for item in dossiers[person["catalogue_id"]]["evidence"])
         for person in public_people
     )
-    ranked_updates = sorted(
-        (
-            (person, profile_updates_by_catalogue[person["catalogue_id"]])
-            for person in public_people if person["catalogue_id"] in profile_updates_by_catalogue
-        ),
-        key=lambda item: (-int(item[1].get("significance") or 0), item[0]["name"].casefold()),
-    )
-    update_preview_cards = "".join(
-        f'<article><div><p class="kicker">Significance {int(update.get("significance") or 0)}/100</p>'
-        f'<h3><a href="/people/{person["catalogue_id"]}.html#wikitree-update">{escape(person["name"])}</a></h3>'
-        f'<p><a href="{escape(update["profile_url"], quote=True)}">{escape(update["profile_id"])}</a></p></div>'
-        f'<p>{escape(update.get("summary") or "")}</p></article>'
-        for person, update in ranked_updates[:8]
-    )
-    update_preview_html = f'''<section class="wikitree-update-preview"><div class="strong-match-heading"><div><p class="kicker">Profile maintenance</p><h2>Needs updated on WikiTree</h2></div><a class="button secondary" href="/catalogue/?needsUpdate=1&amp;sort=significance%3Adesc#catalogue-filters">Open significance-ranked table</a></div>
-<p>{len(ranked_updates):,} entries await WikiTree review. The queue includes suggested corrections and draft profiles. Some drafts are on hold while their identity or sources are checked.</p><div class="wikitree-update-grid">{update_preview_cards}</div></section>'''
     statistics_html = _catalogue_statistics(
         public_people, family_memberships, location_to_slug, len(place_index), len(public_records),
         profile_work_counts, original_count, refreshed,
     )
     (DATA_DIR / "catalogue-statistics.json").write_text(
         json.dumps({"html": statistics_html}, ensure_ascii=False) + "\n", encoding="utf-8")
-    index_body = f"""{catalogue_hero_html(len(public_people))}
+    index_body = f"""{catalogue_hero_html()}
 {compact_statistics(statistics_html)}
 {catalogue_search_panel_html(cluster_options, record_type_options, region_options)}
 <div id="catalogue-results" class="catalogue-results search-results" aria-live="polite"></div>
-{update_preview_html}
-{candidate_worklist["preview_html"]}
 <section class="catalogue-featured"><h2>Explore the research</h2><div class="browse-grid featured-grid">
-<a class="browse-card" href="/records/"><strong>Search records</strong><span>{len(public_records):,} mapped documentary associations</span></a>
+<a class="browse-card" href="/records/"><strong>Search records</strong><span>{len(public_records):,} record entries</span></a>
 <a class="browse-card" href="/places/"><strong>Explore places</strong><span>{len(place_index):,} townlands, parishes and localities</span></a>
 <a class="browse-card" href="/compare.html"><strong>Compare two people</strong><span>Shared family, place and evidence context</span></a>
 <a class="browse-card" href="?region=Ireland"><strong>Irish Glasgows</strong><span>{irish_count:,} people with mapped Irish associations</span></a>
 <a class="browse-card" href="/catalogue/?to=1699#catalogue-filters"><strong>Before 1700</strong><span>{early_count:,} early people and documentary occurrences</span></a>
 <a class="browse-card" href="/catalogue/?missingProfile=1&amp;sort=birth%3Aasc#catalogue-filters"><strong>WikiTree identity workbench</strong><span>{missing_profile_count:,} documentary identities without confirmed destinations: {profile_work_counts['creation_ready']:,} creation-ready, {profile_work_counts['existing_profile_candidate']:,} possible existing-profile matches on HOLD, {profile_work_counts['identity_hold']:,} identity-insufficient HOLD, {profile_work_counts['free_space_only']:,} pre-1500 subjects missing an individual Space page, and {profile_work_counts['unreviewed']:,} awaiting review</span></a>
-<a class="browse-card" href="/catalogue/?needsUpdate=1&amp;sort=significance%3Adesc#catalogue-filters"><strong>Needs updated on WikiTree</strong><span>{len(ranked_updates):,} profiles ranked by update priority, with paste-ready or exact manual corrections</span></a>
+<a class="browse-card" id="research-queue" href="/research/queue/"><strong>Held and pending research</strong><span>Review WikiTree updates, candidate matches and suggested new profiles.</span></a>
 <a class="browse-card" href="?missingFather=1"><strong>Missing fathers</strong><span>{missing_father_count:,} people without a recorded father</span></a>
 <a class="browse-card" href="?original=1"><strong>Original-record evidence</strong><span>{original_count:,} people linked to original evidence</span></a>
 <a class="browse-card" href="/people/early-bearers.html"><strong>Early <em>de Glasgu</em> bearers</strong><span>{len(early_bearers)} medieval documentary entries</span></a>
@@ -7203,9 +7191,10 @@ def build_research_catalog(records: list[dict], profiles: dict[str, dict], edges
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE_URL}{escape(path)}</loc><lastmod>{lastmod}</lastmod></url>\n" for path in sitemap_paths) + "</urlset>\n"
     (WEB_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (WEB_DIR / "robots.txt").write_text(f"User-agent: OAI-SearchBot\nAllow: /\nDisallow: /map/data/records.csv\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /map/data/records.csv\n\nUser-agent: *\nAllow: /\nDisallow: /map/data/records.csv\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    from tools.record_exports import catalogue_scope
     (WEB_DIR / "llms.txt").write_text(f"""# Glasgow Surname Project
 
-> A documentary and genealogical research dataset for Glasgow surname bearers and women who married Glasgow men. The public static catalogue contains {len(public_people):,} historical or deceased individuals and {len(public_records):,} mapped record associations. {withheld_count:,} likely-living profiles are withheld.
+> A documentary and genealogical research dataset for Glasgow surname bearers and women who married Glasgow men. {catalogue_scope(len(public_people), len(public_records))}
 
 Dataset version: `{export_version}`. Catalogue generated: `{generated}`.
 
@@ -7220,7 +7209,7 @@ Dataset version: `{export_version}`. Catalogue generated: `{generated}`.
 - [Alexander Glasgow dossier]({SITE_URL}/people/glasgow-951.json): example per-person claims, evidence, questions and leads
 - [Alexander Glasgow network]({SITE_URL}/people/glasgow-951.network.json): compact depth-one family graph with best relationship evidence
 - [Static Alexander resolver]({SITE_URL}/data/resolve/alexander-glasgow.json): same-name candidate shortlist
-- [People CSV]({SITE_URL}/data/people.csv): one row per individual
+- [People CSV]({SITE_URL}/data/people.csv): one row per catalogue entry
 - [People JSON]({SITE_URL}/data/people.json): full structured people and nested records
 - [Record associations CSV]({SITE_URL}/data/records.csv): one row per published record or association, with source/provenance fields
 - [WikiTree profile evidence JSON]({SITE_URL}/data/wikitree-profile-evidence.json): full captured biographies, citations, external URLs, profile locations and immediate relationships for enriched cohorts

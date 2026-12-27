@@ -1,8 +1,31 @@
 # Findings: Elisabeth (Glasgow) Gairdner (Glasgow-3316)
 
-Last updated: 2026-09-07
+Last updated: 2026-12-26
 
 ## Current conclusion
+
+Reviewed 26 December 2026. The Irvine marriage index of 25 April 1763 names Elizabeth Glasgow and [William Gardener](https://www.wikitree.com/wiki/Gairdner-74). The place and names suit the daughter born in 1737. The entry as indexed gives neither her father nor William’s estate. [1](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3574665&tab=this) [2](https://www.ancestry.co.uk/search/collections/60144/records/4030191)
+
+### The two 1773 sons
+
+The Edinburgh commissary index of 15 April 1773 also names Joseph Gardner, son of William of Ladykirk. He and the William in the Glasgow entry of 3 July have different given names and are indexed in different courts. Neither entry supplies a mother. Compare both testaments before adding a child to the Irvine family.
+
+- [Francis J. Grant, The Commissariot of Edinburgh, Register of Testaments, 1701–1800, p. 102](https://archive.org/details/scottishrecordso03scotuoft/page/102/mode/1up)
+- [Francis J. Grant, Glasgow Commissariot Record, Register of Testaments, 1547–1800, Scottish Record Society 7, p. 182](https://archive.org/details/scottishrecordso07scotuoft/page/182/mode/1up)
+
+## Nethermains and Irvine, 26 December 2026
+
+William Gardner of Ladykirk appears in a bond of September 1768 with George Glasgow of Nethermains. On 3 July 1773 the testament index names William, son of William Gardner of Ladykirk. This son cannot be a William born in 1774. The probate index gives no mother. [3](https://www.scottishindexes.com/deedentry.aspx?deedid=276918812) [4](https://archive.org/details/scottishrecordso07scotuoft/page/182/mode/1up)
+
+Eight undated baptism index rows identify Elizabeth or Elisabeth Glasgow as a mother. They name George twice, Margaret, Isobel, Alexander, Robert, Elizabeth and William. The other parent appears as William Gardener, Gairdener or Gairdner. Without dates or parishes these entries cannot establish a single family or distinguish the two George entries. [5](https://www.ancestry.co.uk/search/collections/60143/records/1118103) [6](https://www.ancestry.co.uk/search/collections/60143/records/14775892) [7](https://www.ancestry.co.uk/search/collections/60143/records/15409438) [8](https://www.ancestry.co.uk/search/collections/60143/records/22615416) [9](https://www.ancestry.co.uk/search/collections/60143/records/2969587) [10](https://www.ancestry.co.uk/search/collections/60143/records/4497740) [11](https://www.ancestry.co.uk/search/collections/60143/records/8530208) [12](https://www.ancestry.co.uk/search/collections/60143/records/8962437)
+
+The Ayr death entry on 25 January 1781 describes a widow aged forty. Her husband’s indexed forename begins “Ba”. The conflicting name and approximate age leave this a separate comparison. [13](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBUR%2F0911580&tab=this)
+
+See [the linked households and sources](../ancestry-connections/nethermains-and-irvine-2026-12-26.md).
+
+## Previous assessment and research history
+
+The review above supersedes conflicting dates, index readings and relationship decisions in the earlier notes.
 
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 

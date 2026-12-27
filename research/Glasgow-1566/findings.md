@@ -29,3 +29,7 @@ Next useful test: Read the family-history child list and Robert's 1881 probate h
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Family history document written by William Melanchthon Glasgow [https://www.wikitree.com/photo/pdf/Glasgow-590)](https://www.wikitree.com/photo/pdf/Glasgow-590)
+
+## Direct obituary evidence, 13 December 2026
+
+[The Reformed Presbyterian and Covenanter, vol. 19, October 1881, Obituaries, p. 340](https://drive.google.com/file/d/1bSh_MLMwA4IkJ7J-RjNz5UJdUlNj7Cz6/preview?rm=minimal), PDF p. 380, explicitly calls Mrs Sarah J. Gilleland of Suffolk, Virginia, a daughter of Robert Glasgow and says both died on 31 May 1881. Robert was aged 90 and a member of the Union and Pine Creek Reformed Presbyterian congregation for more than 50 years. The notice does not name Sarah's mother or give Robert's death location. The matching married name, death date and place on Glasgow-1566 and the 1850 West Deer household with Robert and Sarah J. independently support the match. The original printed obituary was visually inspected and its exact volume opened signed out. This supersedes the earlier indirect-only father assessment in these notes. Both live profiles are unmanaged; the existing reciprocal link and unmarked status were left untouched. Published concise evidence on Mark’s owned Ulster study and verified the rendered citation.

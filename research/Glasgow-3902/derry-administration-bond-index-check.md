@@ -1,0 +1,5 @@
+# Derry administration-bond index checked for Rose and Adam Glasgow
+
+14 December 2026. Opened and visually inspected the signed-out National Archives of Ireland originals, Derry diocesan administration-bond index, vol. 9, 1698–1857, film 007246606, [image 34](https://api-census.nationalarchives.ie/census/image_c19/007246606_00034.pdf) and [image 35](https://api-census.nationalarchives.ie/census/image_c19/007246606_00035.pdf). The G section passes from 1831 straight to 1836 on image 34; 1844 shows Ann Gordon and James Graham on image 35, whose G section closes in 1857. This bounded inspection found neither Rose nor Adam under Glasgow or a surname variant across their relevant dates.
+
+This closes the separate bond-index test flagged in the main findings, not the surviving Derry and Raphoe grant book, 1812–1851 ([NAI research guide, p. 25](https://www.nationalarchives.ie/wp-content/uploads/2017/09/NAI_Sources_for_Family_History_FINAL.pdf#page=25)). No accessible manuscript scan or book shelfmark established in this pass. Not proof neither died intestate, that no grant existed elsewhere, or of Rose's maiden name. No live edit.

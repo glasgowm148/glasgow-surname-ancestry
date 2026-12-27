@@ -2,11 +2,12 @@
 
 ## Current conclusion
 
-Retain the qualified record roles below; no new person or family attachment is proposed.
+The statutory index supports identification as **William Glasgow of Broadlees**, age **89**, registered in **1873** at **Symington, Lanarkshire**, mother’s maiden surname **Affleck**. [National Records of Scotland statutory death index, William Glasgow, 1873, Symington (Lanark), 657/13](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths). The [St John’s Kirk monument](https://www.ancestry.co.uk/search/collections/62497/records/519248) supplies 25 December 1873 and the same age, and names James Glasgow of Wiston as his son. The register images are not inspected. The index identifies the maternal surname as **Affleck**, but does not give the mother’s forename or the father’s name. [William Glasgow-3647](https://www.wikitree.com/wiki/Glasgow-3647) is a strong duplicate candidate, but its inherited 1865 death is not supported by the only same-name 1865 index entry, which gives maternal surname Fraser and no merge is selected.
 
 Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its exact record role and unresolved conflicts; this reuses existing captures and proposes no new person or relationship.
 
 <!-- BEGIN FMP-CACHED65-20261023 -->
+
 ## Saved Findmypast birth and baptism review — 23 October 2026
 
 Role in this account: same-name, same-indexed-year candidate only; no family or locality bridge. Disposition: identity HOLD. Two IRI/FamilySearch-derived transcripts repeat William Glasgow, indexed birth 1783, Glasgow/Lanark. They may be companion indexes of one event; neither provides baptism date, parent, register reference or independent person identifier. The year/place alone cannot identify William-2876 or establish a separate person.

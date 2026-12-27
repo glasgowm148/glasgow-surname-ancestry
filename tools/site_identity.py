@@ -129,20 +129,15 @@ def who_runs_this_html(heading_level: int = 2, heading_id: str = "who-runs-this"
     paragraphs.append(
         f'This site brings together research for the <a href="{WIKITREE_STUDY_URL}" target="_blank" '
         f'rel="noopener noreferrer">{escape(WIKITREE_STUDY_NAME)}</a>.')
-    if not include_contact:
-        pass
-    elif CONTACT_URL:
+    if include_contact and CONTACT_URL:
         email = contact_email()
         if email:
             paragraphs.append("Corrections, records and photographs are welcome. "
                               f"Email {contact_link_html(email)}.")
         else:
-            paragraphs.append(f"Corrections, records and photographs are welcome: {contact_link_html()}.")
-    else:
-        paragraphs.append(
-            "A direct contact route for corrections is being set up. Until it is ready, "
-            f'<a href="{FEEDBACK_PATH}">this page explains what a useful correction contains</a> '
-            "and where you can raise it now.")
+            paragraphs.append(f"Use {contact_link_html('the correction form')} to share a record or photograph.")
+    elif include_contact:
+        paragraphs.append(f'<a href="{FEEDBACK_PATH}">How to report a correction</a> and what to include.')
     body = "".join(f"<p>{text}</p>" for text in paragraphs)
     return f'<section class="site-identity-who" id="{heading_id}"><{h}>Who runs this site</{h}>{body}</section>'
 

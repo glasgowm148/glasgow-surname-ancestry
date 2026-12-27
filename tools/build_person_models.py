@@ -105,6 +105,9 @@ def stage_three(slug: str, dossier: dict, model: dict, data: dict) -> dict:
     for kind, vital in (dossier.get("vitals") or {}).items():
         if not isinstance(vital, dict):
             continue
+        if isinstance(vital.get("provenance"), dict) and vital["provenance"].get("assessment_id"):
+            vitals[kind] = vital
+            continue
         previous = vitals.get(kind)
         if not (isinstance(previous, dict) and all(key in previous for key in ENRICHED)):
             vitals[kind] = vital
@@ -150,12 +153,14 @@ def stage_one(slug: str, dossier: dict, data: dict) -> dict:
             "branches": data["branches"].get(slug, [])}
 
 
-def build(web: Path, policy=None) -> tuple[dict[str, dict], Counter]:
+def build(web: Path, policy=None, *, only=None) -> tuple[dict[str, dict], Counter]:
     """Return (models to write, counts); writes nothing."""
     data = inputs(web)
     counts: Counter = Counter()
     changed: dict[str, dict] = {}
     for path in sorted((web / "assets/research/people").glob("*.json")):
+        if only is not None and path.stem not in only:
+            continue
         model = _load(path)
         if not isinstance(model, dict) or model.get("redirect_to"):
             continue
@@ -169,6 +174,8 @@ def build(web: Path, policy=None) -> tuple[dict[str, dict], Counter]:
             changed[path.stem] = updated
             counts["models updated"] += 1
     for slug in sorted(data["public"] - {path.stem for path in (web / "assets/research/people").glob("*.json")}):
+        if only is not None and slug not in only:
+            continue
         dossier = _load(web / "people" / f"{slug}.json")
         if not isinstance(dossier, dict) or dossier.get("likely_living") or dossier.get("withheld") \
                 or (policy and slug in policy.blocked):
@@ -185,13 +192,14 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--web", type=Path, default=ROOT / "www")
     parser.add_argument("--check", action="store_true", help="report what would change; write nothing")
+    parser.add_argument("--only", nargs="+", metavar="SLUG", help="refresh just these catalogue people")
     args = parser.parse_args(argv)
     try:
         from public_privacy import from_sources
         policy = from_sources(all_exports=True)
     except FileNotFoundError:
         policy = None
-    changed, counts = build(args.web, policy)
+    changed, counts = build(args.web, policy, only={slug.casefold() for slug in args.only} if args.only else None)
     if not args.check:
         for slug, model in changed.items():
             (args.web / "assets/research/people" / f"{slug}.json").write_text(

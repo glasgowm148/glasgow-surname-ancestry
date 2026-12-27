@@ -1,10 +1,12 @@
-# Findings: [James Glasgow (Glasgow-1025), about 1700–1759](https://www.wikitree.com/wiki/Glasgow-1025)
+# Findings: [James Glasgow (Glasgow-1025), born about 1700](https://www.wikitree.com/wiki/Glasgow-1025)
 
-Last updated: 2026-10-16
+Last updated: 2026-12-13
 
 ## Current conclusion
 
-**Chester family review,24 October 2026:** Samuel Glasgow-2872 is now a proposed probable son,67%,through his identified 1824 Chester estate and the letter’s three named brothers in Ireland. Samuel-1492 remains the letter-defined account,father 76%;they may overlap and are not asserted to be two distinct sons. The four earlier Irish father grades78/76/77/84 remain unchanged. The 98% testator identification does not prove his father. 67% is a combined subjective father-profile judgement, not a multiplication of independent probabilities. Repeated family names can occur in another generation. The memorial contributes a 1761 Pennsylvania birth and a John father attribution, but no underlying birth or Bible entry has been inspected. These remain substantive competing claims. The letter account’s estimated 1726 Samuel birth, Margaret Rutherford’s estimated 1700 birth and James’s supposed 1759 death are consequential conflicts if established; no date is adjusted to force the preferred route. The 1759 Drumcarn testator’s identification with James-1025 remains unproved. Samuel-1492 remains the separate letter-defined account, father 76%, with possible duplicate identity, not a proved second son or a merge. Mary Cranmer’s existing maternal attachment is not reassessed or transferred to Margaret Rutherford. The current Find a Grave family links and the compiled Bible narrative are claims, not inspected original parent entries. The deed originals remain unread; Judith Heslett is the index’s spouse-column wording, not an established maiden surname.
+**13 December 2026.** [James Glasgow](https://www.wikitree.com/wiki/Glasgow-1025), husband of Margaret Rutherford, has no established death date or place. The [Armagh diocesan wills index](https://www.proni.gov.uk/name-search) lists a James Glasgow of Drumcarn on 17 January 1759. The earlier reading of Drumearn led to both fields being filled in error. The index names no relative. The [family recollection printed by Faris, pp. 8–9](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-H9VW-9) places the [younger James](/people/glasgow-1024.html) near Moneymore. It offers no way to choose between the two men for the will.
+
+**Which Samuel went to America?** The [1824 will](https://portal.laserfiche.com/Portal/DocView.aspx?id=773006&page=588&repo=r-24f48cc6) of [Samuel Glasgow of West Fallowfield](/people/glasgow-2872.html) names brothers William, James and Robert. Those are also the three brothers of [Samuel in the family recollection](/people/glasgow-1492.html). The two profiles could describe one son. The catalogue rates James’s paternity at 76% for the Samuel in the family account and 67% for the Pennsylvania testator. The will names no parent.
 
 ### Earlier conclusions retained with the identity and father supersessions above
 
@@ -112,9 +114,7 @@ to distinguish the two 1766 Jameses and John and prove a son, brother or nephew.
 1. Do not cite the 1759 will index for a Drumearn residence or a 1759 estate
    event: the index names James Glasgow of Drumcarn (revised on 7 October 2026;
    see below).
-2. Retain 17 January 1759 only if the source already cited on WikiTree actually
-   supplies that day and month. The probate transcription supplied here gives
-   only the year.
+2. Keep 17 January 1759 with the will entry. The date and place of death were removed from the profile on 13 December 2026.
 3. Do not convert probate residence into a certain death place.
 4. Describe the Moneymore connection and all parent, spouse and child
    relationships as uncertain unless separately sourced.
@@ -126,6 +126,8 @@ to distinguish the two 1766 Jameses and John and prove a son, brother or nephew.
 The earlier suggested edit summary, which described a 1759 Drumearn probate match, is superseded (revised on 7 October 2026; see below).
 
 ## Public profile scrape review (2026-07-22)
+
+The historical text below predates the correction to Drumcarn. Its identification of the testator has been withdrawn.
 
 Captured [James Glasgow (abt.1700-1759) | WikiTree FREE Family Tree](https://www.wikitree.com/wiki/Glasgow-1025) in full, including its rendered biography and sources.
 Profile prose and trees remain leads; inspect the cited record before treating a claim as proved.
@@ -162,7 +164,7 @@ Profile prose and trees remain leads; inspect the cited record before treating a
 <!-- repo-integration-audit-2026-10-07:L09c-008 -->
 ## Recommended correction — the 1759 will index is Drumcarn, not Drumearn, 20 August 2026
 
-The first WikiTree recommendation and the suggested edit summary above were written before the place-name correction and are superseded. The PRONI Armagh diocesan will index entry of 17 January 1759 names **James Glasgow of Drumcarn**, County Tyrone, not Drumearn (PRONI Name Search, Pre-1858 Wills and Admons; index only, original lost). It gives no age, kin or occupation and cannot be assigned to this profile, to Glasgow-1024 or to another local James. The WikiTree register records the "1759 Drumearn probate match" as live (verified 19 August 2026); any profile text resting on that match depends on the misreading and should be reviewed.
+The first WikiTree recommendation and the suggested edit summary above were written before the place-name correction and are superseded. The PRONI Armagh diocesan will index entry of 17 January 1759 names **James Glasgow of Drumcarn**, County Tyrone, not Drumearn (PRONI Name Search, Pre-1858 Wills and Admons; index only, original lost). It gives no age, kin or occupation and cannot be assigned to this profile, to Glasgow-1024 or to another local James. The earlier WikiTree identification was corrected on 13 December 2026.
 
 Recorded in `surname-research/james-glasgow-tyrone-moneymore-candidate-matrix.md` (20 August 2026); carried into this file on 7 October 2026.
 
@@ -210,7 +212,7 @@ James Glascow, Fogs Manor, is listed among letters remaining in the Philadelphia
 
 Fogs Manor is the printed address qualifier. A neighbouring "Phil. Co." in a separate alphabetic column is not this man’s address. The list states no occupation, so it does not identify him as the later Greenwich Packet master.
 
-This may concern [Glasgow-1025](https://www.wikitree.com/wiki/Glasgow-1025). Weak compatible 1757 chronological lead: estimated c.1700 birth and exact 17 January 1759 death allow the postal date; no address connection. Its exact 1759 death field would conflict with the 1777 active master if correctly attributed; the underlying probate identity remains unresolved.
+This may concern [Glasgow-1025](https://www.wikitree.com/wiki/Glasgow-1025). The 1757 postal notice supplies no address linking the men. The withdrawn 1759 death date cannot exclude the master active in 1777.
 <!-- queue-record-integration-2026-10-17:end -->
 
 

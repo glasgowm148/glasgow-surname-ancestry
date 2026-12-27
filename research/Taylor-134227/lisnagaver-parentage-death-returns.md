@@ -1,0 +1,5 @@
+# Charles Taylor of Lisnagaver: named as the deceased’s son
+
+Irish civil deaths, Dirraw district, Ballymoney registration district, 1891 p. 93 no. 181: [Margaret Jane Taylor](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1891/06065/4729186.pdf), age 70, died at Lisnagaver 28 August 1891, widow of John Taylor. Charles Taylor of Lisnagaver was present and is explicitly described as her son.
+
+Same district, 1890 p. 138 no. 18: [John Taylor](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1890/06119/4746877.pdf), 68, married farmer, died at Lisnagaver 16 February 1890. Ellen Graham of Ballydonnelly is explicitly his daughter and was present. Both original returns inspected signed out. The townland and compatible chronology support the proposed identification with the family of Charles Taylor, husband of Sarah Glasgow; independently compare Charles’s own marriage and the two family households before a structured edit. The records do not give Margaret Jane’s maiden name.

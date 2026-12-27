@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the searchable Notables reader from the maintained WikiTree study list."""
+"""Build the searchable Notables reader from its maintained study list."""
 from __future__ import annotations
 
 from html import escape, unescape
@@ -16,7 +16,7 @@ except ModuleNotFoundError:
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'www'
-SOURCE = ROOT / 'surname-research/free-space-pages/Glasgow_Name_Study.md'
+SOURCE = ROOT / 'tools/site_sources/notables.wiki'
 PEOPLE = WEB / 'data/people.json'
 EVIDENCE = ROOT / 'data/wikitree/profile-evidence.json'
 FS_LINKS = ROOT / 'data/familysearch/person-links.json'
@@ -56,7 +56,7 @@ def notables_lines():
     text = SOURCE.read_text(encoding='utf-8')
     match = re.search(r'^== Notables ==\s*$([\s\S]*?)(?=^== |\Z)', text, re.M)
     if not match:
-        raise RuntimeError('Notables section missing from maintained Glasgow Name Study')
+        raise RuntimeError(f'Notables section missing from {SOURCE}')
     return [line for line in match.group(1).splitlines() if line.lstrip().startswith('*') and not line.lstrip().startswith('**')]
 
 

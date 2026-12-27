@@ -1,7 +1,7 @@
 /* Wait for the shared deferred research scripts before initializing. */
 (() => {
   function initialize() {
-(()=>{'use strict';const R=window.GlasgowResearch,V=window.GlasgowV3;if(!R||!V)return;const $=s=>document.querySelector(s),E=R.esc,host=$('#v3-dna-board');if(!host)return;let history,lines,active;const years=y=>y<0?Math.abs(y)+' BCE':y+' CE';
+(()=>{'use strict';const R=window.GlasgowResearch,V=window.GlasgowV3;if(!R||!V)return;const $=s=>document.querySelector(s),E=R.esc,host=$('#v3-dna-board');if(!host)return;let history,lines,active;
 function descendants(child,parent){let x=child,seen=new Set();while(x&&!seen.has(x)){if(x===parent)return true;seen.add(x);x=history.parentByBranch[x]}return false}
 function stage(id){const map={'R-S14827':'early-medieval','R-FTC49014':'early-medieval','R-FT4811':'britain','R-FTA30932':'britain','R-FT32941':'britain','R-FT25406':'scotland','R-FT20271':'ulster','R-FTE32242':'atlantic'};return history.stages.find(s=>s.id===map[id])||history.stages[0]}
 function clade(id){const age=history.ages.find(a=>a.id===id);return `<button class="v3-clade" data-clade="${E(id)}" aria-pressed="${active===id}"><strong>${E(id)}</strong><small>${age?E(age.year<0?Math.abs(age.year)+' BCE':(age.kind==='TMRCA'?'':'c.')+age.year+' CE'):'Named downstream branch'}</small></button>`}

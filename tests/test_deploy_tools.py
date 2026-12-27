@@ -37,6 +37,15 @@ class StampAssetVersionsTests(unittest.TestCase):
 
 
 class DeploySiteTests(unittest.TestCase):
+    def test_empty_progress_markers_block_release(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / "latest-findings/index.html"
+            page.parent.mkdir()
+            page.write_text("<!--research-progress--><!--/research-progress-->")
+            with self.assertRaisesRegex(ValueError, "Latest Findings dashboard missing"):
+                deploy_site.validate_release_tree(root)
+
     def test_release_repairs_verified_totals_before_stamping_and_gating(self) -> None:
         root = Path('www')
         steps = []

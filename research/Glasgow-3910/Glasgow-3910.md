@@ -13,7 +13,7 @@ James appointed his eldest son and his wife as executors.
 
 <blockquote>I nominat my eldest sone and my wyff my ex[ecuto]ris</blockquote>
 
-He left his wife the use of his goods during her lifetime and directed that they be divided among his three sons after her death. The confirmation identifies his widow as [[Threipland-8|Margaret Threipland]] and names a son whose abbreviated forename is best read as John. Margaret's own testament was recorded on 27 October 1626. Its index describes her as the widow of James Glesgow in Quodquen.<ref name="JamesTestament" /><ref name="ThreiplandIndex">Grant, ''Commissariot Record of Lanark'', printed p. 99, entry “Threipland, Margaret, relict of James Glesgow, in Quodquen,” [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=109 digital copy].</ref>
+He left his wife the use of his goods during her lifetime and directed that they be divided between his two sons after her death. The final words “my twa sones” match the forms of “twa” in two inventory entries on the same page. The three parts mentioned earlier are shares of the estate. The confirmation identifies his widow as [[Threipland-8|Margaret Threipland]] and names a son whose abbreviated forename is best read as John. Margaret's own testament was recorded on 27 October 1626. Its index describes her as the widow of James Glesgow in Quodquen.<ref name="JamesTestament" /><ref name="ThreiplandIndex">Grant, ''Commissariot Record of Lanark'', printed p. 99, entry “Threipland, Margaret, relict of James Glesgow, in Quodquen,” [https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=109 digital copy].</ref>
 
 === Research Notes ==
 
@@ -53,9 +53,13 @@ The earlier biography is retained below as history. Its birth estimate and exact
 <blockquote>
 '''James Glasgow''' was a weaver at Quothquan (written “Quodquen”) in the parish of Libberton, Lanarkshire. His testament was recorded in the Lanark Commissary Court on 26 July 1624.<ref name="LanarkIndex" /> He had died by that date.
 
-The same index refers to Margaret Threipland, widow of a James Glesgow at Quothquan, whose testament was recorded on 27 October 1626.<ref name="ThreiplandIndex" /> She may have been this James's widow, but the index does not uniquely identify the two same-name Quothquan references as one man.
+The two testament index entries do not establish identity on their own. The confirmations and the wording of Margaret’s will place the widow and her sons in the Quothquan household.<ref name="ThreiplandIndex" />
 </blockquote>
 
-== Sources ==
+=== Other families at Quothquan ===
+
+In the 1520s the Carnwath court book names John Glesquho and Thomas Gleschow among the Quothquan tenants. John appears at Upper Quothquan in February 1531/2. These entries put the surname in the locality several generations before the weaver. They give no line of descent to him.<ref>William Croft Dickinson, ed., [https://deriv.nls.uk/dcn23/1271/7974/127179749.23.pdf#page=165 ''The Court Book of the Barony of Carnwath, 1523–1542''] (1937), pp. 35–36, 64–65, 136–139, 142–144 and appendix B, pp. cxix–cxxii.</ref>
+
+Another local household can be traced through the testament of Helen Howisone. She nominated her husband Thomas Threipland in Quothquan and her son John Threipland together. A bequest appears to name her daughter Agnes. This places a second Threipland in the locality shortly before James’s death, but the will does not call Thomas a relative of [[Threipland-8|Margaret]].<ref>National Records of Scotland, Lanark Commissary Court, CC14/5/2, images 33–35, testament of Helen Howisone, confirmed 26 February 1621.</ref><ref name="Margaret1626" />
 
 <references />

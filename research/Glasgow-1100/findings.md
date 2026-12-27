@@ -7,6 +7,8 @@ Last updated: 2026-11-13
 
 ## Current conclusion
 
+**14 December 2026.** The [child entry](https://www.ancestry.co.uk/search/collections/60143/records/14141966) dates Margrat Glasgow’s baptism to **6 May 1610**. Its [companion entry](https://www.ancestry.co.uk/search/collections/60143/records/14141965) names the father George and mother Margrat Steuart. These are two views of the same baptism. The birth is placed before 6 May with Glasgow as an inferred birthplace. No distinct birth or death date is recorded here.
+
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-1099](https://www.wikitree.com/wiki/Glasgow-1099). Confident for the recorded daughter; witness names do not alone establish additional kin. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 <!-- site-audit-2026-10-07:overall-conclusion -->

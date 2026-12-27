@@ -2,9 +2,11 @@
 
 ## Current conclusion
 
+**26 December 2026.** The mother of William in the [baptism of 3 February 1723](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573825&tab=this) is **[Marion Rae](/people/rae-3515.html)**. The maternal assessment rises from 30% to **96% confident**. Whether Margaret and Marion represented one woman or two remains open. Neither a second marriage nor William’s adult identity follows.
+
 Current father assessment (22 October 2026): **97% (proved)** for [Glasgow-4158](https://www.wikitree.com/wiki/Glasgow-4158). Recorded father James is near99%;97% includes consolidation with the 1721 Rae-household father while keeping Margaret and Marion wording distinct. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
-William Glasgow was baptised at Irvine, Ayrshire, on 03 Feb 1723. The parish register names his father as [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4164) and his mother as [Marion Rae](https://www.wikitree.com/wiki/Rae-3515). Because the entry records a baptism rather than a birth, his birth is placed before that date, and Irvine is inferred from the baptism rather than independently recorded. The [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573825&tab=this) is the indexed source for this event. The live WikiTree profile records male sex at birth with uncertain status, inferred from the recorded given name. The cited transcript does not explicitly state sex.
+William Glasgow was baptised at Irvine, Ayrshire, on 03 Feb 1723. The parish transcript names his father as [James Glasgow](https://www.wikitree.com/wiki/Glasgow-4158) and his mother as [Marion Rae](https://www.wikitree.com/wiki/Rae-3515). Because the entry records a baptism rather than a birth, his birth is placed before that date, and Irvine is inferred from the baptism rather than independently recorded. The [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573825&tab=this) is the indexed source for this event. The live WikiTree profile records male sex at birth with uncertain status, inferred from the recorded given name. The cited transcript does not explicitly state sex.
 
 ## Source findings
 
@@ -124,3 +126,9 @@ Next useful test: Compare original 1721 and 1723 entries for trade, residence an
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Findmypast transcript (), Archive reference: OPR 595/1; Baptism date: 03 Feb 1723; Baptism year: 1723; Category: Birth, Marriage, Death & Parish Records; Collections from: Great Britain, Scotland; Country: Scotland; County: Ayrshire; Father's](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573825&tab=this)
+
+## The mother named in the Irvine baptism — 26 December 2026
+
+The Irvine baptism transcript for William Glasgow on 3 February 1723 (OPR 595/1, item 1, p. 32) names James Glasgow and Marion Rae as parents. Marion is explicit for William. The April 1721 entry for James gives Margaret Rae. The [held Findmypast transcript](https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3573825&tab=this) supplies both names. The earlier maternal assessment missed this wording. The manuscript has not been rechecked. The identification of [James Glasgow](/people/glasgow-4158.html) as father retains its existing scope.
+
+Compare [James baptised on 11 April 1721](/people/glasgow-4129.html). Preserve the distinction between the indexed names. The next test is whether the two manuscripts give the same name, residence and witnesses.

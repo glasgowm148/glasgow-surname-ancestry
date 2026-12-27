@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+Reviewed: 2026-12-26. The baptism probably names **William Smyt** alongside George Glasgow and John Smyt. A William Smyth of Harwod also appears on the 1586 roll with George of Mureistoun. This comparison leaves George’s proposed fatherhood at 82%.
+
+**12 December 2026.** The [Perth christening index](https://www.familysearch.org/ark:/61903/1:1:VQW7-X58) gives **James Glas**, son of **Alexr. Glas**, 19 January 1575. The [entry under his father](https://www.familysearch.org/ark:/61903/1:1:VQW7-X5D) is the same event, film 1040383, digital folder 008076009, batch C11387-2. Both were checked. The original image was unavailable. The previously cited family tree page is for Alexander Glass, not the child. The reported Perth OPR reference 387/10, p. 172, still needs an image check. No record identifies the Perth child as either Midlothian father. The merchant [George Glasgow](/people/glasgow-1099.html) would have been under ten in 1575. The estimated year cannot support both identifications.
+
 Reviewed: 2026-10-20. **New uncertain brother route through father George: Edward 26%; James’s own father 82% unchanged.**
 
 [George of Mureistoun](/research/subjects/murieston-1586-1605/#george-mureistoun) remains James’s **probable father, 82%**. The new working reconstruction places [Edward Glasgow-1557](/people/glasgow-1557.html) under the same father at **26%**, making them proposed brothers; the shared Fisherrow reference and local families support the hypothesis without stating that degree of kinship. James’s **40% possible fatherhood** of the Easter Newtoun adult John-3610, through the proposed identity with his recorded son John-1084, is unchanged.
@@ -24,7 +28,7 @@ Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its
 
 The earlier sections below retain their dated evidence and reasoning. Statements selecting John-3296 or saying the 28% upstream route is unchanged are superseded by the current James-991 selection above. Other family conclusions remain in force.
 
-Last updated: 2026-10-20
+Last updated: 26 December 2026
 
 ### Earlier conclusion retained — superseded where noted
 
@@ -266,3 +270,11 @@ I rechecked the original 17 February 1605 register page. It records James at a p
 McCall prints two earlier court entries about other people at Mureistoun. On 4 May 1585 James Gibboun was ordered to pay ten merks for two years’ teind of Easter Mureistoun. On 28 December 1585 Thomas Sandelandis in Muriestoun was ordered to pay Thomas Baird for beer. The 1586 list puts George Glasgw among mounted tenants, without specifying a division of Mureistoun. The later 1619 and 1628 land transactions distinguish Easter, Wester and Middle Murieston, so a shared locality does not by itself identify the same tenancy. Neither the 1585 references nor the later title abstracts establishes a George-to-James succession or the proposed connection to John of Corsinkell. The 1605 baptism witness remains the closer evidence for George. [McCall, pp. 16, 168–171](https://www.electricscotland.com/history/westcalder/mid_calder.pdf).
 
 The National Library describes the 1586 title-production sessions in **MS.3724, pp. 1–15**, with the chronological court entries at **pp. 23–189** and a gap in 1592–94. Erskine Beveridge’s separate transcript is **MS.3725**. Both have catalogue descriptions and no publicly linked digital object was found. The Library directs copy enquiries through its copying service. [Original catalogue](https://manuscripts.nls.uk/repositories/2/archival_objects/37880) · [Transcript catalogue](https://manuscripts.nls.uk/repositories/2/archival_objects/37881) · [Copying service](https://www.nls.uk/tools-for-research/copying-services/).
+
+## A second surname to compare in the Calder roll — 26 December 2026
+
+[Maidment’s Calder roll](https://archive.org/details/analectascotica00maidgoog/page/n419/mode/1up), *Analecta Scotica* I, article CXVI, p. 399 (PDF p. 420), prints **George Glasgw in Mureistoun** and **William Smyth in Harwod**. The Harwod description occurs twice on that page. Count it once unless a second man can be distinguished. The roll records a muster obligation in 1586. The paired names make it worth checking the Harwod and Mureistoun entries together in [the Calder court book](https://manuscripts.nls.uk/repositories/2/archival_objects/37880), MS.3724, pp. 1–15 and 23–189, and its transcript, MS.3725.
+
+Under 17 February on [the original Mid Calder register page](/research/transcriptions/george-1605/), [James Glasgow](/people/glasgow-991.html) appears at the start as father of [George](/people/glasgow-1082.html). After the child’s name the isolated witness mark introduces **Georg**, whose surname **glasgow** begins the next line. I read the rest provisionally as `Jhone smyt Wᵐ smyt W[ᵐ?] g[…]`. The two surnames repeat the long initial *s*, low *my* and rising final stroke. The raised *m* supports William. Compare the same abbreviation on the page under 3 February. One stroke crossing the first W descends from the place above. The darker final surname resembles Glasgow at the start, but the rest is less clear than either complete Glasgow on these lines.
+
+The baptism gives no residence or relationship for either witness. Nineteen years separate the records. A common name such as William Smith carries little weight alone. The [Glasgow merchant’s father William](/people/glasgow-3522.html) was already dead in 1586. [The Mid Calder William baptised in 1609](/people/glasgow-1087.html) was recorded four years after this baptism. Neither provides a sound identification for the last name. [William Glasgow of the burgh family](/people/glasgow-3075.html) has only an estimated birth around 1590 and no demonstrated part in this household. Look for repeated joint witnessing with a stated holding before assigning a fourth witness.

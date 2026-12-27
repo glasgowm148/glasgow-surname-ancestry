@@ -1,1142 +1,1336 @@
 {
-  "schema_version": 1,
-  "reviewed": "2026-10-22",
-  "people": [
+ "schema_version": 1,
+ "reviewed": "2026-12-27",
+ "people": [
+  {
+   "id": "record-john-glasgw-stirling-1475",
+   "name": "John de Glasgu / Glasgw of Stirling",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1447,
+   "record_period": "1447–1479/80 · combined identity uncertain",
+   "record_place": "Glasgow and Stirling",
+   "url": "/free-space/john-glasgw-of-stirling-1b723d/",
+   "wikitree_url": "https://www.wikitree.com/wiki/Space:John_Glasgw_of_Stirling",
+   "source_ids": [
+    "glasgow-john-burgess-1447",
+    "glasgow-john-burgess-1455",
+    "stirling-john-1475-april",
+    "stirling-john-1475-august",
+    "stirling-john-1480-march"
+   ],
+   "summary": "Selected uncertain identity: the Glasgow burgess of 1447–1455 and Stirling witness of 1475–1480 are modelled as one man. Both source groups remain separate and intact. A compatible 33-year adult career and shared civic role favour this provisional model; father–son and other-family alternatives remain open. Birth and death unknown. His two selected uncertain father links remain conditional, with no additional parent or component-join credit.",
+   "record_groups": [
     {
-      "id": "record-john-glasgw-stirling-1475",
-      "name": "John de Glasgu / Glasgw of Stirling",
-      "gender": "Male",
-      "publication_status": "approved",
-      "first_record_year": 1447,
-      "record_period": "1447–1479/80 · combined identity uncertain",
-      "record_place": "Glasgow and Stirling",
-      "url": "/free-space/john-glasgw-of-stirling-1b723d/",
-      "wikitree_url": "https://www.wikitree.com/wiki/Space:John_Glasgw_of_Stirling",
-      "source_ids": [
-        "glasgow-john-burgess-1447",
-        "glasgow-john-burgess-1455",
-        "stirling-john-1475-april",
-        "stirling-john-1475-august",
-        "stirling-john-1480-march"
-      ],
-      "summary": "Selected uncertain identity: the Glasgow burgess of 1447–1455 and Stirling witness of 1475–1480 are modelled as one man. Both source groups remain separate and intact. A compatible 33-year adult career and shared civic role favour this provisional model; father–son and other-family alternatives remain open. Birth and death unknown. His two selected uncertain father links remain conditional, with no additional parent or component-join credit.",
-      "record_groups": [
-        {
-          "id": "glasgow-john-1447-1455",
-          "name": "John de Glasgu, Glasgow burgess",
-          "first_record_year": 1447,
-          "record_period": "1447–1455",
-          "source_ids": [
-            "glasgow-john-burgess-1447",
-            "glasgow-john-burgess-1455"
-          ],
-          "url": "/free-space/john-de-glasgu-i-a285ea/",
-          "within_group_status": "Very high confidence existing assignment"
-        },
-        {
-          "id": "stirling-john-1475-1480",
-          "name": "John Glasgw/Glesgw, Stirling witness",
-          "first_record_year": 1475,
-          "record_period": "1475–1479/80",
-          "source_ids": [
-            "stirling-john-1475-april",
-            "stirling-john-1475-august",
-            "stirling-john-1480-march"
-          ],
-          "url": "/free-space/john-glasgw-of-stirling-1b723d/",
-          "within_group_status": "High confidence existing assignment"
-        }
-      ],
-      "identity_selection": {
-        "id": "I-working-20261015-glasgow-stirling-john",
-        "selected": true,
-        "model": "same_person",
-        "status": "uncertain",
-        "evidence_grade": "Low-confidence working identity",
-        "reviewed": "2026-10-15",
-        "basis": "Select the Glasgow burgess of 1447–1455 and the Stirling witness of 1475–1479/80 as the same man, at low confidence. Both groups use compatible John de Glasgu/Glasgw name forms in burgh-property witnessing, and the August 1475 catalogue places the Stirling John among burgesses. An adult active in 1447 could still witness in 1480 in his fifties or older. The conventional circa-1450 Stirling birth was inferred from an assumed young adult in 1475; it cannot establish a second man. A single compatible civic career is the simpler working model than inserting another generation from that estimate.",
-        "limitations": "No shared holding, relative, trade, personal seal or distinctive repeated associate joins the cities. The Glasgow-to-Stirling change is not itself evidence of migration. Father–son, other kin and two unrelated namesakes remain viable alternatives. The name may still be a personal byname; this selection does not prove hereditary surname transmission. The two Glasgow acts remain one high-confidence group and the three Stirling acts another; only their cross-group identity is selected uncertain. No birth, death or additional parent is inferred.",
-        "analysis_url": "/branches/early-scottish-records/#glasgow-stirling-identity",
-        "prior_assessment": "Two separate documentary accounts; compatible identity and father–son alternatives, neither selected.",
-        "alternatives": [
-          {
-            "model": "father_son",
-            "selected": false
-          },
-          {
-            "model": "other_kin",
-            "selected": false
-          },
-          {
-            "model": "different_unrelated_men",
-            "selected": false
-          }
-        ]
-      }
+     "id": "glasgow-john-1447-1455",
+     "name": "John de Glasgu, Glasgow burgess",
+     "first_record_year": 1447,
+     "record_period": "1447–1455",
+     "source_ids": [
+      "glasgow-john-burgess-1447",
+      "glasgow-john-burgess-1455"
+     ],
+     "url": "/free-space/john-de-glasgu-i-a285ea/",
+     "within_group_status": "Very high confidence existing assignment"
     },
     {
-      "id": "record-george-mureistoun-1586",
-      "name": "George Glasgow of Mureistoun",
-      "gender": "Male",
-      "publication_status": "approved",
-      "first_record_year": 1586,
-      "record_period": "1586–1605; adult identity probable",
-      "record_place": "Mureistoun / probable Murieston, Mid Calder",
-      "url": "/research/subjects/murieston-1586-1605/#george-mureistoun",
-      "source_ids": [
-        "mureistoun-george-1586",
-        "midcalder-george-1605-original"
-      ],
-      "summary": "Prefer the named George of Mureistoun as James Glasgow-991’s probable father. George is recorded at Mureistoun in the 1586 Calder obligation; the accepted 1605 original-register reading places James’s household in probable Muirestoun and names an adult George Glasgow as witness to the baptism of James’s son George. The earlier review already assessed the two adult George occurrences as probably one man. The same uncommon surname, the probable same holding across nineteen years, and the older name-bearer’s personal participation in the younger household favour lineal family continuity. Father is the preferred degree: an older established man followed by James’s child-bearing household is a normal two-generation sequence, and the child’s George name is compatible with that reconstruction. This is a combined locality/household inference, not three independent proofs or a compulsory naming rule. The 1605 witness’s residence and age are unstated, and Muirestoun remains a probable reading/location. Shared holding names do not prove a legal title transfer. Father, uncle, older brother, cousin and neighbour remain genuine alternatives. The 1586 obligation does not establish muster attendance, and neither record states that George was James’s father. The George name and witness role are supporting context, not direct kinship. Andrew Glasgow-3163 remains an unselected uncertain father alternative; his 1597/8 testament names Robert, Marion, Jonet and Isobel, not James. The George comparison supplies a closer holding-and-witness association than the broader Andrew/Calder model, without proving that Andrew could not be James’s father. For the working tree only, select William Glasgow-3522 as George of Mureistoun’s uncertain father through the surviving possible identification with the Glasgow merchant George Glasgow-1099. Protocol 2903 explicitly names that merchant’s deceased father William; protocol 2916 gives his mother and curator. The same rare full name and compatible 1586 generation make the merchant an existing-profile comparison for the Mureistoun man. The father proof belongs to the merchant: transferring it to the Mureistoun account depends entirely on the unproved identity. This is a testable named upstream route, not direct evidence of a Calder-to-Glasgow movement or a newly proved son of William. The merchant was a minor in 1586, with the accepted approximate birth range 1565–1572. If James’s conventional circa-1575 birth were established, that would conflict with his being the merchant’s son. James’s birth is unrecorded: a later birth in the 1580s can fit the 1605 fatherhood and, toward the earlier end of George’s range, ordinary fatherhood in the previous generation. Those are compatibility examples, not new birth estimates. The 1598 marriage-contract comparison does not prove a first marriage or identify James’s mother. No date is altered to make this route fit. George-1099 stays a compatible candidate; there is no merge, no second distinct George son claimed for William, and no automatic transfer of Margaret Herbesoun or a wife as mother. If the two Georges are different men, William’s upstream placement must be reconsidered. The retained George Glascoe-36 and George-3171 comparisons remain open on their actual source limits. 20 October 2026: Edward-1557 is now a selected uncertain son at 26%, choosing a brother route alongside James-991; the former Corsankell father remains an 18% alternative. No mother or upstream identity is changed.",
-      "record_groups": [
-        {
-          "id": "mureistoun-george-1586",
-          "name": "George named at Mureistoun",
-          "first_record_year": 1586,
-          "record_period": "1586",
-          "source_ids": [
-            "mureistoun-george-1586"
-          ]
-        },
-        {
-          "id": "midcalder-george-witness-1605",
-          "name": "Adult George, 1605 baptism witness",
-          "first_record_year": 1605,
-          "record_period": "1605",
-          "source_ids": [
-            "midcalder-george-1605-original"
-          ]
-        }
-      ],
-      "identity_selection": {
-        "id": "I-murieston-george-1586-1605",
-        "selected": true,
-        "model": "same_person",
-        "status": "probable",
-        "basis": "The accepted16October combined same-locality/witness identity assessment is retained.",
-        "limitations": "The 1605 witness’s residence and age are unstated, and Muirestoun remains a probable reading/location. Shared holding names do not prove a legal title transfer. Father, uncle, older brother, cousin and neighbour remain genuine alternatives. The 1586 obligation does not establish muster attendance, and neither record states that George was James’s father. The George name and witness role are supporting context, not direct kinship. Andrew Glasgow-3163 remains an unselected uncertain father alternative; his 1597/8 testament names Robert, Marion, Jonet and Isobel, not James. The George comparison supplies a closer holding-and-witness association than the broader Andrew/Calder model, without proving that Andrew could not be James’s father."
-      },
-      "profile_candidates": [
-        {
-          "id": "Glasgow-1099",
-          "status": "possible",
-          "reason": "The merchant was a minor in 1586, with the accepted approximate birth range 1565–1572. If James’s conventional circa-1575 birth were established, that would conflict with his being the merchant’s son. James’s birth is unrecorded: a later birth in the 1580s can fit the 1605 fatherhood and, toward the earlier end of George’s range, ordinary fatherhood in the previous generation. Those are compatibility examples, not new birth estimates. The 1598 marriage-contract comparison does not prove a first marriage or identify James’s mother. No date is altered to make this route fit. George-1099 stays a compatible candidate; there is no merge, no second distinct George son claimed for William, and no automatic transfer of Margaret Herbesoun or a wife as mother. If the two Georges are different men, William’s upstream placement must be reconsidered. The retained George Glascoe-36 and George-3171 comparisons remain open on their actual source limits."
-        }
+     "id": "stirling-john-1475-1480",
+     "name": "John Glasgw/Glesgw, Stirling witness",
+     "first_record_year": 1475,
+     "record_period": "1475–1479/80",
+     "source_ids": [
+      "stirling-john-1475-april",
+      "stirling-john-1475-august",
+      "stirling-john-1480-march"
+     ],
+     "url": "/free-space/john-glasgw-of-stirling-1b723d/",
+     "within_group_status": "High confidence existing assignment"
+    }
+   ],
+   "identity_selection": {
+    "id": "I-working-20261015-glasgow-stirling-john",
+    "selected": true,
+    "model": "same_person",
+    "status": "uncertain",
+    "evidence_grade": "Low-confidence working identity",
+    "reviewed": "2026-10-15",
+    "basis": "Select the Glasgow burgess of 1447–1455 and the Stirling witness of 1475–1479/80 as the same man, at low confidence. Both groups use compatible John de Glasgu/Glasgw name forms in burgh-property witnessing, and the August 1475 catalogue places the Stirling John among burgesses. An adult active in 1447 could still witness in 1480 in his fifties or older. The conventional circa-1450 Stirling birth was inferred from an assumed young adult in 1475; it cannot establish a second man. A single compatible civic career is the simpler working model than inserting another generation from that estimate.",
+    "limitations": "No shared holding, relative, trade, personal seal or distinctive repeated associate joins the cities. The Glasgow-to-Stirling change is not itself evidence of migration. Father–son, other kin and two unrelated namesakes remain viable alternatives. The name may still be a personal byname; this selection does not prove hereditary surname transmission. The two Glasgow acts remain one high-confidence group and the three Stirling acts another; only their cross-group identity is selected uncertain. No birth, death or additional parent is inferred.",
+    "analysis_url": "/branches/early-scottish-records/#glasgow-stirling-identity",
+    "prior_assessment": "Two separate documentary accounts; compatible identity and father–son alternatives, neither selected.",
+    "alternatives": [
+     {
+      "model": "father_son",
+      "selected": false
+     },
+     {
+      "model": "other_kin",
+      "selected": false
+     },
+     {
+      "model": "different_unrelated_men",
+      "selected": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "record-george-mureistoun-1586",
+   "name": "George Glasgow of Mureistoun",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1586,
+   "record_period": "1586–1605; adult identity probable",
+   "record_place": "Mureistoun / probable Murieston, Mid Calder",
+   "url": "/research/subjects/murieston-1586-1605/#george-mureistoun",
+   "source_ids": [
+    "mureistoun-george-1586",
+    "midcalder-george-1605-original"
+   ],
+   "summary": "Prefer the named George of Mureistoun as James Glasgow-991’s probable father. George is recorded at Mureistoun in the 1586 Calder obligation; the accepted 1605 original-register reading places James’s household in probable Muirestoun and names an adult George Glasgow as witness to the baptism of James’s son George. The earlier review already assessed the two adult George occurrences as probably one man. The same uncommon surname, the probable same holding across nineteen years, and the older name-bearer’s personal participation in the younger household favour lineal family continuity. Father is the preferred degree: an older established man followed by James’s child-bearing household is a normal two-generation sequence, and the child’s George name is compatible with that reconstruction. This is a combined locality/household inference, not three independent proofs or a compulsory naming rule. The 1605 witness’s residence and age are unstated, and Muirestoun remains a probable reading/location. Shared holding names do not prove a legal title transfer. Father, uncle, older brother, cousin and neighbour remain genuine alternatives. The 1586 obligation does not establish muster attendance, and neither record states that George was James’s father. The George name and witness role are supporting context, not direct kinship. Andrew Glasgow-3163 remains an unselected uncertain father alternative; his 1597/8 testament names Robert, Marion, Jonet and Isobel, not James. The George comparison supplies a closer holding-and-witness association than the broader Andrew/Calder model, without proving that Andrew could not be James’s father. For the working tree only, select William Glasgow-3522 as George of Mureistoun’s uncertain father through the surviving possible identification with the Glasgow merchant George Glasgow-1099. Protocol 2903 explicitly names that merchant’s deceased father William; protocol 2916 gives his mother and curator. The same rare full name and compatible 1586 generation make the merchant an existing-profile comparison for the Mureistoun man. The father proof belongs to the merchant: transferring it to the Mureistoun account depends entirely on the unproved identity. This is a testable named upstream route, not direct evidence of a Calder-to-Glasgow movement or a newly proved son of William. The merchant was a minor in 1586, with the accepted approximate birth range 1565–1572. If James’s conventional circa-1575 birth were established, that would conflict with his being the merchant’s son. James’s birth is unrecorded: a later birth in the 1580s can fit the 1605 fatherhood and, toward the earlier end of George’s range, ordinary fatherhood in the previous generation. Those are compatibility examples, not new birth estimates. The 1598 marriage-contract comparison does not prove a first marriage or identify James’s mother. No date is altered to make this route fit. George-1099 stays a compatible candidate; there is no merge, no second distinct George son claimed for William, and no automatic transfer of Margaret Herbesoun or a wife as mother. If the two Georges are different men, William’s upstream placement must be reconsidered. The retained George Glascoe-36 and George-3171 comparisons remain open on their actual source limits. 20 October 2026: Edward-1557 is now a selected uncertain son at 26%, choosing a brother route alongside James-991; the former Corsankell father remains an 18% alternative. No mother or upstream identity is changed.",
+   "record_groups": [
+    {
+     "id": "mureistoun-george-1586",
+     "name": "George named at Mureistoun",
+     "first_record_year": 1586,
+     "record_period": "1586",
+     "source_ids": [
+      "mureistoun-george-1586"
+     ]
+    },
+    {
+     "id": "midcalder-george-witness-1605",
+     "name": "Adult George, 1605 baptism witness",
+     "first_record_year": 1605,
+     "record_period": "1605",
+     "source_ids": [
+      "midcalder-george-1605-original"
+     ]
+    }
+   ],
+   "identity_selection": {
+    "id": "I-murieston-george-1586-1605",
+    "selected": true,
+    "model": "same_person",
+    "status": "probable",
+    "basis": "The accepted16October combined same-locality/witness identity assessment is retained.",
+    "limitations": "The 1605 witness’s residence and age are unstated, and Muirestoun remains a probable reading/location. Shared holding names do not prove a legal title transfer. Father, uncle, older brother, cousin and neighbour remain genuine alternatives. The 1586 obligation does not establish muster attendance, and neither record states that George was James’s father. The George name and witness role are supporting context, not direct kinship. Andrew Glasgow-3163 remains an unselected uncertain father alternative; his 1597/8 testament names Robert, Marion, Jonet and Isobel, not James. The George comparison supplies a closer holding-and-witness association than the broader Andrew/Calder model, without proving that Andrew could not be James’s father."
+   },
+   "profile_candidates": [
+    {
+     "id": "Glasgow-1099",
+     "status": "possible",
+     "reason": "The merchant was a minor in 1586, with the accepted approximate birth range 1565–1572. If James’s conventional circa-1575 birth were established, that would conflict with his being the merchant’s son. James’s birth is unrecorded: a later birth in the 1580s can fit the 1605 fatherhood and, toward the earlier end of George’s range, ordinary fatherhood in the previous generation. Those are compatibility examples, not new birth estimates. The 1598 marriage-contract comparison does not prove a first marriage or identify James’s mother. No date is altered to make this route fit. George-1099 stays a compatible candidate; there is no merge, no second distinct George son claimed for William, and no automatic transfer of Margaret Herbesoun or a wife as mother. If the two Georges are different men, William’s upstream placement must be reconsidered. The retained George Glascoe-36 and George-3171 comparisons remain open on their actual source limits."
+    }
+   ]
+  },
+  {
+   "id": "record-john-prescott-watchmaker",
+   "name": "John Glasgow, Prescott watchmaker",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1849,
+   "record_period": "1849–1856",
+   "record_place": "Prescott, Canada West",
+   "url": "/people/record-john-prescott-watchmaker.html",
+   "source_ids": [
+    "prescott-will-1849",
+    "prescott-deed-b13"
+   ],
+   "summary": "John Glasgow, Prescott watchmaker with wife Jane in deed B13, is selected as Robert Glasgow-4150’s brother at 98% subjective confidence. Robert’s 1849 will gives brother John one sixth. John and Jane’s 1856 deed transfers an undivided one sixth of the same Dibble Street lots to Samuel, who is another will-named brother. The exact locality, buyer, parcels and fraction identify the grantor strongly; B13 does not itself expressly call John Robert’s brother. John’s birth, death and parents are not named, and his identity with an existing John profile is unresolved. Extend the existing Alexander Glasgow-3904 father hypothesis to John and Mary at 27%, uncertain, conditional on their documented membership in the Prescott sibling family. Thomas-987 and Daniel-3896 already carry this father, and Samuel-4010 and Robert-4150 already have the same selected uncertain hypothesis. Its basis remains the single late descendant tradition naming Alexander as Thomas’s father, with compatible generation and sibling inference. The original will and deeds name no parent. These two extensions supply no independent parent testimony and do not raise the existing estimate; no mother is selected. These are two previously unstructured record accounts recovered from evidence already researched in September, not two newly discovered sources or two proven additional distinct people. John retains six unselected compatible or weak existing-profile comparisons; later residence, spouse or death elsewhere is not by itself an exclusion of a possible migrant. No Mary Black/Glasgow match is established in the bounded local historical catalogue check. Both accounts remain on identity hold before any new WikiTree profile creation. Record dates are not birth dates.",
+   "record_groups": [
+    {
+     "id": "record-john-prescott-watchmaker-will",
+     "first_record_year": 1849,
+     "source_ids": [
+      "prescott-will-1849"
+     ]
+    },
+    {
+     "id": "record-john-prescott-watchmaker-deed",
+     "first_record_year": 1856,
+     "source_ids": [
+      "prescott-deed-b13"
+     ]
+    }
+   ],
+   "identity_selection": {
+    "selected": true,
+    "model": "same_person",
+    "status": "strongly_supported",
+    "id": "record-john-prescott-watchmaker-will-deed-identity",
+    "basis": "John Glasgow, Prescott watchmaker with wife Jane in deed B13, is selected as Robert Glasgow-4150’s brother at 98% subjective confidence. Robert’s 1849 will gives brother John one sixth. John and Jane’s 1856 deed transfers an undivided one sixth of the same Dibble Street lots to Samuel, who is another will-named brother. The exact locality, buyer, parcels and fraction identify the grantor strongly; B13 does not itself expressly call John Robert’s brother. John’s birth, death and parents are not named, and his identity with an existing John profile is unresolved.",
+    "limitations": "Unresolved identity among existing profiles; no parent named by original records. These are two previously unstructured record accounts recovered from evidence already researched in September, not two newly discovered sources or two proven additional distinct people. John retains six unselected compatible or weak existing-profile comparisons; later residence, spouse or death elsewhere is not by itself an exclusion of a possible migrant. No Mary Black/Glasgow match is established in the bounded local historical catalogue check. Both accounts remain on identity hold before any new WikiTree profile creation. Record dates are not birth dates."
+   },
+   "location_region": "canada"
+  },
+  {
+   "id": "record-janet-broun-dalziel-1716",
+   "name": "Janet Broun",
+   "gender": "Female",
+   "publication_status": "approved",
+   "first_record_year": 1716,
+   "record_period": "1716",
+   "record_place": "Dalziel, Lanarkshire, Scotland",
+   "url": "/people/record-janet-broun-dalziel-1716.html",
+   "source_ids": [
+    "dalziel-samuel-janet-banns-1716"
+   ],
+   "summary": "The Findmypast transcript records Samuel Glasgow and Janet Broun, both resident in Dalziel, in banns dated 23 June 1716: OPR 639/1, item 2, p.71. It gives marriage year 1716 but no separate ceremony date, ages, occupations or parents. The transcript was inspected on 18 October 2026; the original register was not inspected. Prefer the 1716 Dalziel groom as Samuel Glasgow-3166, the father named in James’s 1719 Dalziel baptism index. The same full name, exact parish and three-year interval make one household more likely than two contemporaneous Samuel Glasgows. The selected working couple is assessed as probable at 88% subjective confidence, including the groom-to-profile identity. This rates the proposed couple identified by banns, not proof of a completed wedding. The record-defined intended couple is explicit; the link to the later father is inferred, without a residence below parish level or a named parent. Janet is a possible maternal lead for James Glasgow-3523, not his assigned mother: banns alone neither prove a completed marriage nor establish the mother of a later child. Samuel’s own parents remain unknown. The existing James-to-John Glasgow-3094 working father proposal remains possible at 41%; the new banns do not bridge the seventy-year identity gap. All birth/death fields, mothers and existing father grades are preserved. No new paternal component is joined and no certainty upgrade is counted.",
+   "identity_status": "identity_hold",
+   "birth": null,
+   "death": null,
+   "birth_surname": "Unknown",
+   "current_surname": "Broun"
+  },
+  {
+   "id": "record-john-glasco-dublin-student-1800",
+   "name": "John Glascow / Glasco, Trinity student",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1784,
+   "record_period": "1784–1805",
+   "record_place": "Dublin,Ireland",
+   "url": "/people/record-john-glasco-dublin-student-1800.html",
+   "source_ids": [
+    "dublin-alumni-john-1800",
+    "dublin-john-glasco-baptism-1784"
+   ],
+   "summary": "Select Thomas Glasco-144 as the Trinity student John’s probable working father at 63% subjective confidence. The original college entry names father Thomas, described as Artifex (craftsman), and says John was born in Dublin. The preferred existing account is the Dublin Thomas already tentatively identified with the watchmaker active in 1773–1783. The uncommon full name, same city, appropriate adult generation and actual craft occupation together make that account a better fit than name and age alone. A further family clue is the 1784 Dublin baptism of John, son of Thomas Glasco and Eliza Hynes: the 1779 watchmaker’s marriage names Miss Hynes. The directory independently supplies Thomas’s forename and the exact Ormond Quay address of the watchmaker; the bracketed Thomas in the marriage extraction is editorial, not another independent name statement. Prefer the 1784 St Michan’s baptism and the 1800 Trinity student as one John at 72% subjective confidence. Both name John Glasco/Glascow, father Thomas and Dublin; the college age of 16 on 10 June 1800 puts a literal birth window at 11 June 1783–10 June 1784, compatible with a later 17 September 1784 baptism but not a recorded birthday. The Hynes marriage/baptism correspondence and the father’s craft description give the proposed family more specificity than a date-and-name match. The Catholic baptism and scholarship in 1803 leave a material religious-history gap: contemporary accounts describe exclusion of Catholics from scholarships. A baptismal affiliation need not remain unchanged throughout life, but no conversion or mixed-marriage history has been found or inferred. Another John or another Thomas remains possible. Select the record-defined Eliza Hynes as John’s probable mother at 72%, conditional on the preferred baptism-to-student identity. The baptism transcript expressly names her as mother of its John; the college page names no mother. Her identification with the watchmaker’s 1779 Miss Hynes is a further probable comparison, not a recorded marriage for this named Eliza. No marriage to Thomas Glasco-144 is installed, and the Duffy, Catherine and Mary King households retain their own identities and grades. The 63% father estimate assesses the whole link to the modern Thomas-144 account, including its unresolved watchmaker identification; it is lower than confidence that the printed student had a father named Thomas. Thomas-173’s 1760 Sarah/Catherine household, Thomas-143 and an unrepresented namesake remain alternatives. Thomas-173 has no independently recorded trade in the reviewed baptism. The baptism is a Findmypast transcript, not an inspected original; North Anne Street is the church/parish description, not a proved family address. These subjective percentages are not measured frequencies or independent values to multiply. John’s later identity remains on HOLD: John Glasgow-3946, diedThurles 1871 aged 87, and John Glasgow-3751 of the 1820 Abbeville census remain compatible comparisons. No identity merge, live WikiTree edit, exact birth date, father replacement or new connection between existing profile components is claimed.",
+   "identity_status": "identity_hold",
+   "birth": null,
+   "death": null,
+   "birth_surname": "Glasco",
+   "current_surname": "Glasco",
+   "record_groups": [
+    {
+     "id": "record-john-glasco-dublin-student-1800-baptism",
+     "first_record_year": 1784,
+     "source_ids": [
+      "dublin-john-glasco-baptism-1784"
+     ]
+    },
+    {
+     "id": "record-john-glasco-dublin-student-1800-student",
+     "first_record_year": 1800,
+     "source_ids": [
+      "dublin-alumni-john-1800"
+     ]
+    }
+   ],
+   "identity_selection": {
+    "selected": true,
+    "model": "same_person",
+    "status": "probable",
+    "probability_percent": 72,
+    "id": "record-john-glasco-dublin-student-1800-identity",
+    "basis": "Prefer the 1784 St Michan’s baptism and the 1800 Trinity student as one John at 72% subjective confidence. Both name John Glasco/Glascow, father Thomas and Dublin; the college age of 16 on 10 June 1800 puts a literal birth window at 11 June 1783–10 June 1784, compatible with a later 17 September 1784 baptism but not a recorded birthday. The Hynes marriage/baptism correspondence and the father’s craft description give the proposed family more specificity than a date-and-name match. The Catholic baptism and scholarship in 1803 leave a material religious-history gap: contemporary accounts describe exclusion of Catholics from scholarships. A baptismal affiliation need not remain unchanged throughout life, but no conversion or mixed-marriage history has been found or inferred. Another John or another Thomas remains possible.",
+    "limitations": "The 63% father estimate assesses the whole link to the modern Thomas-144 account, including its unresolved watchmaker identification; it is lower than confidence that the printed student had a father named Thomas. Thomas-173’s 1760 Sarah/Catherine household, Thomas-143 and an unrepresented namesake remain alternatives. Thomas-173 has no independently recorded trade in the reviewed baptism. The baptism is a Findmypast transcript, not an inspected original; North Anne Street is the church/parish description, not a proved family address. These subjective percentages are not measured frequencies or independent values to multiply. John’s later identity remains on HOLD: John Glasgow-3946, diedThurles 1871 aged 87, and John Glasgow-3751 of the 1820 Abbeville census remain compatible comparisons. No identity merge, live WikiTree edit, exact birth date, father replacement or new connection between existing profile components is claimed."
+   }
+  },
+  {
+   "id": "record-eliza-hynes-dublin-1784",
+   "name": "Eliza Hynes",
+   "gender": "Female",
+   "publication_status": "approved",
+   "first_record_year": 1784,
+   "record_period": "1784",
+   "record_place": "Dublin,Ireland",
+   "url": "/people/record-eliza-hynes-dublin-1784.html",
+   "source_ids": [
+    "dublin-john-glasco-baptism-1784"
+   ],
+   "summary": "Select the record-defined Eliza Hynes as John’s probable mother at 72%, conditional on the preferred baptism-to-student identity. The baptism transcript expressly names her as mother of its John; the college page names no mother. Her identification with the watchmaker’s 1779 Miss Hynes is a further probable comparison, not a recorded marriage for this named Eliza. No marriage to Thomas Glasco-144 is installed, and the Duffy, Catherine and Mary King households retain their own identities and grades. Prefer the 1784 St Michan’s baptism and the 1800 Trinity student as one John at 72% subjective confidence. Both name John Glasco/Glascow, father Thomas and Dublin; the college age of 16 on 10 June 1800 puts a literal birth window at 11 June 1783–10 June 1784, compatible with a later 17 September 1784 baptism but not a recorded birthday. The Hynes marriage/baptism correspondence and the father’s craft description give the proposed family more specificity than a date-and-name match. The Catholic baptism and scholarship in 1803 leave a material religious-history gap: contemporary accounts describe exclusion of Catholics from scholarships. A baptismal affiliation need not remain unchanged throughout life, but no conversion or mixed-marriage history has been found or inferred. Another John or another Thomas remains possible.",
+   "identity_status": "identity_hold",
+   "birth": null,
+   "death": null,
+   "birth_surname": "Hynes",
+   "current_surname": "Hynes"
+  },
+  {
+   "id": "record-lillias-stewart-govan-1790",
+   "name": "Lillias Stewart",
+   "gender": "Female",
+   "publication_status": "approved",
+   "first_record_year": 1790,
+   "record_period": "1790",
+   "record_place": "Barony and Govan, Lanarkshire, Scotland",
+   "url": "/people/record-lillias-stewart-govan-1790.html",
+   "source_ids": [
+    "govan-samuel-lillias-banns-1790",
+    "govan-james-1790-samuel-stewart"
+   ],
+   "summary": "The Barony banns transcript names Samuel Glasgow and Lillias Stewart on 24 February 1790, OPR 622/7, item 1, p 42, register 1778–1819. It gives marriage year 1790 but no separate wedding date, ages, parents, occupation or residence field. The transcript was inspected on 21 October 2026; the original register was not inspected. Select the record-defined Lillias Stewart as the probable mother of James Glasgow-1483 at 86% subjective confidence. The 1790 Govan baptism explicitly names Samuel Glasgow and Lilias Stewart; the independently recorded Barony banns name that same distinctive full parent pair shortly before either disputed baptism date. This supports one local household across the two registers. James’s adult account has a Govan nailer burial in 1833, aged 42, and children Samuel and Lillias with Jean Cunningham. Parish, approximate age and the paired family names favour identification with the 1790 child. The granddaughter’s Lillias name is supporting naming evidence, not proof. The 86% assesses the complete maternity proposition for the adult James, including the child-to-adult identity. It is not the near-certain named maternal role for the indexed 1790 child alone. The baptism dates 22 March and 25 April remain unresolved versions of one underlying event; no original was inspected. The banns identify neither man as a nailer. James’s burial age suggests about 1790–1791 and is not an exact match to the indexed child. A different James or Samuel remains possible. No birth, death, parents or childhood identity is assigned to Lillias from the contributed 1766 estimate.",
+   "identity_status": "identity_hold",
+   "birth": null,
+   "death": null,
+   "birth_surname": "Unknown",
+   "current_surname": "Stewart"
+  },
+  {
+   "id": "record-rev-samuel-stamford",
+   "name": "Rev. Samuel Glasgow of Stamford",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1887,
+   "record_period": "Settlement before 1812 reported in 1887; father of William, c 1826",
+   "record_place": "Stamford Township, Upper Canada",
+   "url": "/people/record-rev-samuel-stamford.html",
+   "source_ids": [
+    "held-welland-1887-sinclair-family"
+   ],
+   "summary": "The visually checked 1887 Welland history, printed p.559 (IA leaf 573), identifies Sinclair Holden Glasgow as William’s son, names William’s wife Mary Elizabeth Lundy, describes William’s Stamford farm, Norfolk interval and justice-of-the-peace office, and explicitly calls Rev. Samuel Glasgow Sinclair’s paternal grandfather. These linked family details identify the William represented by Glasgow-958 and support Samuel as his father. William was reported alive, aged 61, when the account appeared. 95% concerns William’s father as the Samuel named in this specific family account. It does not identify the minister with an existing numbered Samuel profile, validate the reported ministry/Irish migration from independent records, or prove the city-name and Douglas romance printed beside it. The compatible Niagara farmer in LAC MG24-I39 is an unselected identity comparison: the eight-page transcripts and the underlying war-loss claim were not inspected. Samuel’s wife and parents remain unknown. No live WikiTree save or new profile creation."
+  },
+  {
+   "id": "record-thomas-glasgo-campbell-1877",
+   "name": "Thomas, indexed as Glasgo",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1877,
+   "record_period": "Named as father in1877 death entry; lifetime dates unknown",
+   "record_place": "Campbell County, Virginia (child’s death record)",
+   "url": "/people/record-thomas-glasgo-campbell-1877.html",
+   "source_ids": [
+    "fs-joseph-glasgo-campbell-death-1877"
+   ],
+   "summary": "Thomas is the probable working father of Roanoke Joseph Glasgow-2573 at74%. The inspected 1877 Campbell original explicitly names Thomas and Rose Glasgo as parents of Jos. Glasgo and records J. Glasgo, Son, as informant. The 1866 cohabitation-register-derived account identifies Joe, Lucy Gilbert and nine children. The younger Joseph’s held 1878 marriage and 1880/1900 Campbell households supply a plausible family continuation, supporting the existing identification of the elder Joseph’s Campbell death. Its conflicting birthplace, age and Unmarried entry remain unresolved. Parent names already appeared in the biography; this is a qualified structured father selection, not newly discovered names or a merger of existing branches. 74% rates the full proposition that the Roanoke family’s Joseph had the Thomas named in this particular Campbell death entry as father. The indexed father role is explicit; the match of the deceased to the Roanoke man is inferred. Thomas’s identity remains on HOLD, with no birth/death dates or birthplace assigned and no WikiTree creation/save authorized by this local selection."
+  },
+  {
+   "id": "record-william-glasgow-cecil-1777-son",
+   "name": "William Glasgow, son of William",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1777,
+   "record_period": "1777, probably 1789–1804",
+   "record_place": "Cecil County, Maryland, United States",
+   "url": "/people/record-william-glasgow-cecil-1777-son.html",
+   "source_ids": [
+    "cecil-william-glasgow-will-1777",
+    "cecil-robert-glasgow-vendue-1789",
+    "cecil-robert-glasgow-account-1791",
+    "cecil-joshua-hartshorn-will-1804"
+   ],
+   "summary": "William shared the residue with the youngest brother, Jonathan. The two names recur together in Robert’s estate and Joshua Hartshorn’s will. A William among the children of James and Ann belongs to a separate family.",
+   "location_region": "america"
+  },
+  {
+   "id": "record-william-glasgow-cecil-1780",
+   "name": "William Glasgow, son of James",
+   "gender": "Male",
+   "publication_status": "approved",
+   "first_record_year": 1780,
+   "record_period": "1780–1782, deceased by 1789",
+   "record_place": "Cecil County, Maryland, United States",
+   "url": "/people/record-william-glasgow-cecil-1780.html",
+   "source_ids": [
+    "cecil-ezekiel-glasgow-will-1780",
+    "cecil-adam-glasgow-will-1782",
+    "cecil-james-glasgow-account-1789"
+   ],
+   "summary": "Ezekiel and Adam name William as their brother. The account for James records a funeral for his son William and a payment involving James’s role as executor of William’s estate. This William belongs with James and Ann.",
+   "location_region": "america"
+  },
+  {
+   "id": "record-andrew-martain-kilwinning-1728",
+   "name": "Andrew Martain",
+   "gender": "Male",
+   "first_record_year": 1728,
+   "record_period": "June 1728",
+   "record_place": "Kilwinning, Ayrshire, Scotland",
+   "source_ids": [
+    "fmp-record-scot-opr-mar-1143859-1",
+    "fmp-record-r-694399310-1"
+   ],
+   "summary": "The groom was George Glasgow. Both Findmypast entries for his marriage name Margaret Martain’s father Andrew. Andrew’s occupation, dates, spouse and title remain open. The man born in June 1712 was too young to be the bride’s father. Check the preacher’s 1730 testament and the Kilwinning register before choosing an Ashinyards identity.",
+   "publication_status": "approved",
+   "url": "/people/record-andrew-martain-kilwinning-1728.html"
+  },
+  {
+   "id": "record-eliza-schaeffer-baltimore-1807",
+   "name": "Eliza Schaeffer",
+   "gender": "Female",
+   "record_period": "June 1807 to November 1823",
+   "first_record_year": 1807,
+   "record_place": "Baltimore, Maryland, United States",
+   "source_ids": [
+    "baltimore-glasgow-schaeffer-1807",
+    "baltimore-james-eliza-1807-federal",
+    "baltimore-james-eliza-1807-american",
+    "harford-doctor-james-glasgow-will-1823",
+    "harford-glasgow-pannell-suit-1840",
+    "harford-pannell-glasgow-1841",
+    "harford-james-pannell-will-1854",
+    "harford-susan-pannell-will-1862"
+   ],
+   "summary": "The Baltimore licence and wedding notices identify the doctor’s bride. Elizabeth administered his will as widow. The two Schaeffer weddings, reciprocal family names and later property dealings support the identification. Her parents, exact relationship to Susan Pannell and death date remain open.",
+   "publication_status": "approved",
+   "url": "/people/record-eliza-schaeffer-baltimore-1807.html"
+  },
+  {
+   "id": "record-thomas-archer-harford-1844",
+   "name": "Thomas Archer",
+   "gender": "Male",
+   "record_period": "1841 to 1870",
+   "first_record_year": 1841,
+   "record_place": "Churchville, Harford County, Maryland, United States",
+   "source_ids": [
+    "harford-archer-glasgow-licence-1841",
+    "harford-archer-glasgow-1844",
+    "harford-paradice-glasgow-title-1844",
+    "churchville-glasgow-archer-elders",
+    "harford-thomas-archer-1870",
+    "harford-susanna-archer-1887",
+    "harford-susanna-archer-notice-1888",
+    "harford-thomas-archer-notice-1870",
+    "harford-archer-glasgow-census-1850",
+    "harford-thomas-archer-census-1860"
+   ],
+   "summary": "The 1841 licence and 1844 conveyance identify Thomas as Susanna’s husband. The Churchville list and the two wills identify their son R. Harris Archer.",
+   "publication_status": "approved",
+   "url": "/people/record-thomas-archer-harford-1844.html"
+  },
+  {
+   "id": "record-theresa-gough-harford-1887",
+   "name": "Helen Theresa Gough",
+   "gender": "Female",
+   "record_period": "1852 to 1887",
+   "first_record_year": 1852,
+   "record_place": "Harford County, Maryland, United States",
+   "source_ids": [
+    "harford-james-glasgow-helen-gough-licence-1852",
+    "harford-glasgow-charles-gough-1870",
+    "harford-glasgow-neilson-1872",
+    "harford-glasgow-southampton-farm-1870",
+    "harford-janney-glasgow-1880",
+    "baltimore-theresa-glasgow-death-1887",
+    "harford-theresa-glasgow-gough-1887",
+    "harford-james-glasgow-notice-1887",
+    "churchville-glasgow-graves-2019"
+   ],
+   "summary": "Helen in the marriage licence, Helen T. and H. Theresa in the deed index, Theresa G. in the Baltimore death return. The 1887 notice names husband James Glasgow and father Harry D. Gough.",
+   "publication_status": "approved",
+   "url": "/people/record-theresa-gough-harford-1887.html"
+  },
+  {
+   "id": "record-harry-dorsey-gough-harford-1867",
+   "name": "Harry Dorsey Gough",
+   "gender": "Male",
+   "record_period": "1862 to 1867",
+   "first_record_year": 1862,
+   "record_place": "Harford County, Maryland, United States",
+   "source_ids": [
+    "harford-harry-d-gough-obituary-1867",
+    "rock-spring-gough-burials-1867",
+    "harford-theresa-glasgow-gough-1887",
+    "harford-glasgow-southampton-farm-1870",
+    "harford-glasgow-charles-gough-1870"
+   ],
+   "summary": "Harry D. Gough, former clerk of Harford County Court, died at his son-in-law Richard E. Bouldin’s home near Bel Air on 2 December 1867. The notice for his daughter Theresa Glasgow also names her sister Mrs Bouldin. The Rock Spring entry gives Dorsey in full.",
+   "publication_status": "approved",
+   "url": "/people/record-harry-dorsey-gough-harford-1867.html"
+  },
+  {
+   "id": "record-mary-femalman-glasgow-beccaria",
+   "name": "Mary Femalman",
+   "gender": "Female",
+   "record_period": "1850 to 1893",
+   "first_record_year": 1850,
+   "record_place": "Beccaria Township, Clearfield County, Pennsylvania, United States",
+   "source_ids": [
+    "clearfield-beccaria-glasgo-household-1850",
+    "gulich-andrew-glasgow-and-mary-1860",
+    "gulich-andrew-glasgow-mother-1880",
+    "clearfield-andrew-glasgow-parents-1898"
+   ],
+   "summary": "The Mary of William Glasgo’s household in Beccaria lived with Andrew in Gulich. The 1880 census calls her his mother. The 1898 account gives her surname as Femalman. Its spelling and her reported death in 1893 need independent verification.",
+   "publication_status": "approved",
+   "url": "/people/record-mary-femalman-glasgow-beccaria.html"
+  },
+  {
+   "id": "record-isabella-kinney-glasgow-logan",
+   "name": "Isabella Kinney",
+   "gender": "Female",
+   "record_period": "1850 to 1866",
+   "first_record_year": 1850,
+   "record_place": "Blair County, Pennsylvania, United States",
+   "source_ids": [
+    "antis-richard-isabella-1850",
+    "logan-joseph-isabel-glasgow-1860",
+    "blair-kinney-glasgow-spring-1866"
+   ],
+   "summary": "Isabella was Richard Glasgow’s third wife and the mother of his son Richard Taylor. The 1866 litigation names her as Isabella Kinney. Kinney is a name used in the case. Her birth surname remains open.",
+   "publication_status": "approved",
+   "url": "/people/record-isabella-kinney-glasgow-logan.html"
+  },
+  {
+   "id": "record-richard-taylor-glasgow-logan",
+   "name": "Richard Taylor Glasgow",
+   "gender": "Male",
+   "record_period": "1850 to 1866",
+   "first_record_year": 1850,
+   "record_place": "Blair County, Pennsylvania, United States",
+   "source_ids": [
+    "antis-richard-isabella-1850",
+    "logan-joseph-isabel-glasgow-1860",
+    "blair-kinney-glasgow-spring-1866"
+   ],
+   "summary": "The son of Richard and Isabella appears aged 16 in Antis and 27 next door to Joseph in Logan. A case reported in 1866 identifies the two men as half-brothers. He was an uncle of the younger Richard Taylor who married Sophia Hunter.",
+   "publication_status": "approved",
+   "url": "/people/record-richard-taylor-glasgow-logan.html"
+  },
+  {
+   "id": "record-joseph-glasgow-tailor-mcveytown",
+   "name": "Joseph Glasgow",
+   "gender": "Male",
+   "record_period": "1860 to 1880",
+   "first_record_year": 1860,
+   "record_place": "McVeytown, Mifflin County, Pennsylvania, United States",
+   "source_ids": [
+    "mcveytown-tailor-glasgow-1860",
+    "altoona-houck-tailor-1880",
+    "altoona-george-jennie-houck-1870",
+    "logan-joseph-isabel-glasgow-1860"
+   ],
+   "summary": "A tailor in McVeytown in 1860, Joseph was living with George and Jennie Houck as a widowed father-in-law in 1880. A different Joseph farmed in Logan at the same time. Their daughters of similar names and ages complicate identification.",
+   "publication_status": "approved",
+   "url": "/people/record-joseph-glasgow-tailor-mcveytown.html"
+  },
+  {
+   "id": "record-margaret-glasgow-mcveytown",
+   "name": "Margaret Glasgow",
+   "gender": "Female",
+   "record_period": "1860",
+   "first_record_year": 1860,
+   "record_place": "McVeytown, Mifflin County, Pennsylvania, United States",
+   "source_ids": [
+    "mcveytown-tailor-glasgow-1860",
+    "altoona-houck-tailor-1880"
+   ],
+   "summary": "Margaret, aged 29 in 1860, lived with the tailor Joseph Glasgow and two young girls in McVeytown. She was probably their mother. Glasgow is her household surname. The census does not supply her maiden name, and Joseph was a widower by 1880.",
+   "publication_status": "approved",
+   "url": "/people/record-margaret-glasgow-mcveytown.html"
+  },
+  {
+   "id": "record-b-f-wilson-van-wert",
+   "name": "B. F. Wilson",
+   "gender": "Male",
+   "record_period": "1891 to 1895",
+   "first_record_year": 1891,
+   "record_place": "Decatur County, Iowa, United States",
+   "source_ids": [
+    "decatur-wilson-smith-no-2321-1891",
+    "richland-benjamin-susanna-wilson-1895",
+    "decatur-wilson-fullerton-no-2996-1895",
+    "decatur-wilson-williams-no-3485-1898",
+    "long-creek-margaret-glascoe-1925"
+   ],
+   "summary": "The groom who married Susanah Smith in Decatur County is probably the Benjamin in the Richland Township census with Susanna. The family names and an affidavit suggest he was a brother of John and Erastus. The middle initial of his mother and the state of his birth need checking.",
+   "publication_status": "approved",
+   "url": "/people/record-b-f-wilson-van-wert.html"
+  }
+ ],
+ "chronology": [
+  {
+   "id": "Glasgow-3023",
+   "publication_status": "approved",
+   "source_ids": [
+    "alan-glasgw-remission-1494-95",
+    "jedword-ayre-compositions-1495"
+   ],
+   "year": 1495,
+   "year_basis": "dated evidence",
+   "year_status": "court date",
+   "birth_year": null,
+   "death_year": null,
+   "tree_display": {
+    "born": null,
+    "died": null,
+    "deathplace": "",
+    "deathLocationRegion": "other",
+    "year": 1495,
+    "birthDisplay": "Born before 26 February 1495",
+    "deathDisplay": "Died before 26 February 1495",
+    "lifeLabel": "Died before 26 February 1495, age unknown",
+    "bornApprox": false,
+    "birthplace": ""
+   },
+   "reason": "The treasurer dates the opening at Jedburgh to 25 February. The remission on 26 February 1495 concerns a killing that had already taken place. No age, birthplace or place of death is recorded."
+  },
+  {
+   "id": "Glasgow-3178",
+   "publication_status": "approved",
+   "source_ids": [
+    "agnes-stevenston-sasine-1601",
+    "agnes-stevenston-probate-1628",
+    "agnes-glasgow-logane-reported-death-1627"
+   ],
+   "assessment_id": "chronology-agnes-stevenston-20261016",
+   "reviewed": "2026-12-27",
+   "year": 1601,
+   "year_basis": "dated evidence",
+   "year_status": "probable record identity; not birth",
+   "first_record_year": 1601,
+   "birth_year": null,
+   "death_year": 1627,
+   "reason": "Agnes’s captured WikiTree birth field is blank. The public c.1610 display was an unsupported inherited estimate and cannot date a woman probably already married in 1601. Her actual birth remains unknown. “Before 1601” is a conditional outer boundary from the probable sasine identity. The parish author reports 1627 from a commissary record for Agnes with the same husband, occupation and parish. The manuscript death clause has not been read. Her registration on 4 March 1628 supplies a firm upper limit. Her place of death is inferred from residence.",
+   "vitals": {
+    "birth": {
+     "date": "before 1601",
+     "place": null,
+     "status": "uncertain",
+     "qualifier": "Conditional boundary from probable identity with the married woman in the 1601 sasine index; actual birth unknown.",
+     "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3Q-47SZ-P?view=fullText&keywords=GLASGOW&searchForm=advanced&lang=en&groupId=M9QN-ZXH"
+    },
+    "death": {
+     "date": "1627",
+     "display_date": "Probably 1627",
+     "place": "Stevenston, Ayrshire, Scotland",
+     "status": "uncertain",
+     "place_status": "uncertain",
+     "qualifier": "The parish author reports 1627 from a commissary record for Agnes with the same husband, occupation and parish. The manuscript death clause has not been read. Her registration on 4 March 1628 supplies a firm upper limit. Her place of death is inferred from residence.",
+     "source_url": "https://archive.org/details/b21365805_0005/page/453/mode/1up",
+     "source_ids": [
+      "agnes-stevenston-probate-1628",
+      "agnes-glasgow-logane-reported-death-1627"
+     ],
+     "source_level": "Published parish account and testament indexes"
+    }
+   },
+   "tree_display": {
+    "born": null,
+    "died": null,
+    "year": 1601,
+    "birthDisplay": "Unknown; probably married by 1601",
+    "deathDisplay": "Probably 1627",
+    "deathplace": "Stevenston, Ayrshire, Scotland (inferred)",
+    "deathLocationRegion": "scotland",
+    "lifeLabel": "Recorded by 1601 (probable), died probably in 1627"
+   },
+   "catalogue_projection": {
+    "birth": "Unknown; married by 1601 (probable)",
+    "birth_year": null,
+    "birth_note": "Actual birth unknown. Conditional before-1601 boundary from a probable sasine identity; the record gives no age or marriage date.",
+    "death": "Probably 1627",
+    "death_year": 1627,
+    "death_location": "Stevenston, Ayrshire, Scotland (inferred)",
+    "date_years": [
+     1601,
+     1627,
+     1628
+    ],
+    "locations": [
+     "Milneburne, Stevenston, Ayrshire, Scotland",
+     "Stevenston, Ayrshire, Scotland"
+    ],
+    "location_aliases": [
+     "Milne-burne",
+     "Stenstoun",
+     "Stevinstoune"
+    ],
+    "location_groups": [
+     {
+      "id": "",
+      "country": "Scotland",
+      "area": "Ayrshire",
+      "locality": "Stevenston"
+     }
+    ],
+    "estimated_location": true,
+    "field_statuses": {
+     "birth": "uncertain",
+     "death": "uncertain",
+     "death_location": "uncertain"
+    }
+   }
+  },
+  {
+   "id": "Glasgow-4152",
+   "publication_status": "approved",
+   "source_ids": [
+    "saltcoats-john-testament-1637"
+   ],
+   "assessment_id": "chronology-saltcoats-john-20261016",
+   "reviewed": "2026-10-16",
+   "year": 1636,
+   "year_basis": "death",
+   "year_status": "documented month; not birth",
+   "first_record_year": 1637,
+   "birth_year": null,
+   "death_year": 1636,
+   "reason": "The original testament review establishes December 1636 death and April 1637 administration. The captured c.1600 birth is an unsupported creation estimate: age is not stated. Saltcoats is residence; its use as birthplace or death place remains an uncertain inference. No birth is invented to fit a proposed father.",
+   "vitals": {
+    "birth": {
+     "date": null,
+     "display_date": "Unknown",
+     "place": "Saltcoats, Ayrshire, Scotland",
+     "status": "unknown",
+     "place_status": "uncertain",
+     "qualifier": "Birth date unknown; former c.1600 creation estimate retained in the import. Birthplace inferred solely from residence."
+    },
+    "death": {
+     "date": "1636-12",
+     "display_date": "December 1636",
+     "place": "Saltcoats, Ayrshire, Scotland",
+     "status": "certain",
+     "place_status": "uncertain",
+     "qualifier": "Death month stated in the testament; locality inferred from residence.",
+     "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
+    }
+   },
+   "tree_display": {
+    "born": null,
+    "died": 1636,
+    "year": 1636,
+    "birthDisplay": "Unknown",
+    "deathDisplay": "December 1636",
+    "lifeLabel": "Birth unknown; died December 1636",
+    "deathplace": "Saltcoats, Ayrshire, Scotland (inferred)",
+    "deathLocationRegion": "scotland"
+   },
+   "catalogue_projection": {
+    "birth": "Unknown",
+    "birth_year": null,
+    "birth_note": "Age not stated; c.1600 was a creation estimate.",
+    "birth_location": "Saltcoats, Ayrshire, Scotland (inferred)",
+    "birth_location_note": "Residence, not a stated birthplace.",
+    "death": "December 1636",
+    "death_year": 1636,
+    "death_location": "Saltcoats, Ayrshire, Scotland (inferred)",
+    "date_years": [
+     1636,
+     1637
+    ],
+    "locations": [
+     "Saltcoats, Ardrossan, Ayrshire, Scotland"
+    ],
+    "location_aliases": [
+     "Saltcoittis",
+     "Ardrossan"
+    ],
+    "location_groups": [
+     {
+      "id": "",
+      "country": "Scotland",
+      "area": "Ayrshire",
+      "locality": "Saltcoats"
+     }
+    ],
+    "estimated_location": true,
+    "field_statuses": {
+     "birth": "unknown",
+     "birth_location": "uncertain",
+     "death": "certain",
+     "death_location": "uncertain"
+    }
+   }
+  },
+  {
+   "id": "Glasgow-3910",
+   "publication_status": "approved",
+   "source_ids": [
+    "quothquan-james-court-1612",
+    "quothquan-james-testament-1624"
+   ],
+   "assessment_id": "chronology-quothquan-james-20261016",
+   "reviewed": "2026-10-16",
+   "year": 1595,
+   "year_basis": "conditional adult-role estimate",
+   "year_status": "estimated bound; not a recorded birth",
+   "birth_year": 1595,
+   "death_year": 1624,
+   "first_record_year": 1612,
+   "reason": "The circa-1605 birth estimate is replaced locally by an explicitly conditional adult-role estimate, before 1595: this assumes an age of at least 18 at the 1612 hearing and the preferred same-weaver identification. Neither the record nor the profile supplies a real age, so this is not a recorded birthday or a hard biological exclusion. The 1607–1608 acts concern the earlier dispute, not a newly established birth or exact adult-age observation. The 26 July 1624 date is a testament confirmation, so death is shown as before that date and its place is left unresolved; Quothquan is the stated residence. Imported profile values remain in the comparison and the earlier biography is retained as history.",
+   "vitals": {
+    "birth": {
+     "date": "before 1595",
+     "place": "Scotland",
+     "status": "estimated",
+     "qualifier": "Conditional age-18 estimate from the preferred 1612 weaver identity; actual birth and birthplace unknown. Scotland is an inherited broad place estimate.",
+     "source_url": "https://books.google.co.uk/books?id=aKv-R5x90uwC&pg=PA342"
+    },
+    "death": {
+     "date": "before 1624-07-26",
+     "display_date": "Dead by 26 July 1624",
+     "place": null,
+     "status": "before",
+     "qualifier": "Testament confirmation, not an exact death date; Quothquan is residence, not a stated death place.",
+     "source_url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50"
+    }
+   },
+   "catalogue_projection": {
+    "birth": "Before 1595 (estimated adult bound)",
+    "birth_year": 1595,
+    "birth_note": "Assumes at least 18 at the 1612 hearing and the preferred same-weaver identity; no recorded age or birth.",
+    "death": "Dead by 26 July 1624",
+    "death_year": 1624,
+    "death_location": "",
+    "date_years": [
+     1595,
+     1624
+    ],
+    "field_statuses": {
+     "birth": "estimated",
+     "death": "before",
+     "death_location": "unassessed"
+    }
+   },
+   "tree_display": {
+    "born": 1595,
+    "died": 1624,
+    "year": 1595,
+    "birthDisplay": "Before 1595 (estimated adult bound)",
+    "deathDisplay": "Dead by 26 July 1624",
+    "deathplace": "",
+    "deathLocationRegion": "other",
+    "lifeLabel": "Recorded adult 1612; dead by July 1624"
+   }
+  },
+  {
+   "id": "Glasgow-3186",
+   "publication_status": "approved",
+   "source_ids": [
+    "south-leith-margaret-lyell-marriage-1633"
+   ],
+   "assessment_id": "chronology-leith-margaret-20261016",
+   "reviewed": "2026-10-16",
+   "year": 1610,
+   "year_basis": "inherited birth estimate; no age stated",
+   "year_status": "estimated",
+   "birth_year": 1610,
+   "first_record_year": 1633,
+   "reason": "Margaret’s copied source string records the 28 November 1633 South Leith marriage, OPR 692/2, 90/264, FR3038. Its truncated surname string ASGOWE is retained in the profile comparison, not silently expanded as an original-image reading. The old exact-looking birth year is displayed as circa 1610, an inherited estimate with no age record. South Leith is the marriage place, not an evidenced death place; death date and place remain unknown. Matthew’s before-1650 birth remains uncertain, and his inherited Stevenson birthplace is not proved by the Stevenston residence. The 24 April 1665 date belongs to Jonet Cowan’s testament-index entry, not Matthew’s birth, marriage or death. No original source was newly inspected.",
+   "vitals": {
+    "birth": {
+     "date": "about 1610",
+     "place": null,
+     "status": "estimated",
+     "qualifier": "Inherited estimate only; the 1633 marriage citation states no age or parent.",
+     "source_url": "https://www.wikitree.com/wiki/Glasgow-3186"
+    },
+    "death": {
+     "date": null,
+     "place": null,
+     "status": "unknown",
+     "qualifier": "South Leith is the marriage place, not an evidenced death place.",
+     "source_url": "https://www.wikitree.com/wiki/Glasgow-3186"
+    }
+   },
+   "catalogue_projection": {
+    "birth": "c. 1610",
+    "birth_year": 1610,
+    "birth_note": "Inherited estimate; no birth or age record.",
+    "death": "",
+    "death_year": null,
+    "death_location": "",
+    "date_years": [
+     1610,
+     1633
+    ],
+    "field_statuses": {
+     "birth": "estimated",
+     "death": "unassessed",
+     "death_location": "unassessed"
+    }
+   },
+   "tree_display": {
+    "born": 1610,
+    "year": 1610,
+    "birthDisplay": "c. 1610 (inherited estimate)",
+    "deathDisplay": "Unknown",
+    "deathplace": "",
+    "deathLocationRegion": "other",
+    "lifeLabel": "South Leith marriage 1633; birth and death unknown"
+   }
+  },
+  {
+   "id": "Glasco-146",
+   "publication_status": "approved",
+   "source_ids": [
+    "dublin-philip-christchurch-watchmaker-1752",
+    "dublin-elder-philip-death-1772"
+   ],
+   "assessment_id": "chronology-dublin-philip-20261016",
+   "reviewed": "2026-10-16",
+   "year": 1715,
+   "year_basis": "inherited birth estimate",
+   "year_status": "estimated",
+   "birth_year": 1715,
+   "death_year": 1772,
+   "first_record_year": 1750,
+   "reason": "The Dublin records name no Scottish parents, birthplace or apprenticeship, so the Scottish child and elder watchmaker may be different men. The fresh Glasco-146 biography itself mixes the 1752 watchmaker with junior notices of 1765,1768 and 1770. Its c.1715 birth and the c.1740 birth of Glasco-147 are tree estimates, not evidence selecting a generation. If Glasco-146 instead represents the junior, the elder Philip is an alternative father-generation placement and the Thomas link would need revision; no competing father is attached alongside it. The elder placement is a preferred working interpretation of the profile’s trade/address and family structure, not a claim that every event in that biography belongs to him. The junior’s 1765 unnamed-wife death,1768 Teresa Plunkett marriage and reported 1770 death remain with the younger documentary account Glasgow-3932. Glasco-147 is a strongly supported duplicate account of that younger man, but its quoted 1772 younger/inventory wording was not independently rechecked here and establishes neither the estimated birth nor a newly verified father clause; a grant date is not a death date. No merge, spouse transfer or new child attachment follows. Catherine Mangan is called Glasco-146’s mother in its prose but spouse in its structured family; the 1750 report describes the elder’s bride only as the widow Mangan, and the 1760 report gives no forename. Neither record proves maternity. Preserve the existing Mangan/Braccan and younger-parent fields as qualified leads; do not add a mother for Glasco-146. The father Thomas is common to the retained 1711 child records, while the 3 June Uphall versus 21 October Linlithgow Philip entries and their maternal readings remain unreconciled; Jean Duncan is not transferred as Glasco-146’s mother. The 1777 probate/court occurrence does not establish survival after 1772. The local elder account uses 1772 as an uncertain death year through the selected identity, retaining the old after 1772 value and all junior events in the comparison.",
+   "vitals": {
+    "death": {
+     "date": "1772",
+     "place": "Dublin, Ireland",
+     "status": "uncertain",
+     "qualifier": "Reported elder watchmaker death; identification with this account remains selected uncertain. The 1777 probate occurrence does not establish survival.",
+     "source_url": "https://www.wikitree.com/wiki/Glasgow-1241"
+    }
+   },
+   "catalogue_projection": {
+    "death": "1772 (elder identity uncertain)",
+    "death_year": 1772,
+    "death_location": "Dublin, Ireland",
+    "field_statuses": {
+     "death": "uncertain",
+     "death_location": "uncertain"
+    }
+   },
+   "tree_display": {
+    "died": 1772,
+    "deathDisplay": "1772 (elder identity uncertain)",
+    "deathplace": "Dublin, Ireland",
+    "lifeLabel": "Selected elder watchmaker account; Scottish identity uncertain"
+   }
+  },
+  {
+   "id": "Hartshorne-320",
+   "publication_status": "approved",
+   "source_ids": [
+    "cecil-glasgow-probate-family-msa-17195"
+   ],
+   "assessment_id": "chronology-ann-hartshorne-20261016",
+   "reviewed": "2026-10-16",
+   "birth_year": null,
+   "reason": "The former local circa 1766 birth for Hartshorne-320 was generated as 18 years before her 1784 death, as the imported record’s own note explains. It was not a birth date supplied by the captured profile, which leaves the date empty. It also conflicts with the existing mid-century children and the Cecil probate-family account. The local birth display is corrected to Unknown, retaining the old derived value in the imported comparison. No replacement birth year is invented; Cecil County remains her inherited, uncertain birthplace. This correction is separate from the new parent hypothesis and does not prove Robert’s maternity.",
+   "vitals": {
+    "birth": {
+     "date": null,
+     "display_date": "Unknown",
+     "place": "Cecil County, Maryland",
+     "status": "unknown",
+     "place_status": "uncertain",
+     "qualifier": "The former local circa 1766 birth for Hartshorne-320 was generated as 18 years before her 1784 death, as the imported record’s own note explains. It was not a birth date supplied by the captured profile, which leaves the date empty. It also conflicts with the existing mid-century children and the Cecil probate-family account. The local birth display is corrected to Unknown, retaining the old derived value in the imported comparison. No replacement birth year is invented; Cecil County remains her inherited, uncertain birthplace. This correction is separate from the new parent hypothesis and does not prove Robert’s maternity.",
+     "source_url": "https://www.wikitree.com/wiki/Hartshorne-320"
+    }
+   },
+   "tree_display": {
+    "born": null,
+    "birthDisplay": "Unknown",
+    "bornApprox": false
+   },
+   "catalogue_projection": {
+    "birth": "Unknown",
+    "birth_year": null,
+    "birth_note": "The former local circa 1766 birth for Hartshorne-320 was generated as 18 years before her 1784 death, as the imported record’s own note explains. It was not a birth date supplied by the captured profile, which leaves the date empty. It also conflicts with the existing mid-century children and the Cecil probate-family account. The local birth display is corrected to Unknown, retaining the old derived value in the imported comparison. No replacement birth year is invented; Cecil County remains her inherited, uncertain birthplace. This correction is separate from the new parent hypothesis and does not prove Robert’s maternity.",
+    "date_years": [
+     1784
+    ],
+    "field_statuses": {
+     "birth": "unknown",
+     "birth_location": "uncertain",
+     "death": "unmarked"
+    }
+   }
+  },
+  {
+   "id": "Glasgow-1098",
+   "publication_status": "approved",
+   "assessment_id": "chronology-william-saltmarket-20261016",
+   "reviewed": "2026-10-16",
+   "source_ids": [
+    "saltmarket-john-tenement-1527-1553",
+    "glasgow-protocol-1196-1534"
+   ],
+   "birth_year": null,
+   "year": 1529,
+   "year_basis": "first record in matched property title",
+   "year_status": "record date; title identity reconstructed",
+   "first_record_year": 1529,
+   "reason": "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
+   "vitals": {
+    "birth": {
+     "date": null,
+     "display_date": "Unknown",
+     "place": null,
+     "status": "unknown",
+     "place_status": "unknown",
+     "qualifier": "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
+     "source_url": "https://www.wikitree.com/wiki/Glasgow-1098"
+    }
+   },
+   "tree_display": {
+    "born": null,
+    "birthDisplay": "Unknown",
+    "bornApprox": false,
+    "birthplace": null,
+    "deathplace": null,
+    "year": 1529
+   },
+   "catalogue_projection": {
+    "birth": "Unknown",
+    "birth_year": null,
+    "birth_note": "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
+    "birth_location": "",
+    "birth_location_note": "No birthplace recorded in the captured profile or inspected title records.",
+    "death_location": "",
+    "date_years": [
+     1536
+    ],
+    "field_statuses": {
+     "birth": "unknown",
+     "birth_location": "unknown",
+     "death": "before",
+     "death_location": "unknown"
+    }
+   }
+  },
+  {
+   "id": "Glasgow-3001",
+   "publication_status": "approved",
+   "assessment_id": "chronology-killybegs-james-20261017",
+   "reviewed": "2026-10-17",
+   "source_ids": [
+    "killybegs-james-collector-balance-1728"
+   ],
+   "birth_year": null,
+   "year": 1728,
+   "year_basis": "retrospective account reference",
+   "year_status": "account reference; birth unknown",
+   "first_record_year": 1728,
+   "reason": "Replace the unsupported circa-1650 birth display with Unknown. Use 1728 only as the retrospective account-reference year for research grouping, with birth year unknown. The unlabelled year column does not supply an age or a firm birth boundary; birth could have been substantially earlier. Scotland remains an inherited uncertain birthplace claim; no Irish birthplace is substituted. This correction is independent of the proposed father: the same chronology applies if Thomas is rejected. The old circa-1650 value remains in the imported/current-profile comparison, and all live WikiTree fields are unchanged.",
+   "vitals": {
+    "birth": {
+     "date": null,
+     "display_date": "Unknown",
+     "place": "Scotland",
+     "status": "unknown",
+     "place_status": "uncertain",
+     "qualifier": "No age or birth supplied; c.1650 was an unsupported imported estimate. Scotland is an inherited unproved origin. The unlabelled 1728 column is an account reference, not a birthday.",
+     "source_url": "https://archive.org/details/parliamentarypa27commgoog/page/n219/mode/1up"
+    }
+   },
+   "tree_display": {
+    "born": null,
+    "year": 1728,
+    "birthDisplay": "Unknown",
+    "lifeLabel": "Birth unknown; collector balance referenced under 1728"
+   },
+   "catalogue_projection": {
+    "birth": "Unknown",
+    "birth_year": null,
+    "birth_note": "No birth or age supplied. The former c.1650 estimate is retained in the import; 1728 is a retrospective account reference.",
+    "date_years": [
+     1728
+    ],
+    "field_statuses": {
+     "birth": "unknown",
+     "birth_location": "uncertain",
+     "death": "unknown",
+     "death_location": "uncertain"
+    }
+   }
+  },
+  {
+   "id": "Glasgow-1538",
+   "publication_status": "approved",
+   "assessment_id": "chronology-robert-brash-20261017",
+   "reviewed": "2026-10-17",
+   "source_ids": [
+    "wandell-robert-james-marion-1760",
+    "barony-robert-jack-brash-sequence-1789-1839",
+    "glasgow-robert-birth-candidate-1784"
+   ],
+   "birth_year": 1760,
+   "year": 1760,
+   "year_basis": "probable child identity; baptism supplies a birth boundary",
+   "year_status": "before baptism; probable identity",
+   "reason": "The selected probable identity is the Robert baptised at Wandell and Lamington on 17 February 1760, conditional on the older Brash widower sequence. Show a probable birth boundary before that baptism, not an exact birthday. The 13 September 1784 date belongs to another compatible child index with no adult link and remains a competing identity in the biography and reversible captured/imported view. The live WikiTree birth value is unchanged. This is an explicit local chronology assessment, dependent on the same 62% identity as the parent suggestions. Glasgow remains the inherited uncertain birthplace; a baptism at Wandell and Lamington does not establish a birthplace there.",
+   "vitals": {
+    "birth": {
+     "date": "Before 17 February 1760",
+     "display_date": "Before 17 February 1760 (probable identity)",
+     "place": "Glasgow, Lanarkshire, Scotland",
+     "status": "probable",
+     "place_status": "uncertain",
+     "qualifier": "The selected probable identity is the Robert baptised at Wandell and Lamington on 17 February 1760, conditional on the older Brash widower sequence. Show a probable birth boundary before that baptism, not an exact birthday. The 13 September 1784 date belongs to another compatible child index with no adult link and remains a competing identity in the biography and reversible captured/imported view. The live WikiTree birth value is unchanged. This is an explicit local chronology assessment, dependent on the same 62% identity as the parent suggestions. Glasgow remains the inherited uncertain birthplace; a baptism at Wandell and Lamington does not establish a birthplace there.",
+     "source_url": "https://www.familysearch.org/ark:/61903/1:1:XTFT-KJ9"
+    }
+   },
+   "tree_display": {
+    "born": 1760,
+    "birthDisplay": "before 1760 (probable identity)",
+    "bornApprox": true,
+    "year": 1760
+   },
+   "catalogue_projection": {
+    "birth": "Before 17 February 1760 (probable identity)",
+    "birth_year": 1760,
+    "birth_note": "The selected probable identity is the Robert baptised at Wandell and Lamington on 17 February 1760, conditional on the older Brash widower sequence. Show a probable birth boundary before that baptism, not an exact birthday. The 13 September 1784 date belongs to another compatible child index with no adult link and remains a competing identity in the biography and reversible captured/imported view. The live WikiTree birth value is unchanged. This is an explicit local chronology assessment, dependent on the same 62% identity as the parent suggestions. Glasgow remains the inherited uncertain birthplace; a baptism at Wandell and Lamington does not establish a birthplace there.",
+    "birth_location_note": "Inherited Glasgow birthplace remains unproved; Wandell and Lamington is the candidate baptism place.",
+    "date_years": [
+     1760
+    ],
+    "field_statuses": {
+     "birth": "probable",
+     "birth_location": "uncertain",
+     "death": "unknown",
+     "death_location": "unknown"
+    }
+   }
+  },
+  {
+   "id": "Glasgow-1657",
+   "publication_status": "approved",
+   "source_ids": [
+    "cross-john-death-notice-1836"
+   ],
+   "assessment_id": "chronology-cross-john-location-20261017",
+   "reviewed": "2026-10-17",
+   "reason": "The 1836 notice places John at Cross near Broughshane, not the namesake townland in Ballymoney parish. Preserve County Antrim as his uncertain birthplace and all quoted dates. Project only the documented 1836 residence to the existing Ballyclug parish representative point, retaining the original imported location for comparison.",
+   "year": 1766,
+   "birth_year": 1766,
+   "death_year": 1836,
+   "vitals": {
+    "birth": {
+     "date": "1766",
+     "place": "County Antrim, Ireland",
+     "status": "uncertain"
+    },
+    "death": {
+     "date": "1836-07-28",
+     "place": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland",
+     "status": "exact",
+     "place_status": "uncertain",
+     "qualifier": "The death notice records residence at Cross near Broughshane; this is an inferred death locality, not a recorded death site or birthplace. The quoted 28 July is retained; the day is missing from OCR and awaits page-image confirmation.",
+     "source_url": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001287/18360810/010"
+    }
+   },
+   "tree_display": {
+    "birthplace": "County Antrim, Ireland",
+    "deathplace": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland (residence; death place inferred)"
+   },
+   "catalogue_projection": {
+    "birth_location": "County Antrim, Ireland",
+    "death_location": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland (inferred)",
+    "locations": [
+     "County Antrim, Ireland",
+     "Cross, near Broughshane, Ballyclug, County Antrim, Ireland",
+     "Ballyclug civil parish — County Antrim"
+    ],
+    "location_groups": [
+     {
+      "id": "ballyclug_parish",
+      "country": "Ireland",
+      "area": "County Antrim",
+      "locality": "Ballyclug civil parish — County Antrim"
+     }
+    ]
+   },
+   "map_projection": {
+    "record_id": "7de1d510cb20ffd0",
+    "match_fingerprints": [
+     {
+      "year": "1766–1836",
+      "record_location": "Cross townland, Ballymoney parish",
+      "association": "Cross, Ballymoney, County Antrim"
+     },
+     {
+      "year": "1836",
+      "record_location": "Ballyclug civil parish — County Antrim",
+      "association": "Residence at Cross near Broughshane in the 1836 death notice; not birthplace"
+     }
+    ],
+    "record_fields": {
+     "year": "1836",
+     "filter_year": 1836,
+     "association": "Residence at Cross near Broughshane in the 1836 death notice; not birthplace",
+     "note": "John was of Cross near Broughshane at his death in July 1836. The parish point is representative, not an exact dwelling or birthplace; County Antrim remains his uncertain birthplace. The quoted day 28 is unchanged and awaits image confirmation.",
+     "location_id": "ballyclug_parish",
+     "record_location": "Ballyclug civil parish — County Antrim",
+     "record_precision": "Civil-parish representative point",
+     "location_basis": "Recorded residence: Cross near Broughshane. Reuses the maintained Ballyclug parish point pending an exact Cross townland coordinate; not birth geography.",
+     "latitude": 54.858,
+     "longitude": -6.254,
+     "evidence": "Maintained death-notice reading",
+     "source_title": "Belfast Commercial Chronicle, 10 August 1836, p.3, BL/0001287/18360810/010",
+     "source_url": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001287/18360810/010",
+     "source_type": "newspaper",
+     "source_status": "Maintained reading reused for the 17 October 2026 review; no new original inspection.",
+     "supporting_source_title": "Belfast Commercial Chronicle, 10 August 1836, p.3, BL/0001287/18360810/010",
+     "supporting_source_url": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001287/18360810/010",
+     "supporting_source_quality": "original",
+     "supporting_source_status": "maintained_reading",
+     "supporting_source_reason": "Original publication identified in prior research; reading reused, not newly inspected. Residence is stated; exact death site is inferred.",
+     "place_url": "https://glasgow.phenotype.dev/places/ballyclug-parish.html",
+     "canonical_source_ids": [
+      "cross-john-death-notice-1836"
+     ]
+    },
+    "compact_fields": {
+     "year": "1836",
+     "y": 1836,
+     "place": "Ballyclug civil parish — County Antrim",
+     "location_id": "ballyclug_parish",
+     "association": "Residence at Cross near Broughshane in the 1836 death notice; not birthplace",
+     "status": "Maintained death-notice reading",
+     "quality": "original",
+     "title": "Belfast Commercial Chronicle, 10 August 1836, p.3, BL/0001287/18360810/010",
+     "citation": "maintained_reading",
+     "canonical_source_ids": [
+      "cross-john-death-notice-1836"
+     ]
+    },
+    "person_fields": {
+     "birth_location": "County Antrim, Ireland",
+     "death_location": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland (inferred)",
+     "recorded_in": [
+      "Ballyclug civil parish — County Antrim"
+     ],
+     "locations": [
+      "County Antrim, Ireland",
+      "Cross, near Broughshane, Ballyclug, County Antrim, Ireland",
+      "Ballyclug civil parish — County Antrim"
+     ],
+     "location_groups": [
+      {
+       "id": "ballyclug_parish",
+       "country": "Ireland",
+       "area": "County Antrim",
+       "locality": "Ballyclug civil parish — County Antrim"
+      }
+     ]
+    },
+    "point": {
+     "lat": 54.858,
+     "lon": -6.254,
+     "name": "Ballyclug civil parish — County Antrim",
+     "country": "ireland",
+     "precision": "Civil-parish representative point",
+     "source_places": [
+      "Ballyclug civil parish — County Antrim"
+     ],
+     "location_ids": [
+      "ballyclug_parish"
+     ],
+     "level": "locality",
+     "precision_level": "representative"
+    },
+    "previous_point": {
+     "lat": 55.043611,
+     "lon": -6.568889,
+     "name": "Cross townland, Ballymoney parish",
+     "country": "ireland",
+     "precision": "Townland centrepoint",
+     "items": [
+      [
+       "7de1d510cb20ffd0",
+       "glasgow-1657",
+       1766.0,
+       false
       ]
+     ],
+     "source_places": [
+      "Cross townland, Ballymoney parish"
+     ],
+     "location_ids": [
+      "cross_ballymoney"
+     ],
+     "level": "locality",
+     "precision_level": "representative"
     },
-    {
-      "id": "record-bessie-lanark-1650",
-      "name": "Bessie Glasgow of Quothquan",
-      "gender": "Female",
-      "publication_status": "approved",
-      "first_record_year": 1650,
-      "record_period": "27 May 1650; identity among profiles unresolved",
-      "record_place": "Quothquan, Libberton, Lanarkshire, Scotland",
-      "url": "/people/record-bessie-lanark-1650.html",
-      "source_ids": [
-        "quothquan-john-testament-1650"
-      ],
-      "summary": "Bessie Glasgow is documented as the lawful sister and executrix of John Glasgow in Quodquen in the testament confirmed on 27 May 1650 (sibling relationship 99%). Eight checked Bessie/Elizabeth profiles remain compatible; her identity is on HOLD. Stephen Glasgow-1029 is a conditional working father at 22%, extending John’s existing hypothesis across the documented siblings. The record does not name Stephen, and this is not independent support for his fatherhood. No mother is inferred. This canonical record account is excluded from the fixed historical-profile cohort pending identity resolution; adding it does not establish a new distinct person."
-    },
-    {
-      "id": "record-john-prescott-watchmaker",
-      "name": "John Glasgow, Prescott watchmaker",
-      "gender": "Male",
-      "publication_status": "approved",
-      "first_record_year": 1849,
-      "record_period": "1849–1856",
-      "record_place": "Prescott, Canada West",
-      "url": "/people/record-john-prescott-watchmaker.html",
-      "source_ids": [
-        "prescott-will-1849",
-        "prescott-deed-b13"
-      ],
-      "summary": "John Glasgow, Prescott watchmaker with wife Jane in deed B13, is selected as Robert Glasgow-4150’s brother at 98% subjective confidence. Robert’s 1849 will gives brother John one sixth. John and Jane’s 1856 deed transfers an undivided one sixth of the same Dibble Street lots to Samuel, who is another will-named brother. The exact locality, buyer, parcels and fraction identify the grantor strongly; B13 does not itself expressly call John Robert’s brother. John’s birth, death and parents are not named, and his identity with an existing John profile is unresolved. Extend the existing Alexander Glasgow-3904 father hypothesis to John and Mary at 27%, uncertain, conditional on their documented membership in the Prescott sibling family. Thomas-987 and Daniel-3896 already carry this father, and Samuel-4010 and Robert-4150 already have the same selected uncertain hypothesis. Its basis remains the single late descendant tradition naming Alexander as Thomas’s father, with compatible generation and sibling inference. The original will and deeds name no parent. These two extensions supply no independent parent testimony and do not raise the existing estimate; no mother is selected. These are two previously unstructured record accounts recovered from evidence already researched in September, not two newly discovered sources or two proven additional distinct people. John retains six unselected compatible or weak existing-profile comparisons; later residence, spouse or death elsewhere is not by itself an exclusion of a possible migrant. No Mary Black/Glasgow match is established in the bounded local historical catalogue check. Both accounts remain on identity hold before any new WikiTree profile creation. Record dates are not birth dates.",
-      "record_groups": [
-        {
-          "id": "record-john-prescott-watchmaker-will",
-          "first_record_year": 1849,
-          "source_ids": [
-            "prescott-will-1849"
-          ]
-        },
-        {
-          "id": "record-john-prescott-watchmaker-deed",
-          "first_record_year": 1856,
-          "source_ids": [
-            "prescott-deed-b13"
-          ]
-        }
-      ],
-      "identity_selection": {
-        "selected": true,
-        "model": "same_person",
-        "status": "strongly_supported",
-        "id": "record-john-prescott-watchmaker-will-deed-identity",
-        "basis": "John Glasgow, Prescott watchmaker with wife Jane in deed B13, is selected as Robert Glasgow-4150’s brother at 98% subjective confidence. Robert’s 1849 will gives brother John one sixth. John and Jane’s 1856 deed transfers an undivided one sixth of the same Dibble Street lots to Samuel, who is another will-named brother. The exact locality, buyer, parcels and fraction identify the grantor strongly; B13 does not itself expressly call John Robert’s brother. John’s birth, death and parents are not named, and his identity with an existing John profile is unresolved.",
-        "limitations": "Unresolved identity among existing profiles; no parent named by original records. These are two previously unstructured record accounts recovered from evidence already researched in September, not two newly discovered sources or two proven additional distinct people. John retains six unselected compatible or weak existing-profile comparisons; later residence, spouse or death elsewhere is not by itself an exclusion of a possible migrant. No Mary Black/Glasgow match is established in the bounded local historical catalogue check. Both accounts remain on identity hold before any new WikiTree profile creation. Record dates are not birth dates."
-      },
-      "location_region": "canada"
-    },
-    {
-      "id": "record-janet-broun-dalziel-1716",
-      "name": "Janet Broun",
-      "gender": "Female",
-      "publication_status": "approved",
-      "first_record_year": 1716,
-      "record_period": "1716",
-      "record_place": "Dalziel, Lanarkshire, Scotland",
-      "url": "/people/record-janet-broun-dalziel-1716.html",
-      "source_ids": [
-        "dalziel-samuel-janet-banns-1716"
-      ],
-      "summary": "The Findmypast transcript records Samuel Glasgow and Janet Broun, both resident in Dalziel, in banns dated 23 June 1716: OPR 639/1, item 2, p.71. It gives marriage year 1716 but no separate ceremony date, ages, occupations or parents. The transcript was inspected on 18 October 2026; the original register was not inspected. Prefer the 1716 Dalziel groom as Samuel Glasgow-3166, the father named in James’s 1719 Dalziel baptism index. The same full name, exact parish and three-year interval make one household more likely than two contemporaneous Samuel Glasgows. The selected working couple is assessed as probable at 88% subjective confidence, including the groom-to-profile identity. This rates the proposed couple identified by banns, not proof of a completed wedding. The record-defined intended couple is explicit; the link to the later father is inferred, without a residence below parish level or a named parent. Janet is a possible maternal lead for James Glasgow-3523, not his assigned mother: banns alone neither prove a completed marriage nor establish the mother of a later child. Samuel’s own parents remain unknown. The existing James-to-John Glasgow-3094 working father proposal remains possible at 41%; the new banns do not bridge the seventy-year identity gap. All birth/death fields, mothers and existing father grades are preserved. No new paternal component is joined and no certainty upgrade is counted.",
-      "identity_status": "identity_hold",
-      "birth": null,
-      "death": null,
-      "birth_surname": "Unknown",
-      "current_surname": "Broun"
-    },
-    {
-      "id": "record-john-glasco-dublin-student-1800",
-      "name": "John Glascow / Glasco, Trinity student",
-      "gender": "Male",
-      "publication_status": "approved",
-      "first_record_year": 1784,
-      "record_period": "1784–1805",
-      "record_place": "Dublin,Ireland",
-      "url": "/people/record-john-glasco-dublin-student-1800.html",
-      "source_ids": [
-        "dublin-alumni-john-1800",
-        "dublin-john-glasco-baptism-1784"
-      ],
-      "summary": "Select Thomas Glasco-144 as the Trinity student John’s probable working father at 63% subjective confidence. The original college entry names father Thomas, described as Artifex (craftsman), and says John was born in Dublin. The preferred existing account is the Dublin Thomas already tentatively identified with the watchmaker active in 1773–1783. The uncommon full name, same city, appropriate adult generation and actual craft occupation together make that account a better fit than name and age alone. A further family clue is the 1784 Dublin baptism of John, son of Thomas Glasco and Eliza Hynes: the 1779 watchmaker’s marriage names Miss Hynes. The directory independently supplies Thomas’s forename and the exact Ormond Quay address of the watchmaker; the bracketed Thomas in the marriage extraction is editorial, not another independent name statement. Prefer the 1784 St Michan’s baptism and the 1800 Trinity student as one John at 72% subjective confidence. Both name John Glasco/Glascow, father Thomas and Dublin; the college age of 16 on 10 June 1800 puts a literal birth window at 11 June 1783–10 June 1784, compatible with a later 17 September 1784 baptism but not a recorded birthday. The Hynes marriage/baptism correspondence and the father’s craft description give the proposed family more specificity than a date-and-name match. The Catholic baptism and scholarship in 1803 leave a material religious-history gap: contemporary accounts describe exclusion of Catholics from scholarships. A baptismal affiliation need not remain unchanged throughout life, but no conversion or mixed-marriage history has been found or inferred. Another John or another Thomas remains possible. Select the record-defined Eliza Hynes as John’s probable mother at 72%, conditional on the preferred baptism-to-student identity. The baptism transcript expressly names her as mother of its John; the college page names no mother. Her identification with the watchmaker’s 1779 Miss Hynes is a further probable comparison, not a recorded marriage for this named Eliza. No marriage to Thomas Glasco-144 is installed, and the Duffy, Catherine and Mary King households retain their own identities and grades. The 63% father estimate assesses the whole link to the modern Thomas-144 account, including its unresolved watchmaker identification; it is lower than confidence that the printed student had a father named Thomas. Thomas-173’s 1760 Sarah/Catherine household, Thomas-143 and an unrepresented namesake remain alternatives. Thomas-173 has no independently recorded trade in the reviewed baptism. The baptism is a Findmypast transcript, not an inspected original; North Anne Street is the church/parish description, not a proved family address. These subjective percentages are not measured frequencies or independent values to multiply. John’s later identity remains on HOLD: John Glasgow-3946, diedThurles 1871 aged 87, and John Glasgow-3751 of the 1820 Abbeville census remain compatible comparisons. No identity merge, live WikiTree edit, exact birth date, father replacement or new connection between existing profile components is claimed.",
-      "identity_status": "identity_hold",
-      "birth": null,
-      "death": null,
-      "birth_surname": "Glasco",
-      "current_surname": "Glasco",
-      "record_groups": [
-        {
-          "id": "record-john-glasco-dublin-student-1800-baptism",
-          "first_record_year": 1784,
-          "source_ids": [
-            "dublin-john-glasco-baptism-1784"
-          ]
-        },
-        {
-          "id": "record-john-glasco-dublin-student-1800-student",
-          "first_record_year": 1800,
-          "source_ids": [
-            "dublin-alumni-john-1800"
-          ]
-        }
-      ],
-      "identity_selection": {
-        "selected": true,
-        "model": "same_person",
-        "status": "probable",
-        "probability_percent": 72,
-        "id": "record-john-glasco-dublin-student-1800-identity",
-        "basis": "Prefer the 1784 St Michan’s baptism and the 1800 Trinity student as one John at 72% subjective confidence. Both name John Glasco/Glascow, father Thomas and Dublin; the college age of 16 on 10 June 1800 puts a literal birth window at 11 June 1783–10 June 1784, compatible with a later 17 September 1784 baptism but not a recorded birthday. The Hynes marriage/baptism correspondence and the father’s craft description give the proposed family more specificity than a date-and-name match. The Catholic baptism and scholarship in 1803 leave a material religious-history gap: contemporary accounts describe exclusion of Catholics from scholarships. A baptismal affiliation need not remain unchanged throughout life, but no conversion or mixed-marriage history has been found or inferred. Another John or another Thomas remains possible.",
-        "limitations": "The 63% father estimate assesses the whole link to the modern Thomas-144 account, including its unresolved watchmaker identification; it is lower than confidence that the printed student had a father named Thomas. Thomas-173’s 1760 Sarah/Catherine household, Thomas-143 and an unrepresented namesake remain alternatives. Thomas-173 has no independently recorded trade in the reviewed baptism. The baptism is a Findmypast transcript, not an inspected original; North Anne Street is the church/parish description, not a proved family address. These subjective percentages are not measured frequencies or independent values to multiply. John’s later identity remains on HOLD: John Glasgow-3946, diedThurles 1871 aged 87, and John Glasgow-3751 of the 1820 Abbeville census remain compatible comparisons. No identity merge, live WikiTree edit, exact birth date, father replacement or new connection between existing profile components is claimed."
-      }
-    },
-    {
-      "id": "record-eliza-hynes-dublin-1784",
-      "name": "Eliza Hynes",
-      "gender": "Female",
-      "publication_status": "approved",
-      "first_record_year": 1784,
-      "record_period": "1784",
-      "record_place": "Dublin,Ireland",
-      "url": "/people/record-eliza-hynes-dublin-1784.html",
-      "source_ids": [
-        "dublin-john-glasco-baptism-1784"
-      ],
-      "summary": "Select the record-defined Eliza Hynes as John’s probable mother at 72%, conditional on the preferred baptism-to-student identity. The baptism transcript expressly names her as mother of its John; the college page names no mother. Her identification with the watchmaker’s 1779 Miss Hynes is a further probable comparison, not a recorded marriage for this named Eliza. No marriage to Thomas Glasco-144 is installed, and the Duffy, Catherine and Mary King households retain their own identities and grades. Prefer the 1784 St Michan’s baptism and the 1800 Trinity student as one John at 72% subjective confidence. Both name John Glasco/Glascow, father Thomas and Dublin; the college age of 16 on 10 June 1800 puts a literal birth window at 11 June 1783–10 June 1784, compatible with a later 17 September 1784 baptism but not a recorded birthday. The Hynes marriage/baptism correspondence and the father’s craft description give the proposed family more specificity than a date-and-name match. The Catholic baptism and scholarship in 1803 leave a material religious-history gap: contemporary accounts describe exclusion of Catholics from scholarships. A baptismal affiliation need not remain unchanged throughout life, but no conversion or mixed-marriage history has been found or inferred. Another John or another Thomas remains possible.",
-      "identity_status": "identity_hold",
-      "birth": null,
-      "death": null,
-      "birth_surname": "Hynes",
-      "current_surname": "Hynes"
-    },
-    {
-      "id": "record-jane-thomas-glasgow-1713",
-      "name": "Jane, wife of Thomas Glasgow in 1713",
-      "gender": "Female",
-      "publication_status": "approved",
-      "first_record_year": 1713,
-      "record_period": "1713 · date as written",
-      "record_place": "Irish Exchequer, Dublin (court venue; residence unrecorded)",
-      "location_region": "ireland",
-      "url": "/people/record-jane-thomas-glasgow-1713.html",
-      "wikitree_url": "",
-      "source_ids": [
-        "nai-exchequer-thomas-jane-1713"
-      ],
-      "summary": "The original 1713 bill-book entry expressly names Jane as the wife of Thomas Glasgow. Her attachment to Thomas of Lifford is probable, 88%, through the husband’s preferred 89% identity. Her maiden surname, vital dates and residence are unknown. No child or parent is assigned. Janet Unknown-719146 remains an unselected weak earlier-generation comparison; identity is held and no merge or live creation is made.",
-      "identity_status": "identity_hold",
-      "birth": null,
-      "death": null,
-      "birth_surname": "Unknown",
-      "current_surname": "Glasgow"
-    },
-    {
-      "id": "record-lillias-stewart-govan-1790",
-      "name": "Lillias Stewart",
-      "gender": "Female",
-      "publication_status": "approved",
-      "first_record_year": 1790,
-      "record_period": "1790",
-      "record_place": "Barony and Govan, Lanarkshire, Scotland",
-      "url": "/people/record-lillias-stewart-govan-1790.html",
-      "source_ids": [
-        "govan-samuel-lillias-banns-1790",
-        "govan-james-1790-samuel-stewart"
-      ],
-      "summary": "The Barony banns transcript names Samuel Glasgow and Lillias Stewart on 24 February 1790, OPR 622/7, item 1, p 42, register 1778–1819. It gives marriage year 1790 but no separate wedding date, ages, parents, occupation or residence field. The transcript was inspected on 21 October 2026; the original register was not inspected. Select the record-defined Lillias Stewart as the probable mother of James Glasgow-1483 at 86% subjective confidence. The 1790 Govan baptism explicitly names Samuel Glasgow and Lilias Stewart; the independently recorded Barony banns name that same distinctive full parent pair shortly before either disputed baptism date. This supports one local household across the two registers. James’s adult account has a Govan nailer burial in 1833, aged 42, and children Samuel and Lillias with Jean Cunningham. Parish, approximate age and the paired family names favour identification with the 1790 child. The granddaughter’s Lillias name is supporting naming evidence, not proof. The 86% assesses the complete maternity proposition for the adult James, including the child-to-adult identity. It is not the near-certain named maternal role for the indexed 1790 child alone. The baptism dates 22 March and 25 April remain unresolved versions of one underlying event; no original was inspected. The banns identify neither man as a nailer. James’s burial age suggests about 1790–1791 and is not an exact match to the indexed child. A different James or Samuel remains possible. No birth, death, parents or childhood identity is assigned to Lillias from the contributed 1766 estimate.",
-      "identity_status": "identity_hold",
-      "birth": null,
-      "death": null,
-      "birth_surname": "Unknown",
-      "current_surname": "Stewart"
-    },
-    {
-      "id": "record-rev-samuel-stamford",
-      "name": "Rev. Samuel Glasgow of Stamford",
-      "gender": "Male",
-      "publication_status": "approved",
-      "first_record_year": 1887,
-      "record_period": "Settlement before 1812 reported in 1887; father of William, c 1826",
-      "record_place": "Stamford Township, Upper Canada",
-      "url": "/people/record-rev-samuel-stamford.html",
-      "source_ids": [
-        "held-welland-1887-sinclair-family"
-      ],
-      "summary": "The visually checked 1887 Welland history, printed p.559 (IA leaf 573), identifies Sinclair Holden Glasgow as William’s son, names William’s wife Mary Elizabeth Lundy, describes William’s Stamford farm, Norfolk interval and justice-of-the-peace office, and explicitly calls Rev. Samuel Glasgow Sinclair’s paternal grandfather. These linked family details identify the William represented by Glasgow-958 and support Samuel as his father. William was reported alive, aged 61, when the account appeared. 95% concerns William’s father as the Samuel named in this specific family account. It does not identify the minister with an existing numbered Samuel profile, validate the reported ministry/Irish migration from independent records, or prove the city-name and Douglas romance printed beside it. The compatible Niagara farmer in LAC MG24-I39 is an unselected identity comparison: the eight-page transcripts and the underlying war-loss claim were not inspected. Samuel’s wife and parents remain unknown. No live WikiTree save or new profile creation."
-    },
-    {
-      "id": "record-thomas-glasgo-campbell-1877",
-      "name": "Thomas, indexed as Glasgo",
-      "gender": "Male",
-      "publication_status": "approved",
-      "first_record_year": 1877,
-      "record_period": "Named as father in1877 death entry; lifetime dates unknown",
-      "record_place": "Campbell County, Virginia (child’s death record)",
-      "url": "/people/record-thomas-glasgo-campbell-1877.html",
-      "source_ids": [
-        "fs-joseph-glasgo-campbell-death-1877"
-      ],
-      "summary": "Thomas is the probable working father of Roanoke Joseph Glasgow-2573 at74%. The inspected 1877 Campbell original explicitly names Thomas and Rose Glasgo as parents of Jos. Glasgo and records J. Glasgo, Son, as informant. The 1866 cohabitation-register-derived account identifies Joe, Lucy Gilbert and nine children. The younger Joseph’s held 1878 marriage and 1880/1900 Campbell households supply a plausible family continuation, supporting the existing identification of the elder Joseph’s Campbell death. Its conflicting birthplace, age and Unmarried entry remain unresolved. Parent names already appeared in the biography; this is a qualified structured father selection, not newly discovered names or a merger of existing branches. 74% rates the full proposition that the Roanoke family’s Joseph had the Thomas named in this particular Campbell death entry as father. The indexed father role is explicit; the match of the deceased to the Roanoke man is inferred. Thomas’s identity remains on HOLD, with no birth/death dates or birthplace assigned and no WikiTree creation/save authorized by this local selection."
-    },
-    {
-      "id": "record-thomas-quothquan-1650",
-      "name": "Thomas Glasgow of Quothquan, deceased by 1650",
-      "gender": "",
-      "publication_status": "approved",
-      "first_record_year": 1650,
-      "record_period": "Mentioned as already deceased in the 27 May 1650 account; lifetime not dated",
-      "record_place": "Quothquan, Lanarkshire, Scotland",
-      "url": "/people/record-thomas-quothquan-1650.html",
-      "source_ids": [
-        "quothquan-john-testament-1650"
-      ],
-      "summary": "One record-defined identity-HOLD account for the late Thomas whose goods appear in John’s estate-account passage. No kinship or new distinct person is asserted. Existing profiles remain unselected; exclude from the historical-profile connectivity cohort pending identity resolution."
+    "previous_location_id": "cross_ballymoney",
+    "previous_place_labels": [
+     "Cross townland, Ballymoney parish",
+     "Cross, Ballymoney, County Antrim, Ireland, United Kingdom",
+     "Cross, Ballymoney, County Antrim, Ireland",
+     "Cross, Ballymoney, County Antrim"
+    ],
+    "previous_place_route": "/places/cross-ballymoney.html",
+    "reassignment_html": "<section class=\"dossier-section\"><h1>Cross: corrected parish identification</h1><p>John Glasgow’s 1836 notice names Cross near Broughshane. His record was previously mapped to the different Cross in Ballymoney parish. The association is now shown at the <a href=\"/places/ballyclug-parish.html\">Ballyclug parish representative point</a>, pending an exact townland coordinate.</p><p>This is his recorded residence in 1836, not his birthplace. His birthplace remains County Antrim, with no exact locality established. <a href=\"/people/glasgow-1657.html\">Read John Glasgow’s sourced account</a>.</p></section>"
+   }
+  },
+  {
+   "id": "Glasgow-3321",
+   "publication_status": "approved",
+   "assessment_id": "chronology-cathrin-submitted-christening-20261017",
+   "reviewed": "2026-10-17",
+   "source_ids": [
+    "E-2b89b34d5004"
+   ],
+   "year": 1611,
+   "birth_year": 1611,
+   "year_basis": "reported christening",
+   "year_status": "unverified contributed genealogy",
+   "reason": "Conditional birth boundary from the contributed IGI report of a 6 May 1611 christening. The original baptism is unverified, the birthday is unknown, and Inveresk is the reported christening parish rather than a proved birthplace.",
+   "vitals": {
+    "birth": {
+     "date": "before 1611-05-06",
+     "display_date": "By 6 May 1611 (reported christening)",
+     "place": "Inveresk, Midlothian, Scotland",
+     "status": "uncertain",
+     "place_status": "uncertain",
+     "qualifier": "Conditional birth boundary from the contributed IGI report of a 6 May 1611 christening. The original baptism is unverified, the birthday is unknown, and Inveresk is the reported christening parish rather than a proved birthplace.",
+     "source_url": "https://www.familysearch.org/ark:/61903/2:1:M52D-TJJ"
     }
-  ],
-  "chronology": [
-    {
-      "id": "Glasgow-3023",
-      "publication_status": "approved",
-      "source_ids": [
-        "alan-glasgw-remission-1494-95"
-      ],
-      "year": 1495,
-      "year_basis": "dated evidence",
-      "year_status": "printed year qualified",
-      "birth_year": null,
-      "death_year": null,
-      "tree_display": {
-        "born": null,
-        "died": null,
-        "deathplace": "",
-        "deathLocationRegion": "other",
-        "year": 1495,
-        "birthDisplay": "Birth unknown",
-        "deathDisplay": "Dead by 1494/95; exact year under review",
-        "lifeLabel": "Dead by 1494/95; birth unknown"
-      },
-      "reason": "The imported circa-1500 birth/death estimates contradict the earlier killing record. The printed 26 February 1494/95 and regnal heading need JC1/1 collation; no exact vital dates or death place are supplied."
+   },
+   "tree_display": {
+    "born": 1611,
+    "year": 1611,
+    "bornApprox": true,
+    "birthDisplay": "By 6 May 1611 (reported christening)",
+    "lifeLabel": "Reported christening 6 May 1611; birthday unknown"
+   },
+   "catalogue_projection": {
+    "birth": "By 6 May 1611 (reported christening)",
+    "birth_year": 1611,
+    "birth_note": "Conditional birth boundary from the contributed IGI report of a 6 May 1611 christening. The original baptism is unverified, the birthday is unknown, and Inveresk is the reported christening parish rather than a proved birthplace.",
+    "birth_location": "Inveresk, Midlothian, Scotland",
+    "birth_location_note": "Reported christening parish retained provisionally; birthplace unproved."
+   }
+  },
+  {
+   "id": "Glasgow-2682",
+   "publication_status": "approved",
+   "source_ids": [
+    "edinburgh-james-robert-apprenticeship-1641",
+    "edinburgh-james-burgess-1649"
+   ],
+   "assessment_id": "edinburgh-duffe-older-weaver-birth",
+   "reviewed": "2026-10-21",
+   "year": 1641,
+   "year_basis": "conditional birth boundary",
+   "year_status": "uncertain; older-adult identity70%",
+   "birth_year": 1641,
+   "first_record_year": 1641,
+   "reason": "James Glasgow-2682, father of the Edinburgh Duffe household, probably represents the same adult as James Glasgow-1150, the weaver apprenticed on 16 June 1641 and admitted burgess on 20 June 1649: 70% subjective identity confidence. The 1696 James and 1699 youngest-son Thomas apprenticeships name a father James Glasgow, weaver and burgess of Edinburgh. Thomas’s maintained 1684 baptismal identification and the Duffe household’s James children of 1679 and 1680 fit those apprenticeship ages and the youngest-son order. The older craftsman independently has that specific craft and civic status, with an exact master/date cross-reference between his 1641 apprenticeship and 1649 admission. The maintained admission review found one matching admission, although this does not establish uniqueness. His marriages to Bessie Whyte on 6 July 1649 and Agnes Duncan on 11 November 1653, followed by Agnes’s burial as the weaver’s wife on 21 January 1674, permit a later Duffe household beginning in 1677. Successive marriages explain the wife sequence without requiring another same-name weaver and burgess. The circa-1655 birth, previously inferred from the first known child in 1677, is a creation estimate rather than an age or birth record. The preferred older-adult identity independently supports birth before 16 June 1641, uncertain and conditional on that identity. Replace the local preferred estimate with that boundary, retaining the old circa-1655 and “by about 1657” reasoning as superseded history. This is a separate vital/identity correction, not a date altered solely to fit Robert’s 1647 burial. No exact birth year is established; retain the broad Midlothian birthplace without claiming a new birthplace record.",
+   "previous_assessment": {
+    "birth": {
+     "date": "c. 1655",
+     "place": "Midlothian, Scotland",
+     "status": "estimated"
     },
-    {
-      "id": "Glasgow-3178",
-      "publication_status": "approved",
-      "source_ids": [
-        "agnes-stevenston-sasine-1601",
-        "agnes-stevenston-probate-1628"
-      ],
-      "assessment_id": "chronology-agnes-stevenston-20261016",
-      "reviewed": "2026-10-16",
-      "year": 1601,
-      "year_basis": "dated evidence",
-      "year_status": "probable record identity; not birth",
-      "first_record_year": 1601,
-      "birth_year": null,
-      "death_year": 1628,
-      "reason": "Agnes’s captured WikiTree birth field is blank. The public c.1610 display was an unsupported inherited estimate and cannot date a woman probably already married in 1601. Her actual birth remains unknown; “before 1601” is a conditional outer boundary from the probable sasine identity. The 1628 testament date is not an exact death date. Stevenston is in Ayrshire; the corrected death locality is an uncertain inference from her stated residence, not a recorded place of death.",
-      "vitals": {
-        "birth": {
-          "date": "before 1601",
-          "place": null,
-          "status": "uncertain",
-          "qualifier": "Conditional boundary from probable identity with the married woman in the 1601 sasine index; actual birth unknown.",
-          "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3Q-47SZ-P?view=fullText&keywords=GLASGOW&searchForm=advanced&lang=en&groupId=M9QN-ZXH"
-        },
-        "death": {
-          "date": "before 1628-03-04",
-          "display_date": "Dead by 4 March 1628",
-          "place": "Stevenston, Ayrshire, Scotland",
-          "status": "before",
-          "place_status": "uncertain",
-          "qualifier": "Testament-index date; locality inferred from her residence, not a stated death place.",
-          "source_url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FWILLS%2F057424&tab=this"
-        }
-      },
-      "tree_display": {
-        "born": null,
-        "died": null,
-        "year": 1601,
-        "birthDisplay": "Unknown; probably married by 1601",
-        "deathDisplay": "Dead by 4 March 1628",
-        "deathplace": "Stevenston, Ayrshire, Scotland (inferred)",
-        "deathLocationRegion": "scotland",
-        "lifeLabel": "Recorded 1601 (probable); dead by 1628"
-      },
-      "catalogue_projection": {
-        "birth": "Unknown; married by 1601 (probable)",
-        "birth_year": null,
-        "birth_note": "Actual birth unknown. Conditional before-1601 boundary from a probable sasine identity; the record gives no age or marriage date.",
-        "death": "Dead by 4 March 1628",
-        "death_year": 1628,
-        "death_location": "Stevenston, Ayrshire, Scotland (inferred)",
-        "date_years": [
-          1601,
-          1628
-        ],
-        "locations": [
-          "Milneburne, Stevenston, Ayrshire, Scotland",
-          "Stevenston, Ayrshire, Scotland"
-        ],
-        "location_aliases": [
-          "Milne-burne",
-          "Stenstoun",
-          "Stevinstoune"
-        ],
-        "location_groups": [
-          {
-            "id": "",
-            "country": "Scotland",
-            "area": "Ayrshire",
-            "locality": "Stevenston"
-          }
-        ],
-        "estimated_location": true,
-        "field_statuses": {
-          "birth": "uncertain",
-          "death": "before",
-          "death_location": "uncertain"
-        }
-      }
-    },
-    {
-      "id": "Glasgow-4152",
-      "publication_status": "approved",
-      "source_ids": [
-        "saltcoats-john-testament-1637"
-      ],
-      "assessment_id": "chronology-saltcoats-john-20261016",
-      "reviewed": "2026-10-16",
-      "year": 1636,
-      "year_basis": "death",
-      "year_status": "documented month; not birth",
-      "first_record_year": 1637,
-      "birth_year": null,
-      "death_year": 1636,
-      "reason": "The original testament review establishes December 1636 death and April 1637 administration. The captured c.1600 birth is an unsupported creation estimate: age is not stated. Saltcoats is residence; its use as birthplace or death place remains an uncertain inference. No birth is invented to fit a proposed father.",
-      "vitals": {
-        "birth": {
-          "date": null,
-          "display_date": "Unknown",
-          "place": "Saltcoats, Ayrshire, Scotland",
-          "status": "unknown",
-          "place_status": "uncertain",
-          "qualifier": "Birth date unknown; former c.1600 creation estimate retained in the import. Birthplace inferred solely from residence."
-        },
-        "death": {
-          "date": "1636-12",
-          "display_date": "December 1636",
-          "place": "Saltcoats, Ayrshire, Scotland",
-          "status": "certain",
-          "place_status": "uncertain",
-          "qualifier": "Death month stated in the testament; locality inferred from residence.",
-          "source_url": "https://www.scotlandspeople.gov.uk/search-records/legal-records/wills"
-        }
-      },
-      "tree_display": {
-        "born": null,
-        "died": 1636,
-        "year": 1636,
-        "birthDisplay": "Unknown",
-        "deathDisplay": "December 1636",
-        "lifeLabel": "Birth unknown; died December 1636",
-        "deathplace": "Saltcoats, Ayrshire, Scotland (inferred)",
-        "deathLocationRegion": "scotland"
-      },
-      "catalogue_projection": {
-        "birth": "Unknown",
-        "birth_year": null,
-        "birth_note": "Age not stated; c.1600 was a creation estimate.",
-        "birth_location": "Saltcoats, Ayrshire, Scotland (inferred)",
-        "birth_location_note": "Residence, not a stated birthplace.",
-        "death": "December 1636",
-        "death_year": 1636,
-        "death_location": "Saltcoats, Ayrshire, Scotland (inferred)",
-        "date_years": [
-          1636,
-          1637
-        ],
-        "locations": [
-          "Saltcoats, Ardrossan, Ayrshire, Scotland"
-        ],
-        "location_aliases": [
-          "Saltcoittis",
-          "Ardrossan"
-        ],
-        "location_groups": [
-          {
-            "id": "",
-            "country": "Scotland",
-            "area": "Ayrshire",
-            "locality": "Saltcoats"
-          }
-        ],
-        "estimated_location": true,
-        "field_statuses": {
-          "birth": "unknown",
-          "birth_location": "uncertain",
-          "death": "certain",
-          "death_location": "uncertain"
-        }
-      }
-    },
-    {
-      "id": "Glasgow-3910",
-      "publication_status": "approved",
-      "source_ids": [
-        "quothquan-james-court-1612",
-        "quothquan-james-testament-1624"
-      ],
-      "assessment_id": "chronology-quothquan-james-20261016",
-      "reviewed": "2026-10-16",
-      "year": 1595,
-      "year_basis": "conditional adult-role estimate",
-      "year_status": "estimated bound; not a recorded birth",
-      "birth_year": 1595,
-      "death_year": 1624,
-      "first_record_year": 1612,
-      "reason": "The circa-1605 birth estimate is replaced locally by an explicitly conditional adult-role estimate, before 1595: this assumes an age of at least 18 at the 1612 hearing and the preferred same-weaver identification. Neither the record nor the profile supplies a real age, so this is not a recorded birthday or a hard biological exclusion. The 1607–1608 acts concern the earlier dispute, not a newly established birth or exact adult-age observation. The 26 July 1624 date is a testament confirmation, so death is shown as before that date and its place is left unresolved; Quothquan is the stated residence. Imported profile values remain in the comparison and the earlier biography is retained as history.",
-      "vitals": {
-        "birth": {
-          "date": "before 1595",
-          "place": "Scotland",
-          "status": "estimated",
-          "qualifier": "Conditional age-18 estimate from the preferred 1612 weaver identity; actual birth and birthplace unknown. Scotland is an inherited broad place estimate.",
-          "source_url": "https://books.google.co.uk/books?id=aKv-R5x90uwC&pg=PA342"
-        },
-        "death": {
-          "date": "before 1624-07-26",
-          "display_date": "Dead by 26 July 1624",
-          "place": null,
-          "status": "before",
-          "qualifier": "Testament confirmation, not an exact death date; Quothquan is residence, not a stated death place.",
-          "source_url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50"
-        }
-      },
-      "catalogue_projection": {
-        "birth": "Before 1595 (estimated adult bound)",
-        "birth_year": 1595,
-        "birth_note": "Assumes at least 18 at the 1612 hearing and the preferred same-weaver identity; no recorded age or birth.",
-        "death": "Dead by 26 July 1624",
-        "death_year": 1624,
-        "death_location": "",
-        "date_years": [
-          1595,
-          1624
-        ],
-        "field_statuses": {
-          "birth": "estimated",
-          "death": "before",
-          "death_location": "unassessed"
-        }
-      },
-      "tree_display": {
-        "born": 1595,
-        "died": 1624,
-        "year": 1595,
-        "birthDisplay": "Before 1595 (estimated adult bound)",
-        "deathDisplay": "Dead by 26 July 1624",
-        "deathplace": "",
-        "deathLocationRegion": "other",
-        "lifeLabel": "Recorded adult 1612; dead by July 1624"
-      }
-    },
-    {
-      "id": "Glasgow-3186",
-      "publication_status": "approved",
-      "source_ids": [
-        "south-leith-margaret-lyell-marriage-1633"
-      ],
-      "assessment_id": "chronology-leith-margaret-20261016",
-      "reviewed": "2026-10-16",
-      "year": 1610,
-      "year_basis": "inherited birth estimate; no age stated",
-      "year_status": "estimated",
-      "birth_year": 1610,
-      "first_record_year": 1633,
-      "reason": "Margaret’s copied source string records the 28 November 1633 South Leith marriage, OPR 692/2, 90/264, FR3038. Its truncated surname string ASGOWE is retained in the profile comparison, not silently expanded as an original-image reading. The old exact-looking birth year is displayed as circa 1610, an inherited estimate with no age record. South Leith is the marriage place, not an evidenced death place; death date and place remain unknown. Matthew’s before-1650 birth remains uncertain, and his inherited Stevenson birthplace is not proved by the Stevenston residence. The 24 April 1665 date belongs to Jonet Cowan’s testament-index entry, not Matthew’s birth, marriage or death. No original source was newly inspected.",
-      "vitals": {
-        "birth": {
-          "date": "about 1610",
-          "place": null,
-          "status": "estimated",
-          "qualifier": "Inherited estimate only; the 1633 marriage citation states no age or parent.",
-          "source_url": "https://www.wikitree.com/wiki/Glasgow-3186"
-        },
-        "death": {
-          "date": null,
-          "place": null,
-          "status": "unknown",
-          "qualifier": "South Leith is the marriage place, not an evidenced death place.",
-          "source_url": "https://www.wikitree.com/wiki/Glasgow-3186"
-        }
-      },
-      "catalogue_projection": {
-        "birth": "c. 1610",
-        "birth_year": 1610,
-        "birth_note": "Inherited estimate; no birth or age record.",
-        "death": "",
-        "death_year": null,
-        "death_location": "",
-        "date_years": [
-          1610,
-          1633
-        ],
-        "field_statuses": {
-          "birth": "estimated",
-          "death": "unassessed",
-          "death_location": "unassessed"
-        }
-      },
-      "tree_display": {
-        "born": 1610,
-        "year": 1610,
-        "birthDisplay": "c. 1610 (inherited estimate)",
-        "deathDisplay": "Unknown",
-        "deathplace": "",
-        "deathLocationRegion": "other",
-        "lifeLabel": "South Leith marriage 1633; birth and death unknown"
-      }
-    },
-    {
-      "id": "Glasco-146",
-      "publication_status": "approved",
-      "source_ids": [
-        "dublin-philip-christchurch-watchmaker-1752",
-        "dublin-elder-philip-death-1772"
-      ],
-      "assessment_id": "chronology-dublin-philip-20261016",
-      "reviewed": "2026-10-16",
-      "year": 1715,
-      "year_basis": "inherited birth estimate",
-      "year_status": "estimated",
-      "birth_year": 1715,
-      "death_year": 1772,
-      "first_record_year": 1750,
-      "reason": "The Dublin records name no Scottish parents, birthplace or apprenticeship, so the Scottish child and elder watchmaker may be different men. The fresh Glasco-146 biography itself mixes the 1752 watchmaker with junior notices of 1765,1768 and 1770. Its c.1715 birth and the c.1740 birth of Glasco-147 are tree estimates, not evidence selecting a generation. If Glasco-146 instead represents the junior, the elder Philip is an alternative father-generation placement and the Thomas link would need revision; no competing father is attached alongside it. The elder placement is a preferred working interpretation of the profile’s trade/address and family structure, not a claim that every event in that biography belongs to him. The junior’s 1765 unnamed-wife death,1768 Teresa Plunkett marriage and reported 1770 death remain with the younger documentary account Glasgow-3932. Glasco-147 is a strongly supported duplicate account of that younger man, but its quoted 1772 younger/inventory wording was not independently rechecked here and establishes neither the estimated birth nor a newly verified father clause; a grant date is not a death date. No merge, spouse transfer or new child attachment follows. Catherine Mangan is called Glasco-146’s mother in its prose but spouse in its structured family; the 1750 report describes the elder’s bride only as the widow Mangan, and the 1760 report gives no forename. Neither record proves maternity. Preserve the existing Mangan/Braccan and younger-parent fields as qualified leads; do not add a mother for Glasco-146. The father Thomas is common to the retained 1711 child records, while the 3 June Uphall versus 21 October Linlithgow Philip entries and their maternal readings remain unreconciled; Jean Duncan is not transferred as Glasco-146’s mother. The 1777 probate/court occurrence does not establish survival after 1772. The local elder account uses 1772 as an uncertain death year through the selected identity, retaining the old after 1772 value and all junior events in the comparison.",
-      "vitals": {
-        "death": {
-          "date": "1772",
-          "place": "Dublin, Ireland",
-          "status": "uncertain",
-          "qualifier": "Reported elder watchmaker death; identification with this account remains selected uncertain. The 1777 probate occurrence does not establish survival.",
-          "source_url": "https://www.wikitree.com/wiki/Glasgow-1241"
-        }
-      },
-      "catalogue_projection": {
-        "death": "1772 (elder identity uncertain)",
-        "death_year": 1772,
-        "death_location": "Dublin, Ireland",
-        "field_statuses": {
-          "death": "uncertain",
-          "death_location": "uncertain"
-        }
-      },
-      "tree_display": {
-        "died": 1772,
-        "deathDisplay": "1772 (elder identity uncertain)",
-        "deathplace": "Dublin, Ireland",
-        "lifeLabel": "Selected elder watchmaker account; Scottish identity uncertain"
-      }
-    },
-    {
-      "id": "Hartshorne-320",
-      "publication_status": "approved",
-      "source_ids": [
-        "cecil-glasgow-probate-family-msa-17195"
-      ],
-      "assessment_id": "chronology-ann-hartshorne-20261016",
-      "reviewed": "2026-10-16",
-      "birth_year": null,
-      "reason": "The former local circa 1766 birth for Hartshorne-320 was generated as 18 years before her 1784 death, as the imported record’s own note explains. It was not a birth date supplied by the captured profile, which leaves the date empty. It also conflicts with the existing mid-century children and the Cecil probate-family account. The local birth display is corrected to Unknown, retaining the old derived value in the imported comparison. No replacement birth year is invented; Cecil County remains her inherited, uncertain birthplace. This correction is separate from the new parent hypothesis and does not prove Robert’s maternity.",
-      "vitals": {
-        "birth": {
-          "date": null,
-          "display_date": "Unknown",
-          "place": "Cecil County, Maryland",
-          "status": "unknown",
-          "place_status": "uncertain",
-          "qualifier": "The former local circa 1766 birth for Hartshorne-320 was generated as 18 years before her 1784 death, as the imported record’s own note explains. It was not a birth date supplied by the captured profile, which leaves the date empty. It also conflicts with the existing mid-century children and the Cecil probate-family account. The local birth display is corrected to Unknown, retaining the old derived value in the imported comparison. No replacement birth year is invented; Cecil County remains her inherited, uncertain birthplace. This correction is separate from the new parent hypothesis and does not prove Robert’s maternity.",
-          "source_url": "https://www.wikitree.com/wiki/Hartshorne-320"
-        }
-      },
-      "tree_display": {
-        "born": null,
-        "birthDisplay": "Unknown",
-        "bornApprox": false
-      },
-      "catalogue_projection": {
-        "birth": "Unknown",
-        "birth_year": null,
-        "birth_note": "The former local circa 1766 birth for Hartshorne-320 was generated as 18 years before her 1784 death, as the imported record’s own note explains. It was not a birth date supplied by the captured profile, which leaves the date empty. It also conflicts with the existing mid-century children and the Cecil probate-family account. The local birth display is corrected to Unknown, retaining the old derived value in the imported comparison. No replacement birth year is invented; Cecil County remains her inherited, uncertain birthplace. This correction is separate from the new parent hypothesis and does not prove Robert’s maternity.",
-        "date_years": [
-          1784
-        ],
-        "field_statuses": {
-          "birth": "unknown",
-          "birth_location": "uncertain",
-          "death": "unmarked"
-        }
-      }
-    },
-    {
-      "id": "Glasgow-1098",
-      "publication_status": "approved",
-      "assessment_id": "chronology-william-saltmarket-20261016",
-      "reviewed": "2026-10-16",
-      "source_ids": [
-        "saltmarket-john-tenement-1527-1553",
-        "glasgow-protocol-1196-1534"
-      ],
-      "birth_year": null,
-      "year": 1529,
-      "year_basis": "first record in matched property title",
-      "year_status": "record date; title identity reconstructed",
-      "first_record_year": 1529,
-      "reason": "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
-      "vitals": {
-        "birth": {
-          "date": null,
-          "display_date": "Unknown",
-          "place": null,
-          "status": "unknown",
-          "place_status": "unknown",
-          "qualifier": "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
-          "source_url": "https://www.wikitree.com/wiki/Glasgow-1098"
-        }
-      },
-      "tree_display": {
-        "born": null,
-        "birthDisplay": "Unknown",
-        "bornApprox": false,
-        "birthplace": null,
-        "deathplace": null,
-        "year": 1529
-      },
-      "catalogue_projection": {
-        "birth": "Unknown",
-        "birth_year": null,
-        "birth_note": "William’s captured profile leaves birth date, birthplace and death place blank, and the maintained findings already reject the local 1516 birth and High Street death-place claims. No inspected birth record supplies 1516. The local catalogue and both tree views now show these fields as Unknown, with the older import retained for comparison. No replacement birth year or place is invented. His first dated occurrence used for the local chronology is the 20 February 1528/29 boundary in the matched property-title sequence (normalized year 1529); the 1526 remission remains a separately qualified identity. This is a display/chronology correction, not evidence for his father.",
-        "birth_location": "",
-        "birth_location_note": "No birthplace recorded in the captured profile or inspected title records.",
-        "death_location": "",
-        "date_years": [
-          1536
-        ],
-        "field_statuses": {
-          "birth": "unknown",
-          "birth_location": "unknown",
-          "death": "before",
-          "death_location": "unknown"
-        }
-      }
-    },
-    {
-      "id": "Glasgow-3001",
-      "publication_status": "approved",
-      "assessment_id": "chronology-killybegs-james-20261017",
-      "reviewed": "2026-10-17",
-      "source_ids": [
-        "killybegs-james-collector-balance-1728"
-      ],
-      "birth_year": null,
-      "year": 1728,
-      "year_basis": "retrospective account reference",
-      "year_status": "account reference; birth unknown",
-      "first_record_year": 1728,
-      "reason": "Replace the unsupported circa-1650 birth display with Unknown. Use 1728 only as the retrospective account-reference year for research grouping, with birth year unknown. The unlabelled year column does not supply an age or a firm birth boundary; birth could have been substantially earlier. Scotland remains an inherited uncertain birthplace claim; no Irish birthplace is substituted. This correction is independent of the proposed father: the same chronology applies if Thomas is rejected. The old circa-1650 value remains in the imported/current-profile comparison, and all live WikiTree fields are unchanged.",
-      "vitals": {
-        "birth": {
-          "date": null,
-          "display_date": "Unknown",
-          "place": "Scotland",
-          "status": "unknown",
-          "place_status": "uncertain",
-          "qualifier": "No age or birth supplied; c.1650 was an unsupported imported estimate. Scotland is an inherited unproved origin. The unlabelled 1728 column is an account reference, not a birthday.",
-          "source_url": "https://archive.org/details/parliamentarypa27commgoog/page/n219/mode/1up"
-        }
-      },
-      "tree_display": {
-        "born": null,
-        "year": 1728,
-        "birthDisplay": "Unknown",
-        "lifeLabel": "Birth unknown; collector balance referenced under 1728"
-      },
-      "catalogue_projection": {
-        "birth": "Unknown",
-        "birth_year": null,
-        "birth_note": "No birth or age supplied. The former c.1650 estimate is retained in the import; 1728 is a retrospective account reference.",
-        "date_years": [
-          1728
-        ],
-        "field_statuses": {
-          "birth": "unknown",
-          "birth_location": "uncertain",
-          "death": "unknown",
-          "death_location": "uncertain"
-        }
-      }
-    },
-    {
-      "id": "Glasgow-1538",
-      "publication_status": "approved",
-      "assessment_id": "chronology-robert-brash-20261017",
-      "reviewed": "2026-10-17",
-      "source_ids": [
-        "wandell-robert-james-marion-1760",
-        "barony-robert-jack-brash-sequence-1789-1839",
-        "glasgow-robert-birth-candidate-1784"
-      ],
-      "birth_year": 1760,
-      "year": 1760,
-      "year_basis": "probable child identity; baptism supplies a birth boundary",
-      "year_status": "before baptism; probable identity",
-      "reason": "The selected probable identity is the Robert baptised at Wandell and Lamington on 17 February 1760, conditional on the older Brash widower sequence. Show a probable birth boundary before that baptism, not an exact birthday. The 13 September 1784 date belongs to another compatible child index with no adult link and remains a competing identity in the biography and reversible captured/imported view. The live WikiTree birth value is unchanged. This is an explicit local chronology assessment, dependent on the same 62% identity as the parent suggestions. Glasgow remains the inherited uncertain birthplace; a baptism at Wandell and Lamington does not establish a birthplace there.",
-      "vitals": {
-        "birth": {
-          "date": "Before 17 February 1760",
-          "display_date": "Before 17 February 1760 (probable identity)",
-          "place": "Glasgow, Lanarkshire, Scotland",
-          "status": "probable",
-          "place_status": "uncertain",
-          "qualifier": "The selected probable identity is the Robert baptised at Wandell and Lamington on 17 February 1760, conditional on the older Brash widower sequence. Show a probable birth boundary before that baptism, not an exact birthday. The 13 September 1784 date belongs to another compatible child index with no adult link and remains a competing identity in the biography and reversible captured/imported view. The live WikiTree birth value is unchanged. This is an explicit local chronology assessment, dependent on the same 62% identity as the parent suggestions. Glasgow remains the inherited uncertain birthplace; a baptism at Wandell and Lamington does not establish a birthplace there.",
-          "source_url": "https://www.familysearch.org/ark:/61903/1:1:XTFT-KJ9"
-        }
-      },
-      "tree_display": {
-        "born": 1760,
-        "birthDisplay": "before 1760 (probable identity)",
-        "bornApprox": true,
-        "year": 1760
-      },
-      "catalogue_projection": {
-        "birth": "Before 17 February 1760 (probable identity)",
-        "birth_year": 1760,
-        "birth_note": "The selected probable identity is the Robert baptised at Wandell and Lamington on 17 February 1760, conditional on the older Brash widower sequence. Show a probable birth boundary before that baptism, not an exact birthday. The 13 September 1784 date belongs to another compatible child index with no adult link and remains a competing identity in the biography and reversible captured/imported view. The live WikiTree birth value is unchanged. This is an explicit local chronology assessment, dependent on the same 62% identity as the parent suggestions. Glasgow remains the inherited uncertain birthplace; a baptism at Wandell and Lamington does not establish a birthplace there.",
-        "birth_location_note": "Inherited Glasgow birthplace remains unproved; Wandell and Lamington is the candidate baptism place.",
-        "date_years": [
-          1760
-        ],
-        "field_statuses": {
-          "birth": "probable",
-          "birth_location": "uncertain",
-          "death": "unknown",
-          "death_location": "unknown"
-        }
-      }
-    },
-    {
-      "id": "Glasgow-1657",
-      "publication_status": "approved",
-      "source_ids": [
-        "cross-john-death-notice-1836"
-      ],
-      "assessment_id": "chronology-cross-john-location-20261017",
-      "reviewed": "2026-10-17",
-      "reason": "The 1836 notice places John at Cross near Broughshane, not the namesake townland in Ballymoney parish. Preserve County Antrim as his uncertain birthplace and all quoted dates. Project only the documented 1836 residence to the existing Ballyclug parish representative point, retaining the original imported location for comparison.",
-      "year": 1766,
-      "birth_year": 1766,
-      "death_year": 1836,
-      "vitals": {
-        "birth": {
-          "date": "1766",
-          "place": "County Antrim, Ireland",
-          "status": "uncertain"
-        },
-        "death": {
-          "date": "1836-07-28",
-          "place": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland",
-          "status": "exact",
-          "place_status": "uncertain",
-          "qualifier": "The death notice records residence at Cross near Broughshane; this is an inferred death locality, not a recorded death site or birthplace. The quoted 28 July is retained; the day is missing from OCR and awaits page-image confirmation.",
-          "source_url": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001287/18360810/010"
-        }
-      },
-      "tree_display": {
-        "birthplace": "County Antrim, Ireland",
-        "deathplace": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland (residence; death place inferred)"
-      },
-      "catalogue_projection": {
-        "birth_location": "County Antrim, Ireland",
-        "death_location": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland (inferred)",
-        "locations": [
-          "County Antrim, Ireland",
-          "Cross, near Broughshane, Ballyclug, County Antrim, Ireland",
-          "Ballyclug civil parish — County Antrim"
-        ],
-        "location_groups": [
-          {
-            "id": "ballyclug_parish",
-            "country": "Ireland",
-            "area": "County Antrim",
-            "locality": "Ballyclug civil parish — County Antrim"
-          }
-        ]
-      },
-      "map_projection": {
-        "record_id": "7de1d510cb20ffd0",
-        "match_fingerprints": [
-          {
-            "year": "1766–1836",
-            "record_location": "Cross townland, Ballymoney parish",
-            "association": "Cross, Ballymoney, County Antrim"
-          },
-          {
-            "year": "1836",
-            "record_location": "Ballyclug civil parish — County Antrim",
-            "association": "Residence at Cross near Broughshane in the 1836 death notice; not birthplace"
-          }
-        ],
-        "record_fields": {
-          "year": "1836",
-          "filter_year": 1836,
-          "association": "Residence at Cross near Broughshane in the 1836 death notice; not birthplace",
-          "note": "John was of Cross near Broughshane at his death in July 1836. The parish point is representative, not an exact dwelling or birthplace; County Antrim remains his uncertain birthplace. The quoted day 28 is unchanged and awaits image confirmation.",
-          "location_id": "ballyclug_parish",
-          "record_location": "Ballyclug civil parish — County Antrim",
-          "record_precision": "Civil-parish representative point",
-          "location_basis": "Recorded residence: Cross near Broughshane. Reuses the maintained Ballyclug parish point pending an exact Cross townland coordinate; not birth geography.",
-          "latitude": 54.858,
-          "longitude": -6.254,
-          "evidence": "Maintained death-notice reading",
-          "source_title": "Belfast Commercial Chronicle, 10 August 1836, p.3, BL/0001287/18360810/010",
-          "source_url": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001287/18360810/010",
-          "source_type": "newspaper",
-          "source_status": "Maintained reading reused for the 17 October 2026 review; no new original inspection.",
-          "supporting_source_title": "Belfast Commercial Chronicle, 10 August 1836, p.3, BL/0001287/18360810/010",
-          "supporting_source_url": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001287/18360810/010",
-          "supporting_source_quality": "original",
-          "supporting_source_status": "maintained_reading",
-          "supporting_source_reason": "Original publication identified in prior research; reading reused, not newly inspected. Residence is stated; exact death site is inferred.",
-          "place_url": "https://glasgow.phenotype.dev/places/ballyclug-parish.html",
-          "canonical_source_ids": [
-            "cross-john-death-notice-1836"
-          ]
-        },
-        "compact_fields": {
-          "year": "1836",
-          "y": 1836,
-          "place": "Ballyclug civil parish — County Antrim",
-          "location_id": "ballyclug_parish",
-          "association": "Residence at Cross near Broughshane in the 1836 death notice; not birthplace",
-          "status": "Maintained death-notice reading",
-          "quality": "original",
-          "title": "Belfast Commercial Chronicle, 10 August 1836, p.3, BL/0001287/18360810/010",
-          "citation": "maintained_reading",
-          "canonical_source_ids": [
-            "cross-john-death-notice-1836"
-          ]
-        },
-        "person_fields": {
-          "birth_location": "County Antrim, Ireland",
-          "death_location": "Cross, near Broughshane, Ballyclug, County Antrim, Ireland (inferred)",
-          "recorded_in": [
-            "Ballyclug civil parish — County Antrim"
-          ],
-          "locations": [
-            "County Antrim, Ireland",
-            "Cross, near Broughshane, Ballyclug, County Antrim, Ireland",
-            "Ballyclug civil parish — County Antrim"
-          ],
-          "location_groups": [
-            {
-              "id": "ballyclug_parish",
-              "country": "Ireland",
-              "area": "County Antrim",
-              "locality": "Ballyclug civil parish — County Antrim"
-            }
-          ]
-        },
-        "point": {
-          "lat": 54.858,
-          "lon": -6.254,
-          "name": "Ballyclug civil parish — County Antrim",
-          "country": "ireland",
-          "precision": "Civil-parish representative point",
-          "source_places": [
-            "Ballyclug civil parish — County Antrim"
-          ],
-          "location_ids": [
-            "ballyclug_parish"
-          ],
-          "level": "locality",
-          "precision_level": "representative"
-        },
-        "previous_point": {
-          "lat": 55.043611,
-          "lon": -6.568889,
-          "name": "Cross townland, Ballymoney parish",
-          "country": "ireland",
-          "precision": "Townland centrepoint",
-          "items": [
-            [
-              "7de1d510cb20ffd0",
-              "glasgow-1657",
-              1766.0,
-              false
-            ]
-          ],
-          "source_places": [
-            "Cross townland, Ballymoney parish"
-          ],
-          "location_ids": [
-            "cross_ballymoney"
-          ],
-          "level": "locality",
-          "precision_level": "representative"
-        },
-        "previous_location_id": "cross_ballymoney",
-        "previous_place_labels": [
-          "Cross townland, Ballymoney parish",
-          "Cross, Ballymoney, County Antrim, Ireland, United Kingdom",
-          "Cross, Ballymoney, County Antrim, Ireland",
-          "Cross, Ballymoney, County Antrim"
-        ],
-        "previous_place_route": "/places/cross-ballymoney.html",
-        "reassignment_html": "<section class=\"dossier-section\"><h1>Cross: corrected parish identification</h1><p>John Glasgow’s 1836 notice names Cross near Broughshane. His record was previously mapped to the different Cross in Ballymoney parish. The association is now shown at the <a href=\"/places/ballyclug-parish.html\">Ballyclug parish representative point</a>, pending an exact townland coordinate.</p><p>This is his recorded residence in 1836, not his birthplace. His birthplace remains County Antrim, with no exact locality established. <a href=\"/people/glasgow-1657.html\">Read John Glasgow’s sourced account</a>.</p></section>"
-      }
-    },
-    {
-      "id": "Glasgow-3321",
-      "publication_status": "approved",
-      "assessment_id": "chronology-cathrin-submitted-christening-20261017",
-      "reviewed": "2026-10-17",
-      "source_ids": [
-        "E-2b89b34d5004"
-      ],
-      "year": 1611,
-      "birth_year": 1611,
-      "year_basis": "reported christening",
-      "year_status": "unverified contributed genealogy",
-      "reason": "Conditional birth boundary from the contributed IGI report of a 6 May 1611 christening. The original baptism is unverified, the birthday is unknown, and Inveresk is the reported christening parish rather than a proved birthplace.",
-      "vitals": {
-        "birth": {
-          "date": "before 1611-05-06",
-          "display_date": "By 6 May 1611 (reported christening)",
-          "place": "Inveresk, Midlothian, Scotland",
-          "status": "uncertain",
-          "place_status": "uncertain",
-          "qualifier": "Conditional birth boundary from the contributed IGI report of a 6 May 1611 christening. The original baptism is unverified, the birthday is unknown, and Inveresk is the reported christening parish rather than a proved birthplace.",
-          "source_url": "https://www.familysearch.org/ark:/61903/2:1:M52D-TJJ"
-        }
-      },
-      "tree_display": {
-        "born": 1611,
-        "year": 1611,
-        "bornApprox": true,
-        "birthDisplay": "By 6 May 1611 (reported christening)",
-        "lifeLabel": "Reported christening 6 May 1611; birthday unknown"
-      },
-      "catalogue_projection": {
-        "birth": "By 6 May 1611 (reported christening)",
-        "birth_year": 1611,
-        "birth_note": "Conditional birth boundary from the contributed IGI report of a 6 May 1611 christening. The original baptism is unverified, the birthday is unknown, and Inveresk is the reported christening parish rather than a proved birthplace.",
-        "birth_location": "Inveresk, Midlothian, Scotland",
-        "birth_location_note": "Reported christening parish retained provisionally; birthplace unproved."
-      }
-    },
-    {
-      "id": "Glasgow-2682",
-      "publication_status": "approved",
-      "source_ids": [
-        "edinburgh-james-robert-apprenticeship-1641",
-        "edinburgh-james-burgess-1649"
-      ],
-      "assessment_id": "edinburgh-duffe-older-weaver-birth",
-      "reviewed": "2026-10-21",
-      "year": 1641,
-      "year_basis": "conditional birth boundary",
-      "year_status": "uncertain; older-adult identity70%",
-      "birth_year": 1641,
-      "first_record_year": 1641,
-      "reason": "James Glasgow-2682, father of the Edinburgh Duffe household, probably represents the same adult as James Glasgow-1150, the weaver apprenticed on 16 June 1641 and admitted burgess on 20 June 1649: 70% subjective identity confidence. The 1696 James and 1699 youngest-son Thomas apprenticeships name a father James Glasgow, weaver and burgess of Edinburgh. Thomas’s maintained 1684 baptismal identification and the Duffe household’s James children of 1679 and 1680 fit those apprenticeship ages and the youngest-son order. The older craftsman independently has that specific craft and civic status, with an exact master/date cross-reference between his 1641 apprenticeship and 1649 admission. The maintained admission review found one matching admission, although this does not establish uniqueness. His marriages to Bessie Whyte on 6 July 1649 and Agnes Duncan on 11 November 1653, followed by Agnes’s burial as the weaver’s wife on 21 January 1674, permit a later Duffe household beginning in 1677. Successive marriages explain the wife sequence without requiring another same-name weaver and burgess. The circa-1655 birth, previously inferred from the first known child in 1677, is a creation estimate rather than an age or birth record. The preferred older-adult identity independently supports birth before 16 June 1641, uncertain and conditional on that identity. Replace the local preferred estimate with that boundary, retaining the old circa-1655 and “by about 1657” reasoning as superseded history. This is a separate vital/identity correction, not a date altered solely to fit Robert’s 1647 burial. No exact birth year is established; retain the broad Midlothian birthplace without claiming a new birthplace record.",
-      "previous_assessment": {
-        "birth": {
-          "date": "c. 1655",
-          "place": "Midlothian, Scotland",
-          "status": "estimated"
-        },
-        "basis": "Creation estimate from first known child1677; live BirthDate1655-00-00 guess; not an age record."
-      },
-      "vitals": {
-        "birth": {
-          "date": "before 1641-06-16",
-          "place": "Midlothian, Scotland",
-          "status": "uncertain",
-          "label": "Conditional on probable older-weaver identity · 70%",
-          "note": "The circa-1655 birth, previously inferred from the first known child in 1677, is a creation estimate rather than an age or birth record. The preferred older-adult identity independently supports birth before 16 June 1641, uncertain and conditional on that identity. Replace the local preferred estimate with that boundary, retaining the old circa-1655 and “by about 1657” reasoning as superseded history. This is a separate vital/identity correction, not a date altered solely to fit Robert’s 1647 burial. No exact birth year is established; retain the broad Midlothian birthplace without claiming a new birthplace record.",
-          "source_ids": [
-            "edinburgh-james-robert-apprenticeship-1641",
-            "edinburgh-james-burgess-1649"
-          ]
-        }
-      },
-      "catalogue_projection": {
-        "birth": "Before 16 June 1641 (conditional)",
-        "birth_year": 1641,
-        "birth_note": "Inferred boundary, conditional on older-weaver identity70%; circa1655 creation estimate superseded.",
-        "field_statuses": {
-          "birth": "uncertain",
-          "birth_location": "unmarked"
-        }
-      },
-      "tree_display": {
-        "born": 1641,
-        "year": 1641,
-        "birthDisplay": "Before 16 June 1641 (conditional)",
-        "bornApprox": true,
-        "lifeLabel": "Birth before16June1641, conditional on older-weaver identity70%"
-      }
+    "basis": "Creation estimate from first known child1677; live BirthDate1655-00-00 guess; not an age record."
+   },
+   "vitals": {
+    "birth": {
+     "date": "before 1641-06-16",
+     "place": "Midlothian, Scotland",
+     "status": "uncertain",
+     "label": "Conditional on probable older-weaver identity · 70%",
+     "note": "The circa-1655 birth, previously inferred from the first known child in 1677, is a creation estimate rather than an age or birth record. The preferred older-adult identity independently supports birth before 16 June 1641, uncertain and conditional on that identity. Replace the local preferred estimate with that boundary, retaining the old circa-1655 and “by about 1657” reasoning as superseded history. This is a separate vital/identity correction, not a date altered solely to fit Robert’s 1647 burial. No exact birth year is established; retain the broad Midlothian birthplace without claiming a new birthplace record.",
+     "source_ids": [
+      "edinburgh-james-robert-apprenticeship-1641",
+      "edinburgh-james-burgess-1649"
+     ]
     }
-  ]
+   },
+   "catalogue_projection": {
+    "birth": "Before 16 June 1641 (conditional)",
+    "birth_year": 1641,
+    "birth_note": "Inferred boundary, conditional on older-weaver identity70%; circa1655 creation estimate superseded.",
+    "field_statuses": {
+     "birth": "uncertain",
+     "birth_location": "unmarked"
+    }
+   },
+   "tree_display": {
+    "born": 1641,
+    "year": 1641,
+    "birthDisplay": "Before 16 June 1641 (conditional)",
+    "bornApprox": true,
+    "lifeLabel": "Birth before16June1641, conditional on older-weaver identity70%"
+   }
+  }
+ ]
 }

@@ -2,6 +2,10 @@
 
 ## Current conclusion
 
+**27 December 2026.** The [minister’s death](https://archive.org/details/historyofbeaverc00baus/page/645/mode/1up) on 23 April 1814 agrees with the [published epitaph](https://archive.org/details/cu31924083543821/page/397/mode/1up). His age on the stone points to 1785–86. The [1788 date](https://archive.org/details/historyofpresby00eato/page/410/mode/1up) in another account also excludes the 1775 Charlestown postal notice. The [old burial ground](https://archive.org/details/historyofbeaverc00baus/page/659/mode/1up) preceded the modern cemetery.
+
+The [installation at Beaver](https://archive.org/details/historyofbeaverc00baus/page/645/mode/1up) on 31 August 1813 fits the June approval. Keep the 31 May and September alternatives in the comparison. The earlier suggestion that he might have received mail in 1775 is withdrawn. [Will index A, p. 80](https://sampubco.com/wills/pa/pabeaver02.htm) remains a lead until the testator has been identified. [Detailed comparison and sources](../ancestry-connections/hanover-and-beaver-2026-12-27.md) · [Proposed biography](hanover-and-beaver-2026-12-27.wiki)
+
 Current father assessment (22 October 2026): **93% (proved)** for [Glasgow-1134](https://www.wikitree.com/wiki/Glasgow-1134). Confident compiled child list; Samuel’s burial citation is not presented as Ezekiel’s own burial or a contemporary birth entry. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 [Ezekiel's own Find a Grave memorial

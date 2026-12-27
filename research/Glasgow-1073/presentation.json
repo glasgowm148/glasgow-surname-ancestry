@@ -1,0 +1,341 @@
+{
+  "opening_markdown": "John Glasgow graduated M.A. at Glasgow on 16 July 1674 and was ordained at Kilbirnie on 16 August 1688. He served there until his death in December 1721. His parents and birthplace are unknown. John of Kilwinning is the leading local father hypothesis at 26%. John of Boog’s testament gives the clearest surviving family clue by naming George as his second lawful son, but it leaves the elder son unnamed.",
+  "identity_evidence": [
+    {
+      "label": "Which childhood belongs to the minister?",
+      "status": "unknown",
+      "status_label": "Unknown",
+      "reason": "The university and church rolls follow the graduate into ministry. His approximate birth year comes from his reported age at death. Neither roll names his parents or home parish.",
+      "sources": [
+        {
+          "label": "University of Glasgow, degree roll, 16 July 1674",
+          "url": "https://archive.org/details/munimentaalmeuni03mait/page/40/mode/2up"
+        },
+        {
+          "label": "Irvine Presbytery, ordination minute, p. 15",
+          "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-197-2/GAZ00122?image_number=15"
+        },
+        {
+          "label": "Hew Scott, Fasti, vol. III, pp. 102–103",
+          "url": "https://archive.org/details/fastiecclesiaesc03scot/page/102/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "Was the linked Robert Glasgow his father?",
+      "status": "possible",
+      "status_label": "Uncertain",
+      "reason": "The 1618 baptism places a Robert in the right generation. The 1645 Glasgow baptism names a couple and their son James. No source here calls the Kilbirnie minister their son.",
+      "sources": [
+        {
+          "label": "Glasgow baptism, Robert, 17 November 1618",
+          "url": "https://www.findmypast.co.uk/transcript?id=R_693723911&tab=this"
+        },
+        {
+          "label": "Glasgow baptism, James, 25 November 1645",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VQHK-VMK"
+        }
+      ]
+    },
+    {
+      "label": "Was Jonet Cunningham his mother?",
+      "status": "unknown",
+      "status_label": "Unknown",
+      "reason": "A Jonet Cunningham is named as James’s mother at Glasgow in 1645. There is no comparable birth, marriage or estate entry naming her as this minister’s mother.",
+      "sources": [
+        {
+          "label": "Glasgow baptism, James, 25 November 1645",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VQHK-VMK"
+        },
+        {
+          "label": "Hew Scott, Fasti, vol. III, pp. 102–103",
+          "url": "https://archive.org/details/fastiecclesiaesc03scot/page/102/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "Was the 1645 James his brother?",
+      "status": "possible",
+      "status_label": "Conditional",
+      "reason": "His 1645 baptism names Robert and Jonet. A sibling relationship would depend on the unproved identification of the minister as another child of that couple.",
+      "sources": [
+        {
+          "label": "Glasgow baptism, James, 25 November 1645",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VQHK-VMK"
+        }
+      ]
+    },
+    {
+      "label": "Jean Cunynghame, first wife",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "The Kilbirnie marriage index names the couple on 14 January 1690. The parish baptisms and published family account identify the same household.",
+      "sources": [
+        {
+          "label": "Kilbirnie marriage index, John and Jean, 14 January 1690",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FMAR%2F1126505%2F1&tab=this"
+        },
+        {
+          "label": "Paterson, History of the County of Ayr, vol. II, pp. 252–253",
+          "url": "https://archive.org/details/historyofcountyo02pateuoft/page/252/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "Margaret Scott, second wife",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "The parish index names John and Margaret on 19 April 1699. Their children’s parish entries repeatedly name both parents.",
+      "sources": [
+        {
+          "label": "Kilbirnie banns and marriages, 19 April 1699, 596 10/28 FR27",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FMAR%2F1126570%2F1&tab=this"
+        },
+        {
+          "label": "Hew Scott, Fasti, vol. III, pp. 102–103",
+          "url": "https://archive.org/details/fastiecclesiaesc03scot/page/102/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "John, 9 Dec 1690, as child",
+      "status": "documented",
+      "status_label": "Documented",
+      "reason": "The baptism names Jean and John, minister. The 1719 Bridgegait deed identifies the father of the later Irvine provost as a sailor.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, John (9 Dec 1690)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585655&tab=this"
+        },
+        {
+          "label": "Ayrshire Archives, Irvine Bridgegait disposition, 1719",
+          "url": "https://catalogue.ayrshirearchives.org.uk/records/ATD56/9/1/1"
+        }
+      ]
+    },
+    {
+      "label": "Elizabeth, 17 Apr 1691/92, as child",
+      "status": "documented",
+      "status_label": "Documented · 98%",
+      "reason": "Both indexes name the first couple. Scotland’s People gives 1692 and Findmypast gives 1691. The year and order of the girls are open.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Elizabeth (17 Apr 1691/92)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585699&tab=this"
+        },
+        {
+          "label": "Scotland’s People, Old Parish Registers, births and baptisms",
+          "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births"
+        }
+      ]
+    },
+    {
+      "label": "Margaret, 17 Apr 1691/92, as child",
+      "status": "documented",
+      "status_label": "Documented · 98%",
+      "reason": "The same parents, date and frame appear for Margaret. The two indexes differ on the year. Neither establishes twinship.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Margaret (17 Apr 1691/92)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585700&tab=this"
+        },
+        {
+          "label": "Scotland’s People, Old Parish Registers, births and baptisms",
+          "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births"
+        }
+      ]
+    },
+    {
+      "label": "Robert, 17 Oct 1693, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The baptism identifies the minister and Jean. Paterson follows Robert to Paddockholm, and his 1722 letter names his brother James.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Robert (17 Oct 1693)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585750&tab=this"
+        },
+        {
+          "label": "NRS, Robert to his brother James, 22 November 1722",
+          "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/browseDetails.aspx?reference=RH15%2F120%2F178"
+        }
+      ]
+    },
+    {
+      "label": "Alexander, 15 Jul 1695, as child",
+      "status": "documented",
+      "status_label": "Documented · 98%",
+      "reason": "The Kilbirnie entry names John Glasgow and Jeane Cunynghame.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Alexander (15 Jul 1695)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585780&tab=this"
+        }
+      ]
+    },
+    {
+      "label": "Jeane, 16 Apr 1697, as child",
+      "status": "documented",
+      "status_label": "Documented · 98%",
+      "reason": "The entry names John and Jeane. The 1763 Edinburgh proclamation names the minister as father of John Sword’s bride. Scott assigns the marriage to the second family.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Jeane (16 Apr 1697)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585797&tab=this"
+        },
+        {
+          "label": "Edinburgh marriage register, proclamation of 12 June 1763",
+          "url": "https://archive.org/details/scottishrecordso40scotuoft/page/769/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "James, 17 Mar 1700, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The Kilbirnie entry names John and Margaret. Scott identifies their son James as minister of Edinburgh Castle.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, James (17 Mar 1700)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585861&tab=this"
+        },
+        {
+          "label": "Hew Scott, Fasti, vol. III, pp. 102–103",
+          "url": "https://archive.org/details/fastiecclesiaesc03scot/page/102/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "Margaret, 19 Mar 1702, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The parish entry names John and Margaret Scot. The minister’s first marriage also produced a daughter Margaret.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Margaret (19 Mar 1702)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585900&tab=this"
+        }
+      ]
+    },
+    {
+      "label": "William, 20 Aug 1704, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The baptism names Mr John Glasgow, minister, and Margaret Scot.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, William (20 Aug 1704)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3585954&tab=this"
+        }
+      ]
+    },
+    {
+      "label": "Samuel, 9 Mar 1707, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The Kilbirnie baptism names the minister and Margaret Scot.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Samuel (9 Mar 1707)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3586015&tab=this"
+        }
+      ]
+    },
+    {
+      "label": "Janet, 11 Feb 1711, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The parish entry names the minister and Margaret. Scott assigns the 25 December 1723 Glasgow burial to Janet. The burial transcripts differ on the daughter’s name.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Janet (11 Feb 1711)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3586101&tab=this"
+        },
+        {
+          "label": "Hew Scott, Fasti, vol. III, pp. 102–103",
+          "url": "https://archive.org/details/fastiecclesiaesc03scot/page/102/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "John, 3 May 1713, as child",
+      "status": "documented",
+      "status_label": "Documented · 98%",
+      "reason": "The entry names John and Margaret. Reuse of the name in 1717 suggests an early death. A burial has yet to establish it.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, John (3 May 1713)",
+          "url": "https://www.ancestry.co.uk/search/collections/60143/records/12060099"
+        },
+        {
+          "label": "University matriculation album, 1730, entry 186",
+          "url": "https://archive.org/details/matriculationalb00univuoft/page/6/mode/1up"
+        }
+      ]
+    },
+    {
+      "label": "Jean, 3 Apr 1715, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The Kirkland entry names the minister and Margaret. Scott places John Sword’s wife in this second marriage. The 1763 proclamation supplies the bride’s father and parish but neither her mother nor her age.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, Jean (3 Apr 1715)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3586236&tab=this"
+        },
+        {
+          "label": "Edinburgh marriage register, proclamation of 12 June 1763",
+          "url": "https://archive.org/details/scottishrecordso40scotuoft/page/769/mode/2up"
+        }
+      ]
+    },
+    {
+      "label": "John, 22 Sep 1717, as child",
+      "status": "documented",
+      "status_label": "Documented · 99%",
+      "reason": "The entry names the minister and Margaret. The 1730 matriculation names a son John without giving his age or mother.",
+      "sources": [
+        {
+          "label": "Kilbirnie register, John (22 Sep 1717)",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3586332&tab=this"
+        },
+        {
+          "label": "University matriculation album, 1730, entry 186",
+          "url": "https://archive.org/details/matriculationalb00univuoft/page/6/mode/1up"
+        }
+      ]
+    },
+    {
+      "label": "Which son John became the university student?",
+      "status": "strong",
+      "status_label": "Son documented · baptism unresolved",
+      "reason": "The 1730 matriculation names John as son of the Kilbirnie minister. Addison’s note records his death in April 1740. The entry gives no age or mother to distinguish the sons called John.",
+      "sources": [
+        {
+          "label": "University matriculation album, 1730, entry 186",
+          "url": "https://archive.org/details/matriculationalb00univuoft/page/6/mode/1up"
+        }
+      ]
+    },
+    {
+      "label": "Was Barbara Alason’s husband the minister?",
+      "status": "possible",
+      "status_label": "Possible identity",
+      "reason": "Barbara is named in 1679. Jannet’s later entry names John and an Allason mother. Scotland’s People gives 31 January 1689 and the surname alone, while Findmypast reads 1 February and Maria Allason. OPR 599 10/62 FR75 could distinguish her parents by name, title or residence.",
+      "sources": [
+        {
+          "label": "Scotland’s People, Old Parish Registers, births and baptisms",
+          "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births"
+        },
+        {
+          "label": "Kilwinning, Jannet’s baptism transcript, OPR 599/1",
+          "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F3625022&tab=this"
+        },
+        {
+          "label": "Irvine Presbytery, ordination minute, p. 15",
+          "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-197-2/GAZ00122?image_number=15"
+        }
+      ]
+    }
+  ]
+}

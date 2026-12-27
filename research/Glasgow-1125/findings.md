@@ -49,3 +49,6 @@ A separate weak alternative is **Bethia Glasgow**, aged **20**, servant girl, de
 
 Source scope: provider transcripts inspected in the maintained capture; original register images uninspected. Capture: `research/findmypast-glasgow-audit/birth-scope-records-2026-10-22.json`, `records` entries keyed by the cited provider IDs. Next test: compare parish images and nearby household entries before assigning either death identity. No new person is proposed.
 <!-- END FMP-BIRTH-SCOPE-PAGES4-6-20261023 -->
+
+### 2026-12-11 01:10 GMT: Covington death entry
+Original Covington and Thankerton CH2/72/1 p407 image479 records Bessie Glasgow 27 Mar 1751, daughter of George Glasgow weaver, no mother stated. Likely refers to this child. Live Research Notes added and reloaded; source explicitly describes a daughter contrary to the existing unsourced biography wording. No structured fields altered.

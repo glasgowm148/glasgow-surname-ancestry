@@ -328,6 +328,7 @@ class ProjectionTests(unittest.TestCase):
         self.put('www/assets/research/search-index.json',[{'id':'R0','kind':'record','search':'record '+old+' unchanged claim'}])
         self.put('www/assets/v3/relationships.json',{'nodes':{old:{'id':old},'glasgow-1':{'id':'Glasgow-1'}},'edges':[]})
         self.put('www/assets/v3/relationship-routing.json',{'nodes':[['glasgow-1','Glasgow-1'],[old,old],['unrelated','Unrelated']],'edges':[['edge',0,2,'partner']]})
+        self.put('www/assets/v3/early-entries.json',[{'id':old,'slug':old},{'id':'other','slug':'unrelated'}])
         self.put('www/assets/unified/search-people.json',[{'id':old},{'id':'unrelated'}])
         self.put('www/assets/unified/search-records.json',[{'url':f'/people/{old}.html#research-stack','name':'Recorded subject'}])
         self.put('www/assets/unified/routes.js','window.GlasgowRoutes='+json.dumps({old:old,'unrelated':'unrelated'})+';\n')
@@ -358,6 +359,8 @@ class ProjectionTests(unittest.TestCase):
         self.assertEqual(self.read('www/assets/research/records/R0.json')['catalogue_id'],'glasgow-1')
         self.assertNotIn(self.ids[0],self.read('www/assets/research/coverage.json')['catalogue_only'])
         self.assertNotIn(self.ids[0],self.read('www/assets/research/search-index.json')[0]['search'])
+        self.assertEqual(self.read('www/assets/v3/early-entries.json'),[
+            {'id':self.ids[0],'slug':'glasgow-1'},{'id':'other','slug':'unrelated'}])
         self.assertEqual(self.read('www/assets/unified/search-people.json'),[{'id':'unrelated'}])
         self.assertEqual(self.read('www/assets/unified/search-records.json')[0]['url'],'/people/glasgow-1.html#research-stack')
         self.assertIn('"'+self.ids[0]+'":"glasgow-1"',(self.root/'www/assets/unified/routes.js').read_text())

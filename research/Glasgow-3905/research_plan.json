@@ -2,6 +2,26 @@
   "case_id": "Glasgow-3905",
   "findings": [
     {
+      "claim": "Adam Glascow held a farm and village garden at Inishrush in June 1772.",
+      "confidence": "high",
+      "reasoning": "The Huey sale of 27 June 1772 describes Adam Glascow’s farm and garden at Inishrush. The description gives no age or birthplace. Use the name as written in the deed and look for a rent, renewal, will or deed that names his family.",
+      "sources": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99NS-5"
+      ]
+    },
+    {
+      "claim": "The neighbour may have been father of the younger Adam and of John of Ohio.",
+      "confidence": "low",
+      "reasoning": "The younger Adam died in 1844 aged 86. He could have held an inherited interest as a boy in 1772. The common name and locality favour two generations without proving the relationship. The 1831 sale calls Adam a grandson and heir at law of John Wilson. It gives no such description of John, who sold his share. It leaves both fathers unnamed. The first son recorded by John and Mary was Adam, born on 7 July 1804. The first and third sons fit one Scottish naming custom. The deed gives an older Adam to investigate. No record identifies Maria as a parent.",
+      "sources": [
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-99FY-W",
+        "https://www.oneirishrover.com/tamlaght-graveyard/",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SSN-P",
+        "https://hiltner.com/mckeown/histories/8479.jpeg"
+      ]
+    },
+    {
       "claim": "Samuel Glasgow of Lisnagaver is strongly excluded as Adam Glasgow's son.",
       "confidence": "high",
       "reasoning": "The 1851 census directly calls Samuel the brother of John Glasgow. John's uniquely matched 1846 civil marriage names his father as John Glasgow, farmer. On the ordinary meaning of brother, the two-record proof chain points to father John rather than Adam; only an unsupported paternal half-brother scenario prevents absolute exclusion.",
@@ -318,31 +338,31 @@
       ]
     }
   ],
-  "objective": "Identify the father of Adam Glasgow (about 1758-1844) of Inishrush, Tamlaght O'Crilly, County Londonderry, using his documented descendants, local records, and comparison with contemporary Irish Glasgow families.",
+  "objective": "Identify the Adam Glascow named in 1772 at Inishrush. Test whether he was father of Adam who married Rose and John who married Mary Arthur.",
   "questions": [
     {
-      "answer": "Adam's identity is fixed by his gravestone (died 30 June 1844 aged 86), the 1831 Inishrush Presbyterian household, and Nancy's 1842 marriage notice naming her as his sixth daughter. John Glasgow born 1767 is separately fixed by his contemporary family Bible, his daughter Rose's 1799 Inishrush birth, and his 1850 Ohio household. Exact locality, denomination and chronology strongly identify him with the 1809/1827 local Covenanter elder and the other 1831 Inishrush householder, although no single Irish record supplies his age or wife.",
+      "answer": "The Huey sale of 27 June 1772 describes Adam Glascow’s farm and garden at Inishrush. The description gives no age or birthplace. Use the name as written in the deed and look for a rent, renewal, will or deed that names his family. The younger Adam died in 1844 aged 86. He could have held an inherited interest as a boy in 1772. The common name and locality favour two generations without proving the relationship.",
       "id": "identity",
-      "question": "Which records prove the subject's identity across events?",
-      "status": "answered"
+      "question": "Who was the Adam named at Inishrush in 1772?",
+      "status": "open"
     },
     {
-      "answer": "No discovered record names Adam's parents. Older Adam and Maria are the best internally consistent candidate names because John's sons Adam, James and John fit the traditional grandfathers/father sequence, with father John correctly repeated third, and Maria is the second daughter. The probable John-Adam brotherhood is independently supported by their same-generation Presbyterian households at Inishrush, John's near-exact 1831 household reconstruction and his 1847 family intelligence. Of the two 1740 Hugh households, entry 1272 is the stronger Hugh-548 candidate, leaving entry 1195 as the cleanest tentative root for an older-Adam/Maria collateral line. John-549 and Robert-550 remain possible direct fathers but no evidence distinguishes them. This remains indirect, so the father is structurally unidentified.",
+      "answer": "No document joins the Ballyboggy man to the lands at Inishrush. The tree link is uncertain.",
       "id": "parents",
-      "question": "Which original or indexed records identify the parents?",
-      "status": "answered"
+      "question": "Did the John of Ballyboggy named in 1740 have a son Adam?",
+      "status": "open"
     },
     {
-      "answer": "The gravestone directly supports wife Rose, children James and Eliza, and an unidentified grandson William. Nancy's marriage notice directly supports Nancy and proves at least six daughters. Attached Robert, John, Samuel, Alexander, and Daniel lack a contemporary record naming Adam as father and must not be used as proved children.",
+      "answer": "The younger Adam died in 1844 aged 86. He could have held an inherited interest as a boy in 1772. The common name and locality favour two generations without proving the relationship. The 1831 sale calls Adam a grandson and heir at law of John Wilson. It gives no such description of John, who sold his share. It leaves both fathers unnamed. Adam is a working candidate as father of each man. No wife or child is named in the 1772 deed.",
       "id": "family",
-      "question": "Which spouses and children are directly supported by records?",
-      "status": "answered"
+      "question": "Which people can be linked to Adam as children?",
+      "status": "open"
     },
     {
-      "answer": "Two major conflations were resolved from originals. The John Glasgow on the attached 1830 Belmont County census page was aged 40-49, not 60-69, and cannot be John born 1767. The family Bible records James's 1823 death but no place; Ohio was added by a compiled website. Robert Glasgow born about 1779 was an Antrim-born Glenleslie farmer whose attachment as Adam's son is unsupported.",
+      "answer": "The younger Adam died in 1844 aged 86. He could have held an inherited interest as a boy in 1772. The common name and locality favour two generations without proving the relationship. The 1772 sale concerns the Hueys’ nineteen acres. The 1831 sale concerns part of Wilson’s land. No direct transfer between those holdings has been found.",
       "id": "conflicts",
-      "question": "What conflicts or same-name conflations must be resolved?",
-      "status": "answered"
+      "question": "Do the 1772 boundaries refer to Adam who died in 1844 or to an older person?",
+      "status": "open"
     },
     {
       "answer": "Robert is chronologically possible but unproved. His 1737 Londonderry birth and 1787 death are unsourced, the late family history supplies only his name, and no record identifies a residence, wife, child, or relationship to Adam. A documented Robert of Loy, County Tyrone, had a will dated 1823 and administration in 1825, but cannot be equated with the candidate. Robert and John-549 can remain uncertain direct-father alternatives, but neither should be presented as preferred or proved.",
@@ -351,16 +371,16 @@
       "status": "answered"
     },
     {
-      "answer": "It supplies meaningful indirect evidence, not proof. John's sons occur as Adam, James and John, matching the traditional paternal-grandfather, maternal-grandfather and father order; father John is correctly repeated third. Maria occupies the paternal-grandmother daughter position. Combined with the probable brotherhood of the two Inishrush householders, older Adam and Maria are the leading candidate names for their shared parents, but must not be entered as proved.",
+      "answer": "The first son recorded by John and Mary was Adam, born on 7 July 1804. The first and third sons fit one Scottish naming custom. The deed gives an older Adam to investigate. No record identifies Maria as a parent.",
       "id": "candidate-adam-maria",
       "question": "Does the family of John Glasgow born 1767 identify the parents of Adam Glasgow born about 1758?",
-      "status": "answered"
+      "status": "open"
     },
     {
-      "answer": "The two 1740 entries are separated in the transcription order and represent distinct household positions. Record 1272 immediately precedes Hugh Ellis and James McCullough in a sequence containing several surnames independently anchored at Inishrush, making it the better geographic lead. Both Hugh entries lack townlands and the collector sequence can cross localities, so neither is proved to live at Inishrush or to be Adam's father. The 1772 notice proves only that a Hugh remained somewhere in the parish.",
+      "answer": "The 1740 return contains two entries. Glasgow-3931 represents 1195. The names around 1272 suggest Inishrush more strongly. Neither entry gives a family, and neither is securely identified as Hugh the weaver.",
       "id": "hugh-1740",
       "question": "Who were the two Hugh Glasgow householders returned in Tamlaght O'Crilly parish in 1740, and was either the father of Robert Glasgow (Glasgow-550)?",
-      "status": "answered"
+      "status": "open"
     },
     {
       "answer": "The 1825 Kilrea entry directly proves Margaret Glasgow was John Patton's wife and Mary Patton's mother at Tyanee. An NAI census-search index, later Patton/Gordon records, cemetery and newspaper searches name no Glasgow kin or parents for Margaret. First Portglenone's surviving baptisms begin in 1826 and marriages in 1845, too late for her likely baptism and marriage. No evidence connects her to Adam or strengthens Robert-550.",

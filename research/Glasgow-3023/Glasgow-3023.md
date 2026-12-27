@@ -2,12 +2,12 @@
 
 {{Estimated Date}}
 == Biography ==
-'''Alan Glasgow''', recorded as '''Alan Glasgw''', was a man who had been killed by '''26 February 1495'''. No reliable evidence has been identified for his date or place of birth, residence, occupation, social status, parentage, spouse or children.
+'''Alan Glasgow''', recorded as '''Alan Glasgw''', was a man who had been killed by '''26 February 1495'''. Both years shown as about 1500 are placeholders because changing this profile to dates before 1500 requires special WikiTree access. Alan was born and died before the hearing. His age is unknown. Jedburgh was the place of the hearing. The record gives no place of death.<ref name="Alan1495" />
 
 The sole known record naming Alan appears in the proceedings of the justice ayre held at Jedburgh on 26 February 1495. James Pilmure, described as ''in Ednem'', produced a royal remission covering several offences. Robert Pitcairn printed the entry as follows:
 
 <blockquote>
-JAMES PILMURE, in Ednem, produced a Remission for theftuously wasting of the goods of George Smythe, at the time he lay with his wife; Item, for the Slaughter of Alan Glasgw.—Ralph Ker became surety to satisfy the parties.<ref name="Alan1495">Robert Pitcairn, ed., ''Criminal Trials and Other Proceedings before the High Court of Justiciary in Scotland'', vol. I, part I (Edinburgh, 1833), p. 19, [https://www.google.co.uk/books/edition/Criminal_Trials_and_Other_Proceedings_Be/LFAJAAAAQAAJ?gbpv=1&pg=PA19 Google Books scan]. Pitcairn’s printed date “1594–5” is a typographical error for 1494–5; the entry belongs to the second day of the Jedburgh justice ayre, 26 February 1495.</ref>
+JAMES PILMURE, in Ednem, produced a Remission for theftuously wasting of the goods of George Smythe, at the time he lay with his wife; Item, for the Slaughter of Alan Glasgw.—Ralph Ker became surety to satisfy the parties.<ref name="Alan1495">Robert Pitcairn, ed., ''Criminal Trials and Other Proceedings before the High Court of Justiciary in Scotland'', vol. I, part I (Edinburgh, 1833), [https://archive.org/details/criminaltrialsin01pitc/page/n66/mode/2up pp. *19–20], Jedworthe, second day of the justice ayre, James Pilmure, 26 February. See the dating note below.</ref>
 </blockquote>
 
 The entry establishes that Alan had been killed before the hearing and that Pilmure possessed a remission covering the killing. It does not state the date or place of Alan’s death, the circumstances or motive, or the precise nature of Pilmure’s involvement.
@@ -46,10 +46,10 @@ This selects a working family from existing research; it does not document a fat
 
 <ref name="StirlingWorking2026">''Charters and Other Documents Relating to the Royal Burgh of Stirling'' (1884), abstracts of 11 April 1475 and 2 March 1479/80; [https://archive.org/details/chartersotherdoc00stir edition]. National Records of Scotland, [https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=B66%2F25%2F43 B66/25/43], charter of 8 August 1475, official description grouping John Glesgw among burgess witnesses. Existing research accounts; no original names either child.</ref>
 
-The inherited 1495 chronology below is qualified by the printed 1494/95 and regnal-heading discrepancy recorded in the maintained October review. JC1/1 must resolve the exact year. The imported circa-1500 vital dates and Jedburgh death place are not supported by this proceeding.
+The printed regnal heading still requires collation with JC1/1.
 === Date ===
 
-The date attached to Pitcairn’s entry is misprinted as 1594–5. The surrounding chronological sequence shows that the correct year is '''1494–5''', corresponding to 26 February 1495 in modern dating.
+Pitcairn prints “1594–5” beside 26 February on p. *19, under the heading for James IV. The next entry calls 28 February a Saturday (''dies Sabbati''). In the Julian calendar 28 February fell on Saturday in 1495 and on Friday in 1595. The continuation on p. *20 gives 1494–5. Together these place the hearing on '''26 February 1495''' when the year is counted from 1 January.<ref name="Alan1495" />
 
 There is no verified record of a separate Alan Glasgow killed in 1593. The earlier claim arose from a false or misattributed transcription and should not be repeated.
 

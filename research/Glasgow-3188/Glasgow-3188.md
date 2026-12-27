@@ -35,7 +35,7 @@ The occupation was formerly misread as '''flescher''', meaning butcher. That rea
 
 The 1605 list shows that he was already a burgess and associated with the fishing or maritime trade by that date. It does not necessarily give the date on which he was first admitted as a burgess.
 
-James R. Anderson, ed., ''Burgesses & Guild Brethren of Glasgow, 1573-1750'' (1925), [https://archive.org/details/scottishrecordso43scotuoft/page/24/mode/2up p. 24], 23 October 1596 | The roll admits "Glasgow, Ninian, B. and F., as second son to Robert G., fisher, burgess." | Direct father-son evidence; also establishes Ninian's birth order, civic status and his father's occupation/status.
+The 1596 admission calls him Robert’s second son. It does not name the elder son.<ref name="Burgess1596" />
 
 ===  Chronology  ===
 
@@ -89,11 +89,11 @@ Jonet Hutchesoun and Robert Glasgow were appointed executors and intromitters wi
 
 No surviving clause states that Jonet Hutchesoun was the mother of Robert or William. Robert's mother is independently proved to have been Jonet Meik. William's mother is not established by either testament.
 
-The 1605 fisher list also contains a man printed as '''Niniane Hutchisonne''' immediately beside Niniane Glasgow.<ref name="Burgess1605" /> This makes Hutchesoun a locally and occupationally plausible surname, but it does not prove that the listed man was related to Niniane's later wife.
+The 1605 list puts Niniane Hutchisonne beside Niniane Glasgow among the fishers.<ref name="Burgess1605" /> A fisher called Ninian Hutchesoun had been admitted on 3 December 1583 through marriage to a burgess’s eldest daughter.<ref>James R. Anderson, ed., ''Burgesses & Guild Brethren of Glasgow, 1573–1750'', [https://archive.org/details/scottishrecordso43scotuoft/page/13/mode/1up p. 13], 3 December 1583.</ref> The name and trade make him a candidate for the man on the roll. Neither entry names his wife or connects him to Jonet Hutchesoun.
 
 
 
-An earlier family comparison described [[Glasgow-3181|John Glasgow (abt.1540-1576)]], husband of [[Hutcheson-1656|Margaret (Hutcheson) Glasgow (1550-)]], as Ninian’s assumed brother, and [[Glasgow-3522|William Glasgow (abt.1525-bef.1586)]], husband of [[Herbison-439|Margaret (Herbison) Glasgow (abt.1540-)]], as a presumed uncle. These are retained historical comparisons, not established kinship: the John who died before 1613 cannot ordinarily be the living brother receiving Ninian’s legacy; Glasgow-1030 is the current brother identity comparison. Margaret’s father, Sir William Herbesoun, was a Roman priest with close ties to the Hutcheson family through his sister [[Herbertson-132|Helen Herbertson]], who married [[Hutcheson-1647|Thomas Hutcheson of Lambhill]]. This connection made Margaret Herbison likely a cousin of [[Hutcheson-1648|George Hutcheson]] and [[Hutcheson-1649|Thomas Hutcheson Jr.]].
+[[Glasgow-3181|John Glasgow of Hirmanscheillis]] died in November 1576, more than 36 years before Ninian made his will. He cannot be the brother John to whom Ninian left a legacy in 1613.<ref>National Records of Scotland, Edinburgh Commissary Court, CC8/8/5, images 276–277, testament of Johne Glasgw in Hirmanscheillis.</ref><ref name="Ninian1613" />
 
 ===  Evidence that the records concern the same Niniane Glasgow  ===
 
@@ -111,25 +111,47 @@ The identification rests on a combined evidence set:
 
 The shared son Robert is the strongest point. The identification does not depend only on the rarity of the surname, although the rarity of the name combination provides further support. A second contemporary Ninian Glasgow, burgess or fisher of Glasgow, with a son Robert would be required to displace this identification.
 
-===  Children and other stated family  ===
+=== Family evidence ===
 
-The records establish the following relationships:
+[[Glasgow-3613|Margaret Glasgow of Croftmalloch]] is linked as another possible sister. Her testament identifies her husband and son but gives neither a parent nor a brother.<ref>National Records of Scotland, Edinburgh Commissary Court, CC8/8/8, images 355–356, testament of Margaret Glasgow.</ref>
 
-* '''Robert Glasgw''' — son of Niniane Glasgow and Jonet Meik.
-** Jonet's 1607 testament calls him '''hir sone'''.
-** Niniane's 1613 testament calls him '''his sone'''.
-** He appears in the administration of both estates.
-* '''William Glasgw''' — a possible estate occurrence, not a securely named son.
-** The earlier reading made him a son receiving a separate provision; that reading is superseded because the decisive lower lines are physically lost. Neither his role nor identification with the Leith mealmaker is established.
-** No mother is identified; Ninian remains the Leith William’s selected possible father at 38%.
-* '''Johne Glasgw''' — brother of Niniane Glasgow.
-** A clothing legacy was formerly read '''ane new gowne'''; the exact clothing wording remains unresolved.
-* '''Johne Meik''' — earlier provisional reading of a brother and legatee of Jonet Meik.
-** The possible sibling clause remains unresolved; no additional proved relationship follows.
-* '''Marion Glasgow''' — named as a legatee by Jonet Meik.
-** No relationship is stated, so she should not presently be attached as a daughter solely from this entry.
-
-Neither testament names Niniane's father or mother. No birthplace is stated.
+{| class="wikitable"
+! scope="col" | Relative
+! scope="col" | Status
+! scope="col" | Evidence
+|-
+! scope="row" | Father, [[Glasgow-1096|Robert Glasgow]]
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| The 1596 entry calls Ninian the second son of Robert Glasgow, fisher and burgess.<ref name="Burgess1596" />
+|-
+! scope="row" | Mother
+| style="background-color:#eeeeee;color:#202122" | Unknown
+| The burgess entry names only his father. Neither testament identifies his mother.<ref name="Burgess1596" /><ref name="Meik1607" /><ref name="Ninian1613" />
+|-
+! scope="row" | Wife, [[Meik-14|Jonet Meik]]
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| Her testament names Ninian as her husband and Robert as her son.<ref name="Meik1607" />
+|-
+! scope="row" | Wife, [[Hutcheson-1774|Jonet Hutchesoun]]
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| Ninian named her as his spouse and an executor in 1613. The surname spelling is less clear than her relationship.<ref name="Ninian1613" />
+|-
+! scope="row" | Son, [[Glasgow-1027|Robert Glasgow]]
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| Both parents call Robert their son. Identifying him with the later cordiner is a separate question.<ref name="Meik1607" /><ref name="Ninian1613" />
+|-
+! scope="row" | Brother, [[Glasgow-1030|John Glasgow]]
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| The legacy names his brother John. Whether he married [[Mathie-159|Jonet Mathie]] in 1618 remains open.<ref name="Ninian1613" />
+|-
+! scope="row" | Sister, [[Glasgow-3062|Marioun Glasgow]]
+| style="background-color:#e5f4e4;color:#202122" | Documented
+| Ninian left his sister ten merks. The 1607 bequest to a Marion Glasgow gives no relationship to Jonet Meik. It cannot establish that Jonet was Marion’s mother.<ref name="Ninian1613" /><ref name="Meik1607" />
+|-
+! scope="row" | Possible son, [[Glasgow-3075|William Glasgow of Leith]]
+| style="background-color:#fff0c9;color:#202122" | Possible
+| The lower edge of image 143 is damaged after William’s name. Neither his relationship to Ninian nor identification with the Leith mealmaker can be read there.<ref name="Ninian1613" />
+|}
 
 ===  Inventory and estate  ===
 
@@ -235,7 +257,7 @@ possible son and possible identity match, assessed at 38% subjective probability
 occurrence may not be the same man. William's son Archibald was apprenticed at Edinburgh in 1639,<ref>Francis J. Grant, ed., ''Register of Apprentices of the City of Edinburgh, 1583–1666'' (1906), [https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up p. 71], 23 October 1639.</ref> which supplies a geographic and occupational lead but no father-to-son bridge back to Ninian.
 
 The exact clothing description in the legacy to brother John is also unclear;
-do not quote it as ''a new gown'' without a better image. [[Glasgow-1030]] is the
+do not quote it as ''a new gown'' without a better image. [[Glasgow-1030|John Glasgow]] is the
 leading existing-profile candidate for John but is not yet identified by an
 occupation, property, spouse or child bridge.
 

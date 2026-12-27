@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-17",
+  "updated": "2026-12-12",
   "purpose": "Current research conclusions for the full local Free-space second edition, retaining confidence, sources and next questions.",
   "studies": [
     {
@@ -51,15 +51,15 @@
       "id": "londonderry-families",
       "title": "County Londonderry families",
       "wikitreeId": "Space:Glasgow Families of County Londonderry",
-      "provenance": "Local revision draft marked REVIEW; canonical WikiTree page captured 29 August 2026 (last listed WikiTree edit 21 July 2026).",
+      "provenance": "WikiTree text saved and verified on 12 December 2026. The local edition also retains the earlier family studies.",
       "publicSupport": {
         "label": "Public County Londonderry research account",
         "url": "/places/county-londonderry-general.html"
       },
-      "confidence": "Partial: the Tamlaght O'Crilly–Inishrush people form a documentary locality study; the proposed wider relationship is unproved.",
-      "conclusion": "The maintained dossier distinguishes Hugh, Adam and John Glasgow evidence in Tamlaght O'Crilly and Inishrush from a single-founder narrative. It supports a research group, not a proved county-wide pedigree. The 17 October review assesses Hugh Glasgow and Margaret McCullough as the probable parents of the Pennsylvania emigrant Hugh, from the explicit descendant account and independently matching will household. The older ancestry and the 1740 householder identities remain unresolved.",
-      "completedSearches": "The local dossier compares the 1740 return, Inishrush lease context, later locality references and the reconstructed nineteenth-century John household.",
-      "nextAction": "Compare the REVIEW-marked local revision against the existing canonical page, then seek records that expressly connect the separate households before naming a common ancestor.",
+      "confidence": "The deed calls Adam the grandson and heir of John Wilson. His parents and his relationship to John Glasgow of Inishrush remain unknown.",
+      "conclusion": "The lease of 1734 distinguishes John Wilson, the tenant, from his ten-year-old son. In 1831 Adam Glasgow joined John Glasgow in selling John’s part of the tenant’s share to Washington Smith. A farm and a garden already bore the name Adam Glascow in 1772. The deed does not settle whether the adjoining occupier was the same man or an older namesake. Separate evidence supports Hugh Glasgow and Margaret McCullough as the probable parents of the Pennsylvania emigrant Hugh.",
+      "completedSearches": "Compared the 1734 lease, the Huey boundaries of 1772, the 1831 conveyance, the census and tithe returns, the Ellis sale papers and the 1854 memorial. Compared the 1892 Downing purchase with the purchaser’s 1893 will.",
+      "nextAction": "Find the Wilson succession before 1772 and a record naming a parent of either Adam or John. Test the two 1740 Hugh households independently.",
       "localStatus": "Full public-safe local edition published; WikiTree comparison and outgoing draft available on the reading page."
     },
     {
@@ -73,6 +73,21 @@
         "label": "Property evidence, alternatives and prior grade",
         "url": "/branches/early-scottish-records/#saltmarket-probable-father"
       }
+    },
+    {
+      "id": "five-glasgow-families-in-ulster",
+      "title": "Five Glasgow Families in Ulster - Y-DNA and the Paper Trail",
+      "wikitreeId": "Space:Five Glasgow Families in Ulster - Y-DNA and the Paper Trail",
+      "provenance": "The 1738 Ballykeel lease, the 1740 Protestant returns, the Ballyboggy lease, deeds at Inishrush, census returns and the public Glasgow DNA project.",
+      "publicSupport": {
+        "label": "John Glasgow, farmer",
+        "url": "/people/glasgow-4090.html"
+      },
+      "confidence": "The farmer may have been a cousin of the two men who divided the Inishrush farm. Their fathers remain unidentified. The closest DNA match at 111 markers is to a descendant of James J in Tennessee.",
+      "conclusion": "The best place to look for John’s father is the Bann valley. Adam and John of Inishrush may have been brothers. The family described near Portglenone could be part of that same local family. Moneymore and Kilwaughter may have separated earlier.",
+      "completedSearches": "Mapped the four parishes with Glasgow records in 1738–1740, compared the neighbours of two men named Hugh, traced John Wilson’s land and distinguished the two Johns and their sons. Checked the two references to Adam Glascow in 1772 and compared the Tennessee and Alabama households with the Pontotoc census and tax roll. Compared the two Adams at Inishrush. The deed names the neighbour, while the family link remains uncertain. Checked the Bible entry for Adam born in 1804 and compared the two Hugh entries with the marriage dates at Glenleslie. Checked four original Moneysallin census sheets against the names on either side of Hugh in 1740. Compared the 1772 declaration with the Drumlane and Drumoolish rents, checked the Ballykeel deeds and read both Lissan census sheets. Traced the Coltrim farm by comparing the Glasgow acreage with the townland totals and the adjoining Forsythe holdings. Identified Ellen Glasgow of Coltrim as Robert’s daughter and tested the proposed chronology against her age.",
+      "nextAction": "Check the Inishrush lease book D1062/1/5 and the Garvagh leases. Compare descendants of Adam’s son James and the Ohio line. Look for the sale of Robert’s 59 acres, a record placing James J in Alabama about 1839 and the division of Archibald’s estate.",
+      "localStatus": "Compared the local edition with the public study and verified the WikiTree source text on 13 December 2026."
     }
   ]
 }

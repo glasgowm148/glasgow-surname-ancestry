@@ -31,8 +31,8 @@ class CatalogueMapSourceTests(unittest.TestCase):
         self.assertIn("map-country-associations.json", source)
         self.assertIn("Coordinates and precision are inherited", source)
         self.assertIn('personUrl(person)', source)
-        self.assertIn('if(resultView===\'map\')', source)
-        self.assertIn('params.set(\'view\',\'map\')', source)
+        self.assertIn("mapExpanded=params.get('view')==='map'", source)
+        self.assertRegex(source, r"if\s*\(mapExpanded\)\s*\{\s*params\.set\('view','map'\)")
 
 
 if __name__ == "__main__":

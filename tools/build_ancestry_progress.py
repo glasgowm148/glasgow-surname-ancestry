@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT))
 from tools.branch_connectivity import CONFIDENT, SUPPORTED, EXCLUDED, MEASUREMENT_VIEWS, METHOD_VERSION, load_public_nodes, summarize, paternal_link_impacts, relationship_status, is_named_father_name, has_named_father
 from tools.documentary_ancestry import load_people
 from tools.free_space_edition import shell_page
+from tools.site_analytics import with_analytics
 from tools.stamp_asset_versions import VERSIONED_ASSET, asset_path, content_hash
 
 WORK = ROOT / "research/ancestry-connections"
@@ -509,6 +510,38 @@ def method_html(strategy, report, quality, baseline):
     )
 
 
+CHANGE_OPTIONS = (
+    '<option value="major">Father or rating level changed</option>'
+    '<option value="fathers">New or replacement fathers only</option>'
+    '<option value="levels">Rating level changes only</option>'
+)
+
+
+def render_dashboard(*, reviewed, data_version, options, view_options, reconciliation_note, fallback_metrics, panels):
+    """Render the progress layout from the selected dashboard data."""
+    return f"""<details class="ancestry-progress pd lf-section" id="{ANCHOR}" aria-labelledby="research-progress-title" data-src="/{DASHBOARD_DATA}?v={data_version}" open>
+<summary><h2 id="research-progress-title">Research progress</h2></summary>
+<div class="pd-head"><span class="r-kicker">Glasgow ancestry programme · updated {reviewed}</span><p class="lead">How much of the Glasgow paternal family is joined up, and what the research changed each day.</p><p class="progress-actions"><a href="/onetree/#view=all">Explore the whole tree →</a><a href="/branches/early-scottish-records/">Early Scottish evidence</a><a href="#lf-feed-title">Latest findings below ↓</a></p></div>
+<div class="pd-bar" role="group" aria-label="Dashboard settings"><label>Cohort <select id="progress-cutoff" autocomplete="off">{options}</select></label><label>Links counted <select id="progress-view" autocomplete="off">{view_options}</select></label><span class="pd-bar-links"><a href="#progress-history">Daily changes</a><a href="#explore">Explore</a><a href="#method">Method</a></span></div>
+{reconciliation_note}
+<details class="lf-section pd-section progress-history" id="progress-history" open>
+<summary><h2 id="history-title">What changed each day</h2></summary>
+<div class="pd-filters"><label>Show <select id="progress-changes" autocomplete="off">{CHANGE_OPTIONS}<option value="all">All changes, including percentages</option></select></label><a id="progress-search-link" href="#individual-findings">Search across dates</a></div>
+<p id="research-history-scope" class="pd-sub"></p>
+<div id="research-history-summary" class="pd-chips" aria-live="polite"></div>
+<div class="pd-chart-head"><p class="pd-hint">Bars above the line add or strengthen fathers; bars below are lowered ratings. Select a day to list its findings.</p><div class="pd-seg" role="group" aria-label="Date range"><button type="button" data-range="14">14 days</button><button type="button" data-range="30">30 days</button><button type="button" data-range="all">All</button></div></div>
+<div class="pd-chart pd-daychart" id="research-history-chart"></div>
+<div id="day-detail" class="pd-day" aria-live="polite" tabindex="-1"></div>
+<details class="pd-daytable" id="research-history-table"><summary>Changes per day</summary><div class="progress-table-wrap" tabindex="0" role="region" aria-label="Changes per day"><table><caption class="pd-sr">Findings per day and the net change in each confidence grade that day</caption><thead><tr><th scope="col" rowspan="2">Date</th><th scope="colgroup" colspan="4">Findings</th><th scope="colgroup" colspan="5">Net change in father links by grade</th><th scope="col" rowspan="2"><span class="pd-sr">Details</span></th></tr><tr><th scope="col">Improved</th><th scope="col">Lowered</th><th scope="col">New fathers</th><th scope="col">Replaced</th><th scope="col">Confident</th><th scope="col">Probable</th><th scope="col">Possible</th><th scope="col">Uncertain</th><th scope="col">Unknown</th></tr></thead><tbody id="research-history-rows"></tbody><tfoot id="research-history-total"></tfoot></table></div>
+<p id="research-history-exclusions" class="pd-count"></p><p id="research-catalogue-reconciliation" class="pd-count"></p></details>
+</details>
+<details class="lf-section pd-section" id="connectivity" open>
+<summary><h2 id="connectivity-title">Key measures</h2></summary><p id="kpi-scope" class="pd-sub"></p>
+<div id="kpi-grid" class="pd-kpis"><noscript><div class="connectivity-stats">{fallback_metrics}</div></noscript></div><p id="link-view-note" class="pd-foot">{escape(LINK_VIEWS['working']['description'])}</p></details>
+<details class="lf-section pd-section" id="explore" open><summary><h2 id="explore-title">Explore further</h2></summary>{panels}</details>
+<noscript><p>Enable JavaScript for the interactive dashboard, or <a href="/data/ancestry-connectivity.json">read the dated measurements</a>.</p></noscript></details>"""
+
+
 def build(create_baseline=False):
     strategy = json.loads((WORK / "strategy.json").read_text())
     documentary = load_people(WORK / 'documentary-people.json')
@@ -824,7 +857,7 @@ def build(create_baseline=False):
         panel('individual-findings', 'individual-findings-title', 'Individual findings', 'sum-findings',
               f'{len(individual_findings):,} saved father assessments, {findings_research:,} of them research changes or father recommendations. Searchable.',
               '<p class="pd-lede">Every selected father’s saved assessment, newest first, with the child’s biography and WikiTree profile.</p>'
-              '<div class="pd-filters"><label>Show <select id="findings-kind"><option value="research">Research changes and father recommendations</option><option value="change">Confidence changes (percentages or grades)</option><option value="first">First individual ratings</option><option value="new">New / replacement fathers</option><option value="all">All findings</option></select></label>'
+              f'<div class="pd-filters"><label>Show <select id="findings-kind" autocomplete="off">{CHANGE_OPTIONS}<option value="research">All changes, including percentages</option><option value="change">Confidence changes (percentages or grades)</option><option value="first">First individual ratings</option><option value="new">Newly indexed relationships</option><option value="all">All findings</option></select></label>'
               '<label>Search <input id="findings-search" type="search" placeholder="Name, profile ID or date"></label>'
               '<label class="pd-check"><input type="checkbox" id="findings-all-cohorts">Include people outside the selected cohort</label></div>'
               '<p id="findings-count" class="pd-count" aria-live="polite"></p>'
@@ -873,24 +906,11 @@ def build(create_baseline=False):
     # The large findings table sits below the latest-findings feed.
     findings_panel = panel_list.pop(1)
     panels = "".join(panel_list)
-    dashboard = f"""<section class="ancestry-progress pd" id="{ANCHOR}" aria-labelledby="research-progress-title" data-src="/{DASHBOARD_DATA}?v={data_version}">
-<div class="pd-head"><span class="r-kicker">Glasgow ancestry programme · updated {report["reviewed"]}</span><h2 id="research-progress-title">Research progress</h2><p class="lead">How much of the Glasgow paternal family is joined up, and what the research changed each day.</p><p class="progress-actions"><a href="/onetree/#view=all">Explore the whole tree →</a><a href="/branches/early-scottish-records/">Early Scottish evidence</a><a href="#lf-feed-title">Latest findings below ↓</a></p></div>
-<div class="pd-bar" role="group" aria-label="Dashboard settings"><label>Cohort <select id="progress-cutoff" autocomplete="off">{options}</select></label><label>Links counted <select id="progress-view" autocomplete="off">{view_options}</select></label><span class="pd-bar-links"><a href="#progress-history">Daily changes</a><a href="#explore">Explore</a><a href="#method">Method</a></span></div>
-{reconciliation_note}
-<details class="pd-detail-metrics"><summary>Detailed metrics, daily changes and research priorities</summary>
-<section class="pd-section" id="connectivity" aria-labelledby="connectivity-title"><div class="pd-section-head"><h2 id="connectivity-title">Key measures</h2><p id="kpi-scope" class="pd-sub"></p></div>
-<div id="kpi-grid" class="pd-kpis"><noscript><div class="connectivity-stats">{metrics_html(selected)}</div></noscript></div><p id="link-view-note" class="pd-foot">{escape(LINK_VIEWS['working']['description'])}</p></section>
-<section class="pd-section progress-history" id="progress-history" aria-labelledby="history-title"><div class="pd-section-head"><h2 id="history-title">What changed each day</h2><p id="research-history-scope" class="pd-sub"></p></div>
-<div id="research-history-summary" class="pd-chips" aria-live="polite"></div>
-<div class="pd-chart-head"><p class="pd-hint">Bars above the line add or strengthen fathers; bars below are lowered ratings. Select a day to list its findings.</p><div class="pd-seg" role="group" aria-label="Date range"><button type="button" data-range="14">14 days</button><button type="button" data-range="30">30 days</button><button type="button" data-range="all">All</button></div></div>
-<div class="pd-chart pd-daychart" id="research-history-chart"></div>
-<div id="day-detail" class="pd-day" aria-live="polite" tabindex="-1"></div>
-<details class="pd-daytable" id="research-history-table" open><summary>Changes per day</summary><div class="progress-table-wrap" tabindex="0" role="region" aria-label="Changes per day"><table><caption class="pd-sr">Findings per day and the net change in each confidence grade that day</caption><thead><tr><th scope="col" rowspan="2">Date</th><th scope="colgroup" colspan="4">Findings</th><th scope="colgroup" colspan="5">Net change in father links by grade</th><th scope="col" rowspan="2"><span class="pd-sr">Details</span></th></tr><tr><th scope="col">Improved</th><th scope="col">Lowered</th><th scope="col">New fathers</th><th scope="col">Replaced</th><th scope="col">Confident</th><th scope="col">Probable</th><th scope="col">Possible</th><th scope="col">Uncertain</th><th scope="col">Unknown</th></tr></thead><tbody id="research-history-rows"></tbody><tfoot id="research-history-total"></tfoot></table></div>
-<p id="research-history-exclusions" class="pd-count"></p><p id="research-catalogue-reconciliation" class="pd-count"></p></details>
-</section>
-<section class="pd-section" id="explore" aria-labelledby="explore-title"><div class="pd-section-head"><h2 id="explore-title" class="pd-sr">Explore further</h2></div>{panels}</section>
-</details>
-<noscript><p>Enable JavaScript for the interactive dashboard, or <a href="/data/ancestry-connectivity.json">read the dated measurements</a>.</p></noscript></section>"""
+    dashboard = render_dashboard(
+        reviewed=report["reviewed"], data_version=data_version, options=options,
+        view_options=view_options, reconciliation_note=reconciliation_note,
+        fallback_metrics=metrics_html(selected), panels=panels,
+    )
     findings = f'<section class="ancestry-progress pd pd-findings-section" aria-label="Individual father findings">{findings_panel}</section>'
     # The page has <base href="../">: keep in-page anchors on this page.
     local = lambda html: html.replace('href="#', f'href="{ROUTE}#')
@@ -903,7 +923,7 @@ def build(create_baseline=False):
     apply_progress_sections(WEB)
     old_target = WEB / OLD_ROUTE.strip("/") / "index.html"
     old_target.parent.mkdir(parents=True, exist_ok=True)
-    old_target.write_text(legacy_redirect())
+    old_target.write_text(with_analytics(legacy_redirect()))
     # This is a durable, targeted integration into the existing Whole tree tools.
     atlas = WEB / "onetree/index.html"
     original = atlas.read_text()

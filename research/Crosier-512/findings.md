@@ -1,13 +1,16 @@
 # Findings: Mary, wife of James Glasgow (Crosier-512)
 
-Last updated: 2026-10-06
+Last updated: 2026-12-12
 
 ## Current conclusion
 
+**12 December 2026.** The [1790 Newberry return, p. 54, right column](https://archive.org/details/populationsc17900011unit/page/n48/mode/1up) lists Mary Glasco two entries before Robert Glasco. Mary’s household has three males aged sixteen or more, no younger male and two females. James Finley and James Spence appear near the foot of the preceding column. This fits the widow of [James Glasgow](/people/glasgow-1144.html), with John, Archibald and Wilson possible members. The census identifies only the household heads. It does not call Mary a widow, name her sons or identify a daughter.
+
+**12 December 2026.** [Anne Finley’s will, Newberry Book C, p. 365](https://www.familysearch.org/ark:/61903/3:1:939L-JF2D-8) calls Mary Glasgow her sister. Her nephews Robert, John, Archibald and Wilson Crosier Glasgow and nieces Margaret Kinnard and Rachel McCrackin match the six children in [James Glasgow’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-99G1-X97J-L). Anne appointed Robert sole executor. The date on [p. 366](https://www.familysearch.org/ark:/61903/3:1:939L-JF27-B) is 6 May 1797, recorded 4 October 1802. The [1798 release](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33CP-K) distinguishes Robert Crozier’s own interest in Archibald Wilson’s property from a claim through his wife. In the [1799 conveyance](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-C9MH-D) Stafford Crozier conveyed a sixth. This supports Crozier as Mary’s likely birth surname, alongside the name Wilson Crozar Glasgow in the 1794 [witness list and proof](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK4-89KS-1). Robert may have been a brother of Mary and Anne. Neither woman is named in those Irish deeds. See the [Irish deeds and Newberry wills](../Glasgow-4090/innisrush-bay-1831.md#how-the-newberry-sixth-can-be-identified-in-ireland).
+
 Reviewed 31 October 2026: a partially framed original 1822 will has now been inspected; it names son John and Wilson’s widow, without resolving Mary’s birth surname or parents. See the dated source review below.
 
-James Glasgow's 1775 will directly names his wife **Mary**. The 1817-1818 Wilson
-inheritance pleadings say Mary was a daughter of one of Archibald Wilson's six
+James Glasgow's 1775 will directly names his wife **Mary**. The [Wilson inheritance pleadings](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-X3MK-T) say Mary was a daughter of one of Archibald Wilson's six
 sisters. Because James's mother Rachel was another sister, the pleaded
 relationships make James and Mary first cousins.
 
@@ -20,8 +23,8 @@ and exact parentage as unproved.
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| James Glasgow's will, dated 17 October 1775 | Names wife Mary and six children. | Direct derivative will transcription for spouse and household; no birth surname or parents. |
-| *John Glasgow et al. v. Robert Glasgow*, 1817-1818 | Says Mary was a daughter of another of Archibald Wilson's sisters. | Direct derivative litigation evidence for her maternal Wilson connection and first-cousin relationship to James; exact mother unnamed. |
+| James Glasgow's will, dated 17 October 1775 | Names wife Mary and six children. | Recorded copy for spouse and household; no birth surname or parents. |
+| *John Glasgow et al. v. Robert Glasgow*, 1817-1818 | Says Mary was a daughter of another of Archibald Wilson's sisters. | Pleadings for her maternal Wilson connection and first-cousin relationship to James; exact mother unnamed. |
 
 <!-- larne-kilwaughter-audit-2026-10-06:vitals -->
 ## Recommended correction — vital dates, 6 October 2026

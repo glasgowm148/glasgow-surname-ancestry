@@ -4,13 +4,13 @@
   "objective": "Establish the identity and documented family of Glasgow-3902, separating sourced facts from tree assertions.",
   "questions": [
     {
-      "answer": "",
+      "answer": "The gravestone at Tamlaght gives the age and date of death of Adam, husband of Rose. The 1831 sale identifies the farmer who joined John in the division of Wilson’s property.",
       "id": "identity",
       "question": "Which records prove the subject's identity across events?",
-      "status": "open"
+      "status": "answered"
     },
     {
-      "answer": "",
+      "answer": "The 1831 sale calls Adam a grandson and heir at law of John Wilson. It gives no such description of John, who sold his share. It leaves both fathers unnamed. The younger Adam died in 1844 aged 86. He could have held an inherited interest as a boy in 1772. The common name and locality favour two generations without proving the relationship. Adam of the 1772 deed is the current uncertain father. A Wilson mother is plausible. Her first name is unproved.",
       "id": "parents",
       "question": "Which original or indexed records identify the parents?",
       "status": "open"
@@ -22,7 +22,7 @@
       "status": "open"
     },
     {
-      "answer": "",
+      "answer": "The younger Adam died in 1844 aged 86. He could have held an inherited interest as a boy in 1772. The common name and locality favour two generations without proving the relationship. Test the boundary descriptions against the first subsequent lease.",
       "id": "conflicts",
       "question": "What conflicts or same-name conflations must be resolved?",
       "status": "open"

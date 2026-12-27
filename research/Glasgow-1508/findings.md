@@ -49,3 +49,6 @@ Next useful test: Inspect PRONI MIC/1B/6 for Mary’s 1736 entry.
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [Larne/Kilwaughter congregation register chronology](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html)
+
+### Excluded the later Mary on the lower Larne stone, 13 December 2026
+The printed St Cedma’s transcription names the lower stone’s Mary as the daughter of William and Elizabeth. She died on 18 October 1844 aged 37 (born about 1807), so cannot be the Mary baptised in 1736. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-1508&diff=259350398).

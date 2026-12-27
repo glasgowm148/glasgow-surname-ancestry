@@ -1,6 +1,6 @@
 # Findings: [William Glasgow (Glasgow-1098), Glasgow burgh](https://www.wikitree.com/wiki/Glasgow-1098)
 
-Last updated: 2026-10-16
+Last updated: 26 December 2026
 
 ## Live profile check
 
@@ -16,6 +16,8 @@ profile and API readback verified the save.
 The reciprocal link to [Brady Family of Sauchie, Stirling & Easter Kennet — Research Notes](https://www.wikitree.com/wiki/Space:Brady_Family_of_Sauchie%2C_Stirling_%26_Easter_Kennet_%E2%80%94_Research_Notes) is live and verified, so William's profile leads directly to the maintained analysis of Esbell Brade's possible family of origin.
 
 ## Current conclusion
+
+**26 December 2026.** The reference to the late William beside Robert Patersone’s frontage in 1600 now favours [William, father of George](/people/glasgow-3522.html). This earlier William remains an alternative in case the boundary preserves a more distant owner.
 
 Reviewed: 2026-10-17
 
@@ -261,3 +263,9 @@ Sources: Renwick, *Abstracts of Protocols of the Town Clerks of Glasgow*: [I84, 
 ## Review of Michael of Brakpleuch as a possible son — 30 November 2026
 
 The new live link to [Michael Glasgow-3911](/people/glasgow-3911.html) is marked uncertain and fits the present low-confidence working tree. The 1534 conveyance and 1564 succession directly name John Glasgow as William’s son. Neither tells us the full extent of William’s family. The 1549 Stevenston sasine and 1559–60 teind schedule give no parentage for Michael. A William in the 1526 remission lacks identifying detail. The chronology fits without proving that William’s burgh household and Michael’s Ayrshire estate household were father and son. There is no evidence assigning Esbell Brade as Michael’s mother. [1534 protocol 1196](https://archive.org/details/abstractsprotoc08robegoog/page/n84/mode/2up) · [1564 protocol 805](https://archive.org/details/abstractsprotoc06scogoog/page/n69/mode/2up) · [Michael’s 1549 sasine](https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD39%2F1%2F59).
+
+## Which William held land beside the Patersones — 26 December 2026
+
+In [1565, no. 847](https://archive.org/details/abstractsprotoc06scogoog/page/n85/mode/1up), Patrick Patersoune was east of the plot and David Lyndesay north. Patrick also used the surname Schelis, confirmed with his wife Agnes Bargille in [no. 655](https://archive.org/details/abstractsprotoc06scogoog/page/n24/mode/1up) and [no. 2241](https://archive.org/details/abstractsprotoc00robegoog/page/n145/mode/1up). In [1598, no. 3492](https://archive.org/details/abstractsprotoc04renwgoog/page/n102/mode/1up), late Patrick Schelis and late David Lindsaye lie in the corresponding directions. In [1600, no. 3700](https://archive.org/details/abstractsprotoc04renwgoog/page/n192/mode/1up), late William Glasgu is the western neighbour of Patrick’s heir. See [the six-entry comparison](/people/glasgow-3522.html) for the limits on this identification.
+
+[No. 2903, 15 July 1586](https://archive.org/details/abstractsprotoc01scogoog/page/n113/mode/1up) identifies George’s late father William. The [September sale, no. 2916](https://archive.org/details/abstractsprotoc01scogoog/page/n116/mode/1up) leaves the given name blank. That back waste lay on the cathedral to market cross route. The sale cannot be used to disprove the later Briggate holding.

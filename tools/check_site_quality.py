@@ -48,7 +48,7 @@ def fixture(site):
     for source,dest in [('catalogue_search.js','people/search.js'),('catalogue-light.css','people/catalogue.css')]:
         shutil.copy(ROOT/'tools'/source, site/dest)
     template='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fixture</title></head><body><main>BODY</main></body></html>'
-    body=hero_html(len(people))+search_panel_html('','','')+'<div id="catalogue-results" class="catalogue-results"></div>'
+    body=hero_html()+search_panel_html('','','')+'<div id="catalogue-results" class="catalogue-results"></div>'
     html=template.replace('BODY',body).replace('</head>','<link rel="stylesheet" href="/people/catalogue.css"></head>').replace('</body>','<script src="/people/search.js"></script></body>')
     (site/'catalogue/index.html').write_text(html)
     (site/'people/glasgow-1.html').write_text(template.replace('BODY','<h1>Example Glasgow</h1>'))

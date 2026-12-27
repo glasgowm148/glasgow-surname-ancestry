@@ -1,0 +1,7 @@
+# Larne: Alexander Ritchey and Alexander Richy Burke were different people
+
+14 December 2026. Read signed-out original [National Archives of Ireland, Connor diocesan grant register, DGS 007246596 image 833, no. 464](https://api-census.nationalarchives.ie/census/image_c19/007246596_00833.pdf). The 16 April 1812 line places **Alexander Richy of Larne** in the deceased column and **Alexander Richy Burke** in the recipient column. The [separate Connor wills index, image 545, Belfast registry, tray 92, right leaf](https://api-census.nationalarchives.ie/census/image_c19/007246596_00545.pdf) spells the deceased Alexander Ritchey of Larne, probate 1812. This establishes two people, not a legal name variant for one person. Neither source states their relationship.
+
+The 1 June 1802 Belfast News-Letter notice for the late James Glasgow of Larne identifies Alexander Ritchey as authorised to collect debts. His name and place make the 1812 decedent a candidate, but the notice's text does not call him executor, identify his occupation or tie him to Burke. The 1812 grant is Ritchey's estate, not James Glasgow's. Find the earlier appointment or a dated receipt to establish both the role and identity. No live edit.
+
+Reopened James Glasgow-1509 on WikiTree. The biography already describes Ritchey as the requested recipient of payments and the citation expressly says his office was not specified. The 1803 index does not identify an executor or heirs. The live wording needs no correction on that point.

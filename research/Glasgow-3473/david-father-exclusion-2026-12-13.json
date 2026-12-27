@@ -1,0 +1,31 @@
+{
+  "format": "genealogy-change-proposal",
+  "format_version": 1,
+  "title": "Withdraw the tentative David Glasgow father link for Robert Glasgow of Lisnagrot",
+  "actor": "agent:dot",
+  "operations": [
+    {
+      "op": "assess",
+      "claim": "clm-f1-glasgow-3473-father-20261106",
+      "expected_revision": 1,
+      "set": {
+        "status": "excluded",
+        "confidence": "disproved",
+        "reasoning": "The original 7 March 1877 Kilrea marriage, Ballymoney registration district p. 183 entry 13 image 08071858, identifies the known groom independently through his spouse Mary Mayberry and records his father as Robert Glasgow, labourer. This directly contradicts the old place-and-age inference for David Glasgow-3899.",
+        "limitations": "The marriage identifies the father's name and occupation, not a unique father profile or biological evidence. No alternate identity, alias for David, birth date, or birthplace established. WikiTree had no father attached when checked; the exclusion is for the local selected inference.",
+        "working_selection": false,
+        "attachment_status": "detached",
+        "research_status": "reviewed",
+        "assessed_on": "2026-12-13",
+        "basis": ["irish-civil-marriage-08071858-13"],
+        "extra": {
+          "allow_new_relationship": false,
+          "lifecycle": "superseded",
+          "display": "historical",
+          "status_label": "Excluded by the marriage register",
+          "profile_names": {"Glasgow-3473": "Robert Glasgow", "Glasgow-3899": "David Glasgow"}
+        }
+      }
+    }
+  ]
+}

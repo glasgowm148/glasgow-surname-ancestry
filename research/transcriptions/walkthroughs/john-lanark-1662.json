@@ -1,6 +1,6 @@
 {
   "id": "john-lanark-1662",
-  "intro": "The place designation is more secure than the proposed family reading. Enlarging the two surviving John Glasgow forms shows what can actually be read, while the unboxed words around them remain too faded or grammatically uncertain to create a family link.",
+  "intro": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
   "people": [
     {
       "name": "John Glasgow",
@@ -10,15 +10,40 @@
       "evidence_study": "john-glasgow-locality"
     },
     {
-      "name": "Executor dative, name unresolved",
-      "role": "Identity and any kinship remain uncertain",
-      "status": "uncertain",
+      "name": "John Glasgow (younger)",
+      "role": "Lawful son and executor dative",
+      "status": "explicit",
       "evidence_step": "uncertain"
+    },
+    {
+      "name": "James Glasgow",
+      "role": "Surety, probably the younger John’s brother",
+      "status": "probable",
+      "evidence_step": "uncertain"
+    },
+    {
+      "name": "James Hamiltoun",
+      "role": "Commissary of Lanark",
+      "status": "explicit",
+      "evidence_step": "locality"
     }
   ],
   "card_kin": {
     "spouse": [],
-    "children": [],
+    "children": [
+      {
+        "name": "John Glasgow",
+        "relationship": "lawful son and executor dative",
+        "status": "explicit",
+        "evidence_step": "uncertain"
+      },
+      {
+        "name": "James Glasgow",
+        "relationship": "probable son through the brother clause",
+        "status": "probable",
+        "evidence_step": "uncertain"
+      }
+    ],
     "other_kin": []
   },
   "steps": [
@@ -68,18 +93,18 @@
     },
     {
       "id": "uncertain",
-      "title": "2. Do not fill the gap with a presumed son",
+      "title": "2. Follow the two Johns through the court act",
       "page_label": "National Records of Scotland, CC14/5/6, image 139; Crown copyright",
       "image": "/assets/research/testament-crops/john-lanark-1662-uncertain.jpg",
       "image_width": 1500,
       "image_height": 286,
-      "alt": "2. Do not fill the gap with a presumed son: cropped original manuscript, CC14/5/6, image 139",
-      "original": "... the said John Glasgow [following words unresolved] ... / the said defunct ...",
-      "reading": "John Glasgow is named in the confirmation, but the following description and its grammatical connection remain unresolved.",
-      "explanation": "The name is visible toward the right of the first line, but the following faded words are not secure enough to transcribe as lawfull or to connect grammatically to the deceased. A familiar confirmation formula is not permission to supply sone. The walkthrough therefore enlarges only the readable name and keeps the missing relationship wording visible as unresolved rather than turning it into a genealogical edge.",
-      "proves": "John Glasgow is named in the administrative continuation.",
-      "does_not_prove": "This crop does not securely prove that an executor was the deceased's lawful son or establish the executor's full identity.",
-      "confidence": "Low for the proposed relationship phrase; no sonship asserted.",
+      "alt": "Part of the confirmation on image 139, with John Glasgow marked",
+      "original": "[…] the said Johne Glasgow […]",
+      "reading": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father.",
+      "explanation": "This crop isolates the name in the confirmation. Read it alongside the opening on image 138 and the court act lower on 139, outside this crop. The act begins with the Lanark date. It repeats the inventory of the deceased father and names James Glasgow as surety.",
+      "proves": "John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased.",
+      "does_not_prove": "The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates.",
+      "confidence": "High for father and son across the three passages. The brother reading is probable.",
       "marks": [
         {
           "x": 62.6,
@@ -104,7 +129,7 @@
               "The following ink is materially fainter and more crowded than the boxed name."
             ],
             "comparison": "The darker John Glasgow in the locality step provides a same-record comparison for the capital J, looped G and final ow.",
-            "uncertainty": "Only the name is secure here. The following descriptor, its subject and any claimed sonship remain unresolved."
+            "uncertainty": "This box isolates the name. The full opening and court act establish the relationship."
           }
         }
       ],

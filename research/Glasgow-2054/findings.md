@@ -5,6 +5,8 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**13 December 2026.** [Samuel’s death registration, entry 371](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1865/20979/7359316.pdf), records a Gortin farmer, 73, widowed, with John Glasgow of Gortin present. [John’s 1874 marriage](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1874/11236/8119860.pdf) names his father Samuel, farmer. See [John’s age and the Jordan household](/people/glasgow-2537.html). [The Crawford marriage](https://www.cotyrone.com/places/Congregationof3rdCookstown1842-1843.htm) names Ellon Glasgow, but no father. [The 1884 Coltrim death](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1884/06318/4811976.pdf) was a daughter of Robert, not [Samuel’s proposed daughter](/people/glasgow-2885.html). The proposed relationship to Robert remains open.
+
 No sourced conclusion recorded yet.
 
 ## Source findings

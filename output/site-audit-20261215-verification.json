@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "site": "https://glasgow.phenotype.dev/",
+  "deployed_on": "2026-12-15",
+  "audit_head": "47685902036a",
+  "audit_commits": 17,
+  "catalogue_people": 8114,
+  "catalogue_records": 17252,
+  "older_imported_people_snapshot_unchanged": 8112,
+  "staged_release_files": 223,
+  "html_cache_references_updated": 40689,
+  "concurrent_pages_skipped": 0,
+  "public_https_checks": 14,
+  "public_site_smoke": "PASS",
+  "first_results_shown": 50,
+  "detail_shards_verified": 163,
+  "focused_python_tests": {"passed": 70, "skipped": 1},
+  "focused_javascript_tests": {"passed": 6},
+  "nginx_syntax": "PASS",
+  "security_headers": ["X-Content-Type-Options", "X-Frame-Options", "Referrer-Policy"],
+  "profile_content_changed_by_cache_reference_update": false,
+  "git_pushed": false
+}

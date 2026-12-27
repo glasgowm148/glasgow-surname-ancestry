@@ -99,3 +99,7 @@ The 1858 case recalls an 1842 action brought by Robert Glasgow and James Woods, 
 
 The testimony’s 1856 death and Cookstown district agree with Robert’s recorded Tullyveagh death. [Robert Glasgow of Coltrim](https://www.wikitree.com/wiki/Glasgow-3941) remains a weaker alternative; his 1831 census is not a proved death date. The record-level Robert–Benjamin father relationship is direct, but the profile identification and a brother relationship involving co-plaintiff William remain qualified. Margaret George is not named as a mother.
 <!-- queue-record-integration-2026-10-17:end -->
+
+## Cookstown directory, 1843
+
+The [1843 Belfast and Ulster Directory, Town of Cookstown](https://www.lennonwylie.co.uk/bob1843page186.htm), checked in transcription, names Robert Glasgow of Glasgow & Wood as a grain merchant and proprietor of the William Street baking establishment. A separate entry places Glasgow & Wood at Drapersfield Mills as flax spinners, and James Wood of the partnership at Tullyveagh House. This names both partners before the 1846 directory and 1850 dissolution notice. Tullyveagh House is listed for Wood in this directory, not for Robert; the entry does not name children. The 1858 testimony already held names Robert as Benjamin's father. Neither this directory nor that testimony establishes that Ellen or John George was another child.

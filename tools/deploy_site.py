@@ -87,7 +87,15 @@ def is_excluded(relative: Path) -> bool:
 
 
 def validate_release_tree(site_root: Path) -> None:
-    """Reject links that would point a static release outside its source tree."""
+    """Reject broken dashboard builds and links escaping the release tree."""
+    opening = site_root / "latest-findings/index.html"
+    if opening.is_file():
+        page = opening.read_text(encoding="utf-8")
+        required = ('id="research-history-chart"', 'id="research-history-rows"',
+                    'id="individual-findings"', '/assets/research/ancestry-progress.js',
+                    '/assets/research/ancestry-progress.css')
+        if any(item not in page for item in required):
+            raise ValueError("Latest Findings dashboard missing. Rebuild ancestry progress before release.")
     root = site_root.resolve()
     for path in site_root.rglob("*"):
         if not path.is_symlink():

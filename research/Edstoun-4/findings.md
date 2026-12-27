@@ -2,7 +2,19 @@
 
 ## Current conclusion
 
-Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
+**27 December 2026.** The surname follows Cuthbert once in the opening on image 355 and twice in the confirmation on 356. The short finishing stroke resembles the endings in December and mother. Compare the two taller loops in the middle of Croftmalloch directly below the first occurrence. Kadder or Kedder is a plausible reading alongside Kaddell or Keddell. No change of surname follows from this comparison alone. The proposed change to Keddell is on hold. Keep all four readings as search variants. The profile already represents Margaret’s son.
+
+On 22 September 1568 Cuthbert Caddar in Cowhill undertook to pay Alexander Mubra thirteen merks for two young oxen. On 9 November 1577 a witness to Robert Reule’s disposition to his son Allan was again named Cuthbert Caddar in Cowhill. Both entries give Cowhill. Neither gives Croftmalloch, Margaret or John Edstoun. A second Cuthbert, Tyndale of Easter Torbane, appears with his own son Peter in 1569. The shared forename and nearby lands are insufficient to identify either man as Margaret’s son.
+
+On image 356, James Estoun in Wester Quhitburne owes Margaret £8. Grant indexes Alison Kedder, sometime wife of James Eastoun at that address, on 29 November 1578, just before Margaret’s death. A James Eastoun there also has an entry on 31 August 1598. The index places John Kedder at Kowhill in Livingston parish in 1597 and Jonet, widow of a John Kedder there, in 1597/98. That gives a second reason to check the Cowhill name. None of those index entries names Cuthbert or explains the debt. Check Alison’s and James’s full inventories for an answering debt, a discharge to Cuthbert or a stated relationship. Compare the Kowhill testaments for an explicit Croftmalloch address before identifying the two men.
+
+[Edinburgh Commissary Court, CC8/8/8, Margaret Glasgow, images 355–356, indexed 8 November 1580](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills) · [Francis J. Grant, Edinburgh testaments I, p. 108, Glasgow](https://archive.org/details/scottishrecordso01scotuoft/page/108/mode/1up) · [Thomas Johnsoun, Linlithgow protocols, no. 807, p. 159](https://archive.org/details/scottishrecordso39scotuoft/page/159/mode/1up) · [Thomas Johnsoun, Linlithgow protocols, no. 950, p. 182](https://archive.org/details/scottishrecordso39scotuoft/page/182/mode/1up) · [Francis J. Grant, Edinburgh testaments I, p. 149, Kedder](https://archive.org/details/scottishrecordso01scotuoft/page/149/mode/1up) · [Francis J. Grant, Edinburgh testaments I, p. 86, Eastoun](https://archive.org/details/scottishrecordso01scotuoft/page/86/mode/1up) · [Thomas Johnsoun, Linlithgow protocols, no. 846, p. 165](https://archive.org/details/scottishrecordso39scotuoft/page/165/mode/1up)
+
+[Full comparison](../ancestry-connections/calder-corswood-croftmalloch-2026-12-27.md) · [Biography draft](calder-corswood-croftmalloch-2026-12-27.wiki)
+
+### Earlier interpretation, 29 October 2026
+
+The reading and surname recommendation below are superseded by the comparison above.
 
 The existing profile `Edstoun-4` uniquely represents **Cuthbert Kaddell/Keddell of
 Croftmalloch**, whom [Margaret Glasgow (Glasgow-3613)](https://www.wikitree.com/wiki/Glasgow-3613)
@@ -43,7 +55,7 @@ correction on the existing profile, not new creation.
 
 Use the complete replacement draft in `Edstoun-4.md` (also preserved in the
 resolved evidence draft `1578_Scotland_Croftmalloch_Cuthbert_Edstoun.md`).
-Change LNAB and current surname to Keddell, record Kaddell as another surname,
+Defer a change to the surname. Search Kaddell, Keddell, Kadder, Kedder and Caddar,
 use birth before December 1578 and Croftmalloch as uncertain, retain Margaret
 as confident mother, and mark John as uncertain father.
 

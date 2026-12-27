@@ -4,9 +4,11 @@
 
 This Larne man is not [James Glasgow (Glasgow-4024)](https://www.wikitree.com/wiki/Glasgow-4024) of Cookstown, buried at St Luran's on 13 March 1831 aged 40. The reported age implies birth about 1790–1791, and the locality and burial context also differ. The Cookstown man was created separately, unconnected. See the [burial transcript](https://www.cotyroneireland.com/churchrecord/saintluran1830-1849.html).
 
-Last updated: 2026-10-07
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+**12 December 2026.** The [James Glasgow who made an affidavit at Ballyshannon on 27 October 1773](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M72W-M) was over thirty and therefore born before October 1743. He was of Larne, but the [opening of the transaction](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-M724-F) concerns Conolly and Johnston. This is an older namesake. The [James Glasgow who witnessed William’s transfer to John Carley in 1810](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-QS6S-C) could be of this generation. There is no relationship specified.
 
 Current father assessment (22 October 2026): **34% (possible)** for [Glasgow-1509](https://www.wikitree.com/wiki/Glasgow-1509). Complete selected father-profile proposition; recorded role and adult identification distinguished below. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -148,7 +150,7 @@ was inspected in this batch.
 The live Family section now names James Glasgow-1509 as father. The biography still describes the former William-1505 attachment. The earlier 13 September note that a live relationship change was unverified is historical and superseded by this readback. No new parent change or relationship-confidence upgrade was made in this batch; the freehold notice names no relatives.
 
 <!-- nir-2026-10-06-ireland-1800-1829+ireland-1830-1839+ireland-1840-1849+ireland-1850-on+ireland-to-1799+us-to-1784 -->
-## Current conclusion — newspaper identity review, 6 October 2026
+## newspaper identity review, 6 October 2026
 
 - [Belfast News-Letter, 1830-12-24, p.3](https://www.newspapers.com/image/390574399/): James Glasgow, of Larne (applicant to register a GBP10 freehold) — **possible** match. Name + Larne residence + adult property-holder in 1830 agree with Glasgow-3986 (Larne merchant/'junior' reconstruction of 1795-97, born c.1773, reported died 1831 from a St Cedma's tombstone). No age, occupation, relative or townland bridge; an 1831 death (month unknown) does not conflict with a January 1831 registration. A second Larne-born James (died Demerara 1839, group 390552249) was also an adult in 1830 and cannot be excluded. Sources: [WikiTree Glasgow-3986 live biography (API, 6 Oct 2026)](https://www.wikitree.com/wiki/Glasgow-3986)
 

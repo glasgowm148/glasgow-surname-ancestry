@@ -4,6 +4,25 @@ from tempfile import TemporaryDirectory
 from tools.page_fragments import optimize_page
 
 class PageFragmentsTests(unittest.TestCase):
+    def test_targeted_build_preserves_other_pages_and_exposes_complete_evidence(self):
+        from tools.finalize_site import optimize_dossiers
+        from tools.site_html import read_html
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            selected = root / "people" / "updated.html"
+            selected.parent.mkdir()
+            other = selected.with_name("existing.html")
+            evidence = "A citation with an original transcription. " * 3000
+            body = f'<main><details><summary>Evidence</summary><p>{evidence}</p></details></main>'
+            selected.write_text(body)
+            other.write_text(body)
+            self.assertEqual(optimize_dossiers(root, slugs=["updated"]), {"fragment_pages": 1, "fragments": 1})
+            self.assertEqual(other.read_text(), body)
+            self.assertIn(evidence, read_html(selected, root))
+            reader = next((root / "people/research-material").glob("*/index.html"))
+            self.assertIn(evidence, reader.read_text())
+            self.assertFalse(optimize_dossiers(root, slugs=["updated"]))
+
     def test_standalone_reader_does_not_inherit_homepage_redirect(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -2,9 +2,11 @@
 
 ## Current conclusion
 
+The [Plainfield Township Cemetery transcription](https://www.interment.net/data/us/il/will/plainfield/plain_tz.htm) records Margaret Wylie on the same stone as James, born **17 August 1837** and died **2 October 1899**. She would have been thirteen when the 1851 census was taken. The [1859 marriage return](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1859/09563/5467079.pdf), entry 98, identifies the bride as Margaret Anne Glasgow of Donbought, daughter of Robert Glasgow, farmer. Together with the [1876 directory](https://libsysdigi.library.uiuc.edu/oca/Books2007-09/biographicaldire00fish/biographicaldire00fish.pdf#page=108), p. 102, the evidence strongly supports identifying the bride and the girl in Donbought as the same person. The cemetery transcription does not identify where she died. Reviewed 12 December 2026.
+
 Current father assessment (22 October 2026): **97% (proved)** for [Glasgow-1049](https://www.wikitree.com/wiki/Glasgow-1049). Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
-The held 1851 Donbought transcription identifies Margret Glasgow as a child of head Robert, with wife Margaret and their 1833 marriage. Margaret is the thirteen-year-old daughter; the later Wylie identification remains a separate question. Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate.
+The held 1851 Donbought transcription identifies Margret Glasgow as a child of head Robert, with wife Margaret and their 1833 marriage. Margaret is the thirteen-year-old daughter; the marriage and directory evidence assessed separately below support the Wylie identification. Confidence concerns this recorded child and the selected father as identified by the held family evidence; maternity and the father’s upstream ancestry are separate.
 
 ## Father confidence review, ninth batch — 22 October 2026
 

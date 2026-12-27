@@ -15,7 +15,7 @@ Robert was an adult by 1613, when he was named as executor in his father’s tes
 
 === Cordiner, burgess and guild brother ===
 
-The 1613 Glasgow burgess roll records a '''Robert Glasgow, cordiner''', who was admitted as a burgess and guild brother as heir of a burgess.<ref name="Burgess1613">James R. Anderson, editor, ''Burgesses & Guild Brethren of Glasgow, 1573–1750'' (Glasgow, 1925), entry for Robert Glasgow, cordiner, in the 1613 roll.</ref>
+The 1613 Glasgow burgess roll records a '''Robert Glasgow, cordiner''', who was admitted as a burgess and guild brother as heir of a burgess.<ref name="Burgess1613">James R. Anderson, editor, ''Burgesses & Guild Brethren of Glasgow, 1573–1750'' (Glasgow, 1925), [https://archive.org/details/scottishrecordso43scotuoft/page/43/mode/1up p. 43], Robert Glasgow, cordiner, 22 April 1613.</ref>
 
 A cordiner worked in leather, commonly as a shoemaker. The timing, name and civic status make this man a strong match for Ninian Glasgow’s testament-proved son Robert. The burgess entry itself does not name the previous burgess from whom Robert inherited his entitlement, so the identification should be described as '''highly probable''' rather than independently proved by that record.
 
@@ -51,11 +51,9 @@ The later Elizabeth may have been named after the older Elizabethe if the first 
 
 === George and John Glasgow ===
 
-John Glasgow and George Glasgow appear as witnesses or sponsors in the 1618 baptism of Robert’s son.
+The transcription names John and George Glasgow as godfathers of Robert’s son in November 1618. In May 1619, when [[Glasgow-1088|John]], son of [[Glasgow-1030|John Glasgow]] and [[Mathie-159|Jonet Mathie]], was baptised, the witnesses are transcribed as George Glasgow, Mathew Will and Robert Glasgow.<ref name="Sponsors">National Records of Scotland, Glasgow High Kirk, OPR 644/1, 10/272, Robert Glasgow, 17 November 1618, and 10/289, Johne Glasgow, 13 May 1619. Sponsor names from the register transcriptions for [[Glasgow-1078|Robert]] and [[Glasgow-1088|John]] (Glasgow High Kirk Baptisms, vol. 1, entry 2957 for John). The parish index confirms the parents and dates.</ref>
 
-[[Glasgow-1099|George Glasgow]] also appears in records associated with other members of the family. The repeated association suggests that he was a close relative of Robert, possibly a brother or cousin. No cited record presently states their exact relationship.
-
-George should therefore not be attached or described as Robert’s certain brother without further evidence.
+The same three Glasgow forenames occur in both baptisms, with John and Robert exchanging the roles of father and witness if the names refer to the same men. This would fit the suggestion that John was Robert’s uncle. It cannot identify either witness on its own. The two lists give no basis for making [[Glasgow-1099|George Glasgow, the merchant]] Robert’s brother.
 
 === Later life ===
 

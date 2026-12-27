@@ -8,6 +8,45 @@ from tools import build_record_details as details
 
 
 class RecordDetails(unittest.TestCase):
+    def test_current_records_and_mapped_leads_have_separate_scopes(self):
+        with TemporaryDirectory() as directory:
+            web = Path(directory)
+            def put(relative, value):
+                path = web / relative
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(json.dumps(value))
+                return path
+            put('data/records-index.json', [
+                dict(record_id='r1', catalogue_id='one', person='John', filter_year=1764, region='United States'),
+                dict(record_id='r2', catalogue_id='two', region='New Zealand', document_id='s-b')])
+            index = put('assets/research/record-index.json', [
+                dict(id='r1', p='old', y=1755), dict(id='old'), dict(id='lead', p='three')])
+            put('assets/research/map-points.json', [dict(items=[['lead', 'three', 1700, False]])])
+            put('assets/research/records/lead.json', dict(record_id='lead', catalogue_id='three'))
+            old = put('assets/research/records/old.json', dict(record_id='old', note='old lookup'))
+            for sid in ('s-a', 's-b'):
+                put(f'assets/v3/sources/{sid}.json', dict(id=sid, records=[dict(id='r1'), dict(id='r2')]))
+            self.assertEqual(details.publish(web, write=False)['compact_record_index'], 1)
+            self.assertFalse((web / 'assets/research/records/r1.json').exists())
+            details.publish(web)
+            a, b, lead = json.loads(index.read_text())
+            self.assertEqual((a['p'], a['y'], a['country'], a['document_id']), ('one', 1764, 'america', None))
+            self.assertEqual((b['country'], b['document_id']), ('oceania', 's-b'))
+            self.assertEqual(lead, {'id': 'lead', 'p': 'three', 'map_only': True})
+            self.assertEqual(json.loads(old.read_text())['note'], 'old lookup')
+            self.assertEqual(details.publish(web), {})
+
+    def test_unsafe_or_duplicate_entries_stop_before_writing(self):
+        with TemporaryDirectory() as directory:
+            web = Path(directory)
+            (web / 'data').mkdir()
+            for rows in ([{'record_id': '../bad'}], [{'record_id': 'a'}] * 2,
+                         [{'record_id': 'private', 'withdrawn': True}]):
+                (web / 'data/records-index.json').write_text(json.dumps(rows))
+                with self.assertRaises(ValueError):
+                    details.publish(web)
+                self.assertFalse((web / 'assets').exists())
+
     def test_files_follow_the_index_and_keep_their_own_fields(self):
         with TemporaryDirectory() as directory:
             web = Path(directory)

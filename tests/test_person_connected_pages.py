@@ -39,6 +39,51 @@ def _mentions(count, name="John Glasgow", ident="Glasgow-9", sections=1):
 
 
 class ConnectedPagesTests(unittest.TestCase):
+    def test_full_render_preserves_archived_documentary_account_and_merge_receipt(self):
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "people" / "record-old.html"
+            page.parent.mkdir()
+            archived = ('<main data-r-person="record-old"><section id="archived-documentary-account">'
+                        '<a href="/people/glasgow-1.html">Current profile</a></section>Saved evidence</main>')
+            page.write_text(archived)
+            receipt = '{"id":"record-old","status":"superseded","redirect_to":"/people/glasgow-1.json"}'
+            page.with_suffix(".json").write_text(receipt)
+            with patch.object(renderer, "WEB", Path(directory)):
+                self.assertEqual(renderer.revise(archived), (archived, False))
+                self.assertEqual(renderer._repair_page(page, lambda *_: self.fail("modified archive"), {}), 0)
+            self.assertEqual(page.read_text(), archived)
+            self.assertEqual(page.with_suffix(".json").read_text(), receipt)
+
+    def test_refresh_preserves_other_sections_and_redirects(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(renderer, "_person_links", return_value=SMALL):
+            page = Path(directory) / "glasgow-1.html"
+            data = page.with_suffix(".json")
+            data.write_text('{"id":"Glasgow-1"}')
+            before = b'<section id="sources">Unedited &amp; cited.</section>\r\n'
+            after = b'\r\n<p>Local correction</p>'
+            old = before + b'<section id="connected-pages">Old</section>' + after
+            page.write_bytes(old)
+            self.assertEqual(renderer.refresh_connected_pages([page]), 1)
+            new = page.read_bytes()
+            self.assertTrue(new.startswith(before) and new.endswith(after))
+            self.assertIn(b"/latest-findings/#finding-a", new)
+            self.assertEqual(renderer.refresh_connected_pages([page]), 0)
+            data.write_text('{"redirect_to":"/people/glasgow-2.json"}')
+            page.write_bytes(old)
+            self.assertEqual(renderer.refresh_connected_pages([page]), 0)
+            self.assertEqual(page.read_bytes(), old)
+
+    def test_refresh_does_not_erase_links_on_missing_index_or_nested_section(self):
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "glasgow-1.html"
+            page.with_suffix(".json").write_text('{"id":"Glasgow-1"}')
+            for links, body in [({}, "Saved"), (SMALL, "<section>Saved</section>")]:
+                old = f'<section id="connected-pages">{body}</section>'
+                page.write_text(old)
+                with patch.object(renderer, "_person_links", return_value=links), self.assertRaises(ValueError):
+                    renderer.refresh_connected_pages([page])
+                self.assertEqual(page.read_text(), old)
+
     def render(self, links, **kwargs):
         with patch.object(renderer, "_person_links", return_value=links):
             html = renderer._connected_pages_html("Glasgow-1", {"id": "Glasgow-1", "name": "Ann Glasgow"}, **kwargs)
@@ -162,6 +207,31 @@ class RenderedPageTests(unittest.TestCase):
 
 
 class LegacyAnchorTests(unittest.TestCase):
+    def test_pennsylvania_citations_open_the_retained_research(self):
+        will = "Original Huntingdon will — 24 October 2026"
+        for ident, title in ((2577, will), (1984, will),
+                             (4518, "Family identification, 14 December 2026"),
+                             (45, "Downington drummer and parent search — 23 October 2026")):
+            with self.subTest(ident=ident):
+                path = f"research/Glasgow-{ident}/findings.md"
+                old = renderer._research_note_anchor(path, title)
+                new = renderer._research_note_anchor(path, "Previous research")
+                page = f'<details id="{new}"><summary>Previous research</summary></details>'
+                out = renderer._with_legacy_anchors(page)
+                self.assertEqual(out, renderer._with_legacy_anchors(out))
+                alias = BeautifulSoup(out, "html.parser").find(id=old)
+                self.assertEqual(alias.parent["id"], new)
+
+    def test_dated_comparisons_keep_their_incoming_citations(self):
+        for retired, current in (("a4567ec59091", "377acc56e0f7"), ("a8931411709a", "5564245765dd")):
+            with self.subTest(retired=retired):
+                html = f'<details id="research-note-{current}"><summary>Earlier review</summary></details>'
+                out = renderer._with_legacy_anchors(html)
+                self.assertEqual(renderer._with_legacy_anchors(out), out)
+                alias = BeautifulSoup(out, "html.parser").find(id=f"research-note-{retired}")
+                self.assertEqual(alias.parent["id"], f"research-note-{current}")
+                self.assertEqual(alias.find_previous_sibling().name, "summary")
+
     def test_local_documentary_ids_never_fall_back_to_wikitree(self):
         from pathlib import Path
         from tempfile import TemporaryDirectory

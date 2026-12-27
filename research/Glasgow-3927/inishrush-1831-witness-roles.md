@@ -1,0 +1,5 @@
+# Inishrush 1831: distinguish execution from memorial witnesses
+
+14 December 2026. A direct connection between the seller’s witnesses and one of the rival 1796 Johns might distinguish the identities. A conventional legal witness or later purchaser's memorial witness cannot. [Registry of Deeds, original image 400, lower right](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SSN-P) and [continuation, image 401](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7SS6-9) inspected by a reviewer.
+
+John McNeill, attorney at law, described as late of Portglenone, County Antrim, and Catherine McNeill of Portglenone, expressly his wife, witnessed execution by the three parties. Alexander Falls Henry, attorney, and John Falls Henry, gentleman, both of Maghera, witnessed the purchaser’s later memorial; Alexander’s oath concerns Washington Smith. The latter pair should not be attributed to the outgoing Glasgow’s signing. The former couple were not termed relatives. The McNeills’ address is not a birthplace, residence or family link for the Glasgow seller. The recorded Wilson predecessor remains just that. No profile or family change.

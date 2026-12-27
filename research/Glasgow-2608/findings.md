@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**Birth date.** The [Lancashire parish transcription](https://lan-opc.org.uk/Manchester/Manchester/cathedral/baptisms_1839i.html#5075), 1839, p. 635, entry 5073, gives Ann’s birth on 9 July 1838 and her baptism on 18 December 1839. Her parents were Robert Glasgow, millwright, and Mary. Compare [the six children in 1841](../Glasgow-2603/findings.md).
+
 
 Current father assessment (completed 2026-11-05): **93% (confident)** for [Glasgow-2603](https://www.wikitree.com/wiki/Glasgow-2603).
 

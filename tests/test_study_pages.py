@@ -27,6 +27,25 @@ def study_manifest():
 
 
 class StudyPagesTests(unittest.TestCase):
+    def test_retired_member_bookmark_needs_a_matching_public_receipt(self):
+        with tempfile.TemporaryDirectory() as directory:
+            web = Path(directory)
+            path = web / 'people/record-old.json'
+            path.parent.mkdir()
+            path.with_suffix('.html').write_text('Archive')
+            original = '<a id="study-person-record-old">Retired</a>'
+            main = '<a id="study-person-glasgow-1" href="/people/glasgow-1.html">Current</a>'
+            receipt = {'id': 'record-old', 'native_merge_redirect': 'glasgow-1', 'redirect_to': '/people/glasgow-1.json'}
+            for invalid in ({**receipt, 'withheld': True}, {**receipt, 'redirect_to': '/people/glasgow-2.json'}):
+                path.write_text(json.dumps(invalid))
+                self.assertNotIn('record-old', renderer.keep_member_bookmarks(original, main, web))
+            path.write_text(json.dumps(receipt))
+            page = renderer.keep_member_bookmarks(original, main, web)
+            self.assertEqual(page, renderer.keep_member_bookmarks(page, main, web))
+            self.assertIn('id="study-person-record-old"', page)
+            self.assertNotIn('Retired', page)
+            self.assertEqual(page.count('<a '), 1)
+
     def test_working_connections_keep_jump_links(self):
         story = {'chapters': [{'id': 'working-links', 'anchor_alias': 'working-links',
                                'title': 'Working family', 'body': ['Reasoning and alternatives.']}]}
@@ -64,6 +83,58 @@ class StudyPagesTests(unittest.TestCase):
                 paragraphs = [' '.join(p.stripped_strings) for p in main.select('p') if 'sp-keep' not in (p.get('class') or [])]
                 self.assertEqual(len(paragraphs),len(set(paragraphs)))
                 self.assertNotIn('[...]',main.text)
+
+    @requires_generated_data
+    def test_county_stories_link_to_record_text_in_the_chapter(self):
+        for county, path in (("lanarkshire", "/research/transcriptions/john-lanark-1650/"),
+                             ("ayrshire", "/research/transcriptions/john-boog-1685/")):
+            with self.subTest(county=county):
+                page = ROOT / f"www/branches/research-{county}/index.html"
+                story = BeautifulSoup(page.read_text(), "html.parser").select_one("#study-story")
+                self.assertTrue(story.find("a", href=path))
+                self.assertNotIn("](/", story.get_text())
+
+    @requires_generated_data
+    def test_county_studies_link_both_editions_and_current_people(self):
+        web = ROOT / 'www'
+        studies = {b['id']: b for b in study_manifest()}
+        directory = (web / 'branches/index.html').read_text()
+        scotland = (web / 'branches/scottish-families/index.html').read_text()
+        for county, anchors in (
+            ('lanarkshire', {'glasgow-4528', 'threipland-8', 'glasgow-4456', 'glasgow-4131'}),
+            ('ayrshire', {'glasgow-3193', 'glasgow-4152', 'glasgow-1073', 'glasgow-3645'}),
+        ):
+            with self.subTest(county=county):
+                study = studies['research-' + county]
+                self.assertEqual(study['type_label'], 'Place study')
+                self.assertIn(study['url'], directory)
+                self.assertIn(study['url'], scotland)
+                self.assertTrue(anchors.issubset(study['members']))
+                self.assertNotIn('glasgow-3789', study['members'])  # merged into Amelia
+                self.assertEqual(study['count'], len(set(study['members'])))
+                main = BeautifulSoup((web / study['url'].strip('/') / 'index.html').read_text(), 'html.parser').main
+                edition = main.select_one('#study-families a[href^="/free-space/"]')['href']
+                self.assertIn(study['url'], (web / edition.strip('/') / 'index.html').read_text())
+                reading = BeautifulSoup((web / edition.strip('/') / 'index.html').read_text(), 'html.parser')
+                self.assertTrue(main.select_one('.cs-search input[type="search"]'))
+                atlas = main.select_one('#study-map svg.cs-map')
+                self.assertGreater(len(atlas.select('path')), 40)
+                self.assertFalse(atlas.select('image, img'))
+                self.assertGreaterEqual(len(atlas.select('a[data-town]')), 6)
+                for label in atlas.select('a[data-town]'):
+                    self.assertIsNotNone(main.find(attrs={'data-info': label['data-town']}))
+                image = main.select_one('#study-map figcaption a')['href']
+                original = (ROOT / 'research' / ('Glasgow-4531/Quothquan-and-the-Clyde.png'
+                            if county == 'lanarkshire' else 'free-space-pages/assets/The_Ayrshire_Crossroads-1.png'))
+                self.assertEqual((web / image.lstrip('/')).read_bytes(), original.read_bytes())
+                self.assertGreaterEqual(len(main.select('.cs-jumps a')), 4)
+                for pin in main.select('.cs-jumps a'):
+                    self.assertIsNotNone(main.find(id=pin['href'].lstrip('#')))
+                for ref in main.select('.cs-ref'):
+                    base, anchor = ref['href'].split('#')
+                    self.assertEqual(base, edition)
+                    self.assertIsNotNone(reading.find(id=anchor))
+
 
     def test_minimal_story_and_empty_optional_arrays(self):
         branch = dict(id='fixture',label='Fixture study',members=['example-1'])

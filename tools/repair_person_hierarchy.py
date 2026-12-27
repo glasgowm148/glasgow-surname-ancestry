@@ -600,6 +600,10 @@ def _canonical_record_rows(profile_id: str, *, excluded: set[str] | None = None)
             context = profiles.get(profile_key) if profile_key else None
             if isinstance(context, dict) and context:
                 row["_profile_context"] = context
+                # A reviewed canonical role can replace an earlier imported
+                # timeline label for this person while retaining the archive.
+                if excluded is not None:
+                    excluded.update(context.get("superseded_timeline_ids") or [])
             rows.append(row)
     return rows
 
@@ -2281,6 +2285,16 @@ _LEGACY_ANCHORS = (
     # Glasgow-1024/1970 linked the pre-redirect Glasgow-3137 duplicate note;
     # the retained Glasgow-2988 resolution records that 3137 was merged.
     ("research-note-eff163296b61", ("research-note-e4a13437edcf",)),
+    # Glasgow-3726 and Glasgow-543 retain the dated comparisons that other
+    # dossiers cite, under headings distinguishing them from today's conclusions.
+    ("research-note-a4567ec59091", ("research-note-377acc56e0f7",)),
+    ("research-note-a8931411709a", ("research-note-5564245765dd",)),
+    # The will extracts for James and Samuel, Sarah's family identification
+    # and the Downington drummer comparison now sit under Previous research.
+    ("research-note-42a421f7a09b", ("research-note-6a933d12cbda",)),
+    ("research-note-7d901beec78d", ("research-note-f7b3c257baa3",)),
+    ("research-note-559f174b2d58", ("research-note-2831b805bb0e",)),
+    ("research-note-f09c91f31c1f", ("research-note-698d92a9f048",)),
 )
 
 
@@ -2904,6 +2918,7 @@ def revise(text: str, profile_id_hint: str = ""):
     if "main" not in text: return text, False
     # A merge redirect stays a redirect: never render the old profile's page over it.
     if re.search(r'<meta\b[^>]*http-equiv=["\']refresh["\']', text[:4000], re.I): return text, False
+    if re.search(r'''\bid=["']archived-documentary-account["']''', text): return text, False
     profile_id = match.group(1) if match else profile_id_hint
     if not profile_id: return text, False
     if not (WEB / "people" / f"{profile_id.casefold()}.json").exists(): return text, False
@@ -2934,6 +2949,11 @@ def revise(text: str, profile_id_hint: str = ""):
 def _repair_page(path, add_tree_links, lines) -> int:
     """Re-render one person page and its dossier's presentation; returns pages written."""
     changed = 0
+    dossier = _load_json(path.with_suffix(".json"), {})
+    # A retired record can retain the old page as a documentary archive.
+    # Its JSON is a merge receipt, not an input for a fresh presentation.
+    if dossier.get("redirect_to") or dossier.get("status") == "superseded":
+        return 0
     text = path.read_text(encoding="utf-8")
     # A few older mapped profiles have no maintained JSON dossier, but
     # still need the same global rail and spacing as full dossiers.
@@ -2945,7 +2965,6 @@ def _repair_page(path, add_tree_links, lines) -> int:
                 path.write_text(str(wrapped), encoding="utf-8")
                 changed += 1
                 text = str(wrapped)
-    dossier = _load_json(path.with_suffix(".json"), {})
     profile_id_hint = str(dossier.get("id") or "")
     updated, _ = revise(text, profile_id_hint)
     updated = add_tree_links(updated, lines)
@@ -3013,6 +3032,38 @@ def _repair_pages(paths, add_tree_links, lines) -> int:
     if failed:
         raise RuntimeError(f"person page workers failed (exit codes {failed}); rerun with GLASGOW_PAGE_WORKERS=1 to see the error")
     return sum(totals)
+
+
+def refresh_connected_pages(paths) -> int:
+    """Replace just an existing generated link block on otherwise unchanged pages.
+
+    Use repair_dossier_pages when adding or removing the block, since that also
+    changes the navigation. Never render over a retired documentary account.
+    """
+    try:
+        from tools.project_paths import atomic_write_text
+    except ModuleNotFoundError:
+        from project_paths import atomic_write_text
+
+    section = re.compile(r'<section\b[^>]*\sid="connected-pages"[^>]*>.*?</section>', re.S)
+    changed = 0
+    for path in paths:
+        dossier = json.loads(path.with_suffix(".json").read_bytes())
+        if dossier.get("redirect_to") or dossier.get("status") == "superseded":
+            continue
+        text = path.read_bytes().decode("utf-8")
+        blocks = list(section.finditer(text))
+        if len(blocks) != 1 or blocks[0][0].count("<section") != 1:
+            raise ValueError(f"Expected one flat connected pages section in {path}")
+        block = blocks[0]
+        markup = _connected_pages_html(dossier["id"], dossier, has_sources='id="sources"' in text)
+        if not markup:
+            raise ValueError(f"No connected pages for {path}. Check the backlink index before rebuilding.")
+        rendered = str(BeautifulSoup(markup, "html.parser"))
+        if rendered != block[0]:
+            atomic_write_text(path, text[:block.start()] + rendered + text[block.end():])
+            changed += 1
+    return changed
 
 
 @cached_hierarchy_sources()

@@ -54,8 +54,14 @@
       unknown:Number.isFinite(listing?.unknown_count)?listing.unknown_count:null, population:listing?.population, ...grades};
   }
   function individualFindings(rows, kind, cohort, beyond = false) {
-    return rows.filter(row => (kind === 'all' || (kind === 'research' ? !!row.research_event : kind === 'change' ? row.research_event?.type === 'confidence_change' || row.kind === 'change' : row.kind === kind)) &&
-      (beyond || (cohort === 'fixed' ? row.baseline : row.cohorts.includes(String(cohort)))));
+    return rows.filter(row => {
+      if (!beyond && !(cohort === 'fixed' ? row.baseline : row.cohorts.includes(String(cohort)))) return false;
+      if (kind === 'all') return true;
+      if (kind === 'research') return !!row.research_event;
+      if (kind === 'change') return row.research_event?.type === 'confidence_change' || row.kind === 'change';
+      if (['major','fathers','levels'].includes(kind)) return matchesChange(row, kind);
+      return row.kind === kind;
+    });
   }
   const researchGrades = [
     {key:'confident',label:'Confident',color:'#25734c'},
@@ -70,7 +76,20 @@
     if (!Number.isFinite(percent)) return null;
     return percent >= 90 ? 'confident' : percent >= 60 ? 'probable' : percent >= 30 ? 'possible' : 'uncertain';
   }
-  function researchHistory(findings, cohort) {
+  function gradesFor(row) {
+    const prior = row.previous_assessment;
+    const before = row.research_event?.before_grade || findingGrade(prior?.status || prior?.assessment_status || prior?.tree_status, row.before_percent);
+    const after = row.research_event?.after_grade || findingGrade(row.assessment_status, row.after_percent);
+    return {before, after};
+  }
+  function matchesChange(row, filter, grades = gradesFor(row)) {
+    const type = row.research_event?.type;
+    if (type === 'father_attachment' || type === 'father_replacement') return filter !== 'levels';
+    if (type !== 'confidence_change' || filter === 'fathers') return false;
+    const {before, after} = grades;
+    return !!before && !!after && before !== 'unknown' && after !== 'unknown' && before !== after;
+  }
+  function researchHistory(findings, cohort, filter = 'all') {
     const scoped = individualFindings(findings,'all',cohort), days=new Map(), seen=new Set(), rowsByDate={};
     let increases=0,decreases=0,newFathers=0,replacements=0,qualitativeChanges=0,undated=0,ungradedReplacements=0;
     const rank={uncertain:1,possible:2,probable:3,confident:4};
@@ -78,8 +97,9 @@
       const event=row.research_event;
       if (!event || !Number.isFinite(row.after_percent)) continue;
       const structural=['father_attachment','father_replacement'].includes(event.type);
-      const before=event.before_grade || findingGrade(row.previous_assessment?.status || row.previous_assessment?.assessment_status || row.previous_assessment?.tree_status,row.before_percent);
-      const after=event.after_grade || findingGrade(row.assessment_status,row.after_percent);
+      const grades=gradesFor(row);
+      if (filter !== 'all' && !matchesChange(row, filter, grades)) continue;
+      const {before,after}=grades;
       const numeric=Number.isFinite(row.before_percent) && row.before_percent!==row.after_percent;
       const qualitative=before && after && before!==after && rank[before] && rank[after];
       if (!structural && !(event.type==='confidence_change' && (numeric || qualitative))) continue;
@@ -399,12 +419,17 @@ ${row.reason ? `<details><summary>Reason and evidence</summary><p>${esc(row.reas
   }
   function renderDayDetail() {
     const target = byId('day-detail'), rows = state.day ? state.research.rowsByDate[state.day] || [] : [];
-    if (!state.day || !rows.length) {
+    if (!state.day) {
       target.innerHTML = '';
       target.hidden = true;
       return;
     }
     target.hidden = false;
+    if (!rows.length) {
+      target.innerHTML = `<div class="pd-day-head"><h3>${esc(longDate(state.day))}</h3><p>No changes match the filter for this day.</p><button type="button" class="pd-close" id="day-close">Close</button></div>`;
+      byId('day-close').addEventListener('click', () => selectDay(null));
+      return;
+    }
     const c = dayCounts(state.day), order = CHANGES.map(k => k.key);
     const sorted = [...rows].sort((a,b) => order.indexOf(a.change)-order.indexOf(b.change));
     const shown = state.dayAll ? sorted : sorted.slice(0, 30);
@@ -413,8 +438,9 @@ ${row.reason ? `<details><summary>Reason and evidence</summary><p>${esc(row.reas
     byId('day-all')?.addEventListener('click', () => { state.dayAll = true; renderDayDetail(); });
   }
   function selectDay(date, focus) {
-    state.day = date && state.research.rowsByDate[date] ? date : null;
+    state.day = date && (data.individual_findings || []).some(row => row.research_event?.date === date) ? date : null;
     state.dayAll = false;
+    if (state.day && focus) revealDetails(byId('progress-history'));
     if (state.day && state.range !== 'all' && state.day < addDays(today, 1-Number(state.range))) setRange('all', false);
     renderDayChart(); renderDayTable(); renderDayDetail(); saveParams();
     if (state.day && focus) byId('day-detail').scrollIntoView({block:'nearest', behavior:'smooth'});
@@ -425,12 +451,11 @@ ${row.reason ? `<details><summary>Reason and evidence</summary><p>${esc(row.reas
     if (draw) { renderDayChart(); saveParams(); }
   }
   function renderResearch() {
-    const research = state.research = researchHistory(data.individual_findings || [], state.cutoff);
+    const research = state.research = researchHistory(data.individual_findings || [], state.cutoff, byId('progress-changes').value);
     byId('research-history-scope').textContent = `Research findings for people born through ${state.cutoff}${Object.keys(research.rowsByDate).length ? `, ${shortDate(Object.keys(research.rowsByDate).sort()[0])} to ${shortDate(today)}` : ''}.`;
     byId('research-history-summary').innerHTML = CHANGES.map(c => `<div class="pd-chip c-${c.key}"><i class="pd-swatch b-${c.key}"></i><span>${esc(c.label)}</span><strong>${number(research[c.count])}</strong></div>`).join('');
     byId('research-history-exclusions').textContent = `${number(research.qualitativeChanges)} changes count a saved earlier grade without an old percentage. ${number(research.firstRatings)} initial ratings without a changed earlier grade are review coverage and are not counted. ${research.ungradedReplacements ? `${research.ungradedReplacements} replacement fathers had an ungraded named predecessor; their new grades are added without inventing a prior grade. ` : ''}${research.undated ? `${research.undated} undated findings stay in the individual findings but cannot be placed on a day.` : ''}`;
     byId('research-catalogue-reconciliation').innerHTML = `<a href="/catalogue/?needsUpdate=1&changeRelationship=father&changeAction=topology#catalogue-filters">${number(research.catalogueProposals)} pending new or replacement father recommendations in the catalogue</a>: ${number(research.cohortProposals)} concern this cohort and ${number(research.catalogueProposals-research.cohortProposals)} fall outside it.`;
-    if (state.day && !research.rowsByDate[state.day]) state.day = null;
     renderDayChart(); renderDayTable(); renderDayDetail();
   }
 
@@ -621,8 +646,11 @@ ${row.reason ? `<details><summary>Reason and evidence</summary><p>${esc(row.reas
     if (metric === 'edge_count') params.delete('history'); else params.set('history', metric);
     if (byId('history-cohort').value === 'fixed') params.delete('historyCohort'); else params.set('historyCohort', 'selected');
     if (state.day) params.set('day', state.day); else params.delete('day');
+    params.set('changes', byId('progress-changes').value);
     if (state.range === '30') params.delete('range'); else params.set('range', state.range);
     history.replaceState(null, '', location.pathname+'?'+params+location.hash);
+    // The document has a base URL. Keep the cohort and change filter on the link to the lower table.
+    byId('progress-search-link').href = location.pathname+'?'+params+'#individual-findings';
   }
   const isOpen = id => byId(id)?.open;
   function update() {
@@ -639,6 +667,14 @@ ${row.reason ? `<details><summary>Reason and evidence</summary><p>${esc(row.reas
   // Set both explicitly so a browser's restored form state cannot override the default.
   byId('progress-cutoff').value = data.cohorts[params.get('through')] ? params.get('through') : defaultCutoff;
   byId('progress-view').value = Object.keys(data.views).includes(params.get('links')) ? params.get('links') : 'working';
+  const changeFilter = byId('progress-changes');
+  changeFilter.value = ['major','fathers','levels','all'].includes(params.get('changes')) ? params.get('changes') : 'major';
+  function setFindingsFilter() {
+    byId('findings-kind').value = changeFilter.value === 'all' ? 'research' : changeFilter.value;
+    state.dayAll = false;
+  }
+  setFindingsFilter();
+  changeFilter.addEventListener('change', () => { setFindingsFilter(); update(); });
   if (Object.hasOwn(historyMetrics, params.get('history'))) byId('history-metric').value = params.get('history');
   if (params.get('historyCohort') === 'selected') byId('history-cohort').value = 'selected';
   setRange(['14','30','all'].includes(params.get('range')) ? params.get('range') : '30', false);
@@ -659,19 +695,27 @@ ${row.reason ? `<details><summary>Reason and evidence</summary><p>${esc(row.reas
     selectDay(state.day === link.dataset.day && link.tagName === 'BUTTON' ? null : link.dataset.day, true);
   });
   byId('catalogue-history').addEventListener('toggle', () => { if (byId('catalogue-history').open) renderSnapshotHistory(); });
+  for (const section of [host, byId('progress-history')]) {
+    section.addEventListener('toggle', () => {
+      if (host.open && isOpen('progress-history')) renderDayChart();
+    });
+  }
   let resizeTimer, lastWidth = innerWidth;
   window.addEventListener('resize', () => {
     if (innerWidth === lastWidth) return;
     lastWidth = innerWidth; clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => { renderDayChart(); if (isOpen('catalogue-history')) renderSnapshotHistory(); }, 120);
   });
+  function revealDetails(target) {
+    for (let node = target; node; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
+  }
   function reveal() {
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     if (/^day-\d{4}-\d{2}-\d{2}$/.test(id)) { selectDay(id.slice(4), true); return; }
     const target = byId(id);
     if (!target) return;
-    for (let node = target; node; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
+    revealDetails(target);
     if (isOpen('catalogue-history')) renderSnapshotHistory();
     requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
   }

@@ -2,6 +2,57 @@
 
 ## Current conclusion
 
+**27 December 2026.** The [Hanover appointments](https://archive.org/details/historyofwashing00crum/page/811/mode/1up) and the [1803 return of justices](https://archive.org/details/cu31924083543821/page/123/mode/1up) change the comparison. The reported 1801 death of [Samuel associated with Mary Stephenson](/people/glasgow-3175.html) now works against identifying him as the continuing officeholder. [Samuel associated with Hannah Kilpatrick](/people/glasgow-1134.html) remains a candidate. A person could hold the same [parcel in Washington](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-85/Book%20A-85%20pg%20600.pdf) and [in Beaver](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-522WarranteeTwpMaps/r017-Map2568-Beaver-HanoverWeb.pdf) without moving. The two Samuel profiles remain separate.
+
+This supersedes the earlier exclusion from the newspaper comparison. The other Samuel’s reported death year cannot identify this man. His parents and the earlier Maryland connection remain under review. The [1790 oath for Raphel](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20201.pdf) gives his birth as 8 April. The [entry for Charles](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20204.pdf) and the [age of Jacob](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20198.pdf) exclude the namesakes in the Cecil wills of [1780](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4) and [1800](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-6). [Detailed comparison and sources](../ancestry-connections/hanover-and-beaver-2026-12-27.md) · [Proposed biography](hanover-and-beaver-2026-12-27.wiki)
+
+Reviewed 26 December 2026. Father [James Glasgow of Cecil County](https://www.wikitree.com/wiki/Glasgow-2868) **57%**, retained. Mother [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) **54%**.
+
+The full Cecil will of [James Glasgow](https://www.wikitree.com/wiki/Glasgow-2868) is dated 7 January 1784. It distinguishes the testator’s brother Samuel from his son Samuel. Ann was a daughter of the son. A reference to Ann in this clause cannot identify Samuel’s wife. The widow of James is named Ann in the accounts. Samuel received one of the four shares in February 1789.
+
+## Maryland originals, 26 December 2026
+
+An older Samuel Glasgo, aged about sixty in June 1786, said he had bought land from Samuel Anderson about thirty-six years earlier and sold it to Joseph Coulson. He belongs to an earlier generation. Whether he was James’s brother remains open.
+
+Adam left working tools to a brother Samuel. Ezekiel’s will of 28 December 1780 names his brother Samuel in a clause concerning an enslaved woman whose name appears to read Lynda and her child Phiby. On 26 November 1782 Samuel Glasgow, a wheelwright of Peters Township, Pennsylvania, registered Lindee, aged twenty-one, and an unnamed boy aged three. The record gives no relationship between them. The Pennsylvania registration provision refers to possession as early as 23 September 1780, before Ezekiel’s will. The similar name offers a lead but no secure identification.
+
+On 31 March 1789 Samuel Glasgow of Hanover Township, Esquire, registered Jacob, aged three years and eight months. This Jacob was born years after the boy of that name who appears in Ezekiel’s will. A Hanover survey on 3 June 1799 places a Samuel Glasgow beside the surveyed land. Neither record connects the Washington County man to the Ohio family. A receipt for the 1789 distribution or evidence of a daughter Ann living by January 1784 could resolve that question.
+
+The Cecil deed index records a power of attorney from Samuel Glasgow to James Orrick in book 16, folio 193. Both surname entries point to the same instrument. James Orrick was the name of Hannah’s husband. A James Orrick also qualified as sheriff. The text of the power may identify the grantor’s residence and business. The index alone cannot select between the son and the brother of James Glasgow.
+
+The commission of 1 June 1786 put a corner of Coulson’s tract in Robert Glasgow’s field. The 1785 surveys of Coulsons Messuage and Oak Hill follow the same two boundary lines in opposite directions. The field description follows the testimony of the older Samuel. It was the commissioners who named Robert.
+
+### Relationship evidence
+
+**Mother** · [Ann, wife of James](https://www.wikitree.com/wiki/Hartshorne-320) as mother of [Samuel Glasgow](https://www.wikitree.com/wiki/Glasgow-1134) · uncertain → **54%**. Adam and Ezekiel name their mother Ann and agree on the sibling group. The account calls Ann the widow of James. Samuel belongs to that group and received Adam’s tools. In January 1784 James names a granddaughter Ann by his son Samuel. The Ohio account identifies the couple but lacks a document connecting both households. This identifies Ann of the Cecil household. The probate records do not establish her birth surname, Scottish origins or parents. Verify a daughter Ann living by 7 January 1784 and follow the 1789 share before assigning the Ohio man to this mother. The Ohio identity controls this estimate.
+
+### Sources and limits
+
+- [Maryland State Archives, James Glasgow Sr, Cecil County EE 5, will and codicil of 7 January 1784, proof 5 February 1784](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-5)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, account 228, pp. 311–314, images 159–161](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives, Cecil County Register of Wills, Accounts, CM308-5, vol. 5, distribution 80, p. 395, image 201](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM308-5)
+- [Maryland State Archives,Samuel Glasgow,MSA SC 3520-17195,Owen Lourie 2016: authored probate summary,read 16 October 2026; original wills not inspected](https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/017100/017195/html/17195bio.html)
+- [Maryland State Archives, Cecil County land commission, C624-4, pp. 96–98, PDF images 99–101, especially p. 97](https://msa.maryland.gov/megafile/msa/coagser/c600/c624/000000/000004/pdf/mdsa_c624_4.pdf#page=100)
+- [Maryland State Archives, S1426, Coulson, Joseph, 1789, certificate IC D 559 and patent IC E 204, PDF image 91](https://msa.maryland.gov/megafile/msa/stagser/s1400/s1426/c/pdf/54cot-cou.pdf#page=91)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 46, pp. 141–144, images 70–71](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Maryland State Archives, Cecil County Register of Wills, Wills, CM363-4, DD 4, no. 3, pp. 6–9, images 8–9](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4)
+- [Pennsylvania State Archives, Washington County register, p. 5, date heading above the run continuing to p. 6](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20169.pdf)
+- [Pennsylvania State Archives, RG 47, Washington County, register 1782–1851, pp. 5–6, scans 169–170, final entry p. 6](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20170.pdf)
+- [Statutes at Large of Pennsylvania, chapter 973, p. 463, registration clause](https://www.palrb.gov/getfile.cfm?file=resources%2Fpreservation-project%2Fstatutesatlarge%2F17001799%2F1782%2F0%2Fact%2F0973.pdf&view=true#page=2)
+- [Pennsylvania State Archives, RG 47, Washington County, register 1782–1851, p. 33, scan 198, second entry](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20198.pdf)
+- [Pennsylvania State Archives, RG 17, Copied Survey Books, Y, p. 293, copy image 586, adjoining name east of the line](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Books%20A%20-%20Z/Book%20Y/Book%20Y%20pg%20586.pdf)
+- [Maryland State Archives, CE239-1, Cecil County Circuit Court, original land index, images 150 and 312, book 16, f. 193](https://guide.msa.maryland.gov/pages/item.aspx?ID=CE239-1)
+- [Maryland State Archives, Cecil County Court, Marriage Licenses, C632-1, p. 30, after John Allen and Mary Allen, PDF image 29](https://msa.maryland.gov/megafile/msa/coagser/c600/c632/000000/000001/pdf/mdsa_c632_1.pdf#page=29)
+- [Bureau of the Census, Heads of Families at the First Census of the United States Taken in the Year 1790, Maryland (Washington, 1907), Cecil County, p. 46, South Susquehannah Hundred](https://archive.org/details/headsoffamiliesa17903unit/page/46/mode/1up)
+- [Maryland State Archives, Land Office, Patent Record, SE23-135, IC D, pp. 559–560, images 302–303, Coulsons Messuage](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000135/pdf/mdsa_se23_135.pdf#page=302)
+- [Maryland State Archives, Land Office, Patent Record, SE23-135, IC D, pp. 251–252, images 147–148, Oak Hill](https://msa.maryland.gov/megafile/msa/stagsere/se1/se23/000100/000135/pdf/mdsa_se23_135.pdf#page=147)
+
+The full register supersedes the earlier extract. The date is 7 January 1784. The widow’s name comes from the account.
+
+## Previous assessment and research history
+
+Keep the earlier evidence for comparison. The review above supersedes conflicting dates, selections and readings.
+
 Current father assessment (22 October 2026): **57% (possible)** for [Glasgow-2868](https://www.wikitree.com/wiki/Glasgow-2868). Possible identification of the later adult with the Cecil son Samuel; the partial original will now names that son, but does not resolve his later identity. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 `Glasgow-2869` was merged into this profile on 26 August 2026. Both profiles

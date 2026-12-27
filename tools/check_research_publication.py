@@ -326,13 +326,13 @@ def _load_json(path: Path, default):
 
 
 class Checker:
-    def __init__(self, root: Path = ROOT, ids: list[str] | None = None, site: bool = True,
+    def __init__(self, root: Path = ROOT, ids: list[str] | None = None, site: bool | Path = True,
                  wikitree_evidence: dict | None = None,
                  profile_updates: dict | None = None,
                  profile_update_report: list[dict] | None = None):
         self.root = Path(root).resolve()
         self.research = self.root / "research"
-        self.web = self.root / "www"
+        self.web = site.resolve() if isinstance(site, Path) else self.root / "www"
         self.items: list[Item] = []
         self.manifest = _load_json(self.root / MANIFEST, {}).get("cases", {})
         self.requested = list(dict.fromkeys(ids or []))
@@ -551,6 +551,20 @@ class Checker:
         expected_titles = [s["title"] for s in published]
         built_titles = [s.get("title") for s in built]
         if expected_titles == built_titles:
+            # The old URL redirects. A JSON receipt on its own cannot show
+            # that a reader can reach the notes on the surviving profile.
+            survivor = page.get("native_merge_redirect")
+            if survivor and built:
+                from tools.publish_retired_record_redirects import archived_findings_html
+                slug = self.page_slug(target)
+                if (re.fullmatch(r"[a-z0-9_-]+", survivor) and page.get("id") == slug
+                        and page.get("redirect_to") == f"/people/{survivor}.json"):
+                    path = self.web / "people" / (survivor + ".html")
+                    expected = archived_findings_html(slug, page["research_findings"], survivor)
+                    if path.is_file() and expected and expected in path.read_text(encoding="utf-8"):
+                        return
+                self.add("PAGE_NOT_RESYNCED", ident, _digest(expected_titles),
+                         "The surviving profile does not display the retired entry's research notes")
             return
         added = [t for t in expected_titles if t not in built_titles]
         removed = [t for t in built_titles if t not in expected_titles]
@@ -632,7 +646,8 @@ class Checker:
                     if not hits:
                         continue
                     code = "CORRECTION_NOT_IN_RECORDS" if group == "maintained" else "CORRECTION_NOT_IN_BUILT_RECORDS"
-                    relative = str(path.relative_to(self.root))
+                    relative = (str(Path("www") / path.relative_to(self.web)) if group == "built"
+                                else str(path.relative_to(self.root)))
                     self.add(code, subject, f"{reading['id']}|{relative}",
                              f"{relative} still reads '{reading['superseded'][:50]}' ({len(hits)}x); "
                              f"corrected: {reading.get('corrected', '')[:90]} [{reading.get('recorded_in', '')}]")
@@ -838,7 +853,7 @@ def summary_text(checker: Checker, new: list[Item], resolved: dict[str, set[str]
     return "\n".join(out)
 
 
-def run(root: Path = ROOT, ids: list[str] | None = None, site: bool = True,
+def run(root: Path = ROOT, ids: list[str] | None = None, site: bool | Path = True,
         wikitree_evidence: dict | None = None,
         profile_updates: dict | None = None,
         profile_update_report: list[dict] | None = None) -> Checker:
@@ -856,7 +871,9 @@ def main(argv: list[str] | None = None, *, wikitree_evidence: dict | None = None
     parser.add_argument("--baseline", metavar="FILE", help=f"tolerate the failing items listed here ({DEFAULT_BASELINE})")
     parser.add_argument("--update-baseline", action="store_true", help="rewrite --baseline, keeping items that still fail")
     parser.add_argument("--accept-new", action="store_true", help="with --update-baseline: also record new failing items")
-    parser.add_argument("--no-site", action="store_true", help="skip the checks that read the built site in www/")
+    sites = parser.add_mutually_exclusive_group()
+    sites.add_argument("--no-site", action="store_true", help="skip the checks that read the built site in www/")
+    sites.add_argument("--site", type=Path, help="check a separate build against the same research and register")
     parser.add_argument("--examples", type=int, default=3, help="examples printed per rule (default 3)")
     parser.add_argument("--rules", action="store_true", help="print every rule with its explanation and exit")
     parser.add_argument("--root", default=str(ROOT), help=argparse.SUPPRESS)
@@ -873,7 +890,10 @@ def main(argv: list[str] | None = None, *, wikitree_evidence: dict | None = None
         print(f"No research/ folder under {root}.", file=sys.stderr)
         return 2
     started = time.monotonic()
-    checker = run(root, args.ids, site=not args.no_site,
+    if args.site and not (args.site / "data/people-index.json").is_file():
+        print(f"No data/people-index.json under {args.site}.", file=sys.stderr)
+        return 2
+    checker = run(root, args.ids, site=args.site or not args.no_site,
                   wikitree_evidence=wikitree_evidence,
                   profile_updates=profile_updates,
                   profile_update_report=profile_update_report)

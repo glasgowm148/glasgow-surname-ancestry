@@ -1,10 +1,14 @@
 # Findings: [James Glasgow (Glasgow-3991), about 1748-1812, Larne](https://www.wikitree.com/wiki/Glasgow-3991)
 
-Last updated: 2026-10-06
+Last updated: 2026-12-15
 
 ## Current conclusion
 
-Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-1499](https://www.wikitree.com/wiki/Glasgow-1499). Confident99%; retained monument transcription; James’s separate tanner identification and Hugh’s upstream ancestry remain qualified. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
+**15 December 2026.** By 6 May 1843, the [release](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WP7H) shows, [Hugh Glasgow](/people/glasgow-4180.html)’s executors had paid [Mary Glasgow](/people/glasgow-4181.html) and her husband John McGavock £250. The deed confirms their marriage and the payment. It gives neither Hugh’s parents nor his relationship to Mary.
+
+**12 December 2026.** The tanner remains a good match to the man on the monument. The stronger occupational evidence starts in 1778. The two registrations of the 1768 ropewalk assignment disagree over the witness’s occupation.
+
+Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-1499](https://www.wikitree.com/wiki/Glasgow-1499). The monument names the parents. Identifying James as the tanner and identifying Hugh’s own father are separate questions. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 The published Larne Parish Churchyard monument directly identifies James as a
 son of Hugh and Ann Glasgow. He died 14 April 1812 aged 64, placing his birth
@@ -24,14 +28,14 @@ new separate profile correctly prevents that chronological conflation.
 
 ## WikiTree treatment
 
-Keep James-3991 under Hugh-1503 and Ann as supported by the monument. Do not
+Keep James-3991 under [Hugh](../Glasgow-1499/findings.md) and Ann as supported by the monument. Do not
 merge him with James-1509 or assign Janet Shutter as his wife. Jane's maiden
 surname is unknown.
 ## Larne tanner identification — 20 August 2026
 
-Three records form a coherent tanner sequence and distinguish this man from the older Larne ropemaker `Glasgow-1509`:
+The 1778 mortgage, 1784 witnessing and 1786 lease form the clearest sequence.
 
-- In the [28 March 1768 ropewalk assignment](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW), the principal James Glasgow is a ropemaker, but a second James Glasgow who witnessed the deed is explicitly described as a **tanner**. The witness later swore to its execution at Larne.
+- In the [28 March 1768 ropewalk assignment](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW), the principal James Glasgow is a ropemaker, but a second James Glasgow who witnessed the deed is explicitly described as a **tanner**. The [later registration](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-M9MG-8) calls the witness a farmer. See the comparison below.
 - A [mortgage dated 22 June 1778](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-64YW) concerning houses and garden ground in Newtown of Larne was witnessed by James Glasgow of Larne, tanner, and John Weir, notary. James swore the affidavit at Larne on 29 June 1778.
 - The original [Registry of Deeds memorial 278037, FamilySearch image 437](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-4SJF) calls the Larne witness **James Glasgow, Tanner** in a lease dated 14 January 1784; it was sworn 17 August and registered 23 August 1790. The handwritten occupation settles the former automated “turner” reading.
 - The known 1786 Blackcave lease names James Glasgow, tanner of Larne.
@@ -44,14 +48,17 @@ The identification remains strong rather than fully proved because none of the d
 
 The original recital in an [indenture of 25 March 1874](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS54-77Q4-H), registered 24 August 1874, traces James Glasgow's 2 October 1779 Newtown lease to a 25 February 1832 renewal to Anne Glasgow and Jane Glasgow. The 24-foot north-side tenement was formerly John English's and bounded by Hugh Glasgow's former tenement on the west. This is direct title succession, not a stated descent. Neither the 1779 James nor the women's identities are securely assigned. James-3991's wife Jane died 1820 and cannot automatically be the 1832 Jane; Ann-3992 is only a candidate for Anne. Inspect the 1832 renewal for relationship wording and intervening assignments.
 
-## Two distinct assignments — 21 September 2026
+## The two assignments and the repeat registration
 
-Two assignments by James Glasgow, ropemaker, to John Hill share the date **28 March 1768** and registration date **2 November 1768**, but concern different leases:
+Rechecked 12 December 2026. The ropemaker conveyed two properties to John Hill, farmer of Templepatrick, on **28 March 1768**. There are three registrations. The two property descriptions distinguish them.
 
-- [Memorial 173104, p. 510, image 258](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW) assigns the ropewalk plot and workhouse, held for 31 years from 1 November 1760 at £1 14s 1½d yearly. The witness James Glasgow is explicitly **Tanner**, both in the witness clause and the affidavit; John Houston, merchant, is the other witness. This remains valid evidence for the separate tanner sequence, probably James Glasgow-3991.
-- [Memorial 173108, opening, image 259](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDD6), with [continuation p. 513, image 260](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDDL), concerns a messuage held on a 60-year lease at £5 2s 6d yearly. Its witness James Glasgow is explicitly **Farmer**, repeated in the affidavit; John Houston, merchant, also witnesses this instrument.
+| Registration | Property | Description of the witness James Glasgow |
+|---|---|---|
+| [259/510/173104, 2 November 1768](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDXW) | Plot and workhouse for £50. The 31-year term from 1 November 1760 and rent of £1 14s 1½d match the [Gardenmore lease](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S7XZ-8). | The witness clause calls him “Taner”. The affidavit does not repeat a trade. |
+| [264/424/174178, February 1769](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-M9MG-8) | The **same** plot and workhouse, same date, parties, term, rent and price. | Farmer of Newtown of Larne. John Houston is again the other deed witness. The witness to the memorial itself changes from John Lyle to Hugh Reed. |
+| [259/512/173108, 2 November 1768](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDD6), [continuation on p. 513](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-DDDL) | Different house and land. The term reads **sixty one** years and the rent £5 2s 6d. | Farmer. John Houston is the other witness. |
 
-Both original occupation readings were independently checked. The Farmer wording does not overturn the Tanner reading in the other deed. Whether the two witnesses were the same man with different descriptions or namesakes remains unresolved. The farmer is not assigned to the tanner or to the South Carolina settler from this record alone; neither assignment supplies kinship.
+Only one registration describes a tanner. The two descriptions of the same deed witness make it unsafe to count this as an independent identification of [the tanner](../Glasgow-3991/findings.md). One man may have had both occupations, or one description may be a copying error. The assignor was a [ropemaker](../Glasgow-1509/findings.md). None of the three records gives his relationship to the witness.
 
 ## Uncertain son Hugh, deceased by 1843 — 21 September 2026
 
@@ -82,7 +89,7 @@ A possible identification concerns James Glasgow. The separate memorial 173108 r
 
 The Larne monument explicitly identifies James as son of Hugh and Ann. The same inscription gives their deaths and ages, and James’s later family, identifying the selected Hugh household with direct multigeneration evidence.
 
-Scope: Confident99%; retained monument transcription; James’s separate tanner identification and Hugh’s upstream ancestry remain qualified.
+Scope: The monument names the parents. Identifying James as the tanner and identifying Hugh’s own father are separate questions.
 
 Next useful test: Use the monument anchor to test the wider Larne sibling reconstruction.
 

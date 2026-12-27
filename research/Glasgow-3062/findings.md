@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** In CC9/7/9, image 144, Ninian left ten merks to Marioun and called her his sister. If she was the Marion named by his wife Jonet Meik in CC9/7/5, images 82–83, she would be Jonet’s sister-in-law. The legacy supplies no positive evidence of maternity. The day of Ninian’s will is unclear in January 1613.
+
 **Family roles reconciled, 16 October 2026:** [Marion](/people/glasgow-3062.html) is [Ninian’s](/people/glasgow-3188.html) sister and [Robert’s](/people/glasgow-1096.html) confidently inferred daughter. This restores the existing conclusion in the local data and tree; it is not a new relationship discovery or certainty upgrade.
 
 The 7 August 1610 Glasgow High Kirk baptism directly establishes that Marion's

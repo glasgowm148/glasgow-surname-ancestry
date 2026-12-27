@@ -5,6 +5,8 @@ Last updated: 2026-09-10
 
 ## Current conclusion
 
+**12 December 2026.** [FamilySearch, Cristiane Glasgow](https://www.familysearch.org/ark:/61903/1:1:XTRN-H26), names Eduard Glasgow and gives 1609. The full date 1 May 1609 comes from [Scotland’s People](https://www.scotlandspeople.gov.uk/), Inveresk and Musselburgh OPR 689, 10/19. Neither index names Catherine Hamilton. The proposed mother needs a separate source. Compare [Edward’s entry](/people/glasgow-1558.html) in 1615.
+
 No sourced conclusion recorded yet.
 
 Reviewed 23 October 2026: saved Findmypast evidence is integrated below with its exact record role and unresolved conflicts; this reuses existing captures and proposes no new person or relationship.

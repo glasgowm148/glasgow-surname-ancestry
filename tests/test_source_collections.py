@@ -51,8 +51,16 @@ class SourceCollectionsTests(unittest.TestCase):
                 self.assertIn('Reviewed family connections remain qualified.', first)
                 self.assertIn('coll=deaths%2Fireland%2Fgroni-matches', first)
                 self.assertNotIn('/sources/deaths/ireland/groni-matches/', first)
+                scotland = web / 'branches/scottish-families/index.html'
+                restored = scotland.read_text()
+                for kind in ('births', 'marriages', 'deaths'):
+                    self.assertEqual(restored.count(f'id="opr-{kind}-to-1700"'), 1)
+                    self.assertIn(f'coll={kind}%2Fscotland%2Fopr-to-1700', restored)
+                self.assertIn('id="early-newspapers"', restored)
+                self.assertIn('Reviewed newspaper coverage.', restored)
                 builder.move_branch_tables(web, data, sections)
                 self.assertEqual(path.read_text(), first)
+                self.assertEqual(scotland.read_text(), restored)
 
     @cached_property
     def rows(self):

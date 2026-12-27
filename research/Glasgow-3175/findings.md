@@ -5,6 +5,12 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+**27 December 2026.** The [Hanover appointments](https://archive.org/details/historyofwashing00crum/page/811/mode/1up) and the [1803 return of justices](https://archive.org/details/cu31924083543821/page/123/mode/1up) change the comparison. The reported 1801 death of [Samuel associated with Mary Stephenson](/people/glasgow-3175.html) now works against identifying him as the continuing officeholder. [Samuel associated with Hannah Kilpatrick](/people/glasgow-1134.html) remains a candidate. A person could hold the same [parcel in Washington](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-85/Book%20A-85%20pg%20600.pdf) and [in Beaver](https://www.phmc.state.pa.us/bah/dam/rg/di/r17-522WarranteeTwpMaps/r017-Map2568-Beaver-HanoverWeb.pdf) without moving. The two Samuel profiles remain separate.
+
+This supersedes the preference for this Samuel in the earlier newspaper comparison. The 1803 district list is later than the death ascribed to this profile. Neither a surviving namesake nor a mistake in the date can be excluded. The [1790 oath for Raphel](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20201.pdf) gives his birth as 8 April. The [entry for Charles](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20204.pdf) and the [age of Jacob](https://www.phmc.state.pa.us/bah/dam/rg/di/r47-SlaveRecords/r47-SlaveRecords-Washington/washington%20198.pdf) exclude the namesakes in the Cecil wills of [1780](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-4) and [1800](https://guide.msa.maryland.gov/pages/item.aspx?ID=CM363-6). [Detailed comparison and sources](../ancestry-connections/hanover-and-beaver-2026-12-27.md) · [Proposed biography](hanover-and-beaver-2026-12-27.wiki)
+
+**26 December 2026.** Keep this Samuel and his wife separate from [Samuel in the Maryland family](/people/glasgow-1133.html). The newly compared Elliott chart does not establish which couple were parents of [John of Kentucky](/people/glasgow-3726.html).
+
 The exact Old Bailey case already cited on this profile was formerly treated as strongly associated with the May 1761 newspaper respite. That association was withdrawn on 6 October 2026: the defendant was a Holborn/High Wycombe tradesman, not this man (see below). The case association does not prove that the defendant was the profile’s Ulster-born Pennsylvania ancestor.
 
 ## Source findings
@@ -128,3 +134,7 @@ The two notices concern parts of Isaac Williams’s estate. Being named as an ad
 
 This may concern [Glasgow-3175](https://www.wikitree.com/wiki/Glasgow-3175). Uncertain 1740 Ulster birth and 1801 Hanover Township, Washington County death are chronologically compatible. The Washington County context gives a useful officeholder comparison; no land or service identification.
 <!-- queue-record-integration-2026-10-17:end -->
+
+## The competing Samuel and Mary families — 26 December 2026
+
+The [Elliott chart](https://rlmfamily.net/wp-content/uploads/2024/10/AndrewJacksonElliottcont-of-BLR.pdf#page=1) places the father’s death in Mifflin County in 1810. A [Samuel appears there in 1790](https://us-census.org/pub/usgenweb/census/pa/mifflin/1790/pg0101.txt). He cannot be identified from that return alone. The [Beaver County history, chapter VI](https://www.pa-roots.com/2014/02/28/history-of-beaver-county-chapter-6/) gives 23 February 1801 as the date of a Hanover justice’s commission, recorded 30 November 1810. That date supplies no evidence of a death in 1801. Compare also [the later Hanover Samuel](/people/glasgow-1134.html). A probate or land record naming the Kentucky household would be a stronger test than the repeated parental names.

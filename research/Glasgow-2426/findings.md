@@ -35,7 +35,7 @@ until a sourced replacement is found, but flag them as unproved.
 
 ## FamilySearch tree comparison corrections, 1 November 2026
 
-This profile's FamilySearch link [K2TH-64S](https://www.familysearch.org/tree/person/details/K2TH-64S) is his father James. William's own FamilySearch person is **[MCTD-7P2](https://www.familysearch.org/tree/person/details/MCTD-7P2)**. Correct the WikiTree FamilySearch ID at the next live save.
+**Corrected on WikiTree, 13 December 2026.** The [FamilySearch tree](https://www.familysearch.org/) entry [K2TH-64S](https://www.familysearch.org/tree/person/details/K2TH-64S) represents William’s father James. William’s profile now links to [MCTD-7P2](https://www.familysearch.org/tree/person/details/MCTD-7P2). Both are collaborative trees. The family account printed by Faris is the evidence for the reported birth order.
 
 ## Source findings
 
@@ -43,7 +43,7 @@ This profile's FamilySearch link [K2TH-64S](https://www.familysearch.org/tree/pe
 | --- | --- | --- |
 | [Moneymore, Artrea, County Londonderry](https://www.townlands.ie/londonderry/loughinsholin/artrea/moneymore/moneymore/) | Places Moneymore in County Londonderry, not County Galway. | Direct geographic evidence; does not prove William lived there. |
 | [PRONI Guide to Church Records](https://www.proni.gov.uk/publications/proni-guide-church-records), First Moneymore Presbyterian MIC1P/339; Second Moneymore MIC1P/340; Ardtrea/Desertlin MIC1D/35 and T3050 | The listed surviving Moneymore baptism registers begin in 1827, 1845 and 1832 respectively, too late to record a birth about 1735. | Authoritative negative evidence about surviving local register coverage; it does not prove William's identity or birthplace. |
-| [FamilySearch Family Tree K2TH-64S](https://www.familysearch.org/tree/person/details/K2TH-64S) | User-contributed tree lead currently cited by the profile. | Derivative; original supporting records not inspected. |
+| [FamilySearch Family Tree K2TH-64S](https://www.familysearch.org/tree/person/details/K2TH-64S) | Former link to the father, James. William has his own entry. | Derivative; original supporting records not inspected. |
 | [PRONI Name Search](https://apps.proni.gov.uk/ProniNames_IE/SearchPage.aspx), pre-1858 wills and administrations | None of the 47 Glasgow entries gives Moneymore. A different William Glasgow of Killycurragh, County Tyrone, has a will indexed on 17 December 1770; the original is lost. | The 1770 testator cannot be this William if the profile's circa-1829 death is correct, but he is evidence for an older same-name Cookstown-area cluster. |
 | [Registry of Deeds Index Project surname search](https://www.irishdeedsindex.net/search/index.php), 30 Aug 2026 | None of the 22 indexed Glasgow results names Moneymore. | Incomplete volunteer-index negative, not proof that no unindexed memorial exists. |
 

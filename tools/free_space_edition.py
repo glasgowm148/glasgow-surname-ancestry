@@ -16,7 +16,17 @@ STATE=ROOT/'research/free-space-pages/sync-state.json'
 PROTOCOL_PRIVACY_RULES = Path(__file__).with_name('protocol_notebook_confidential_lines.json')
 PRIVATE_NOTEBOOK_LINK = re.compile(r'(?:https?://)?(?:www\.)?checkvist\.com/(?:p|checklists)/', re.I)
 PROTOCOL_REDACTION = 'Living-family details are omitted from this public edition.'
-AYRSHIRE_MAP_UPLOADS = {
+STUDY_ILLUSTRATIONS = {
+    "Glasgow-4531.png": "https://www.wikitree.com/photo.php/5/5c/Glasgow-4531.png",
+    "Glasgow_Name_Study-6.png": "https://www.wikitree.com/photo.php/8/86/Glasgow_Name_Study-6.png",
+    "Glasgow_Name_Study-5.png": "https://www.wikitree.com/photo.php/5/51/Glasgow_Name_Study-5.png",
+    "Glasgow_Name_Study-4.png": "https://www.wikitree.com/photo.php/1/1c/Glasgow_Name_Study-4.png",
+    "Glasgow_Name_Study-3.png": "https://www.wikitree.com/photo.php/6/6d/Glasgow_Name_Study-3.png",
+    "Glasgow_Name_Study-1.jpg": "https://www.wikitree.com/photo.php/thumb/1/1f/Glasgow_Name_Study-1.jpg/300px-Glasgow_Name_Study-1.jpg",
+    "Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail.png": "https://www.wikitree.com/photo.php/3/37/Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail.png",
+    "Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail-1.png": "https://www.wikitree.com/photo.php/1/1f/Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail-1.png",
+    "Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail-2.png": "https://www.wikitree.com/photo.php/4/4f/Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail-2.png",
+    "Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail-3.png": "https://www.wikitree.com/photo.php/8/80/Five_Glasgow_Families_in_Ulster_-_Y-DNA_and_the_Paper_Trail-3.png",
     "The_Ayrshire_Crossroads.png": "https://www.wikitree.com/photo.php/c/c9/The_Ayrshire_Crossroads.png",
     "The_Ayrshire_Crossroads-1.png": "https://www.wikitree.com/photo.php/1/1f/The_Ayrshire_Crossroads-1.png",
 }
@@ -91,6 +101,7 @@ def sentence_excerpt(text, limit=270):
 
 def excerpt(text):
     for block in re.split(r"\n\s*\n",text):
+        if '<div class="glasgow-welcome"' in block:continue
         if block.lstrip().startswith(('[[Category:','{{','<small>','{|','=','*','#','<references')):continue
         plain=mw.parse(block).strip_code().strip()
         if len(plain)>85:return sentence_excerpt(plain)
@@ -149,7 +160,7 @@ def prepare(pages, source, summaries, page_ids=None):
         if not maintained_override and previous and local.exists() and (local_edited or digest(local.read_text())!=previous.get('publicHash')):
             body,_=public_text(local.read_text(),policy,pid);local_edited=True
         local.parent.mkdir(parents=True,exist_ok=True);local.write_text(body)
-        p.update(localEdited=local_edited,variantFiles=[v['localFile'] for v in variants.get(key(pid),[])],slug=slug_for(p),url='/free-space/'+slug_for(p)+'/',importance=importance({**p,'summary':pid in studies}),summary=studies.get(pid),editionFile=str(local.relative_to(ROOT)),sourceFile=str(path.relative_to(ROOT)),sourceHash=digest(path.read_text()),publicHash=digest(body),omittedPassages=removed,capturedAt=source['capturedAt'] if meta else '2026-08-29',bodyStatus='Blank source' if not body.strip() else 'Local reading edition')
+        p.update(localEdited=local_edited,variantFiles=[v['localFile'] for v in variants.get(key(pid),[])],slug=slug_for(p),url='/free-space/'+slug_for(p)+'/',importance=importance({**p,'summary':pid in studies}),summary=studies.get(pid),editionFile=str(local.relative_to(ROOT)),sourceFile=str(path.relative_to(ROOT)),sourceHash=digest(path.read_text()),publicHash=digest(body),omittedPassages=removed,capturedAt=meta.get('capturedAt',source['capturedAt']) if meta else '2026-08-29',bodyStatus='Blank source' if not body.strip() else 'Local reading edition')
         output.append(p)
     output.sort(key=lambda p:(-p['importance'],p['title'].casefold(),p['wikitreeId']))
     EDITION.write_text(json.dumps({'schema_version':1,'pages':{p['wikitreeId']:p for p in output}},ensure_ascii=False,indent=2)+'\n')
@@ -159,6 +170,17 @@ def prepare(pages, source, summaries, page_ids=None):
 class Renderer:
     def __init__(self,pages):
         self.links={key(p['wikitreeId']):p['url'] for p in pages};self.refs={};self.headings=[];self.serial=0
+        self.targets={}
+    def has_fragment(self,local,fragment):
+        path=ROOT/'www'/local.lstrip('/')
+        if local.endswith('/'):
+            path=path/'index.html'
+        if path not in self.targets:
+            self.targets[path]=set()
+            if path.is_file():
+                page=BeautifulSoup(path.read_text(),'html.parser')
+                self.targets[path]={tag['id'] for tag in page.select('[id]')}
+        return fragment in self.targets[path]
     def href(self,target):
         target=unescape(str(target).strip());base,sep,frag=target.partition('#')
         if target.startswith(('http://','https://')):
@@ -168,11 +190,19 @@ class Renderer:
             if u.hostname=='glasgow.phenotype.dev':return u.path+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
             return target
         if target.startswith('#'):return '#'+self.anchor(frag)
-        if key(base) in self.links:return self.links[key(base)]+('#'+self.anchor(re.sub(r'\.(28|29|2C|26|27|3A|2F)',r'%\1',frag,flags=re.I)) if sep else '')
+        if key(base) in self.links:
+            local=self.links[key(base)]
+            if not frag:return local
+            anchor=self.anchor(re.sub(r'\.(28|29|2C|26|27|3A|2F)',r'%\1',frag,flags=re.I))
+            if key(base)=='space:glasgow name study' and anchor=='origins-1258-x-1479':
+                anchor='surname-story'
+            if self.has_fragment(local,anchor):return local+'#'+anchor
         if re.fullmatch(r'[A-Za-z][A-Za-z_\-\'’]+-\d+',base):
             local='/people/'+base.lower()+'.html'
-            if (ROOT/'www'/local.lstrip('/')).exists():return local+('#'+frag if sep else '')
-        return 'https://www.wikitree.com/wiki/'+quote(base.replace(' ','_'),safe=":/'()")+('#'+quote(frag) if sep else '')
+            if (ROOT/'www'/local.lstrip('/')).is_file() and (not frag or self.has_fragment(local,unquote(frag))):
+                return local+('#'+frag if frag else '')
+        # Comments and source notes often exist only in the WikiTree edition.
+        return 'https://www.wikitree.com/wiki/'+quote(base.replace(' ','_'),safe=":/'()")+('#'+quote(unquote(frag)) if frag else '')
     @staticmethod
     def anchor(value):return re.sub(r'[^a-z0-9]+','-',unquote(value).casefold()).strip('-') or 'section'
     def inline(self,value):
@@ -199,16 +229,32 @@ class Renderer:
                 if name=='image':
                     caption=str(n.get('caption').value) if n.has('caption') else ''
                     file=str(n.get('file').value).strip() if n.has('file') else ''
-                    if file in AYRSHIRE_MAP_UPLOADS:
-                        image_url = AYRSHIRE_MAP_UPLOADS[file]
-                        page_url = "https://www.wikitree.com/photo/png/" + quote(Path(file).stem)
-                        label = str(n.get("label").value).strip() if n.has("label") else "Map of the Glasgows of Ayrshire"
+                    if file == 'One_Name_Studies_Project_Images.png':
+                        out.append('<a href="https://www.wikitree.com/wiki/Project:One_Name_Studies">'
+                                   '<img width="96" height="96" alt="WikiTree One Name Studies Project" '
+                                   'src="https://www.wikitree.com/photo.php/thumb/b/b3/One_Name_Studies_Project_Images.png/96px-One_Name_Studies_Project_Images.png"></a>')
+                        continue
+                    if file == 'Glasgow_Name_Study-1.png':
+                        out.append('<a href="https://www.wikitree.com/photo/png/Glasgow_Name_Study-1">'
+                                   '<img alt="Glasgow tartan" src="https://www.wikitree.com/photo.php/9/9f/Glasgow_Name_Study-1.png"></a>')
+                        continue
+                    if file in STUDY_ILLUSTRATIONS:
+                        image_url = STUDY_ILLUSTRATIONS[file]
+                        ext = Path(file).suffix[1:]
+                        page_url = f"https://www.wikitree.com/photo/{ext}/" + quote(Path(file).stem)
+                        label = str(n.get("label").value).strip() if n.has("label") else caption or Path(file).stem
+                        size = "max-width:100%;margin:auto" if ext == "jpg" else "width:100%"
+                        placement = ""
+                        if file == "Glasgow_Name_Study-5.png":
+                            placement = " fsp-birth-map"
+                        elif file in {"Glasgow_Name_Study-3.png", "Glasgow_Name_Study-4.png", "Glasgow_Name_Study-6.png"}:
+                            placement = " fsp-tree-preview"
                         alt = escape(mw.parse(label).strip_code(), quote=True)
                         figure_caption = f"<figcaption>{self.inline(caption)}</figcaption>" if caption else ""
                         out.append(
-                            f'<figure class="fsp-illustration fsp-map"><a href="{page_url}">'
+                            f'<figure class="fsp-illustration fsp-map{placement}"><a href="{page_url}">'
                             f'<img src="{image_url}" alt="{alt}" loading="lazy" decoding="async" '
-                            f'style="display:block;width:100%;height:auto"></a>{figure_caption}</figure>'
+                            f'style="display:block;{size};height:auto"></a>{figure_caption}</figure>'
                         )
                     else:
                         out.append('<span class="fsp-illustration">'+self.inline(caption)+(f' <a href="{escape(self.href("Image:"+file),quote=True)}">View source illustration</a>' if file else '')+'</span>')
@@ -245,16 +291,29 @@ class Renderer:
                 if loose:
                     row=soup.new_tag('tr');loose[0].insert_before(row)
                     for c in loose:row.append(c.extract())
+                if n.has('class') and 'glasgow-directory' in str(n.get('class').value).split():
+                    table['class']='fsp-directory'
+                    for header in table.select('th'):header['scope']='row'
                 return '<div class="fsp-table-scroll">'+str(table)+'</div>'
             return f'<{name}{attrs}>{body}</{name}>'
         if name=='a':
             href=str(n.get('href').value).strip('"\'') if n.has('href') else ''
             return '<a href="'+escape(self.href(href),quote=True)+'">'+self.inline(n.contents)+'</a>' if href and not href.lower().startswith(('javascript:','data:')) else self.inline(n.contents)
+        if name=='span' and n.has('id') and not str(n.contents):
+            # Old WikiTree section links use underscores. Match href()'s local fragments.
+            anchor=self.anchor(str(n.get('id').value))
+            return f'<span id="{anchor}"></span>'
         if name=='br':return '<br>'
+        if name=='div' and n.has('class'):
+            panel=re.fullmatch(r'glasgow-(welcome|tartan|stats|credit|invitation)',str(n.get('class').value))
+            if panel:
+                return f'<div class="fsp-{panel[1]}">'+self.inline(n.contents)+'</div>'
         if name in ('b','strong','i','em','small','s','del','sub','sup','blockquote','code','pre','div','span','p','ul','ol','li','dl','dt','dd'):
             return f'<{name}>'+self.inline(n.contents)+f'</{name}>' if str(n.contents) else ''
         return self.inline(n.contents)
     def render(self,text):
+        # Preserve the WikiTree anchor beside the reader's own reference heading.
+        text=re.sub(r'(?im)^==[ \t]*Sources[ \t]*==\s*(?=<references\s*/>\s*\Z)', '<span id="sources"></span>\n', text)
         # Treat complete tables as blocks, retaining multiline cells and refs.
         code=mw.parse(text);tables=[]
         for n in list(code.filter_tags(matches=lambda n:str(n.tag).lower()=='table',recursive=False)):
@@ -263,7 +322,7 @@ class Renderer:
         def flush():
             if paragraph:
                 rendered=self.inline('\n'.join(paragraph))
-                out.append(rendered if '<figure ' in rendered else '<p>'+rendered+'</p>')
+                out.append(rendered if '<figure ' in rendered or rendered.startswith('<div class="fsp-') else '<p>'+rendered+'</p>')
                 paragraph.clear()
         def close_lists():
             while lists:out.append('</li></'+lists.pop()+'>')
@@ -279,6 +338,13 @@ class Renderer:
             close_lists()
             if table:flush();out.append(self.tag(tables[int(table[1])]))
             elif h:flush();out.append(self.heading(h[2],len(h[1])))
+            elif line.strip().upper()=='__NOTOC__':
+                # The reading edition supplies its own navigation.
+                flush()
+            elif marker:=re.fullmatch(r'<span id="([a-zA-Z][a-zA-Z0-9_-]*)"></span>',line.strip()):
+                # Keep a standalone jump target at the heading, outside paragraph text.
+                flush()
+                out.append(f'<span id="{self.anchor(marker[1])}"></span>')
             elif not line.strip():flush()
             elif line.startswith(':'):flush();out.append('<blockquote>'+self.inline(line.lstrip(': '))+'</blockquote>')
             elif line.strip()=='----':flush();out.append('<hr>')
@@ -290,10 +356,22 @@ class Renderer:
             out.append('</ol></section>')
         html=''.join(out)
         soup=BeautifulSoup(html,'html.parser')
+        # A saved jump marker immediately before a heading can share its
+        # slug. Keep the heading as the unique table-of-contents target.
+        anchors={tag['id'] for tag in soup.select('[id]:not(span)')}
+        for marker in soup.select('span[id]'):
+            if marker['id'] in anchors:
+                del marker['id']
+                if not marker.contents:marker.decompose()
+            else:
+                anchors.add(marker['id'])
+        if 'robert-records' not in anchors and 'comparing-the-early-robert-records' in anchors:
+            for link in soup.select('a[href="#robert-records"]'):
+                link['href']='#comparing-the-early-robert-records'
         for a in soup.select('a[href]'):
             if a['href'].lower().startswith(('javascript:','data:')):a.attrs.pop('href')
         for p in soup.select('p'):
-            if not p.get_text(strip=True) and not p.find(['img','a']):p.decompose()
+            if not p.get_text(strip=True) and not p.find(['img','a']) and not p.select_one('span[id]'):p.decompose()
         return str(soup)
 
 
@@ -407,7 +485,39 @@ def directory_main(pages, cards):
 <section class="fsp-updates" id="edition-updates"><details><summary>WikiTree updates &amp; edition comparisons</summary><div><p>Confidence belongs to each source and conclusion; a research narrative does not establish every relationship it discusses.</p><p>WikiTree changes are pulled into a comparison, never over an edited local study. Matching text can be marked current; changes on one side can be reviewed for transfer. If both versions changed, both remain available until the differences are resolved.</p><p>Each reading page provides its full local WikiTree draft. Checked remote text and a diff appear after a successful pull. A remote access failure is recorded explicitly. Saving a reviewed draft on WikiTree remains a separate action.</p></div></details></section></main>'''
 
 
-def build_site(source,pages,studies,page_ids=None):
+def refresh_study_links(page_ids, *, web=None):
+    """Refresh only the study links on already published, locally edited editions."""
+    from tools.project_paths import atomic_write_text
+
+    web = web or ROOT / 'www'
+    index = study_place_links.studies_by_person(study_place_links.load_studies(web))
+    editions = json.loads(EDITION.read_bytes())['pages']
+    changed = 0
+    for pid in sorted(set(page_ids)):
+        entry = editions[pid]
+        if not re.fullmatch(r'/free-space/[a-z0-9_-]+/', entry['url']):
+            raise ValueError(f'Unexpected public edition URL for {pid}')
+        source = (ROOT / entry['editionFile']).read_text(encoding='utf-8')
+        if digest(source) != entry['publicHash']:
+            raise ValueError(f'Review the changed local edition before updating links for {pid}')
+        links = study_place_links.render_related_studies(study_place_links.wikitree_ids(source), index)
+        path = web / entry['url'].strip('/') / 'index.html'
+        page = path.read_bytes().decode('utf-8')
+        header = re.search(r'<main\b[^>]*\bfsp-main\b[^>]*>\s*<header\b[^>]*>.*?</header>', page, re.S)
+        if not header:
+            raise ValueError(f'Missing edition header for {pid}')
+        revised, count = re.subn(r'<p class="related-studies">.*?</p>', lambda _: links, header[0], flags=re.S)
+        if count > 1 or (count and not links):
+            raise ValueError(f'Check existing study links before updating {pid}')
+        if not count and links:
+            revised = revised.replace('</header>', links + '</header>')
+        if revised != header[0]:
+            atomic_write_text(path, page[:header.start()] + revised + page[header.end():])
+            changed += 1
+    return changed
+
+
+def build_site(source,pages,studies,page_ids=None,*,refresh_directory=False):
     pages=prepare(pages,source,studies,page_ids=page_ids);web=ROOT/'www';shell=(web/'research/index.html').read_text();state=json.loads(STATE.read_text()) if STATE.exists() else {'pages':{}}
     cards=[];index=[]
     study_index=study_place_links.studies_by_person(study_place_links.load_studies(web))
@@ -450,7 +560,7 @@ def build_site(source,pages,studies,page_ids=None):
         main=f'<main class="r-main fsp-main" id="main"><header class="r-page-head"><span class="r-kicker">{escape(p["category"])}</span><h1>{escape(p["title"].replace(chr(39)*2,""))}</h1><p>A maintained local edition of the research, with the original sources and assessments.</p><nav class="r-actions"><a href="/free-space/">← Research library</a><a href="{escape(p["viewUrl"],quote=True)}" rel="noopener">WikiTree edition ↗</a><a href="#wikitree-comparison">Compare editions</a></nav>{study_place_links.render_related_studies(study_place_links.wikitree_ids(source_text), study_index)}</header>{position}{notice}<div class="fsp-reading-layout"><aside class="fsp-contents"><details open><summary>On this page</summary><ol>{contents}</ol></details></aside><article class="fsp-reading">{body}{sync_panel}</article></div></main>'
         meta_description = p['title'].replace(chr(39)*2, '') + ': ' + description
         target=web/p['url'].strip('/')/'index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(shell_page(shell,main,p['title'],p['url']+'index.html',meta_description))
-    if page_ids:
+    if page_ids and not refresh_directory:
         return {'captures':len(source['pages']),'pages':len(pages),'rendered_pages':sum(p['wikitreeId'] in page_ids for p in pages)}
     main=directory_main(pages,cards)
     target=web/'free-space/index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(shell_page(shell,main,'WikiTree study pages','/free-space/index.html','Browse Glasgow surname studies by topic: medieval names, Scottish records, Irish families, open questions and Y-DNA, with full local research and source references.'))

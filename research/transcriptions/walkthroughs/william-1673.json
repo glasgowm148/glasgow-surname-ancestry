@@ -33,17 +33,35 @@
   ],
   "card_kin": {
     "spouse": [],
-    "children": [],
+    "children": [
+      {
+        "name": "Unnamed daughter",
+        "relationship": "inferred from the son-in-law clause",
+        "status": "inferred",
+        "evidence_step": "west-town"
+      }
+    ],
     "other_kin": [
       {
         "name": "Son-in-law in West Town of Biggar",
         "relationship": "Husband of an unnamed daughter",
         "note": "Likely Alexander Broun",
-        "status": "explicit"
+        "status": "explicit",
+        "evidence_step": "west-town"
       }
     ]
   },
   "steps": [
+    {
+      "id": "west-town",
+      "title": "The opening identifies a son-in-law",
+      "page_label": "CC14/5/9, image 24, lower right",
+      "original": "[…] in west toun of Bigger sone in law to the said defunct […]",
+      "reading": "William’s son-in-law in West Town of Biggar helped give up the inventory.",
+      "explanation": "The name runs into the right edge. In the later lists Alexander Broun precedes John Neilson, the man named second here.",
+      "proves": "The opening identifies a son-in-law. The repeated order points to Alexander Broun.",
+      "does_not_prove": "The daughter’s name is missing. The opening alone cannot supply the complete name of her husband."
+    },
     {
       "id": "administrators",
       "title": "1. Names attached to producing the inventory",

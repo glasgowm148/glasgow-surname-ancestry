@@ -1,8 +1,17 @@
 # Findings: Glasgow-4070
 
-Last updated: 2026-11-15
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+**12 December 2026.** The [sworn petition, § IV, p. 2](https://www.wikitree.com/photo/jpg/Glasgow-951-2) expressly calls John, Alexander and Robert Glasgow brothers of Nancy and Jane Dysart her sister. [Page 3](https://www.wikitree.com/photo/jpg/Glasgow-4090) identifies three more sisters through the Anderson, McClelland and Thompson families. The mother of David, James and Samuel Anderson of Gortahar is described as a sister, as are Ann McClelland and Mary Thompson. Compare the [family of John Glasgow, farmer](/people/glasgow-4090.html). The separate issue of a shared father remains inferential.
+
+### Family letters, 11 December 2026
+ The petition (§ IV) expressly identifies Alexander and John as Nancy’s brothers. The executor’s list omits Robert, whom Robert Dysart includes among Alexander’s children on 4 February. James G. Glasgow confirms John’s family on 2 and 8 February. The petition and letters have been recovered. The 1894 tax appraisal remains outstanding.
+
+[Nancy Glasgow estate, Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court), petition § IV and family correspondence, February 1892, scans inspected 11 December 2026. [Evidence and citations](/people/glasgow-951.html#nancy-probate-connection).
+
+## Earlier evidence and assessments
 
 23 October 2026: the explicit niece Margaret Kennedy is independently anchored to Jane Glascaw through the Rasharkin baptism and James Dysart’s will. This supports [Jane Dysart’s father replacement](/people/glasglow-11.html#research-findings) to John Glasgow-4090 at 92% confident inference. Nancy’s own father rating remains 90%; no additional independent probate citation is claimed.
 
@@ -10,11 +19,15 @@ Current father assessment (22 October 2026): **90% (proved)** for [Glasgow-4090]
 
 Nancy’s 1889 will and 1892 probate support the sibling/niece-nephew network including John of Lisnagaver’s descendants. John of Lisnagaver’s 16 November 1846 marriage names father John Glasgow farmer; the maintained 6 October identity definition represents this father, extending the supported family hypothesis without requiring the 1796 flaxgrower match.
 
+## Anderson legatees in Plattsburgh, 10 December 2026
+
+The inspected [*Plattsburgh Republican*, 23 January 1892, probate citation (Fulton History image 1042)](https://fultonhistory.com/Newspaper%2024/Plattsburg%20NY%20Republican/Plattsburg%20NY%20Republican%201889-1892/Plattsburg%20NY%20Republican%201889-1892%20-%201042.pdf) names [Dinah Anderson](https://www.wikitree.com/wiki/Anderson-104750) and [Robert Wallace Anderson](https://www.wikitree.com/wiki/Anderson-104751) among the legatees described as of Plattsburgh, New York. The notice establishes a Plattsburgh association in 1892, not either person's birthplace. Their WikiTree profiles now display Plattsburgh, Clinton County, New York, United States, as an expressly uncertain fallback. Their actual birthplaces remain unknown.
+
 ## FamilySearch tree comparison corrections, 1 November 2026
 
 Created on FamilySearch on 1 November 2026 as [PJ96-Q64](https://www.familysearch.org/tree/person/details/PJ96-Q64) (d. 31 October 1891, Plattsburgh), child of John [M68Z-54K](https://www.familysearch.org/tree/person/details/M68Z-54K).
 
-## Current conclusion and new evidence — 29 September 2026
+## Earlier assessment and new evidence — 29 September 2026
 
 The **Plattsburgh Sentinel, 6 November 1891, p. 8**, reports Nancy's death at **Plattsburgh on 31 October 1891**, **aged about 75**, followed by a funeral on Monday afternoon at the **Peristrome Presbyterian church**. [Original newspaper page](https://www.nyshistoricnewspapers.org/?a=d&d=plts18911106-01.1.8). The original PDF and an unaltered crop are saved in `record-excerpts/`. The notice names no relatives or birthplace. Its c.1815–16 birth implication conflicts with Nancy's will's c.1820–21 implication; neither approximate age resolves the conflict. The independently corroborated death date is stronger than the cemetery transcription alone. The maintained census indexes give still other ages: 30 in 1860, 50 in 1870 and 65 in 1880 ([MC7C-HHK](https://www.familysearch.org/ark:/61903/1:1:MC7C-HHK), [M8FF-ZQD](https://www.familysearch.org/ark:/61903/1:1:M8FF-ZQD), [MZZF-HDJ](https://www.familysearch.org/ark:/61903/1:1:MZZF-HDJ)). These are not new original-image inspections in this review; they reinforce that neither selected birth estimate is a proved bound.
 
@@ -142,7 +155,7 @@ James Anderson, husband of the probable sister Elizabeth (Glasgow-4071), died at
 ### Findmypast sweep — 7 October 2026
 
 - **Clinton County Glasgows:** the only Irish-born Glasgow man found in Clinton County during Nancy's lifetime is **Robert Glascow**, 35 (born c.1825, Ireland), at Ellenburgh in the 1860 US census. He was with wife Martha, 26 (born Canada), and children Jane 8, John 6, Martha 4, Robert 2 and David under 1 (Findmypast transcript `USC/1860/0000669197382`). No link to Nancy is shown. He is a lead for the citation's American kin.
-- **Possible arrival, weak:** Nancy Glasgow, 46 (born c.1803), arrived at New York from Belfast on the *Marianne* on 2 July 1849, with Wm, Matilda, Jane, Henry, Adam, Isaac, Benjamin, Alexander and James Glasgow (`US/MIGR/PASSENGERLIST/304240`; also *Irish Famine Immigrants*). The age is about 12–17 years too old for Nancy (aged 65 in 1880, 50 in 1870), so this is not adopted.
+- **1849 arrival set aside:** Nancy Glasgow, 46, indexed immediately after Wm Glasgow, 50, on the *Marianne*, arriving at New York from Belfast on 2 July 1849, fits [Nancy Glendinning](https://www.wikitree.com/wiki/Glendinning-340), wife of [William Glasgow of Killycurragh](https://www.wikitree.com/wiki/Glasgow-1675), rather than Nancy of Plattsburgh. The original printed [Glendinning family memorial, PDF image 17](https://glendinning.name/history/irish_glendinning.pdf#page=17) gives her birth in April 1803, husband William, and seven children whose first names recur on that voyage. She died in Belle Center, Ohio, on 20 March 1890; Nancy of Plattsburgh died in Plattsburgh on 31 October 1891. Source level: passenger indexes (NARA M237, roll 80, Ancestry image identifier NYM237_80-0990, records 1023555204–08; Findmypast US/MIGR/PASSENGERLIST/304240), not the original manifest; original printed family history inspected. James is indexed on a different image and is not assigned to this family. Nancy of Plattsburgh’s real passage is still unknown.
 - **Searches that found nothing:** Plattsburgh Glasgow/Glascow records other than Nancy's 1870 and 1880 census entries; Margaret Kennedy and Robert Anderson in Plattsburgh (the 1850 Robert Anderson, 21, was born in New York); Walworth household records add nothing new.
 
 Source: [Findmypast sweep report](../Glasgow-951/findmypast-sweep-2026-10-07.md).

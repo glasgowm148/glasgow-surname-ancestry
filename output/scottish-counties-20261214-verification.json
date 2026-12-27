@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "site": "https://glasgow.phenotype.dev/",
+  "scope": "Scottish families map, Ayrshire and Lanarkshire studies, Quothquan profiles and linked catalogue surfaces",
+  "build_id": "e26fc39be417a22dbdad",
+  "files": {
+    "added": 99,
+    "replaced": 637,
+    "deleted": 0,
+    "verified": 736,
+    "sorted_sha256_manifest": "5aa95a5bb1c839af81187bce5aa37fbfb1d8b9267f4eb038ea97a62518c18c44"
+  },
+  "backup_sha256": "4c3461537772b0949410f34ea77a06c7b962cee51c2b2e128c66c980ed12a0d2",
+  "live_people": 8114,
+  "added_profiles": [
+    "Glasgow-4528",
+    "Glasgow-4531"
+  ],
+  "live_checks": [
+    "HTTPS and deployed catalogue checks passed",
+    "Desktop overview to Ayrshire, Kilwinning filter 62 of 279",
+    "Mobile overview to Lanarkshire, Quothquan filter 3 of 19"
+  ],
+  "local_checks": [
+    "Public catalogue passed",
+    "Shared checkout release consistency failed with 87 new items including mismatched counts and queue entries",
+    "Shared checkout publication boundary reported 3479 analytics issues. Scoped package passed."
+  ]
+}

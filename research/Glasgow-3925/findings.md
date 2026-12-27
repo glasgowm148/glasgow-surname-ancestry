@@ -5,6 +5,13 @@ Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
 
+### Correction from the 1892 printing, 12 December 2026
+
+The first published transcription gives **1 November 1736** for the deaths of James Glasco’s brothers. It gives Richard an age of 10; this implies birth about 1726, not the estimate based on 1738. The later Meath History Hub transcription gives 1738. Neither date is a fresh reading of the stone. This supersedes the date and birth estimate in the historical notes below. The inscription expressly identifies Patrick as James’s father, not explicitly as the father of each brother; the older assessment below overstates what the inscription alone says. No structured family relationship was changed in this pass.
+
+Lord Walter FitzGerald, “Parish of Kilclone—Mulhussey Churchyard,” in the Journal of the Association for the Preservation of the Memorials of the Dead in Ireland, vol. II no. I (1892), pp. 173–174; [Glasco inscription on p. 174](https://archive.org/download/journalforyear21asso/page/n468_w1000.jpg). Printed transcription inspected; stone not inspected. [Verified WikiTree update](https://www.wikitree.com/index.php?title=Glasgow-3925&diff=259343402).
+
+
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-3920](https://www.wikitree.com/wiki/Glasgow-3920). Memorial-defined father and son; Richard’s calculated 1728 birth conflicts with c 1720 field but does not weaken kinship. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Glasgow-3925 is the newly created profile for Richard Glasco, whom the

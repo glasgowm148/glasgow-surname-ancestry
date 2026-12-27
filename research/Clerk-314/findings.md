@@ -2,6 +2,9 @@
 
 ## Current conclusion
 
+Reviewed 2026-12-15. Isabel Clerk is identified in the documented adult couple in the [6 May 1750 Kirknewton baptism](https://www.findmypast.co.uk/transcript?id=R_686207645&tab=this) of a son Andrew. The same full couple are named in the [19 November 1731 marriage index](https://www.ancestry.co.uk/search/collections/60144/records/2584199) and separate Kirknewton baptisms. The original images are uninspected. The 1750 child is unidentified and Andrew of Deanfoot remains a comparison. The earlier hold below is retained as research history for these source entries.
+
+
 Reviewed: 2026-10-29. Re-read against the later dated sections below; no change to this conclusion.
 
 HOLD — One 6 May 1750 Kirknewton baptism names Andrew Glasgow and Isabel Clerk; no separate birth date. The named couple resembles the parents of Alexander Glasgow-1321, and Glasgow-1336/Clerk-314 are adult comparisons, but neither assignment is proved here. Glasgow-3165 remains a weak child comparison only; do not attach these parents to him. No new person is proposed; absent corroboration and uncertain or baptism-derived birth estimates are not concrete exclusions.

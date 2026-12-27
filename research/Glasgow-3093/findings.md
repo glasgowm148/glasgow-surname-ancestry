@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** [Jamis in the Mid Calder index](https://www.familysearch.org/ark:/61903/1:1:X1BL-JXR) has no stated link to the surety in the [Lanark testament, NRS CC14/5/6, images 138–139](/research/transcriptions/john-lanark-1662/). Identifying him as [James](/people/glasgow-3332.html) requires an earlier birth than the circa 1634 estimate would suggest. An occupation or residence would provide a stronger test.
+
 Current father assessment (22 October 2026): **43% (possible)** for [Glasgow-3332](https://www.wikitree.com/wiki/Glasgow-3332). Possible 43% for the selected adult profile; the record-defined father’s name is explicit. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 Reviewed: 2026-10-16

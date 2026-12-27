@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from bs4 import BeautifulSoup
+from tools import build_ancestry_progress as progress
 from tools import build_latest_findings as findings
 from tools.site_analytics import GOOGLE_TAG, with_analytics
 from tools import publish_opr_marriage_review
@@ -27,21 +28,68 @@ class LatestFindingsTests(unittest.TestCase):
 
     def test_progress_sections_are_only_on_opening_page_and_can_be_reapplied(self):
         with tempfile.TemporaryDirectory() as directory:
-            web = Path(directory)
+            web, ledger, _ = self.fixture(directory)
             sections = web / findings.PROGRESS_SECTIONS
             sections.parent.mkdir()
             sections.write_text(json.dumps({
-                'dashboard': '<section id="research-progress">Progress</section>',
+                'dashboard': progress.render_dashboard(
+                    reviewed='2026-09-30', data_version='1', options='', view_options='',
+                    reconciliation_note='', fallback_metrics='', panels='',
+                ),
                 'findings': '<details id="individual-findings"><summary>Individual findings</summary></details>',
                 'css': '/assets/research/ancestry-progress.css?v=1',
                 'js': '/assets/research/ancestry-progress.js?v=1',
             }))
-            opening = findings.with_progress(findings.render_main([]), web)
-            self.assertLess(opening.index('id="lf-feed-title"'), opening.index('id="research-progress"'))
-            self.assertLess(opening.index('id="research-progress"'), opening.index('id="individual-findings"'))
+            opening = findings.with_progress(findings.render_main(findings.load_findings(ledger, web)), web)
+            page = BeautifulSoup(opening, 'html.parser')
+            sections = page.select('#research-progress, .lf-recent-summary, #lf-feed, #individual-findings')
+            self.assertEqual(
+                [('Research progress', True), ('Recent discoveries', True),
+                 ('New findings, newest first', False), ('Individual findings', False)],
+                [(section.summary.get_text(strip=True), section.has_attr('open')) for section in sections],
+            )
+            for selector in ('#progress-history', '#connectivity', '#explore'):
+                self.assertIsNotNone(page.select_one(f'#research-progress > details{selector}[open] > summary'))
+            self.assertIsNotNone(page.select_one('#progress-history #research-history-chart'))
+            self.assertIsNotNone(page.select_one('#lf-feed #lf-controls'))
+            self.assertIsNotNone(page.select_one('#lf-feed #finding-documented-child'))
             self.assertEqual(opening, findings.with_progress(opening, web))
             archive = findings.render_main([], page_number=1)
+            self.assertNotIn('id="lf-feed"', archive)
             self.assertEqual(archive, findings.with_progress(archive, web))
+
+    def test_missing_sections_cannot_erase_progress_on_rebuild(self):
+        with tempfile.TemporaryDirectory() as directory:
+            web, ledger, _ = self.fixture(directory)
+            data = web / 'data'
+            data.mkdir()
+            (data / 'ancestry-progress-dashboard.json').write_text('{}')
+            opening = web / 'latest-findings/index.html'
+            opening.parent.mkdir()
+            opening.write_text('previous dashboard')
+            for sections in (None, '{}'):
+                if sections:
+                    (web / findings.PROGRESS_SECTIONS).write_text(sections)
+                with self.assertRaisesRegex(ValueError, 'build_ancestry_progress'):
+                    findings.repair(web, ledger)
+                self.assertEqual(opening.read_text(), 'previous dashboard')
+
+    def test_missing_both_progress_files_cannot_drop_the_existing_dashboard(self):
+        with tempfile.TemporaryDirectory() as directory:
+            web, ledger, _ = self.fixture(directory)
+            opening = web / 'latest-findings/index.html'
+            opening.parent.mkdir()
+            opening.write_text('<section id="research-progress">Previous dashboard</section>')
+            with self.assertRaisesRegex(ValueError, 'build_ancestry_progress'):
+                findings.repair(web, ledger)
+            self.assertIn('Previous dashboard', opening.read_text())
+            for path in ('data/people-index.json', 'data/catalogue-search-index.json', 'onetree/index.html'):
+                (web / path).parent.mkdir(exist_ok=True)
+                (web / path).write_text('[]')
+            with patch.object(findings, 'ROOT', web.parent), patch.object(progress, 'build', side_effect=RuntimeError('building')) as restore:
+                with self.assertRaisesRegex(RuntimeError, 'building'):
+                    findings.repair(web, ledger)
+                restore.assert_called_once_with()
 
     def fixture(self, directory):
         web = Path(directory) / 'www'
@@ -99,6 +147,14 @@ class LatestFindingsTests(unittest.TestCase):
                     ledger.write_text(json.dumps(invalid))
                     with self.assertRaisesRegex(ValueError, 'Missing public finding destination'):
                         findings.repair(web, ledger, **options)
+
+    def test_verified_record_uses_the_confirmed_filter_without_changing_ledger(self):
+        with tempfile.TemporaryDirectory() as directory:
+            web, ledger, row = self.fixture(directory)
+            row.update(kind='record', status='verified')
+            ledger.write_text(json.dumps({'findings': [row]}))
+            self.assertEqual(findings.load_findings(ledger, web)[0]['status'], 'confirmed')
+            self.assertEqual(json.loads(ledger.read_text())['findings'][0]['status'], 'verified')
 
     def test_rejects_duplicate_ids_missing_evidence_and_unqualified_limits(self):
         with tempfile.TemporaryDirectory() as directory:

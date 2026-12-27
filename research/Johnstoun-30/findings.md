@@ -2,7 +2,11 @@
 
 ## Current conclusion
 
+**14 December 2026.** The Scottish baptism index names James Johnstoun with [George Johnstoun](https://www.wikitree.com/wiki/Johnstoun-29) and [Barbara Glasgow](/people/glasgow-3302.html) (Ancestry 60143, [10104399](https://www.ancestry.co.uk/search/collections/60143/records/10104399) and [17200055](https://www.ancestry.co.uk/search/collections/60143/records/17200055)). Barbara’s mother link rises from 60% probable to **98% confident**. George was already assessed as confident. The two extracts describe one family entry and supply no baptism date. The couple’s [1616 Edinburgh marriage](https://www.familysearch.org/ark:/61903/1:1:XYMH-HZJ) and five other indexed children distinguish this household. Whether Barbara was also the mother of Catharine Little remains open.
+
 The father relationship with [George Johnstoun](https://www.wikitree.com/wiki/Johnstoun-29) is assessed as **confident**. FamilySearch baptism index XTPH-QTG is cited for James, whose profile identifies George and Barbara as parents.
+
+On 14 December 2026 the [WikiTree profile](https://www.wikitree.com/wiki/Johnstoun-30) was updated with the baptism citation. The mother is now marked confident. The father was already marked confident. The biography now links to the same Barbara Glasgow as the attached mother.
 
 ## Source findings
 

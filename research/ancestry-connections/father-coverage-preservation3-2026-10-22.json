@@ -128,15 +128,15 @@
     },
     "Glasgow-3051": {
       "current_sha256": "b9704e5d7da9825a1a5112713754d0bd215ca115860accc3b51006a406b1b231",
-      "proposed_sha256": "17c59899a3eefb8762da6faee4946b944cd59bce84aeb4d1b0d8d1032007aa2a",
+      "proposed_sha256": "9c5422fd22ce7bdded10956e7457c623712c6e9006783ec159a10345908cad6b",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-3051/father-confidence-2026-10-22c.wiki",
       "private_comparison": false,
-      "retained": "Existing full draft and citations retained. New source passage reconciles transcript fields; no person assignment, vital amendment, or relationship grade change.",
+      "retained": "Existing full draft and citations retained. New source passage reconciles transcript fields; no person assignment, vital amendment, or relationship grade change. Added the separate Chelsea pension comparison with no family-grade or field change.",
       "restored_source_passage_count": 0,
-      "previous_proposed_sha256": "9ddb462b4fb9a607e34566b836946616437322420c31df3f69989b44bbdb14ce",
+      "previous_proposed_sha256": "17c59899a3eefb8762da6faee4946b944cd59bce84aeb4d1b0d8d1032007aa2a",
       "previous_proposed_git_reference": "4696c84eec004789231fac09ffa6f395408e43ba:research/Glasgow-3051/father-confidence-2026-10-22c.wiki",
-      "reviewed_on": "2026-10-24",
+      "reviewed_on": "2026-12-15",
       "source_overlay_review": {
         "reviewed_on": "2026-10-24",
         "new_source_ids": [
@@ -673,11 +673,12 @@
     },
     "Glasgow-1699": {
       "current_sha256": "911b8c9ac04639aadafe972db6602adf13c08ba6e15f7c1bd26c7ce513fb3a70",
-      "proposed_sha256": "a254c91b3b13decbf5152ed70b284305001519df52091d1c41f93fe18bfa240f",
+      "proposed_sha256": "1a082e91065e21500a656eab915d1d37ea6b325c048699a2561e0dd172301e74",
+      "reviewed_on": "2026-12-12",
       "all_substantive_passages_accounted_for": true,
       "draft_path": "research/Glasgow-1699/father-confidence-2026-10-22c.wiki",
       "private_comparison": false,
-      "retained": "Effective previous proposal retained completely; additive note only. Missing captured source passages retained with an explicit earlier-account label.",
+      "retained": "Compared the complete captured biography and the replacement. Preserved both signed passages and citations. Separated the 1899 ending from the 1905 will and retained the earlier description of the four daughters and the Ellen spelling as family notes.",
       "restored_source_passage_count": 0
     },
     "Glasgow-1969": {

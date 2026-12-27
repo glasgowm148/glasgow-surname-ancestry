@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** In the [Lanark testament, NRS CC14/5/6, images 138–139](/research/transcriptions/john-lanark-1662/), the younger John administers his deceased father’s estate on **13 January 1662**. The father was already dead in 1661. The [1685 testament, NRS CC14/5/12, images 67–68](/research/transcriptions/quothquan-1685/) identifies the widow Jonet, whose surname may be Kinnie. The earlier executor could be the later decedent. The earlier decedent cannot be the later one. Neither estate links the 1608 Mid Calder child to this household or establishes a death in Biggar.
+
 
 Current father assessment (29 October 2026): **20% (uncertain)** for [Glasgow-3296](https://www.wikitree.com/wiki/Glasgow-3296). See the father review of 29 October 2026 below.
 Reviewed: 2026-10-18. **The 1608 child/1685 Quothquan identity remains uncertain. Its conditional route to Easter Newtoun is retained as an alternative, not disproved; the Whitecastle family selection is unchanged.**
@@ -36,7 +38,7 @@ Last updated: 2026-10-17
 
 Glasgow-3019 now redirects to Glasgow-1086. Reuse this canonical profile for
 the John Glasgow of Quothquan whose testament dative was confirmed 25 March
-1685. The supplied working transcription directly identifies his widow as
+1685. The opening of image 67 identifies his widow as
 Jonet, surname provisionally Kinnie. It names no child or parent.
 
 The derivative baptism of Jhone Glasgow at Mid Calder on 26 June 1608 is
@@ -49,16 +51,13 @@ proved.
 
 | Source | Finding | Assessment |
 | --- | --- | --- |
-| [Scotland's People wills search](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills), NRS CC14/5/12, images 67–68 | John Glasgow in Quothquan, Libberton parish, died in February last past; proceeding dated 25 March 1685. Jonet, surname provisionally read Kinnie, was his relict and executrix dative surrogate. William Wilkie was procurator fiscal and William Watson cautioner. | Direct for the 1685 deceased, widow, residence and death month; no child or parent. Working transcription supplied 6 September 2026. |
+| [Scotland's People wills search](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills), NRS CC14/5/12, images 67–68 | John Glasgow in Quothquan, Libberton parish, died in February last past; proceeding dated 25 March 1685. Jonet, surname provisionally read Kinnie, was his relict and executrix dative surrogate. William Watson stood surety. William Wilkie appears in the proceedings, but his identification as procurator fiscal is insecure. | Direct for the 1685 deceased, widow, residence and death month; no child or parent. Working transcription supplied 6 September 2026. |
 | Mid Calder baptism index, 26 June 1608 | Jhone Glasgow, son of Jhone Glasgow. | Possible earlier identity only; no bridge to Quothquan. |
 
 - Reuse attached [[Unknown-717333]] for widow Jonet Kinnie rather than create a
   duplicate spouse. Rename only with the surname marked uncertain.
 - Preserve [[Glasgow-3296]] as uncertain father and [[Glasgow-3331]] and
-  [[Glasgow-3332]] as uncertain children until CC14/5/6 or another record
-  supplies positive relationships. The 1685 testament proves none of them, and
-  CC14/5/6, read from the original on 10 September 2026, names none of them
-  either (see below).
+  [[Glasgow-3332]] as uncertain children. CC14/5/6 names a son John and likely brother James. This man’s 1685 estate leaves open whether he was the son in 1662.
 - Keep this man distinct from John Glasgow in Boog of Stevenston, indexed 6
   November 1685.
 
@@ -108,13 +107,11 @@ The supplied index adds 26 June 1608 at Mid Calder to the existing year-only bir
 **Needs update on WikiTree:** the complete proposed biography records this comparison with prior sources and pending research retained. No structured date or relationship change is established by this index review.
 
 <!-- repo-integration-audit-2026-10-07:L03b-005 -->
-## Source findings — CC14/5/6 read: no child or parent named, 10 September 2026
+## The two Johns in the Quothquan testament — 12 December 2026
 
-The record this file was waiting for has been read. John Glasgow's Lanark testament dative (National Records of Scotland, Lanark Commissary Court, CC14/5/6, images 138–139; indexed 13 January 1662) was inspected from the original images on 10 September 2026 and re-read the same day. It concerns John Glasgow in Quodquen, Libberton parish, who died in 1661 (month illegible). The giver-up in the executor-dative passage reads as Thomas Glasgow, whose descriptor and capacity are unread; the earlier 'lawful son' reading was rejected. No spouse, child or parent is securely named. The reviewers keep this 1661/62 John separate from the 1650 John (Glasgow-3296) and from the 1685 John of this profile, and assign the record to no WikiTree profile.
+[Lanark Commissary Court, CC14/5/6, images 138–139](/research/transcriptions/john-lanark-1662/), confirmed 13 January 1662. John Glasgow, lawful son of the late John Glasgow, gave up the inventory as executor dative. The confirmation and the sworn inventory each call the deceased his father. James Glasgow appears as the executor’s brother and surety. He was probably another son of the deceased. The September review misread the forename as Thomas and stopped before the court act on image 139. The dated act records the same inventory and gives the second father reference.
 
-For the uncertain links above this is a negative result: CC14/5/6 supplies no positive relationship for Glasgow-3296 as father or for Glasgow-3331 and Glasgow-3332 as children, and neither the 1650 testament (which names the 1650 John's sister Bessie) nor the 1685 testament names them. The links stay graded uncertain. The absence of a named relationship does not disprove them; any support must now come from another record.
-
-Recorded in `research/transcriptions/originals-2026-09-10-reread/john-lanark-1662.json` (10 September 2026); carried into this file on 7 October 2026.
+The executor may be the John who died in 1685. The 1662 father and the 1685 decedent are distinct. A deed or succession naming the brothers could distinguish the profile candidates. Compare [Glasgow-3331](/people/glasgow-3331.html), [Glasgow-1086](/people/glasgow-1086.html) and [Glasgow-3332](/people/glasgow-3332.html). The evidence supports the recorded family, while the existing profile assessments remain unchanged.
 
 ## Whitecastle and Quothquan review — 17 October 2026
 

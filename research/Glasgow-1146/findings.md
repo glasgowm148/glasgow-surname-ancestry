@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**12 December 2026.** The [1790 Newberry return, p. 54, right column](https://archive.org/details/populationsc17900011unit/page/n48/mode/1up) would allow John to be one of three males aged sixteen or over in the household of Mary Glasco. [James’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-99G1-X97J-L) and [Anne Finley’s will](https://www.familysearch.org/ark:/61903/3:1:939L-JF2D-8) supply a family connection that the census cannot establish.
+
 Current father assessment (22 October 2026): **99% (proved)** for [Glasgow-1144](https://www.wikitree.com/wiki/Glasgow-1144). Confident99%; retained will transcriptions, with no newly inspected original or new mother assignment. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
 John was born about 1756, not 1765: his Gilders Creek stone says that he died
@@ -10,9 +12,10 @@ gives him fifty acres, and entrusts him with Robert and Mary in supporting the
 younger children. Mary's 1822 will independently calls John her son.
 
 No record found names John's wife. Absolom remains a plausible son, but the
-relationship is not yet direct. The 1820 Newberry return records a three-person
-John Glasgow household. Its age distribution is compatible with John, a wife
-and Absolom, but the schedule does not name anyone except the household head.
+relationship is not yet direct. The 1820 Newberry return records 7 people in
+John Glasgow's household: a free white man aged 45 or older, a man aged 16–25,
+a woman aged 16–25 and 4 enslaved people. The younger man could be Absolom.
+The schedule does not identify the woman or name anyone but the household head.
 
 No additional son of John has been identified. Hiram Glasgow is not a candidate:
 the 1837 will of Mary, widow of Wilson Glasgow, directly calls Hiram her son.
@@ -31,7 +34,7 @@ has no attached family that would add another descendant line.
 | --- | --- | --- |
 | [James Glasgow's will](https://web.archive.org/web/20101124215937id_/http://lifesweaving.com/Glasgow/Paper_JGlasgowWill.html), dated 17 October 1775, proved 13 July 1793 | Calls John a son, gives him fifty acres, and charges Mary, Robert and John with supporting the younger children. | Direct relationship evidence in a derivative transcription. |
 | [Mary Glasgow's will](https://web.archive.org/web/20101104164512id_/http://lifesweaving.com/Glasgow/Paper_MaryWill.html), dated 5 April 1822, proved 14 October 1822 | Calls John “my son” and gives him management of her property. | Direct relationship evidence in a derivative transcription. |
-| [1820 Newberry census, p. 135](https://archive.org/details/populationsc18200120unit/page/n146/mode/1up) | A John Glasgow household of three appears beside other Glasgow households. The unnamed age structure is compatible with John and Absolom. | Direct household evidence; it does not prove relationships. |
+| [1820 Newberry census, p. 135](https://archive.org/details/populationsc18200120unit/page/n146/mode/1up) | John Glasgow’s household lists 3 free white people and 4 enslaved people. Only John is named. | Direct household evidence; it does not prove relationships. |
 | [Gilders Creek Cemetery](https://genealogytrails.com/scar/newberry/gilders_creek_cem.htm) | John died 11 December 1826 aged 70; Absolom died 6 February 1834 aged 35. | Direct age/death evidence from published stone transcriptions; no relationship wording reported. |
 | [Newberry estate index](https://genealogytrails.com/scar/newberry/estates1785-1949/22.htm) | Hiram administered Absolom's estate in 1834 and became guardian of “J L & others” in 1837. No estate is indexed for John. | Proves fiduciary roles, not Hiram's relationship to Absolom or John. |
 | [Mary, widow of Wilson Glasgow, will](https://web.archive.org/web/20101124215757id_/http://lifesweaving.com/Glasgow/Paper_WilsonGlasgowWife.html) | Directly calls Hiram Mary's son. | Excludes Hiram as a proposed son of John unless an otherwise unsupported duplicate Hiram existed. |
@@ -74,3 +77,7 @@ Held source basis: ["Will of James Glasgow" (https://web.archive.org/web/2010112
 ## Cross comparison — 11 November 2026
 
 [John Glasgow of Cross and Bannside](https://www.wikitree.com/wiki/Glasgow-1657) remains a separate unproved identification with the son John in the Newberry family papers. His proposed James-1144 father is reduced from 18% to 8% uncertain after reading the 1817 complaint and answer and Mary’s 1822 will. That will gives her son John property-management and financial-provision duties; it does not expressly state his residence. The Newberry John’s circa-1756 memorial age conflicts with Robert’s oldest-son statement, so the 1826/1836 death accounts are not treated as a conclusive exclusion. No father assessment within this established Newberry family changes. [Full comparison](/people/glasgow-1657.html#research-findings).
+
+### 1820 census household reread, 13 December 2026
+
+[Newberry District, South Carolina, 1820 U.S. census, NARA M33 roll 120, p. 135](https://archive.org/download/populationsc18200120unit/page/n146_w1950.jpg): John Glasgow’s household includes a free white man 45 or over, one man 16–25, one woman 16–25 and four enslaved people. The younger man could be Absalom but is unnamed. The woman is too young to be Absalom’s mother if he was about 21 and is not identified as John’s wife. This corrects the earlier three-person count and household assignment; no relationship field changed. [Verified WikiTree edit](https://www.wikitree.com/index.php?title=Glasgow-1146&diff=259354709&oldid=252462354).

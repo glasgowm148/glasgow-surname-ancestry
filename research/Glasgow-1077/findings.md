@@ -13,17 +13,17 @@ The later services of Hugh and Janet Moodie describe their mother as Agnes Fergu
 
 **11 November 2026 — verified index and family comparison:** Isobel Glasgow-1127’s 1766 service-index entry now verifies an uncle James Glasgow, shipmaster in Irvine. It does not name her father. Her existing 79% paternal assessment therefore remains unchanged; the uncle must not automatically be made this John’s brother or identified with the Castle minister. The printed Decennial Indexes, volume II, index 1760–1769, p. 15 (FamilySearch book 874324, image 97), names Isobel Rankine (or Glasgow), wife of John Rankine, wright in Irvine, as heir-portioner-general to her uncle James Glasgow, shipmaster there. The entry is dated 9 May 1766, recorded 9 May 1766, monthly number 21. The full married names, Glasgow surname and Irvine setting identify the existing Isobel Glasgow-1127 account with high confidence. The underlying service has not been read. The uncle’s precise profile identity, his birth and death dates and whether he was the 1740 Prosperity master remain unresolved. The index supplies no parent for Isobel or James and identifies no particular property; it does not support describing this as moveable property.
 
-Father reviewed22October2026: Glasgow-1073 remains selected at 98% (proved). The validated9 December 1690 Kilbirnie child event belongs to John-1077 and the established minister John/Jean Cunningham family. The father’s parish career, exact household and neighbouring child entries identify a specific father account. The 1690 child and minister household98%; the later provost, skipper and 1740 bailie records retain their distinct identity questions. Original not newly inspected.
+**14 December 2026.** The [Bridgegait disposition](https://catalogue.ayrshirearchives.org.uk/records/ATD56/9/1/1) identifies [John Glasgow elder](/people/glasgow-2475.html), an Irvine sailor, as the father of John, husband of Agnes Ferguson. The [next disposition](https://catalogue.ayrshirearchives.org.uk/records/ATD56/9/1/2) calls the younger John a skipper. The [Walker family conveyance](https://catalogue.ayrshirearchives.org.uk/records/ATD56/9/1/3) and [former provost’s trust](https://catalogue.ayrshirearchives.org.uk/records/ATD56/9/1/5) concern property on the south side of Bridgegait. The same household and property sequence support identification of the younger man with this provost at 90% confidence. The archive descriptions were checked. The deeds themselves remain to be read. Isobel Kyle was the elder John’s wife, but her consent does not identify her as the younger John’s mother.
 
 Follow-up, 24 October 2026: Existing selected adult John father for this specific Irvine/Agnes household; 98% prior assessment retained, not newly proved by independent source.. The companion index repeats John Glasgow’s known Irvine baptism on 27 June 1721, naming John Glasgow and Agnes Fergusone, with male sex and broad Irvine residence. The event is already held under SCOT/OPR/BAP/3573689 for Glasgow-1139. The existing John-1077/Agnes Ferguson-15168 household remains qualified as previously assessed; the selected father is 98% and maternity is unassessed. No exact birth is supplied. The child remains distinct from adult John-4163, whose earlier erroneous merge was reversed.
 
-## Current conclusion — Findmypast Glasgow surname evidence fmp-glasgow-797144230166
+## The Kilbirnie baptism belongs to a different household
 
-The transcript-validated baptism record for **John Glasgow**, 09 Dec 1690, Kilbirnie, is assigned to this profile by the completed person-level WikiTree audit. This assignment does not merge any other same-name event.
+The earlier 98% assessment of the minister as father and 90% assessment of Jean Cunningham as mother concerned the December 1690 baptism. They are superseded here. Both grades now belong to the [Kilbirnie child](/people/glasgow-4468.html).
 
 The 1740 Irvine catalogue entry for Bailie John Glasgow, merchant, is a plausible occurrence of the later provost represented here, given his reported civic career. The catalogue alone supplies no wife, parent or later office bridge. A different John Glasgow, shipmaster, was already deceased by 30 January 1734 and cannot be the 1740 bailie. The 1725 skipper, 1729 sailors' fund treasurer and this provost should not automatically be equated. This distinction and the exact archive references were added to the live WikiTree Research Notes on 26 September 2026.
 
-The 1690 baptism also excludes this child as the adult father named in the 1693 Irvine baptism discussed on [Glasgow-3018](https://www.wikitree.com/wiki/Glasgow-3018). The profiles overlap only as a possible assignment of the later bailie record, not as a proved whole-person duplicate.
+The 1690 child was also too young to be the father in the 1693 Irvine baptism discussed under [John Glasgow](/people/glasgow-3018.html). That exclusion alone cannot identify the later bailie.
 
 ## Source findings
 
@@ -34,7 +34,7 @@ The 1690 baptism also excludes this child as the adult father named in the 1693 
 
 ## Recommended action — fmp-glasgow-797144230166
 
-Add the record as supporting evidence while preserving all existing sources and uncertain relationships. Do not infer an unstated birth place, parent, spouse, or child.
+Keep the baptism with the Kilbirnie family. Compare the original Bridgegait deeds for property boundaries, earlier occupiers and family designations.
 <!-- END FMP-GLASGOW-fmp-glasgow-797144230166 -->
 
 <!-- opr-birth-review-row-96 -->
@@ -44,7 +44,7 @@ Add the record as supporting evidence while preserving all existing sources and 
 
 [Scotland’s People](https://www.scotlandspeople.gov.uk/), **Old Parish Registers, births and baptisms**; exact surname Glasgow through 1700, 127 supplied results. **JOHN GLASGOW**; indexed date **09/12/1690**; Kilbirnie; parish **596**, reference **10 / 11**. Parents/other exactly as indexed: **JOHN GLASGOW/JEANE CUNYINGHAME FR18 (FR18)**. Indexed gender: **M**.
 
-**Assessment:** Matches the existing child-record account by indexed date, locality and recorded family. This row adds the complete index locator as supporting provenance; it does not establish a new event or relationship.
+**Assessment.** The register reference identifies the Kilbirnie child. The provost’s date of birth remains unproved.
 
 Original image not inspected for this batch. The combined collection’s date does not automatically establish a birthday. Names alone do not uniquely identify attached parents or connect a child with a later adult. An omitted parent or indexed gender U remains unspecified in this source.
 
@@ -59,17 +59,17 @@ Seen as: an unattributed secondary compilation; no original record, headstone im
 
 Recorded in `archive/dump/TheGlasgows.md` (owner's checklist export of 10 March 2025); carried into this file on 7 October 2026.
 
-## Father confidence review, second batch — 22 October 2026
+## Earlier father assessment, superseded 14 December 2026
 
-[Glasgow-1073](https://www.wikitree.com/wiki/Glasgow-1073) remains the selected father, assessed **98% (proved)**. Previous selected-tree status: **confident**, without an individual percentage.
+The earlier 98% assessment of the minister as father and 90% assessment of Jean Cunningham as mother concerned the December 1690 baptism. They are superseded here. Both grades now belong to the [Kilbirnie child](/people/glasgow-4468.html).
 
-The validated9 December 1690 Kilbirnie child event belongs to John-1077 and the established minister John/Jean Cunningham family. The father’s parish career, exact household and neighbouring child entries identify a specific father account.
+The name and parish establish the minister’s family in the register. The later attribution to an Irvine officeholder required separate evidence.
 
-Scope: The 1690 child and minister household98%; the later provost, skipper and 1740 bailie records retain their distinct identity questions. Original not newly inspected.
+The 1719 transfer gives direct evidence of the father of the younger John in Irvine. Identification with the later merchant rests on the wider property sequence.
 
-Next useful test: Distinguish the adult Irvine officeholders without transferring proof from the baptism.
+Compare the original deeds and the burgh registrations for the intervening transfers.
 
-This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
+The October and November assessments remain in the research history.
 
 <!-- BEGIN FMP-CACHE-NEXT-20261023 -->
 ## Saved Findmypast source and parent-role review — 23 October 2026
@@ -112,3 +112,32 @@ The supplied transcription reads 1740 for both entries, correcting the 1840 repo
 ## Agnes Ferguson’s granduncle
 
 The [service index](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Y996-V?view=fullText) names [Agnes Ferguson or Glasgow](/people/ferguson-15168.html) as wife of **John Glasgow, merchant in Irvine**, and heir general to her granduncle **Hugh Fergusson of Mains of Carletown**, in a supplied reading. The designation agrees with the Irvine merchant household; the date ends in an unresolved digit and the original service remains to be checked.
+
+### 10 December 2026, 18:55 GMT: Irvine kirk-session account evidence
+
+Original [CH2/1505/2 image 271](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-1505-2/GAZ00629?image_number=271), p. 271: July 1741 committee to meet at Bailie Glasgow's house for the review of treasurers' accounts. 17 August 1741 minutes record the review and discharge of his treasurer's account, including a balance for 1739. No forename or family stated. This fits John, the living 1740 Irvine bailie, and does not identify the elder skipper or settle the bailie's parentage. Verified the additive live wording in WikiTree rev 259193119. No relationship/vital change. Next use the relevant original burgess admission or kin-bearing records, not another isolated official-title occurrence.
+
+### 2026-12-11 01:55 GMT: two late-1744 original Irvine civic references
+From Irvine Kirk Session CH2/1505/2, [p315, 26 November 1744](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-1505-2/GAZ00629?image_number=315) names Provost Glasgow in connection with a meeting with magistrates over a request for extracts. [P316, 24 December 1744](https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-1505-2/GAZ00629?image_number=316) names him as one of the committee to review the treasurer's accounts. No given name, family or maiden surname and no change to term dates based on title alone. Added both cited entries on Glasgow-1077, confirmed Changes Saved and reloaded normal profile to verify wording. No fields changed.
+
+### 2026-12-11 02:00 GMT: original burgess register, 21 June and 5 September 1740
+Independently inspected the previously cited FamilySearch image 3Q9M-CSJ6-CJT1, DGS 008099982 item 9 image 11 of 109, right-hand page. Confirmed the dates are 1740, John Glasgow is named bailie at both meetings, and the Prosperity captain’s fee was remitted at James Cuninghame's request as one of his burgesses for the year. The register supplies no kinship between the two Glasgows. Updated citation status and exact description, verified by fresh profile navigation. See Glasgow-4100 findings for tests and limits.
+
+### 2026-12-11 02:15 GMT: registration minute for the provost’s daughters
+To distinguish which putative daughters belonged to the provost’s household, read the original Irvine burgh Minute Book of Registrations, DGS 008099982 item 9 [image 72](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ6-CJV2), right page, 22 October 1773: disposition by Provost Glasgow to his daughters. No given names, execution date or property description. If the same provost, this is registration after his death, not a life event in 1773. Added and independently verified the qualified lead on Glasgow-1077. Separate image 71, left, 26 November 1770 appears to list a disposition of John Glasgow to spouse and children; intervening abbreviation and which John remain uncertain, not added. Next look for the full 1773 disposition and compare its parties to the 1759 Bridgegait trust and 1765 widow’s disposition. No changes to dates or relationships.
+
+### 2026-12-11 02:20 GMT: adjacent 1765 last-will registration
+Tested the 1773 daughters' disposition as a means to distinguish Isobel as daughter of the provost versus from another family. Full deed remains unheld; exact locator Ayrshire Archives Irvine burgh registrations, 22 October 1773, DGS 008099982 item 9 image 72. The local evidence already holds the 1759 trust catalogue detail, registered 25 March 1765, ATD56/9/1/5 (and 1765 widow’s disposition ATD56/9/1/6); no new remote access to the priority Nether Miln originals. Pivoted to the corresponding original registration minute, [DGS 008099982 item 9 image 67, left](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ6-CJ21). Under 25 March 1765 the clerk lists “Settlement by John Glasgow” and on the next line “Last Will of John Glasgow”; no beneficiaries and no separately written date for the second line. This fits the trust registration date and is specific evidence of a further will lead, not its text or proof of family links. Public Gr fonds search for “deeds” returned no entries; archive-held original/registered copy route only as yet, not requested. Added and verified precisely on Glasgow-1077; no family or vital changes. Next test is the will at the exact registration date (and the 1773 disposition) against the 1759 trust, separately check Scottish testament index for a later probate copy if not already held. The November 1770 wording remains unassigned.
+
+### 2026-12-11 02:25 GMT: checked for an independent probate copy
+The full will would test whether the Irvine provost named Isobel or another proposed daughter; alternatively the local registration may concern a namesake. The March 1765 registration minute and October 1773 daughters' deed reference are verified live and the exact full instruments are unheld. No new access to the Nether Miln direct originals. Used the national Scotland's People wills/testaments index across 1759–1805: [exact Glasgow, John starts-with](https://www.scotlandspeople.gov.uk/record-results/1071319076b1b5f1dbff00) and [Gla*s*g* wildcard](https://www.scotlandspeople.gov.uk/record-results/16023465606b1b5f2d9188e) returned no hits. This rules out neither a burgh registration nor an unindexed testament. The online published Muniments of Irvine vol. II miscellaneous text finds a John Glasgow in a 1721 bond (p.133), no kin, and no matching will/disposition under 1765/1773; its council excerpts and accounts are selective, not the late deed register. No duplicate or speculative WikiTree edit. Next pivot to a distinct answerable case or compare the actual Irvine town clerk instrument if retrieved; avoid repeating the same national probate queries.
+
+### 2026-12-11 18:30 GMT: burgh account identifies the former provost as the firm's payee
+
+Competing explanations: the John Glasgow trading in Irvine is the same man as the provost, or a namesake merchant. Decisive record for this particular firm: account, payment order and discharge printed together in Muniments of the Royal Burgh of Irvine, vol. II (1891), p.323 no.63, PDF p.89. Checked local notes and current live wording/history first; no duplicate there. Visually read PDF pp.86–89; the July 1744 bill names John Glasgow and Company, and the 19 January 1745 order specifies him as late provost, with discharge on 29 May. This identifies the firm's named payee, not its other partners or his father, and gives no link to Helen Nasmith’s partner. Original manuscripts unread. Priority GD20/4/9 remains offsite; no parentage change. Public PDF downloaded and rendered locally, but the exact page URL timed out in the browser and was not accessible through the public web reader. The WikiTree save was blocked at citation verification and the independently reloaded profile confirms it is not live. No further save attempt without changed link verification.
+
+Exact pending WikiTree paragraph for “Other records naming an Irvine merchant”: An Irvine burgh account bills the town for slates and timber supplied in July 1744 by John Glasgow and Company. The payment order of 19 January 1745 directs the treasurer to pay £39 13s 2d sterling to John Glasgow, described as late provost of Irvine. John acknowledged payment on 29 May 1745. This connects the former provost to the firm but does not name the other partners. Citation: Muniments of the Royal Burgh of Irvine, vol. II (1891), p.323, no.63, “Account for Slates and Timber”, July 1744, payment order 19 January 1745 and discharge 29 May 1745. Published transcription inspected; underlying manuscripts not inspected. Candidate link to verify signed out: https://aanhs.org/wp-content/uploads/2021/01/munimentsirvine.2.1891.accountsexcerpts1601-1745.239-335.pdf#page=89 . Next find an independently working stable public edition or exact item-level link before publishing.
+
+Post-report access check: the same exact Ayrshire Archaeological and Natural History Society PDF page now opened in the anonymous web reader when reached via its indexed result. Match the late-provost payment line before retrying, then reopen the live profile and verify rendering. The original save was not made.
+
+Outcome: signed-out web reader confirmed the exact p.323 entry, including the former-provost payment wording. The same exact link and note were then saved to Glasgow-1077 under Other records naming an Irvine merchant and verified after separate reload. No profile fields changed.

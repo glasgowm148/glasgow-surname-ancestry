@@ -3,7 +3,7 @@
   "title": "Helen Howisone, spouse of Thomas Threipland",
   "record": "National Records of Scotland, Lanark Commissary Court, CC14/5/2, images 33–35",
   "date": "Confirmed 26 February 1621",
-  "reviewed_at": "2026-11-30",
+  "reviewed_at": "2026-12-12",
   "source_files": [
     "data/private/withheld-public-assets/ayrshire-lanarkshire-20261130/ScotlandsPeople_CC001400005-00002-00033-.pdf"
   ],
@@ -27,30 +27,44 @@
       "page": "33, opening",
       "lines": [
         "The testament test[amenta]r and inventar of the guidis, geir, sowmes of money and debtis […]",
-        "pertening to umquhile Helene Howisone, spous to Thomas Threipland in Quodquen […]",
+        "pertening to umquhile Helene [Howisone?], spous to Thomas Threipland in Quodquen […]",
         "[Opening places her death in July; day and year unresolved.]",
-        "[Thomas gives up the inventory as executor named by Helen.]"
+        "[…] be the said Thomas as ane of the [exrs] nominat […]"
       ]
     },
     {
-      "page": "34–35, debts, testament and confirmation",
+      "page": "34–35, debts",
       "lines": [
-        "[Debts due by Helen and Thomas; the accounts name creditors.]",
-        "[In her latterwill Helen appoints her spouse in Quodquen as her sole intromitter.]",
-        "[The confirmation names Thomas Threipland as her sole executor testamentary.]"
+        "[Debts due by Helen and Thomas; the accounts name creditors.]"
+      ]
+    },
+    {
+      "page": "35, latterwill immediately above the Cheslie subscription",
+      "lines": [
+        "[…] I nominat my said husband",
+        "and Johne threpland my sone my ex[ecutou]rs & intromett[ou]rs […]",
+        "I desyr my husband to give to agnes […] my doch[t]r […]",
+        "[…] to Johne threpland my sone […]"
+      ]
+    },
+    {
+      "page": "35, confirmation below the subscription",
+      "lines": [
+        "[Thomas is named as spouse. Part of the following text is faint.]"
       ]
     }
   ],
   "plain_english": [
-    "Helen Howisone’s original testament names Thomas Threipland in Quodquen as her spouse and records him as sole executor."
+    "Helen Howisone of Quothquan nominated her husband Thomas Threipland and her son John Threipland together. A gift to Agnes appears to call her Helen’s daughter."
   ],
   "findings": [
     "The original places a second Threipland household in Quothquan before Margaret Threipland’s later testament.",
     "Helen’s opening gives July as the month of death; the day and year are unresolved.",
-    "The creditors are named in an accounting role. No child was securely read."
+    "John appears with the words “my sone” both in the nomination and near the end of the will. The intervening bequest appears to read “my doch[t]r”."
   ],
   "unresolved": [
-    "Any relationship between Thomas and Margaret Threipland, and the complete death date."
+    "The nomination names both men. The faint confirmation leaves their eventual division of duties uncertain. Agnes’s surname and any connection to Margaret Threipland remain open.",
+    "The complete death date."
   ],
   "profiles": [
     [
@@ -62,5 +76,8 @@
       "James Glasgow, contemporary Quothquan resident"
     ]
   ],
-  "confidence_statement": "Names and roles in the quoted passages are distinguished from the open household identifications."
+  "confidence_statement": "High for the husband, son and joint nomination. Probable for Agnes as daughter. Howisone is the catalogue spelling. The middle letters are unclear in the register.",
+  "changes_from_previous": [
+    "The 12 December rereading of image 35 corrects the earlier summary of a sole nomination and restores the omitted children."
+  ]
 }

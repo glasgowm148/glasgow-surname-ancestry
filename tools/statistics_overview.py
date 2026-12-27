@@ -213,7 +213,7 @@ def render_dashboard_overview(summary_html: str, people: list[dict], search_inde
         value, label = block.find("strong"), block.find("span")
         if value and label:
             metrics.append((value.get_text(" ", strip=True), label.get_text(" ", strip=True)))
-    preferred = ["Historical people", "Mapped records", "Mapped places", "Recorded journeys", "Cross-region life courses"]
+    preferred = ["Historical people", "Record entries", "Mapped records", "Mapped places", "Recorded journeys", "Cross-region life courses"]
     chosen = []
     for target in preferred:
         chosen.extend((value, label) for value, label in metrics if label == target)
@@ -221,7 +221,7 @@ def render_dashboard_overview(summary_html: str, people: list[dict], search_inde
             break
     if not chosen:
         chosen = metrics[:4]
-    numbers = ''.join(f'<div><strong>{escape(value)}</strong><span>{escape("Recorded journeys" if label == "Cross-region life courses" else label)}</span></div>' for value, label in chosen)
+    numbers = ''.join(f'<div><strong>{escape(value)}</strong><span>{escape("Born and died in different regions" if label in {"Cross-region life courses", "Recorded journeys"} else label)}</span></div>' for value, label in chosen)
     if outline is None:
         outline = load_world_outline(web_root)
     return ('<section class="statistics-overview" aria-label="Catalogue overview">'

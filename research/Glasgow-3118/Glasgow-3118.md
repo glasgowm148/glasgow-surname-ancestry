@@ -2,7 +2,7 @@
 
 == Biography ==
 '''Family review, 17 October 2026:''' The 1673 Alexander’s father link is now '''probable''', identifying the indexed same-parish father with this 1667 adult. [[Glasgow-1546]] and the older [[Glasgow-3610]] route retain their uncertainty.<ref name="ParishParentReview" />
-Alexander was born in 1650.
+Alexander Glasgow and [[Smith-230509|Margaret Smith]] appear in the Kirknewton and East Calder register of banns and marriages on 18 October 1667.<ref>National Records of Scotland, Kirknewton and East Calder OPR 690, banns and marriages, 10/54, FR37, Alexander Glasgow and Margaret Smith, 18 October 1667. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index.</ref><ref>FamilySearch, Scotland, Marriages, 1561–1910, [https://www.familysearch.org/ark:/61903/1:1:XY9W-TPB Alexander Glasgow], 1667.</ref> The estimated birth year 1650 would make him about seventeen. His age is unconfirmed.
 == Research Notes ==
 === Andrew’s Kirknewton father ===
 
@@ -27,4 +27,4 @@ Another Alexander could have fathered the 1673 child. The marriage and baptism s
 
 == Sources ==
 <references />
-* "Scotland Marriages, 1561-1910", , FamilySearch (https://familysearch.org/ark:/61903/1:1:XY9W-TPB : 11 February 2020), Alexander Glasgow, 1667.
+* "Scotland Marriages, 1561-1910", FamilySearch (https://familysearch.org/ark:/61903/1:1:XY9W-TPB : 11 February 2020), Alexander Glasgow, 1667.

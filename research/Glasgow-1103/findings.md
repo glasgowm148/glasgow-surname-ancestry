@@ -7,6 +7,8 @@ Last updated: 2026-10-07
 
 ## Current conclusion
 
+**12 December 2026.** The Inveresk and Musselburgh births and baptisms index names Thomas alone in 1634 (689, 10/251) and Thomas with Agnes in 1637, 1639 and 1642 (10/300, 10/332, 20/23). The Margaret recorded on 16 November 1643 was a daughter of William Glasgow and Bessie Howie in Glasgow (644/1, 30/360). No independent entry for an Inveresk Margaret has been identified. All five locators refer to the [Scotland’s People](https://www.scotlandspeople.gov.uk/) parish indexes. Jannet’s Linlithgow entry of 1640 gives no mother (668, 10/333). John’s entry in 1644 gives Hellin Bryse (668, 10/365). The identity of the fathers across the two parishes is still open.
+
 **Inveresk working family, 16 October 2026:** The Inveresk children Agnes-2460, Thomas-2461 and Marione-3049 are restored under this combined profile as uncertain father links. The Inveresk father and his identity with the Glasgow-1612/Linlithgow adult must be assessed separately. [Evidence and alternatives](/branches/early-scottish-records/#inveresk-thomas-family).
 
 Reviewed: 2026-10-15

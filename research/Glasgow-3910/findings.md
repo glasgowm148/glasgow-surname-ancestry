@@ -1,24 +1,40 @@
 # Findings: [James Glasgow (Glasgow-3910)](https://www.wikitree.com/wiki/Glasgow-3910)
 
-Last updated: 2026-11-30
+Last updated: 2026-12-27
 
 <!-- repo-integration-audit-2026-10-07:L09-003 -->
 
 ## Current conclusion
+
+**27 December 2026.** Margaret Kello, wife of James Threipland elder in Biggar, appears in the Lanark testament register under 9 July 1621. The two surnames also occur together on both early Quothquan lists. The Biggar couple provide a comparison for James Glasgow and his wife Margaret Threipland. The register index gives no kinship between the two couples. [Lanark register, p. 54](https://archive.org/details/commissariotreco24lana/page/54/mode/1up).
+
+The two Quothquan tenants have a stronger geographical claim than the Corsankell family. James the weaver was associated with a Threipland of Newmains in 1612. The decades between the entries could accommodate another generation or two. Neither John nor Thomas can yet be preferred as his immediate father. The existing Corsankell placement remains very uncertain. [The 1612 complaint](https://books.google.co.uk/books?id=aKv-R5x90uwC&pg=PA342) · [The 1560 title](https://archive.org/details/abstractsprotoc04robegoog/page/n104/mode/1up) · [John](/people/glasgow-4531.html) and [Thomas](/people/glasgow-4528.html).
+
+[Full comparison](../ancestry-connections/quothquan-tenants-2026-12-27.md) · [Biography draft](quothquan-tenants-2026-12-27.wiki)
+
+**15 December 2026.** [Bessie Glasgow](/people/glasgow-4547.html) is a possible daughter through her documented brother [John of Quothquan](/people/glasgow-3296.html). James’s confirmation and his widow’s estate name sons but do not identify Bessie. John’s testament calls her his lawful sister. The 25% working estimate depends on identifying the earlier son John with the 1650 testator, a 30% hypothesis, and on the siblings having the same father. It adds no independent support for John’s placement. A record naming Bessie with William or the Threiplands could test it. See CC14/5/2, images 737–738 and 930–931, and [CC14/5/5, images 65–66](/research/transcriptions/john-lanark-1650/).
+
+**14 December 2026.** The Scottish Privy Council cleared the defenders on 27 February 1612 because John Symington failed to prove his allegations. The name, trade and place make the weaver a strong match for James. The complaint names John Threipland of Newmains alongside him, without saying whether he was related to [Margaret](/people/threipland-8.html). [Privy Council, vol. IX, Edinburgh sitting, 27 February 1612, p. 340](https://books.google.co.uk/books?id=aKv-R5x90uwC&pg=PA340) and [complaint and decision, p. 342](https://books.google.co.uk/books?id=aKv-R5x90uwC&pg=PA342).
+
+James’s [1623 inventory, CC14/5/2, image 737](/research/transcriptions/james-quothquan-1624/) records livestock, oats and barley. A debt of £52 6s 8d Scots mentions the mill acre. The [13 March 1617 charter, Great Seal VII, no. 1612, pp. 581–582, PDF 589–590](https://archive.org/details/registrummagnisi07scot/page/582/mode/2up) names Quothquan mill and its lands. The [6 November grant, no. 1701, p. 619, PDF 627](https://archive.org/details/registrummagnisi07scot/page/619/mode/1up) names Over and Nether Quothquan and Robert Chancellor of Shieldhill. Neither identifies the acre. Look for a deed naming the landholder and the sum.
+
+**12 December 2026.** James Glasgow’s will at Quothquan provides for two sons after his wife’s lifetime use. The last line on image 737 reads “my twa sones”. On image 737 the word before sones has the same looped w and final a as twa in two inventory entries. The separate accounting line divides the estate into three parts. Margaret’s 1626 will names John and William Glasgow as her two sons. See [NRS, Lanark Commissary Court, CC14/5/2, images 737–738 and 930–931](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills).
+
+The 1624 confirmation and [Margaret Threipland’s](https://www.wikitree.com/wiki/Threipland-8) nomination of John and William in 1626 agree on a son probably named John. Compare CC14/5/2, images 738 and 930–931. In the debts on [image 737](/research/transcriptions/james-quothquan-1624/), Robert Wauch is probably James’s son-in-law. The creditor in Biggar appears to be William Glesgow. Compare the [weaver in the 1626 accounts](/research/transcriptions/margaret-threipland-1626/) before identifying either creditor with James’s son William. The Threiplands in images 33–35 offer a local comparison. The comparison and the Carnwath tenancies leave James’s parents unresolved. The 1560 birth estimate has no precise basis.
 
 **30 November 2026.** The selected working father is [James Glasgow younger of Corsankell](/people/glasgow-3921.html), uncertain. The 1571 reversion identifies the Corsankell man and gives a compatible generation; a documentary link to Quodquen remains open. [Stephen Glasgow](/people/glasgow-1029.html) remains an unselected uncertain alternative. The earlier hypothesis that the weaver and the later Quodquen John were paternal brothers depended on separate uncertain identifications.
 
 [John Glasgow of Quodquen](/people/glasgow-3296.html) and [Helen Glasgow of Thankertoun](/people/glasgow-3909.html) are selected uncertain children of the weaver. James’s confirmation names a Glasgow son whose forename may read [Jo…]. The later John’s Quodquen residence supports comparison, and his own testament names his sister Bessie without identifying their parents. Helen’s Glasgow surname and nearby household support comparison. Her testament identifies her husband and son, while her parents remain unknown. Margaret Threipland is documented as James’s widow; her maternity of John and Helen remains unproved. [James’s testament](/research/transcriptions/james-quothquan-1624/) · [Helen’s testament](/research/transcriptions/helen-thankertoun-1627/).
 
 
-[William Glasgow](/research/subjects/lanark-testament-households-1624-1628/#william-glasgow-1626) is attached as James’s confident son on WikiTree. James provided for three sons and his widow Margaret later named John and William as her own sons. The later Quothquan testament is attributed to this William. It gives him a son-in-law at West Town of Biggar; the shared locality and the older William’s documented generation support the identification. [Margaret’s testament](/research/transcriptions/margaret-threipland-1626/) · [1673 testament](/research/transcriptions/william-1673/).
+[William Glasgow](/research/subjects/lanark-testament-households-1624-1628/#william-glasgow-1626) is attached as James’s confident son on WikiTree. James provided for two sons and his widow Margaret later named John and William as her own sons. The later Quothquan testament is attributed to this William. It gives him a son-in-law at West Town of Biggar; the shared locality and the older William’s documented generation support the identification. [Margaret’s testament](/research/transcriptions/margaret-threipland-1626/) · [1673 testament](/research/transcriptions/william-1673/).
 
 
 Reviewed: 2026-11-30. The original register is now available.
 
 
 <!-- site-audit-2026-10-07:overall-conclusion -->
-The original testament places James’s death in July 1623. His latterwill appoints his eldest son and wife, with the goods to pass to his three sons after his wife’s lifetime use. The confirmation names Margaret Threipland as his widow and names a Glasgow son; the son’s forename is still tentative. The two manuscript accounts supply no proof that James was Helen’s father. [Original manuscript reading](/research/transcriptions/james-quothquan-1624/).
+The original testament places James’s death in July 1623. His latterwill appoints his eldest son and wife, with the goods to pass to his two sons after his wife’s lifetime use. The confirmation names Margaret Threipland as his widow and names a Glasgow son; the son’s forename is still tentative. The two manuscript accounts supply no proof that James was Helen’s father. [Original manuscript reading](/research/transcriptions/james-quothquan-1624/).
 
 An early local group is now documented: John and Thomas Glasgow were Quothquan tenants in the 1520s, with John at Upper Quothquan in 1531/32. They are possible ancestral relatives of James, with the intervening generations unproved.
 
@@ -26,7 +42,7 @@ The 1607–1612 court occurrence names a weaver in Quothquan, compatible with th
 
 ## A second Threipland household at Quothquan — 30 November 2026
 
-Helen Howisone’s original testament, confirmed in February 1621, names her husband Thomas Threipland in Quothquan as sole executor. Thomas and Margaret Threipland occur in two documented households in the same locality within a few years. No relationship between them is stated. [Original testament](/research/transcriptions/helen-howisone-quodquen-1621/).
+**Rechecked 12 December 2026.** [Helen Howisone](/research/subjects/lanark-testament-households-1624-1628/#helen-howisone) nominated her husband Thomas Threipland and her son [John](/research/subjects/lanark-testament-households-1624-1628/#john-threipland) together. The bequest between the two mentions of John appears to name a daughter [Agnes](/research/subjects/lanark-testament-households-1624-1628/#agnes-quothquan). See [Lanark Commissary Court, CC14/5/2, image 35](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills). Thomas and Margaret Threipland occur in two documented households in the same locality within a few years. No relationship between them is stated. [Original testament](/research/transcriptions/helen-howisone-quodquen-1621/).
 
 ## Father review, 29 October 2026
 
@@ -42,7 +58,7 @@ Sources: research/Glasgow-3296
 
 The printed Lanark testament index records "Glasgow, James, wobster in Quodquen" (weaver in Quothquan, Libberton parish) on 26 July 1624, and separately "Threipland, Margaret, relict of James Glesgow, in Quodquen" on 27 October 1626. Grant, *The Commissariot Record of Lanark: Register of Testaments, 1595–1800* (1903), printed pp. 38 and 99 ([p. 38](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=50), [p. 99](https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/the_commissariot_record_of_lanark__register_of_testaments__1595-1800_~_1903.pdf#page=111)). Index-only assessment when written; James’s original was examined on 30 November 2026.
 
-**Assessment:** the index shows that a James Glasgow, weaver in Quothquan, was dead by 26 July 1624. Margaret Threipland is a possible widow only: the index does not show that the two Quothquan references are one man, so she should not be attached as his spouse without the original testaments. The circa-1634 estimate on [Glasgow-3332](https://www.wikitree.com/wiki/Glasgow-3332) is not a concrete exclusion from this decedent; its possible later 1680 identity remains the separate chronological test. This profile was created from the draft in this folder.
+**Earlier index-only assessment, superseded by the wills of James and Margaret.** The index shows that a James Glasgow, weaver in Quothquan, was dead by 26 July 1624. Margaret Threipland is a possible widow only: the index does not show that the two Quothquan references are one man, so she should not be attached as his spouse without the original testaments. The circa-1634 estimate on [Glasgow-3332](https://www.wikitree.com/wiki/Glasgow-3332) is not a concrete exclusion from this decedent; its possible later 1680 identity remains the separate chronological test. This profile was created from the draft in this folder.
 
 Recorded in `research/Glasgow-3910/1624_Scotland_Quothquan_James_Glasgow.md`, listed as done in `surname-research/clusters/README.md`; carried into this file on 7 October 2026.
 
@@ -53,7 +69,7 @@ The earlier sweep reports **James Glasgow, weaver at Cuthquone/Quothquan**, amon
 
 ## Earlier Quothquan Glasgow group — 15 October 2026
 
-The Carnwath court book places John Glesquho among Quothquan tenants on 15 March [1525/26] and Thomas Gleschow there on 7 February 1527/28. John (also “of Glasgw”) is expressly an Upper Quothquan tenant in the 6 February 1531/32 forfeiture proceedings and reappears in the October 1532 malt case. Dickinson, *Court Book of the Barony of Carnwath 1523–1542* (1937), printed pp.35–36,64–65,136–139,142–144 and Appendix B pp.cxix–cxxii ([NLS scan, PDF165](https://deriv.nls.uk/dcn23/1271/7974/127179749.23.pdf#page=165)). Printed passages and date schedule visually checked; original manuscript uninspected.
+The Carnwath court book places John Glesquho among Quothquan tenants on 15 March [1525/26] and [Thomas Gleschow](/people/glasgow-4528.html) there on 7 February 1527/28. John (also “of Glasgw”) is expressly an Upper Quothquan tenant in the 6 February 1531/32 forfeiture proceedings and reappears in the October 1532 malt case. Dickinson, *Court Book of the Barony of Carnwath 1523–1542* (1937), printed pp.35–36,64–65,136–139,142–144 and Appendix B pp.cxix–cxxii ([NLS scan, PDF165](https://deriv.nls.uk/dcn23/1271/7974/127179749.23.pdf#page=165)). Printed passages and date schedule visually checked; original manuscript uninspected.
 
 This establishes a much earlier local surname cluster and a plausible ancestral family to investigate for James the weaver. It does not name James’s father or connect the missing generations. John and Thomas’s relationship to one another is likewise open. See the [consolidated Carnwath biographies and existing-profile comparisons](/research/subjects/carnwath-1524-1532/). Follow tenancy succession and named kin before choosing a paternal edge; no connectivity or certainty upgrade is recorded.
 
@@ -88,9 +104,9 @@ James Glasgow-3332 remains a surviving cross-profile identity alternative for th
 
 ## Original Lanark testament — 30 November 2026
 
-The original testament places James’s death in July 1623. His latterwill appoints his eldest son and wife, with the goods to pass to his three sons after his wife’s lifetime use. The confirmation names Margaret Threipland as his widow and names a Glasgow son; the son’s forename is still tentative. The two manuscript accounts supply no proof that James was Helen’s father.
+The original testament places James’s death in July 1623. His latterwill appoints his eldest son and wife, with the goods to pass to his two sons after his wife’s lifetime use. The confirmation names Margaret Threipland as his widow and names a Glasgow son; the son’s forename is still tentative. The two manuscript accounts supply no proof that James was Helen’s father.
 
-Margaret’s own testament was indexed on 27 October 1626. Its original is the most useful next test for identifying her three stepsons or sons and clarifying the reading of the executor’s name.
+Margaret’s own testament, confirmed on 27 October 1626, names both sons. William renounced the appointment and John served alone.
 
 NRS, Lanark Commissary Court, CC14/5/2, images 737–738, confirmed 26 July 1624. [Scotland’s People wills and testaments](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills) · [Transcription](/research/transcriptions/james-quothquan-1624/).
 
@@ -102,6 +118,6 @@ NRS, Lanark Commissary Court, CC14/5/2, images 737–738, confirmed 26 July 1624
 
 ## Margaret Threipland’s original testament — 30 November 2026
 
-Margaret’s will explicitly names John and William Glasgow as her sons and confirms the abbreviated John in James’s confirmation. John is still only a candidate for the 1650 Quothquan testator. William’s father and later identity are not explicitly stated. The four-pound gift to Thomas Wauche, son of Robert Wauche, is worth comparing with James’s account of a possible son-in-law Robert Wauch and a marriage portion. [Testament, CC14/5/2 images 930–931](/research/transcriptions/margaret-threipland-1626/).
+Margaret’s will explicitly names John and William Glasgow as her sons and supports the reading John in James’s confirmation. John is still only a candidate for the 1650 Quothquan testator. William’s father and later identity are not explicitly stated. The four-pound gift to Thomas Wauche, son of Robert Wauche, is worth comparing with James’s account of a possible son-in-law Robert Wauch and a marriage portion. [Testament, CC14/5/2 images 930–931](/research/transcriptions/margaret-threipland-1626/).
 
 Margaret’s named son is now represented by [Glasgow-4456](https://www.wikitree.com/wiki/Glasgow-4456). His birth is estimated before 1613 from his personal appearance in October 1626, subject to the assumption that he was at least fourteen. The Biggar weaver and the 1673 Quothquan testator remain comparisons. [William’s account](/research/subjects/lanark-testament-households-1624-1628/#william-glasgow-1626).

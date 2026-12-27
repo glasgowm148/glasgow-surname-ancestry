@@ -1,11 +1,19 @@
 # Findings: [Archibald Glasgow (Glasgow-1097), born about 1525, Glasgow, Lanarkshire, Scotland](https://www.wikitree.com/wiki/Glasgow-1097)
 
-Last updated: 2026-10-17
+Last updated: 26 December 2026
 
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
 ## Current conclusion
+
+**27 December 2026.** A 1533 deed places the late Hugh Beytht between Thomas Bargylle and St Roch. Elizabeth Beitht sold property with those same boundaries to Archibald Glasgow and Isobell Neulands in 1551. A different entry places the late John Beytht’s tenement west of Hugh’s. The rental also associates a John Beith with the St Roch boundary. The deeds establish purchase, leave Elizabeth’s descent open and give no kinship for Robert Glasgow, a witness. [R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, IV, 1140, p. 56](https://archive.org/details/abstractsprotoc08robegoog/page/n68/mode/1up) · [R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, IV, 1161, p. 62](https://archive.org/details/abstractsprotoc08robegoog/page/n74/mode/1up) · [R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, IV, 1221, pp. 81–82](https://archive.org/details/abstractsprotoc08robegoog/page/n94/mode/1up) · [R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, I, 84, p. 31](https://archive.org/details/abstractsprotoc07robegoog/page/n59/mode/1up) · [Liber Collegii Nostre Domine, p. 32, St Roch](https://archive.org/details/libercollegiino00annegoog/page/n137/mode/1up)
+
+In 1535 a separate twelve-shilling rent came from the late Walter Luff’s tenement, with St Roch south and Archibald Hertbertson north. On the Briggait, St Roch lay east of the property later bought by Archibald Glasgow. These are two different boundaries. [Robert’s land](/people/glasgow-1096.html) is a separate comparison. [R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, II, 401–403, pp. 41–42](https://archive.org/details/abstractsprotoc08scogoog/page/n59/mode/1up) · [R. Renwick, ed., Abstracts of Protocols of the Town Clerks of Glasgow, VI, 1903–04, p. 107](https://archive.org/details/abstractsprotoc01renwgoog/page/n123/mode/1up)
+
+[Full comparison](../ancestry-connections/briggait-walkergait-2026-12-27.md) · [Biography draft](briggait-walkergait-2026-12-27.wiki)
+
+**26 December 2026.** The adjoining owners in 1532–33 explain the Bargylle and St Roche boundaries around the 1551 purchase. Later descriptions place [John](/people/glasgow-1093.html) and [Robert](/people/glasgow-1096.html) in the same small neighbourhood. No deed reviewed here explains how John acquired his interest.
 
 **Individual father review, 17 October 2026:** [William Glasgow](https://www.wikitree.com/wiki/Glasgow-1098) remains the **probable father, 68% subjective confidence**. This evaluates the combined evidence and surviving identity/generation alternatives; it is not a measured frequency or a new record discovery. The existing uncertain WikiTree parent flag and family topology are unchanged. The exact estimate applies to this father–child pair only.
 
@@ -131,3 +139,11 @@ One paternal and one maternal working choice are replaced, affecting a child sid
 [Accepted illustrated testament reading](/research/transcriptions/andrew-1598/). Sources: [Andrew Glasgow testament, NRS CC8/8/32, images 123–124, made 6 February 1597/8 and confirmed 10 July 1598; accepted selected family-clause reading reviewed 27 September 2026, reused here](https://www.scotlandspeople.gov.uk/search-records/legal-records/wills); [Grant, Edinburgh apprentices, printed p.71: James, son of Robert, Wester Duddingston association, 16 June 1641; existing reviewed reading](https://archive.org/details/scottishrecordso28scotuoft/page/71/mode/2up); [Robert Glasgow of Duddingston: 17 January 1647 burial and the separate probable father assessment for James the weaver; existing source account](https://www.wikitree.com/wiki/Glasgow-1156).
 
 [Full parent comparison, retained alternatives and publication repairs](/branches/research-calder-testament-household/#duddingston-corsoun-parents).
+
+## The boundaries before and after the 1551 purchase — 26 December 2026
+
+The [22 October 1532 deed, IV, p. 56, no. 1140](https://archive.org/details/abstractsprotoc08robegoog/page/n68/mode/1up) places the former property of John Gwd, conveyed to Thomas Bargylle and Janet Dunlop, between the late John Oliphant on the west and late Hugh Beyth on the east. The [5 May 1533 annualrent, IV, p. 62, no. 1161](https://archive.org/details/abstractsprotoc08robegoog/page/n74/mode/1up) places the late Hugh’s property between Thomas Bargylle on the west and the chaplainry of St Roche on the east. This explains the boundaries on each side of the 1551 property. It supplies no transfer from Beyth to Archibald.
+
+An important control is [12 February 1572/73, VI, p. 107, nos. 1903–1904](https://archive.org/details/abstractsprotoc01renwgoog/page/n123/mode/1up). The two transactions refer to the same John Glasgow west and Andrew Dunlop north. On the south, one description names Anderson, Snodgers and Patersoun and the next uses the former St Roche chaplainry. The first prints Margaret Rolland, the second Margaret Rowand. The adjoining descriptions show why different names need not imply that land had moved. They cannot be used to identify every St Roche plot.
+
+In [1583, VIII, pp. 90](https://archive.org/details/abstractsprotoc00scogoog/page/n114/mode/1up) [and 91, no. 2509](https://archive.org/details/abstractsprotoc00scogoog/page/n115/mode/1up), Allan Grenleis held a frontage with the late Patrick Patersoun west and ground formerly of Robert Glasgow north. A [1588 booth, X, p. 26, no. 3096](https://archive.org/details/abstractsprotoc04scogoog/page/n46/mode/1up) had Grenleis west and James Clerk north. This is consistent with several adjoining frontages. Compare the [1565–1600 Briggate boundary sequence](/people/glasgow-3522.html). The record needed for kinship is a conveyance or service stating how the ground passed between Archibald and John.

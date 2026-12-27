@@ -1,8 +1,10 @@
 # Findings: [Jesse Martin Glasgow (Glasgow-2772)](https://www.wikitree.com/wiki/Glasgow-2772)
 
-Last updated: 2026-10-07
+Last updated: 2026-12-13
 
 ## Current conclusion
+
+**13 December 2026.** In [*Valley Leaves*, September 1977, printed p. 48, query 415, PDF p. 52](https://huntsvillehistorycollection.org/hhc/vl/docs/Valley_Leaves_v12n01_Sept_1977.pdf?a=vl#page=52), a researcher asked for the family of [Robert Glasco](/people/glasgow-2769.html) and suggested Jesse Martin as his son. The question documents the origin of one family claim. It gives no document naming Jesse’s father, so the assessment is unchanged.
 
 Current father assessment (22 October 2026): **67% (probable)** for [Glasgow-2769](https://www.wikitree.com/wiki/Glasgow-2769). Selected father-profile identity and paternal relationship; maternal identity is separate. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 

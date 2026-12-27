@@ -62,6 +62,55 @@ class T(unittest.TestCase):
         (self.t / "data/people-index.json").write_text(json.dumps(self.rows))
         return load_public_nodes(self.t, {"Example"})
 
+    def child_context(self):
+        def link(ident, role, claim, attached):
+            return dict(id=ident, relationship=role, assertion_id=claim, status="strongly_supported",
+                        lifecycle="current", display="current", current=True, publication_status="approved",
+                        source_ids=["census"], attachment_status="attached" if attached else "proposed",
+                        working_selection=not attached, allow_new_relationship=True)
+        self.add("Example-1", 1840, gender="Female", extra={"relationships": {
+            "children": [link("Other-2", "child", "claim-m", False)]}})
+        self.add("Other-1", 1838, s="Other", extra={"relationships": {
+            "children": [link("Other-2", "child", "claim-f", True)]}})
+        self.add("Other-2", 1873, s="Other", extra={"relationships": {"parents": [
+            link("Example-1", "mother", "claim-m", False), link("Other-1", "father", "claim-f", True)]}})
+        for row in self.rows:
+            row["html_url"] = "/people/" + row["id"].lower() + ".html"
+
+    def test_reviewed_child_supplies_family_context_only(self):
+        self.child_context()
+        nodes, edges, quality = self.finish()
+        self.assertEqual({"Example-1", "Other-2"}, set(nodes))
+        self.assertFalse(nodes["Other-2"]["cohort_member"])
+        self.assertEqual("/people/other-2.html", nodes["Other-2"]["url"])
+        self.assertEqual(1873, nodes["Other-2"]["birth_year"])
+        self.assertEqual([], edges)
+        self.assertEqual([], quality["outside_cohort_fathers"])
+        for cutoff in (1850, 1900):
+            self.assertEqual(["Example-1"], summarize(nodes, edges, cutoff)["cohort_ids"])
+
+    def test_child_context_requires_matching_approved_public_family(self):
+        self.child_context()
+        for name, change in (
+                ("other-2", lambda d: d.update(likely_living=True)),
+                ("other-1", lambda d: d.update(private=True)),
+                ("example-1", lambda d: d["relationships"]["children"][0].update(assertion_id="stale")),
+                ("other-1", lambda d: d["relationships"]["children"].clear()),
+                ("other-2", lambda d: d["relationships"]["parents"][0].update(working_selection=False)),
+                ("other-2", lambda d: d["relationships"]["parents"][1].update(display="alternative")),
+                ("other-2", lambda d: d["relationships"]["parents"][0].update(source_ids=[])),
+                ("other-2", lambda d: d["relationships"]["parents"][1].update(withheld=True)),
+                ("other-2", lambda d: d["relationships"]["parents"].append({"relationship": "father"})),
+                ("other-2", lambda d: d["vitals"]["birth"].update(date="2005"))):
+            path = self.t / "people" / (name + ".json")
+            original = path.read_text()
+            data = json.loads(original)
+            change(data)
+            path.write_text(json.dumps(data))
+            with self.subTest(account=name, change=change):
+                self.assertNotIn("Other-2", self.finish()[0])
+            path.write_text(original)
+
     def test_year_and_dated(self):
         self.assertEqual(_year("c. 1500"), 1500)
         self.assertEqual(_year("before 1500"), 1500)
@@ -118,6 +167,7 @@ class T(unittest.TestCase):
         self.pending_documentary_account()
         nodes, edges, quality = self.finish()
         self.assertEqual(len(nodes), 3)
+        self.assertEqual(nodes['record-parent']['birth_surnames'], ['Example'])
         self.assertFalse(nodes['record-parent']['cohort_member'])
         self.assertIsNone(nodes['record-parent']['birth_year'])
         self.assertEqual(nodes['record-parent']['year'], 1620)

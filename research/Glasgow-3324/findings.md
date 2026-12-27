@@ -3,9 +3,11 @@
 Record every useful result and negative search here as it is found.
 Do not treat an unsourced tree or naming pattern as proof.
 
-Last updated: 2026-10-06
+Last updated: 2026-12-12
 
 ## Current conclusion
+
+**12 December 2026.** The farmer who leased the south-side holding in 1804 transferred it to John Carley in 1810. The 1824 renewal concerns the north side. The widow’s route to that property remains unknown.
 
 Current father assessment (22 October 2026): **76% (probable)** for [Glasgow-1509](https://www.wikitree.com/wiki/Glasgow-1509). Probable 76%; chronology and family reconstruction, without claiming a literal parent record. This scoped assessment supersedes earlier grades for this parent pair; other identity questions remain as qualified below.
 
@@ -29,7 +31,19 @@ An 1824 renewal of a Larne lease first made to William and Hugh Glasgow in 1736
 names the new tenant as Elizabeth Glasgow, widow of Larne. She is a strong
 candidate for this William's reported wife, but the catalogue does not name her
 late husband. Read together with William's surviving 1815 will, the renewal is a
-specific route to proving or rejecting the proposed descent from Hugh-1503.
+specific route to proving or rejecting the proposed descent from [Hugh](../Glasgow-1499/findings.md).
+
+## How the two sides of New Street differ
+
+**12 December 2026.** The [1804 lease from Jane and Alexander Holmes](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS54-QTH5) and [1810 transfer from William Glasgow to John Carley](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-QS6S-C) both describe a south-side tenement between George Hill on the east and a lane to the shore on the west. Both call William a farmer of Larne. George III, the Prince of Wales and the Duke of York measured the term. Those names cannot identify William’s relatives.
+
+Alexander Richey and James Glasgow witnessed the 1810 transaction. Compare Alexander Ritchey in the [1802 notice for the late ropemaker](../Glasgow-1509/findings.md). This may be the same man handling business for both families. It gives no relationship. James the witness was living eight years after the notice.
+
+The [two adjoining memorials 446343 and 446344](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-MQN9-5) concern William Glasgow, gentleman. In December 1811 he acquired several interests including two formerly held by William Burns. He transferred the Burns properties to John Poole on 6 June 1812. The titles differ from the Holmes lease. Identifying farmer, gentleman and the William of the monument as one man requires more evidence.
+
+The [registered copy of the joint lease, memorial 63221](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-FXR2) dates the grant to [William](../Glasgow-1505/findings.md) and [Hugh](../Glasgow-1499/findings.md) to **10 March 1736** as written. It was registered on 10 April 1738. The two houses were on the north side of the street in Newtown of Larne. Robert Wilson, a Larne merchant, was a witness. Neither John nor a relationship to the Wilson families at Ballyeaston or Inishrush is stated.
+
+PRONI D300/2/1/100/3A gives the same date. The description of D2977/3A/4/81/72A gives 10 March 1757 but includes a 1751 endorsement. The matching parties, rent and property, and the earlier registered copy, favour a single grant in 1736. The 1824 renewal to Elizabeth Glasgow, widow, supplies no husband’s name in the catalogue description.
 
 ## Archive access status
 
@@ -46,7 +60,7 @@ New evidence reviewed 4 October 2026: Inspected April–December 1792 Northern S
 | Source | Finding | Assessment |
 | --- | --- | --- |
 | PRONI `D300/1/5/49` | Grant of probate and copy will of William Glasgow of Larne; will dated 6 December 1815. | Surviving original/official copy and priority relationship source; clauses not yet transcribed. |
-| Registry of Deeds memorial 417496, vol. 607, p. 541, deed 28 November 1804, registered 26 April 1809; [secondary abstract](https://holmes-history.com/antrim/) | Jane and Alexander Holmes leased William Glasgow of Larne, farmer, a south-side New Street tenement. | Direct occupation/residence in derivative abstract; no kinship and same-name risk remains. |
+| Registry of Deeds memorial 417496, vol. 607, p. 541, deed 28 November 1804, [registered copy, image 286](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS54-QTH5) and [secondary abstract](https://holmes-history.com/antrim/) | Jane and Alexander Holmes leased William Glasgow of Larne, farmer, a south-side New Street tenement. | The registered copy gives residence and trade. A namesake is possible. |
 | [Archived Kilwaughter chronology](https://web.archive.org/web/20101124184247id_/http://lifesweaving.com/Glasgow/Kilwaughter/Timeline.html) | Reports William born 1763 in the James Glasgow/Janet Shutter household. | Derivative household claim; inspect PRONI `MIC/1B/6` and St Cedma stone. |
 | [Bigger and Hughes, Larne Parish Churchyard inscriptions](https://archive.org/stream/ulsterjournalofa06ulstiala/ulsterjournalofa06ulstiala_djvu.txt), *Ulster Journal of Archaeology* 6 (1900), p. 47 | Jane Shutter Glasgow, daughter of William, died 21 April 1799 aged nine months; William died 5 October 1816 aged 53; his wife Elizabeth died 17 September 1832 aged 60; daughters Eliza and Mary died in 1839 and 1844. | Direct published monument transcription proving William, wife Elizabeth and the three daughters. It strongly supports, but does not independently prove, William's proposed Shutter ancestry. |
 | PRONI `D300/2/1/100/69` and `D2977/3A/4/81/72B`, 9 August 1824 | Renewal to Elizabeth Glasgow, widow of Larne, of the lease first granted to William and Hugh Glasgow in 1736. | Strong widow/property-succession candidate; not yet a proved identification with William-3324's wife. |
@@ -96,7 +110,7 @@ Read Jane Stewart’s administration and the earlier mortgage recited in 548257.
 
 The earliest newly inspected notice is [Northern Star, 21 April 1792, p.1](https://www.newspapers.com/image/72014483/), dated Belfast 18 April: William Glasgow is master of the brig William for Rotterdam and back to Belfast, with freight enquiries to Narcissus Batt. Four inspected copies run through 5 May. Two December copies corroborate the Bordeaux service; three January 1796 notices name Captain Glasgow on an arrival from Petersburg, without a forename. These give an occupation and voyages, not a Larne household or kinship. The [complete source account and HOLD draft](/research/subjects/william-glasgow-irish-newspapers/#captain-william) retains all original links. No family attachment changes.
 
-## Current conclusion — Larne passenger newspaper report, 5 October 2026
+## Larne passenger newspaper report, 5 October 2026
 
 Uncertain 1763 Larne birth and 1816 death permit 1788. Prior research compares this profile with the independently named 1792 William master; neither the Ann notices nor that later role identifies the 1788 captain. One or more surname-only shipmasters, with the two passenger reports clearly one reprinted notice. The January inward and February clearance entries are compatible but unproved continuity. Glasgow-3324, Glasgow-2474 and Glasgow-4124 remain possible comparisons; no forename or family identity is established. No family or life-date change follows.
 
@@ -112,7 +126,7 @@ The brig Ann is listed cleared out with Glasgow as master and Georgetown as dest
 
 Inspect brig Ann ownership, port entry/clearance, passenger and shipping registers around 1788; seek the captain’s forename and signatures before linking him to the Larne family or another master.
 
-## Current conclusion — additional newspaper originals, 5 October 2026
+## additional newspaper originals, 5 October 2026
 
 William Glasgow, Falmouth master, 1787: Name and adult maritime chronology fit; Larne and the Belfast brig William are not stated in this Falmouth record. The named master is a documented subject. Glasgow-3324, the Larne maritime candidate, is possible by name, age and occupation only. No record here links him to Larne, the Belfast brig William, the Ann or a family. Do not combine those masters solely by name. No family or life-date change follows.
 
@@ -124,7 +138,7 @@ William Glasgow is named as master of the Falmouth, from Baltimore, in an Amster
 
 Find Falmouth registers, voyage clearances and Amsterdam entry records naming age, home port or owners; test continuity with the independently named 1792 Belfast master.
 
-## Current conclusion — additional 1792 shipping originals, 5 October 2026
+## additional 1792 shipping originals, 5 October 2026
 
 These notices name the vessel William and Captain Glasgow; no captain forename is stated in them. Independently inspected 1792 sailing advertisements explicitly name Wm./William Glasgow as master of the same brig, supporting probable continuity. Vessel names and voyage ports do not establish personal residence or kinship. Long-s typography is normalized to s. The Falmouth master William Glasgow in a 1787 Amsterdam entry is another compatible name/occupation record, without a voyage or identity bridge.
 
@@ -146,7 +160,7 @@ James Hamill advertises French apples, almonds and other goods arrived per the W
 
 Hugh and John Henderson advertise prunes, French plums, almonds and other goods arrived per the William, Captain Glasgow, from Bordeaux; notice dated 5 December 1792. [Northern Star, 1792-12-15, p.1](https://www.newspapers.com/image/72017937/)
 
-## Current conclusion — additional 1792–1793 newspaper originals, 5 October 2026
+## additional 1792–1793 newspaper originals, 5 October 2026
 
 Hugh and John Henderson advertise prunes, French plums, almonds and other goods arrived per the William, Captain Glasgow, from Bordeaux; notice dated 5 December 1792. Repeated Henderson advertisement dated 5 December 1792. The William is the vessel; this notice supplies only Captain Glasgow’s surname. Continuity with the separately named 1792 master is probable, not proved. The later issue date does not date another arrival. [Northern Star, 1792-12-19, p.1](https://www.newspapers.com/image/72018049/), [Northern Star, 1792-12-22, p.1](https://www.newspapers.com/image/72018143/), [Northern Star, 1792-12-26, p.4](https://www.newspapers.com/image/72018327/), [Northern Star, 1793-01-02, p.1](https://www.newspapers.com/image/72018438/), [Northern Star, 1793-01-05, p.1](https://www.newspapers.com/image/72018546/), [Northern Star, 1793-01-09, p.1](https://www.newspapers.com/image/72018636/)
 
@@ -156,7 +170,7 @@ Shipping intelligence names William Glasgow as master of the Jean, from Belfast,
 
 A shipping list names Jean, William Glasgow, ditto, where the preceding entry establishes ditto as master. Explicit personal name and master role; Jean remains a different vessel. No family, personal residence, age or completed voyage is supplied. [Northern Star, 1793-12-12, p.3](https://www.newspapers.com/image/72023508/)
 
-## Current conclusion — 1794–1797 shipping and checked issue ranges, 5 October 2026
+## 1794–1797 shipping and checked issue ranges, 5 October 2026
 
 The possible identity with William Glasgow of Larne (Glasgow-3324) remains on HOLD. The inspected advertisements fit the occupational suggestion already attached to that profile, but do not state family or personal residence. Additional cargo and arrival notices name only Captain Glasgow; continuity with the separately named 1792 master is probable, not proved. Original Northern Star mastheads now explain four apparent advertisement-date conflicts as printed issue ranges; no new personal or family identification follows.
 
@@ -179,7 +193,7 @@ Northern Star original masthead confirms the indexed date for page 61259988 as t
 Northern Star original masthead confirms the indexed date for page 61256880 as the start of its printed issue range. Original page-1 masthead reads: No. 420. From Thursday, January 7, to Monday, January 11, 1796. The indexed issue date is the beginning of that printed range; the later advertisement date lies within it. Preserve the printed range without inferring a separate issue day. [Northern Star original masthead, 1796-01-07](https://www.newspapers.com/image/61256863/)
 
 <!-- nir-2026-10-06-ireland-1800-1829+ireland-1830-1839+ireland-1840-1849+ireland-1850-on+ireland-to-1799+us-to-1784 -->
-## Current conclusion — newspaper identity review, 6 October 2026
+## newspaper identity review, 6 October 2026
 
 - [Northern Star, 1792-01-18, p.4](https://www.newspapers.com/image/72012833/): Captain Glasgow (forename not printed) (master of the vessel William (Rotterdam cargo)) — **possible** match. Captain surname only; William is the vessel. Continuity with the separately named master Wm. Glasgow of the Belfast brig William is probable (same brig, Belfast base, same trades). Profile assignment: Glasgow-3324 is possible only, as argued in group 72014483. Sources: [Northern Star 21 Apr-5 May 1792, William Glasgow master of brig William (image 72014483)](https://www.newspapers.com/image/72014483/)
 - [Northern Star, 1792-03-10, p.3](https://www.newspapers.com/image/72013663/): Captain Glasgow (forename not printed) (master of the vessel William) — **possible** match. Captain surname only; William is the vessel. Continuity with the separately named master Wm. Glasgow of the Belfast brig William is probable (same brig, Belfast base, same trades). Profile assignment: Glasgow-3324 is possible only, as argued in group 72014483. Sources: [Northern Star 21 Apr-5 May 1792, William Glasgow master of brig William (image 72014483)](https://www.newspapers.com/image/72014483/)
@@ -208,7 +222,7 @@ Northern Star original masthead confirms the indexed date for page 61256880 as t
 - [The Northern Star, 1796-10-14, p.3](https://www.newspapers.com/image/61259988/): Captain Glasgow (forename unknown) (master of the vessel William) — **possible** match. Captain surname only; William is the vessel. Continuity with the separately named master Wm. Glasgow of the Belfast brig William is probable (same brig, Belfast base, same trades). Profile assignment: Glasgow-3324 is possible only, as argued in group 72014483. Sources: [Northern Star 21 Apr-5 May 1792, William Glasgow master of brig William (image 72014483)](https://www.newspapers.com/image/72014483/)
 
 <!-- nir-2026-10-06-scotland-misc+us-1785-1799 -->
-## Current conclusion — newspaper identity review, 6 October 2026
+## newspaper identity review, 6 October 2026
 
 - [Poulson’s American Daily Advertiser, 1788-05-06, p.3](https://www.newspapers.com/image/1034014372/): William Glasgow (master of the Falmouth, from Baltimore, arrived Amsterdam 1787) — **possible** match. The entry gives the forename, the vessel (Falmouth), its origin (Baltimore) and the destination (Amsterdam), with no residence or kin. Glasgow-3324 (William, Larne, c.1763–1816) would have been about 24. A Wm. Glasgow commanded the Belfast brig William on European voyages (Rotterdam, Oporto, Bordeaux) in 1792–1799, according to his local findings, but that captain is not proved to be him, and nothing links either to a Baltimore vessel. The other William profiles of suitable age are Scottish or Irish baptisms with no seafaring record (Glasgow-1430, 1231, 1223, 1124, 1320, 1385, 2915, 3326, 4139). Glasgow-357 (William, 1757–1805, Currituck, North Carolina) is an American namesake, with no maritime or Baltimore link. Possible only.
 
@@ -260,3 +274,9 @@ Next useful test: Read the original baptism or will used for this family.
 This is a first numerical review of an existing father, not a new attachment or newly inspected original. The previous grade and its basis remain in the structured assessment history.
 
 Held source basis: [1763 – Birth of William Glasgow (1763 – 1816, wife Elizabeth). Infant daughter, Jane Shutter Glasgow, 1798-1799, indicates this William is son of James Glasgow b. 1737. Wife of William = Eliza? They are buried in St. Cedma's.](https://www.wikitree.com/wiki/Glasgow-3324)
+
+### Named executors in the original 1816 probate register, 13 December 2026
+
+[National Archives of Ireland probate register, film 007246596, image 718](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246596_00718&c19=true), no. 1325, lists William Glasgow of Larne, £1,500, will, executors Charles Dawson Stewart and Alexander Holmes. The grant reads 21 December 1816, not 1783; December follows the previous dated line and 1817 begins afterward. Original register inspected signed out, not the will itself. This matches the separately catalogued copy dated 6 December 1815 and grant D300/1/5/49. The executors make a documented Stewart and Holmes association, but the register gives no relatives or beneficiaries. Do not identify Charles as a relative of Elizabeth or Jane Stewart without another record. Published the source and names on the Mark-managed live profile; reopened and verified, no changes to vitals, parentage or spouses.
+
+[Original title card, DGS frame 645](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246596_00645&c19=true), identifies the series as Connor, *Index to Wills and Administrations*, vol. 4B. [Frame 644](https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=007246596_00644&c19=true) gives R.B. 878. Both title images inspected; the surviving record cited above is the original **index**, not an image of the will or grant. Added the exact volume title and film 100913 to the live citation and verified the reopened page.

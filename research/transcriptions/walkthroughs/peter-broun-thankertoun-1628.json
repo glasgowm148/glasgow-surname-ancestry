@@ -1,6 +1,6 @@
 {
   "id": "peter-broun-thankertoun-1628",
-  "intro": "Peter Broun named his wife as sole executrix and referred to his children collectively. His inventory named John Broun in Biggar as a witness.",
+  "intro": "Peter Broun appointed his wife Bessie [Lepar?] sole executrix. He directed payment of debts and left a gift to William [Bo…]’s children. John Broun of Biggar witnessed the inventory.",
   "evidence_basis": "original",
   "steps": [
     {
@@ -9,11 +9,49 @@
       "page_label": "Register image 3",
       "image": "/assets/research/testament-crops/peter-broun-thankertoun-1628-clause.jpg",
       "alt": "Peter Broun’s Biggar and Thankertoun witnesses",
-      "original": "Johne Broun in Bigger, Williame Bell in Thankertoun",
-      "reading": "John Broun in Biggar and William Bell in Thankertoun witnessed the account.",
-      "explanation": "Peter Broun named his wife as sole executrix and referred to his children collectively. His inventory named John Broun in Biggar as a witness.",
+      "original": "Johne Broun in Bigger, Williame [B…] in Thankertoun",
+      "reading": "John Broun of Biggar and William [B…] of Thankertoun witnessed the account.",
+      "explanation": "The crop shows the witnesses on image 3. The later will and court act on image 4 give the family evidence. Peter Broun appointed his wife Bessie [Lepar?] sole executrix. He directed payment of debts and left a gift to William [Bo…]’s children. John Broun of Biggar witnessed the inventory.",
       "does_not_prove": "The clause gives the stated role or place. The wider family comparisons remain unresolved.",
-      "proves": "The opening names John Broun in Biggar and William Bell in Thankerton as witnesses."
+      "proves": "The witnesses place Peter in contact with John Broun of Biggar."
     }
-  ]
+  ],
+  "people": [
+    {
+      "name": "Peter Broun",
+      "role": "Testator in Thankertoun",
+      "status": "explicit",
+      "evidence_step": "identifying-clause"
+    },
+    {
+      "name": "Bessie [Lepar?]",
+      "role": "Wife and sole executrix, image 4",
+      "status": "explicit",
+      "evidence_step": "identifying-clause"
+    },
+    {
+      "name": "John Broun",
+      "role": "Biggar witness",
+      "status": "explicit",
+      "evidence_step": "identifying-clause"
+    },
+    {
+      "name": "William [B…]",
+      "role": "Witness and surety",
+      "status": "explicit",
+      "evidence_step": "identifying-clause"
+    }
+  ],
+  "card_kin": {
+    "spouse": [
+      {
+        "name": "Bessie [Lepar?]",
+        "relationship": "wife and sole executrix, image 4",
+        "status": "explicit",
+        "evidence_step": "identifying-clause"
+      }
+    ],
+    "children": [],
+    "other_kin": []
+  }
 }

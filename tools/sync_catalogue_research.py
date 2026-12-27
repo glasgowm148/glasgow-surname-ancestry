@@ -370,6 +370,8 @@ def update_data(update):
         "draft_wikitext": draft,
         "manual_update": bool(update.get("manual_update")),
         "pending": bool(update.get("pending", True)),
+        **({"requires_draft_reconciliation": True}
+           if update.get("requires_draft_reconciliation") else {}),
         **({"comparison_withheld": True, "public_addition_wikitext": update["public_addition_wikitext"]}
            if update.get("comparison_withheld") else {}),
         **({key: update[key] for key in ("new_profile", "action", "assessment", "profile_url")
@@ -398,6 +400,9 @@ def completed_comparisons(evidence, queue_payload, policy=None):
         if not current:
             continue
         spec = entries.get(profile_id) or {}
+        if spec.get("private_comparison"):
+            # Closing a review does not clear the restriction on the full text.
+            continue
         revision = capture.get("last_updated") or ""
         try:
             revision = catalogue._format_profile_timestamp(revision)
@@ -430,11 +435,42 @@ def plain(node):
     return " ".join(node.get_text(" ", strip=True).split())
 
 
-def discrepancies(dossier, soup, findings, update, row, links, comparison=None):
+def reconciliation_panel_issues(panel, display):
+    """A held replacement has a warning and a live link, never an editable draft."""
+    link = panel.select_one("a[href]")
+    if (panel.select_one("textarea, #profile-update-draft, #profile-update-current")
+            or " ".join(display["summary"].split()) not in plain(panel)
+            or not link or link["href"] != display["profile_url"]):
+        return ["draft reconciliation notice"]
+    return []
+
+
+def maintained_vitals(root, web):
+    """Include approved revisions and withdrawals, leaving other reviews alone."""
+    path = root / "research/vital_assessments.json"
+    if not path.is_file():
+        return None
+    registry = web / "assets/research/assessments.json"
+    public = read_json(registry) if registry.is_file() else {}
+    managed = set(public.get("maintained_assessment_ids", []))
+    by_subject = {}
+    for review in read_json(path)["assessments"]:
+        managed.add(review["id"])
+        if review.get("status") == "approved":
+            by_subject.setdefault(review["subject"].casefold(), {})[review["id"]] = review
+    return managed, by_subject
+
+
+def discrepancies(dossier, soup, findings, update, row, links, comparison=None, *, vitals=None):
     issues = []
     new_layout = bool(soup.select_one(".person-dossier-readable"))
     if dossier.get("research_findings", []) != findings:
         issues.append("findings data")
+    if vitals is not None:
+        managed, by_subject = vitals
+        published = {r["id"]: r for r in dossier.get("research_assessments", []) if r.get("id") in managed}
+        if published != by_subject.get(dossier["id"].casefold(), {}):
+            issues.append("vital assessment")
     if new_layout:
         # The shared presentation reads the refreshed dossier model and keeps
         # the full finding text in Archive and tools; the old per-category
@@ -448,6 +484,8 @@ def discrepancies(dossier, soup, findings, update, row, links, comparison=None):
         panel = soup.select_one("#wikitree-update")
         if bool(panel) != bool(display):
             issues.append("update panel")
+        elif display and display.get("requires_draft_reconciliation"):
+            issues.extend(reconciliation_panel_issues(panel, display))
         elif display:
             expected_draft = display.get("proposed_wikitext") or display.get("draft_wikitext") or ""
             draft = panel.select_one("#profile-update-draft")
@@ -489,6 +527,8 @@ def discrepancies(dossier, soup, findings, update, row, links, comparison=None):
     display = update or comparison
     if bool(panel) != bool(display):
         issues.append("update panel")
+    elif display and display.get("requires_draft_reconciliation"):
+        issues.extend(reconciliation_panel_issues(panel, display))
     elif display:
         draft = panel.select_one("#profile-update-draft")
         summary = panel.select_one(".lede")
@@ -583,9 +623,6 @@ def refresh_catalogue_summaries(rows):
                 link["href"] = "/catalogue/?missingProfile=1&sort=birth%3Aasc#catalogue-filters"
             elif href.startswith(("?needsUpdate=", "/?needsUpdate=")):
                 link["href"] = "/catalogue/?needsUpdate=1&sort=significance%3Adesc#catalogue-filters"
-        hero = soup.select_one(".catalogue-hero .lede")
-        if hero:
-            hero.string = f"Search {len(rows):,} historical people connected with the Glasgow surname."
         for statistic in soup.select(".statistics-summary > div"):
             label = statistic.find("span")
             if label and plain(label) == "Historical people":
@@ -635,12 +672,16 @@ def _run():
         evidence, report=update_report, profile_ids=set(args.profiles) or None)
     queue_payload = read_json(catalogue.PROFILE_UPDATE_QUEUE)
     comparisons = completed_comparisons(evidence, queue_payload)
+    vitals = maintained_vitals(ROOT, WEB)
     rows = read_json(WEB / "data/catalogue-search-index.json")
     by_slug = {r["id"]: r for r in rows}
     links = {p["id"]: p.get("slug", p["id"].lower()) for p in read_json(WEB / "data/people-index.json")}
     requested = set(args.profiles) or ({p.parent.name for p in (ROOT / "research").glob("*/findings.md")} | set(updates) | set(comparisons))
     manifest_path = ROOT / "data/wikitree/research-catalogue-cases.json"
     cases = read_json(manifest_path).get("cases", {}) if manifest_path.exists() else {}
+    from tools.publish_retired_record_redirects import merged_accounts, publish_merged_findings
+    merged = merged_accounts(ROOT, WEB, by_slug) if (ROOT / 'genealogy.toml').is_file() else {}
+    archive_targets = set()
     report, missing, checked, refreshed_profiles = {}, [], 0, []
     catalogue_updates = {}
     branch_profiles = set()
@@ -654,15 +695,20 @@ def _run():
             target = WEB / "people" / (decision["profile_id"].lower() + ".html")
             if not target.exists():
                 missing.append(ident)
-            # Its findings are published on the covering profile, but a queued
-            # WikiTree update for a covered profile that has its own page must
-            # still be flagged there.
-            own_page = WEB / "people" / (links.get(ident, ident.lower()) + ".json")
-            if not (ident in updates and own_page.exists()):
+            # An existing page needs both sides of the queue transition, even
+            # when its findings are also published on the covering profile.
+            own_slug = links.get(ident, ident.lower())
+            own_page = WEB / "people" / (own_slug + ".json")
+            was_pending = by_slug.get(own_slug, {}).get("needs_wikitree_update")
+            if not own_page.exists() or (ident not in updates and not was_pending):
                 continue
         if decision.get("status") == "include_record":
             ident = decision["profile_id"]
         slug = links.get(ident, ident.lower())
+        if slug in merged:
+            archive_targets.add(merged[slug])
+            continue
+        archive_targets.add(slug)
         path = WEB / "people" / (slug + ".json")
         if not path.exists() or slug not in by_slug:
             if catalogue._load_research_findings([ident]) or ident in updates:
@@ -698,7 +744,7 @@ def _run():
             # source that has not been carried across.
             no_research_section.append(ident)
             continue
-        issues = discrepancies(dossier, soup, findings, update, by_slug[slug], links, comparison)
+        issues = discrepancies(dossier, soup, findings, update, by_slug[slug], links, comparison, vitals=vitals)
         checked += 1
         branch_profiles.add(dossier['id'])
         if not issues:
@@ -727,6 +773,14 @@ def _run():
         write_json(path, dossier)
         if not soup.select_one(".person-dossier-readable"):
             html_path.write_text(rendered, encoding="utf-8")
+        elif display_update is None:
+            stale_update_panels = soup.select("#wikitree-update")
+            if stale_update_panels:
+                # The hierarchy renderer can recover legacy comparisons from HTML.
+                # During queue sync, the current inputs decide whether one exists.
+                for panel in stale_update_panels:
+                    panel.decompose()
+                html_path.write_text(str(soup), encoding="utf-8")
         # The hierarchy pass below renders new-layout pages once from the
         # updated dossier model; legacy pages keep their direct refresh.
         refreshed_profiles.append(dossier["id"])
@@ -738,6 +792,8 @@ def _run():
         repair_person_hierarchy(refreshed_profiles)
         rows = read_json(WEB / "data/catalogue-search-index.json")
         refresh_catalogue_summaries(rows)
+    if args.write:
+        publish_merged_findings(ROOT, web=WEB, policy=policy, only=archive_targets if args.profiles else None)
     branch_changes = refresh_family_branch_parents(branch_profiles, write=args.write)
     index_exit = 0
     if args.write and not missing:

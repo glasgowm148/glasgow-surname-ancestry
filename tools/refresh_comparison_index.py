@@ -21,11 +21,18 @@ ROOT = Path(__file__).resolve().parents[1]
 def _public_dossiers(root: Path) -> dict[str, dict]:
     dossiers = {}
     for path in sorted((root / "www" / "people").glob("*.json")):
-        if path.name.endswith(".network.json"):
+        if path.name == "catalogue-atlas.json" or path.name.endswith(".network.json"):
             continue
         dossier = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(dossier, dict):
+            raise ValueError(f"Expected a public dossier object in {path}")
         if dossier.get("id") and dossier.get("catalogue_id") and dossier.get("name"):
-            dossiers[dossier["catalogue_id"]] = dossier
+            # Avoid retaining the entire site's research text and imported snapshots.
+            dossiers[dossier["catalogue_id"]] = {
+                key: dossier[key] for key in ("id", "catalogue_id", "name", "alternate_ids", "vitals",
+                                              "identity", "relationships", "evidence", "open_questions")
+                if key in dossier
+            }
     return dossiers
 
 

@@ -18,4 +18,4 @@ Next useful test: Check the partition’s full heir clause against the held imag
 
 This reviews an existing father; it adds no father attachment. The source basis and identity limits are stated above. The previous grade and its basis remain in the structured assessment history.
 
-Held source basis: [Newberry District, South Carolina, equity partition of the estate of Robert Glasgow, 1835; FamilySearch image (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSB3-K).](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSB3-K)
+Newberry District, South Carolina, equity case 36, Wright and others v. Glasgow and others. The [bill filed 25 February 1835](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSBS-K) identifies Robert Glasgow’s [children and grandchildren on image 124](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSB3-N). [Image 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSBQ-W) gives the grandchildren’s minority. The [commissioners’ valuation](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR8-XSB3-K) is a separate paper in the case.

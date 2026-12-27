@@ -3,6 +3,30 @@ const assert = require('node:assert/strict');
 const {recordMatchesScope} = require('../tools/record_search.js');
 const canonical = id => id.toLowerCase();
 
+test('ordinary searches exclude map leads while explicit map selections retain them', async () => {
+  const vm = require('node:vm');
+  const fs = require('node:fs');
+  const worker = fs.readFileSync(require.resolve('../tools/site_sources/performance/search-worker.js'), 'utf8');
+  const self = {postMessage(message) { this.last = message; }};
+  const records = [
+    {id: 'a', p: 'test-1', person: 'Anne', category: 'Baptisms', y: 1760},
+    {id: 'b', p: 'test-2', person: 'John', category: 'Profile lead', y: 1720, map_only: true},
+  ];
+  vm.runInNewContext(worker, {self, GlasgowDataVersions: {}, norm: value => String(value || '').toLowerCase(),
+                              fetchIndex: async () => records});
+  async function search(filter) {
+    await self.onmessage({data: {type: 'records', ...filter}});
+    assert.equal(self.last.error, undefined);
+    return self.last.result;
+  }
+  const results = await search({});
+  assert.deepEqual(Array.from(results.items, row => row.id), ['a']);
+  assert.deepEqual(Array.from(results.categories), ['Baptisms']);
+  assert.equal((await search({q: 'John'})).count, 0);
+  assert.deepEqual(Array.from((await search({recordIds: ['b']})).items, row => row.id), ['b']);
+  assert.equal((await search({recordIds: ['b'], from: 1800})).count, 0);
+});
+
 test('shared baptism records appear for each explicitly associated person', () => {
   const records = [
     {catalogue_id:'glasgow-3103', profile_ids:'Glasgow-3103 | Glasgow-2682 | Duffe-18 | Glasgow-4114'},

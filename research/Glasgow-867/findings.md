@@ -1,8 +1,14 @@
 # Findings: Glasgow-867
 
-Last updated: 2026-10-07
+Last updated: 2026-12-11
 
 ## Current conclusion
+
+**11 December 2026.** James G. Glasgow’s letters (scan pp. 3, 6–7) identify himself, Ann Bellingham and [Lizzie Madden](/people/record-elizabeth-glasgow-madden-lisnagaver.html) as children of John, brother of Nancy. The [1884 register, entry 31](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1884/10914/5987073.pdf) identifies Elizabeth of Lisnagaver, daughter of John Glasgow, farmer. This resolves the third child. The New York candidates are displaced. “Baladonly” remains unverified. The letters also establish that John was dead by February 1892, excluding a death in 1895.
+
+[Nancy Glasgow estate, Clinton County Surrogate’s Court](https://www.nycourts.gov/courts/4th-judicial-district/clinton-county-surrogates-court), petition § IV and family correspondence, February 1892, scans inspected 11 December 2026. [Evidence and citations](/people/glasgow-951.html#nancy-probate-connection).
+
+## Earlier evidence and assessments
 
 Reviewed 23 October 2026: **98% confident** for father [John Glasgow-4090](https://www.wikitree.com/wiki/Glasgow-4090). The father was already marked confident; this first exact rating is review coverage, not a discovery.
 
@@ -145,7 +151,7 @@ Source: [Findmypast sweep report](../Glasgow-951/findmypast-sweep-2026-10-07.md)
 <!-- repo-integration-audit-2026-10-07:L12-015 -->
 ## Recommended correction — John's death in 1885, 7 October 2026
 
-The [original civil death register](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1885/06280/4799372.pdf) (Dervock registrar's district, entry 2; group registration ID 6910472) records **John Glasgow, married farmer, who died at Lisnagaver on 24 June 1885, aged 78**. The informant was **James Glasgow, son, of Lisnagaver**. The entry was read from the register image for Glasgow-3474 (29 August 2026) and again in the Glasgow-951 searches of 23 September 2026. The irishgenealogy.ie index of Glasgow deaths in Ballymoney registration district, 1864–1910, searched on 17 September 2026, has this John (1885, aged 78) and no John Glasgow in 1895.
+The [original civil death register](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1885/06280/4799372.pdf) (Dirraw registrar's district, Ballymoney Union, p. 99, entry 2; group registration ID 6910472) records **John Glasgow, married farmer, who died at Lisnagaver on 24 June 1885, aged 78**. The informant was **James Glasgow, son, of Lisnagaver**. The entry was read from the register image for Glasgow-3474 (29 August 2026) and again in the Glasgow-951 searches of 23 September 2026. The irishgenealogy.ie index of Glasgow deaths in Ballymoney registration district, 1864–1910, searched on 17 September 2026, has this John (1885, aged 78) and no John Glasgow in 1895.
 
 This is probably the death of this John. He was a married farmer of Lisnagaver; his son James Garvin Glasgow was a farmer of Lisnagaver when he married in 1886; and the register's age, 78, is the age on the family gravestone. The gravestone transcription's "20 June 1895, aged 78" is therefore probably an error for 1885, although the stone itself has not been seen. This is an inference, graded probable: the register names no wife or parent. The 17 September 2026 live-session log reports that Glasgow-3474 was merged into this profile with the 1885 death kept, and the edit register lists that merge as done; the 21 September audit noted that it had not re-verified the identification. On this reading, statements above that John died in 1895, that he was born about 1816–17, or that the two dates remain to be resolved are superseded. A smaller age conflict remains: the register's 78 implies birth about 1806–07, the 1851 census (aged fifty) about 1800–01.
 
@@ -168,3 +174,12 @@ The probate citation is an incomplete service notice, not an adjudicated pedigre
 The percentage concerns the selected father as John Glasgow, farmer, named in the 1846 marriage of John Glasgow-867. It does not identify him with the 1796 Desertoghill flax grower, establish his Larne ancestry, identify a mother or resolve Alexander’s separate death identity. Percentages are subjective evidence assessments, not calibrated statistical probabilities.
 
 Sources: [1846 marriage](https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1846/09306/5369439.pdf), [1851 Lisnagaver household 34](http://www.census.nationalarchives.ie/reels/c19/007246523/007246523_00173.pdf), [1892 probate citation](https://www.nyshistoricnewspapers.org/?a=d&d=plts18920226-01.1.6). Held readings reused; no new original inspection. [Father’s account](/people/glasgow-4090.html).
+
+
+## 13 December 2026: civil return for Margaret at Lisnagaver
+
+The [1892 Dirraw civil death return, Ballymoney Union, p. 141 no. 218](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1892/06049/4723530.pdf), shows Margaret Glasco dying 10 January 1892 at Lisnagaver, as widow of the deceased John Glasco, with James Garvin Glasco, her son of Lisnagaver, present. Registered 18 January. The entry is crossed by a looping pen stroke; no explanatory margin note or replacement image was located, and the official index (cide-3729749, Margaret Galsco, age 73) still points to the sheet. The family gravestone transcription gives age 74; the civil return does not give her maiden name. This is independent corroboration of the family relationship and death-date evidence, not a claim that the stroke is understood. John's original 1885 civil return is Dirraw, not Dervock. James's February 1892 letter had already excluded an 1895 death for his father. Both civil sheets were read signed out. No family connection or age changed on WikiTree.
+
+### Independent valuation corroboration, 13 December 2026
+
+PRONI, Valuation Revision Books, Lisnagaver, parish of Rasharkin, County Antrim, lot 24: VAL/12/B/4/16C (1879–1888), pp. 74–75, image IRELBEL1D_VAL-12B-4-16C_M_00032, strikes John Glasgow and shows James Glasgow with a blue ’86 observation; the added Garvin is consistent with the purple ’88 note. VAL/12/B/4/16D (1889–1898), pp. 72–73, repeats James Garvin Glasgow, with a corrected middle name and an ’92 in-fee annotation. Held original images visually inspected. This supports a change in occupation before 1895, consistent with the 1885 civil death, but records neither the death day nor an explicit relationship. Neighbouring lot 25 was not a direct inheritance recorded from Alexander to Robert Elder: 16C strikes intermediate names and records Elder by the ’86 change; 16D carries him forward. The valuation gives no kinship or explanation for either succession. No live field changed.

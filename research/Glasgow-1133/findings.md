@@ -2,6 +2,8 @@
 
 ## Current conclusion
 
+**26 December 2026.** The father of [Samuel, born in Maryland in 1777](/people/glasgow-611.html), is explicitly named in Jameson’s family history. He may also be the father of [John of Madison County, Kentucky](/people/glasgow-3726.html) (55% possible). The dates assigned by the Elliott pedigree need separate evidence.
+
 Reviewed: 2026-10-17. This existing WikiTree profile is a tentative identity comparison for the source account below; no identity merge or family change is established.
 
 <!-- queue-identity-review-2026-10-17:start -->
@@ -25,3 +27,9 @@ The notice, headed 10 July 1795, reports a death in 1794 using the printed Old S
 
 This may concern [Glasgow-1133](https://www.wikitree.com/wiki/Glasgow-1133). Samuel’s estimated 1745 Virginia birth permits the London death by age. His marriage to Mary Stephenson and the American family account remain competing context; they do not establish his whereabouts in 1794.
 <!-- queue-record-integration-2026-10-17:end -->
+
+## Testing the Kentucky family against the Maryland son — 26 December 2026
+
+E. O. Jameson, [*The Jamesons in America* (1901), p. 45, no. 162](https://archive.org/details/jamesonsinameric00jame/page/45/mode/1up), identifies Margaret Jameson’s husband as a son of Samuel and Mary (Stephenson) Glasgow. The 4 September 1777 Maryland birth, wife, Virginia to Kentucky to Indiana and Iowa route, and children distinguish [the younger Samuel](/people/glasgow-611.html). This is explicit testimony from a retrospective compilation. Its death year of 1870 conflicts with the reported 24 June 1869. Retain the competing November birth account as well.
+
+The [Elliott chart](https://rlmfamily.net/wp-content/uploads/2024/10/AndrewJacksonElliottcont-of-BLR.pdf#page=1) names Samuel and Mary Stephenson above John, James and Samuel. The exact match of Mary’s reported death and the younger Samuel’s birthday may reflect copying. The [1790 Mifflin household](https://us-census.org/pub/usgenweb/census/pa/mifflin/1790/pg0101.txt) has no boy under sixteen. Compare the [Kentucky marriage and probate leads](/people/glasgow-3726.html) before identifying this father with either that census head or [the Washington County man](/people/glasgow-3175.html). The London tradesman comparison below remains a separate question.

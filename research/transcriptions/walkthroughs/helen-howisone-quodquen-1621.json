@@ -1,6 +1,6 @@
 {
   "id": "helen-howisone-quodquen-1621",
-  "intro": "Helen Howisone’s original testament names Thomas Threipland in Quodquen as her spouse and records him as sole executor.",
+  "intro": "Helen Howisone of Quothquan nominated her husband Thomas Threipland and her son John Threipland together. A gift to Agnes appears to call her Helen’s daughter.",
   "evidence_basis": "original",
   "steps": [
     {
@@ -9,11 +9,73 @@
       "page_label": "Register image 33",
       "image": "/assets/research/testament-crops/helen-howisone-quodquen-1621-clause.jpg",
       "alt": "Helen’s Quothquan household",
-      "original": "Helene Howisone, spous to Thomas Threipland in Quodquen",
+      "original": "Helene [Howisone?], spous to Thomas Threipland in Quodquen",
       "reading": "Helen Howisone was the wife of Thomas Threipland in Quothquan.",
-      "explanation": "Helen Howisone’s original testament names Thomas Threipland in Quodquen as her spouse and records him as sole executor.",
+      "explanation": "The word spous connects Helen to Thomas. Howisone is the catalogue spelling. Farther down image 33, Thomas appears to be one of the nominees. Image 35 identifies both.",
       "does_not_prove": "The clause gives the stated role or place. The wider family comparisons remain unresolved.",
       "proves": "Helen and Thomas were spouses, with the household placed in Quothquan."
+    },
+    {
+      "id": "latterwill",
+      "title": "John and Agnes in Helen’s will",
+      "page_label": "Register image 35, immediately above the Cheslie subscription",
+      "original": "[…] I nominat my said husband / and Johne threpland my sone my ex[ecutou]rs & intromett[ou]rs […] / I desyr my husband to give to agnes […] my doch[t]r […] / […] to Johne threpland my sone […]",
+      "reading": "Helen Howisone of Quothquan nominated her husband Thomas Threipland and her son John Threipland together. A gift to Agnes appears to call her Helen’s daughter.",
+      "explanation": "Read across the line break after husband. John follows the conjunction and. The phrase my sone recurs below the gift to Agnes.",
+      "proves": "Helen names John as her son twice and nominates him with Thomas.",
+      "does_not_prove": "The nomination names both men. The faint confirmation leaves their eventual division of duties uncertain. Agnes’s surname and any connection to Margaret Threipland remain open.",
+      "confidence": "High for John. The reading of daughter is probable."
     }
-  ]
+  ],
+  "people": [
+    {
+      "name": "Helen Howisone",
+      "role": "Testatrix",
+      "status": "explicit",
+      "evidence_step": "identifying-clause"
+    },
+    {
+      "name": "Thomas Threipland",
+      "role": "Husband, nominated with John on image 35",
+      "status": "explicit",
+      "evidence_step": "identifying-clause"
+    },
+    {
+      "name": "John Threipland",
+      "role": "Son and co-nominee",
+      "status": "explicit",
+      "evidence_step": "latterwill"
+    },
+    {
+      "name": "Agnes [surname uncertain]",
+      "role": "Probable daughter and legatee",
+      "status": "uncertain",
+      "evidence_step": "latterwill"
+    }
+  ],
+  "card_kin": {
+    "spouse": [
+      {
+        "name": "Thomas Threipland",
+        "relationship": "husband",
+        "status": "explicit",
+        "evidence_step": "identifying-clause"
+      }
+    ],
+    "children": [
+      {
+        "name": "John Threipland",
+        "relationship": "son and co-nominee",
+        "status": "explicit",
+        "evidence_step": "latterwill"
+      },
+      {
+        "name": "Agnes [surname uncertain]",
+        "relationship": "probable daughter",
+        "status": "uncertain",
+        "evidence_step": "latterwill"
+      }
+    ],
+    "other_kin": []
+  }
 }

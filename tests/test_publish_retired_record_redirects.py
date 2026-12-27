@@ -34,6 +34,34 @@ class RetiredRecordRedirects(unittest.TestCase):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(value if isinstance(value, str) else json.dumps(value))
 
+    def test_unlinked_bookmarks_are_checked_but_restored_dossiers_can_stay(self):
+        web = self.root / 'www'
+        self.put('data/site/retired-record-urls.json', {'published': ['record-old']})
+        self.put('data/site/legacy-published-record-aliases.json', {'aliases': {'legacy': 'harrow-1'}})
+        self.assertEqual(2, len(retired.bookmark_issues(web)))
+        self.put('www/people/record-old.html', '<main>Archived evidence</main>')
+        self.put('www/people/record-old.json', {'id': 'record-old'})
+        self.put('www/people/legacy.html', retired.redirect_page('legacy', 'Harrow-2'))
+        self.assertEqual(['Invalid bookmark destination: legacy.html'], retired.bookmark_issues(web))
+        self.put('www/people/legacy.html', retired.redirect_page('legacy', 'Harrow-1'))
+        self.assertEqual([], retired.bookmark_issues(web))
+        (web / 'people/harrow-1.html').unlink()
+        self.assertEqual(['Invalid bookmark destination: legacy.html'], retired.bookmark_issues(web))
+
+    def test_keeps_reviewed_archive_only_for_its_current_survivor(self):
+        route = 'www/people/record-harrow-1801-baptism'
+        archive = '<main id="archived-documentary-account">Evidence</main>'
+        self.put(route + '.html', archive)
+        for target in ('harrow-1', 'harrow-2'):
+            self.put(route + '.json', {'native_merge_redirect': target,
+                                       'superseded_documentary_account': {'evidence': ['A']}})
+            retired.publish(self.root)
+            page = (self.root / (route + '.html')).read_text()
+            if target == 'harrow-1':
+                self.assertEqual(page, archive)
+            else:
+                self.assertIn('url=harrow-1.html', page)
+
     def test_only_documented_retirements_redirect_and_current_pages_stay(self):
         self.assertEqual(retired.publish(self.root), 3)   # the 1577 reading's survivor has no page here
         people = self.root / 'www/people'

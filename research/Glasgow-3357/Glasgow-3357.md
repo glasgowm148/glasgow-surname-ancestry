@@ -1,23 +1,16 @@
-+# WikiTree update draft: [Glasgow-3357](https://www.wikitree.com/wiki/Glasgow-3357)
+# WikiTree biography for [Robert Glasgow](https://www.wikitree.com/wiki/Glasgow-3357)
 
-Status: **HOLD — source-note and conflict review only.** Do not alter structured birth or mother fields until the original OPR entry is inspected. This complete replacement preserves the captured live biography and every existing citation.
-
-## Paste-ready replacement
+The two index readings are now explained in the biography. Hold any amendment to the date or the mother’s identity until the Currie register is checked.
 
 ```wikitext
+[[Category:Glasgow Name Study]]
+
 == Biography ==
+Robert Glasgow was recorded at Currie in 1646. The births and baptisms index names Janet Glasgow in the mother’s position and gives no father.<ref>National Records of Scotland, Old Parish Registers, births and baptisms, Currie 682, 10/31, FR23. [https://www.scotlandspeople.gov.uk/ Scotland’s People] index, Robert Glasgow, 31 July 1646, Janet Glasgow.</ref>
 
-Robert was born before 1646. 
-
-"Parents: Janet Glasgow" (TBC - birth record)
 == Research Notes ==
-
-=== Supplied OPR index comparison ===
-
-The supplied Scotland’s People OPR birth/baptism index gives 31/07/1646 in Currie for ROBERT Glasgow, with indexed parents/other details /JANET GLASGOW FR23 (FR23).<ref name="ScotlandsPeopleOPR20">''Old Parish Registers, Births and Baptisms'', Scotland’s People index, ROBERT GLASGOW, 31/07/1646, Currie; parents/other: /JANET GLASGOW FR23 (FR23); parish 682, reference 10 / 31; exact-surname Glasgow search through 1700 (accessed 10 September 2026). The original register image was not inspected.</ref> The index is a combined births-and-baptisms result; its date is therefore recorded as an index date and should not silently replace a structured birth date. The differing date requires inspection of the original register before any structured-date or parent change.
+The Scotland’s People entry is dated 31 July 1646. FamilySearch gives the christening as August 1646 without a day. Its birth field contains only the number 8. This does not establish a birth or christening on 8 August.<ref>FamilySearch, Scotland, Births and Baptisms, 1564–1950, [https://www.familysearch.org/ark:/61903/1:1:X1TF-ZM6 Robert Glasgow], 1646.</ref> The manuscript may show separate birth and baptism dates. Neither date should be treated as an exact birthday without checking the entry.
 
 == Sources ==
 <references />
-* "Scotland, Births and Baptisms, 1564-1950", database, FamilySearch (https://www.familysearch.org/ark:/61903/1:1:X1TF-ZM6 : 16 September 2021), Robert Glasgow, 1646.
 ```
-
