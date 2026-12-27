@@ -141,6 +141,15 @@ class BacklinkIndexTest(unittest.TestCase):
         for url in links:
             self.assertEqual(expected[url.split("#finding-", 1)[1]], url)
 
+    @mock.patch("tools.build_latest_findings.ID_ORDERED_PREFIX", 50)
+    def test_person_links_follow_same_day_archive_order(self):
+        rows = [{"id": f"item-{n:02d}", "found_on": "2026-12-27", "finding": "A record.",
+                 "people": [{"id": "Glasgow-1"}]} for n in range(51)]
+        self.paths["ledger"].write_text(json.dumps({"findings": rows}))
+        links = self.build()["people"]["Glasgow-1"]["findings"]
+        self.assertEqual("/latest-findings/page/2/#finding-item-50", links[0]["url"])
+        self.assertEqual("/latest-findings/page/1/#finding-item-00", links[1]["url"])
+
     def test_person_relations(self):
         index = self.build()
         adam = index["people"]["Glasgow-1"]

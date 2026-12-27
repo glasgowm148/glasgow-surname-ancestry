@@ -2,9 +2,7 @@
 
 <img src="docs/images/readme/banner.svg" alt="Glasgow Surname Project — people, places, and the records that connect them" width="100%">
 
-**One surname. Centuries of records. Thousands of connected lives.**
-
-[Explore the website](https://glasgow.phenotype.dev/) · [Take the tour](#a-look-around) · [Run locally](#get-started) · [Research workflow](docs/research-workflow.md)
+[Search the catalogue](https://glasgow.phenotype.dev/catalogue/) · [Explore the tree](https://glasgow.phenotype.dev/onetree/) · [Latest Progress](https://glasgow.phenotype.dev/latest-findings/) · [Get started](#get-started)
 
 [![CI](https://github.com/glasgowm148/glasgow-surname-ancestry/actions/workflows/ci.yml/badge.svg)](https://github.com/glasgowm148/glasgow-surname-ancestry/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-2f5848?style=flat-square)
@@ -12,9 +10,29 @@
 
 </div>
 
-The **Glasgow Surname Project** follows people named Glasgow and its variants through Scotland, Ulster, and the places their families settled. It brings together historical records, family reconstruction, WikiTree research, and Y-DNA interpretation in a public, searchable website.
+The **[Glasgow Surname Project](https://glasgow.phenotype.dev/)** traces families named Glasgow and its variants through Scotland, Ulster and the places their descendants settled. Search by person or place, follow a branch, then open a profile to see the records behind each proposed link.
 
-Behind the site is a research database: people, records, citations, relationship assessments and their history, kept in one SQLite file with every change audited. Tools turn that research into connected pages. The question running through it all is simple: **what do the records actually support?**
+## Follow the research
+
+| What would you like to see? | Open on the live site |
+| --- | --- |
+| New or replacement fathers and changes in confidence level | [Major changes](https://glasgow.phenotype.dev/latest-findings/?changes=major#progress-history) · [Fathers only](https://glasgow.phenotype.dev/latest-findings/?changes=fathers#progress-history) · [Rating levels only](https://glasgow.phenotype.dev/latest-findings/?changes=levels#progress-history) |
+| New evidence, including findings that leave a question open | [Recent discoveries](https://glasgow.phenotype.dev/latest-findings/#lf-recent-summary-title) · [Search all findings](https://glasgow.phenotype.dev/latest-findings/#lf-feed) · [Atom feed](https://glasgow.phenotype.dev/latest-findings/feed.xml) |
+| Research on a particular family or locality | [Findings by study](https://glasgow.phenotype.dev/latest-findings/studies/) · [Findings by place](https://glasgow.phenotype.dev/latest-findings/places/) |
+
+The default **What changed each day** view skips percentage changes within the same level. A move from 95% to 98% stays out of that view when both assessments are *Confident*. Select [All changes, including percentages](https://glasgow.phenotype.dev/latest-findings/?changes=all#progress-history) to see the full history.
+
+### What can a record establish?
+
+These three findings from 27 December 2026 show why a new record can matter even when a family link stays the same.
+
+| Evidence | What remains open |
+| --- | --- |
+| [Whitburn mortcloth](https://glasgow.phenotype.dev/latest-findings/page/41/#finding-whitburn-glasgow-mortcloth-badlormie-1794-20261227) · On 30 April 1794 the account charged 7s 6d for a funeral cloth for Mr Glasgow of Badlormie (Bedlormie). | Two James Glasgows were baptised on 18 March 1750. The account gives no first name or age to connect the charge to either man. Compare [Glasgow-1142](research/Glasgow-1142/findings.md) and [Glasgow-2848](research/Glasgow-2848/findings.md). |
+| [St Vincent contracts](https://glasgow.phenotype.dev/latest-findings/page/41/#finding-james-glasgow-st-vincent-contracts-rent-20261227) · James Glasgow signed in Glasgow in 1790. The three tradesmen acknowledged their agreements on St Vincent in 1792. | James’s whereabouts that June remain unknown. The lease identifies who could collect rent, but it leaves open whether anyone received the 1794 payment. |
+| [Tarbert Glasgow’s enlistments](https://glasgow.phenotype.dev/latest-findings/page/41/#finding-tarbert-glasgow-army-attestations-20261227) · Tarbert gave his trade as dentist in Paisley in 1915. The 1940 form gives his birth date and bears the signature *Ian Glasgow*. | The occupation fits the 1921 Selby dentist, but the census index gives a different initial and age. [Read the comparison](research/Glasgow-4435/findings.md). |
+
+See [how to read the evidence](https://glasgow.phenotype.dev/evidence/) for the difference between a finding about a source and an assessment of a relationship.
 
 [![The Glasgow Surname Project homepage, with research entry points and a colourful family-tree preview](docs/images/readme/home.webp)](https://glasgow.phenotype.dev/)
 
@@ -22,7 +40,7 @@ Behind the site is a research database: people, records, citations, relationship
 
 ### A whole family tree, with room to explore
 
-Zoom from the complete tree into a household. Switch between the whole tree, branch cards, timeline, and Y-DNA views; follow named family branches and open the people behind the dots.
+Zoom from the complete tree into a household. Switch between the whole tree, branch cards, timeline, and Y-DNA views. Follow named family branches and open the people behind the dots.
 
 [![Interactive radial family tree with country colours, family branches, year controls, and Y-DNA markers](docs/images/readme/family-tree.webp)](https://glasgow.phenotype.dev/onetree/)
 
@@ -65,36 +83,15 @@ Zoom from the complete tree into a household. Switch between the whole tree, bra
 </tr>
 </table>
 
-Screenshots were captured from the local website on **19 October 2026** at 1440 × 1000. They show those pages’ individual data snapshots; the live site may differ. Select an image to visit its corresponding page.
+Select any screenshot to open its live page. The images show the site on 19 October 2026.
 
-**More ways in:** [Families & places](https://glasgow.phenotype.dev/branches/) · [Records & sources](https://glasgow.phenotype.dev/sources/) · [Find a connection](https://glasgow.phenotype.dev/connections/) · [Compare people](https://glasgow.phenotype.dev/compare/) · [How to read the evidence](https://glasgow.phenotype.dev/evidence/)
-
-## How the research becomes a website
-
-```text
-Historical records + WikiTree and OneTree captures
-                  ↓
-Research database (data/private/workbench/glasgow.sqlite)
-  people · records · citations · questions · relationship assessments, with history
-                  ↓
-Generated research files (research/*.json), rebuilt from the database
-                  ↓
-Site builders → www/: people · family tree · maps · studies · latest findings
-                  ↓
-Reviewed profile drafts and WikiTree amendments (never written live automatically)
-```
-
-- **The database is the authority.** Each relationship assessment has a revision history, a confidence, and the evidence it rests on. A relationship imported from a tree stays a research lead until assessed against records.
-- **Research files are generated views.** `research/relationship_assessments.json`, `latest-findings.json`, `canonical_records.json` and the other registries are rebuilt from the database. Edit them through the workbench (see [Record research](#record-research)), never by hand: `make check` fails if they drift.
-- **The database is private and local.** It is not in Git. Back it up with `make backup-workbench`. [`docs/workbench-migration/README.md`](docs/workbench-migration/README.md) explains how it was built from the earlier files, what it holds, and how to recover it.
-
-This repository owns the Glasgow research, branding, website, and source policies. Shared genealogy models, adapters, and the reusable site builder live in the independent [**genealogy-research-workbench**](https://github.com/glasgowm148/genealogy-research-workbench) repository, pinned here as a Git submodule; [`genealogy.toml`](genealogy.toml) defines the project overlay. To build a site from your own GEDCOM or OneTree file, start with the [toolkit’s README](https://github.com/glasgowm148/genealogy-research-workbench#readme). See the [toolkit boundary](docs/toolkit-migration.md) and the [feature-parity matrix](docs/toolkit-parity.md), which shows what an export alone can recreate.
+[Families and places](https://glasgow.phenotype.dev/branches/) · [Records and sources](https://glasgow.phenotype.dev/sources/) · [Find a connection](https://glasgow.phenotype.dev/connections/) · [Compare people](https://glasgow.phenotype.dev/compare/) · [Public data downloads](https://glasgow.phenotype.dev/data/)
 
 ## Get started
 
-**Want to browse?** [Open the public website](https://glasgow.phenotype.dev/)—no installation needed.
+**To explore the research**, use the [website](https://glasgow.phenotype.dev/). You can also browse the [surname research index](surname-research/INDEX.md) and [individual cases](research/) here on GitHub.
 
-**Want to work on the project?** Use Python **3.11+**, Git, and Make. From a terminal:
+**To work on the code**, use Git, Make, Python 3.11+ and Node.js. CI tests Python 3.12 and 3.13 with Node.js 20. The commands below install the pinned [genealogy workbench](https://github.com/glasgowm148/genealogy-research-workbench) from the Git submodule and run the checks available in a fresh clone.
 
 ```bash
 git clone --recurse-submodules https://github.com/glasgowm148/glasgow-surname-ancestry.git
@@ -105,21 +102,34 @@ python -m pip install -r requirements/base.txt -r requirements/dev.txt -c requir
 make check
 ```
 
-The base requirements install the toolkit from its pinned Git submodule. For an existing clone, first run `git submodule update --init --recursive`. A separate editable toolkit checkout is optional; see [dependency updates](docs/toolkit-dependency.md). `make check` runs Ruff, data validation, and offline tests, plus research-publication and site-link checks when their local inputs are available.
+For an existing clone, run `git submodule update --init --recursive` before installing dependencies. `make check` runs Ruff, data validation and the Python and JavaScript tests. It also checks the research database, published research and site links when their local inputs are present.
+
+To try a small browser test with sample data, run these commands in the activated environment.
+
+```bash
+python -m playwright install chromium
+python tools/check_site_quality.py --fixture-smoke
+```
 
 ### Preview an existing local website
 
-The complete generated `www/` site and its raw input datasets are **not included in a fresh clone**. If you have the built site locally, serve it over HTTP so root-relative links and data requests resolve:
+The public checkout contains selected site files. A complete rebuild needs the private research database and [additional builder inputs](docs/workbench-migration/builder-inputs.md). If you already have a built `www/`, serve it from the repository root so the site can load its data.
 
 ```bash
 python -m http.server 8000 --bind 127.0.0.1 --directory www
 ```
 
-Open [localhost:8000](http://localhost:8000/). Use the [build and deployment guide](docs/public-catalogue-deployment.md) when preparing the full site from local data. Builds and deployment are separate steps; there is no automatic deployment.
+Open [the local preview](http://localhost:8000/). [Deploying the live site](docs/public-catalogue-deployment.md) is a separate step.
+
+## How the research becomes a website
+
+1. **Collect the evidence.** Keep the source citation, transcription, identity questions and competing explanations together in a [research case](docs/research-workflow.md). A relationship imported from a tree starts as a lead.
+2. **Record the decision.** The local SQLite workbench stores people, records, citations and revision histories. Record what a source establishes separately from any change to a parent assessment.
+3. **Publish the reviewed material.** The builders read generated research files and produce the searchable catalogue, profiles, maps, tree and dated findings. [Website synchronisation](docs/website-research-sync.md) covers targeted rebuilds. WikiTree amendments require separate review.
 
 ### Start a WikiTree research case
 
-The normal capture workflow uses the WikiTree API. It does not require a logged-in browser.
+The WikiTree API can retrieve public profiles without a browser login.
 
 ```bash
 python src/wikitree_family_export.py Glasgow-1538 \
@@ -127,49 +137,42 @@ python src/wikitree_family_export.py Glasgow-1538 \
   --descendant-depth 2
 ```
 
-Depth 2 captures the subject and each child; those family responses also index the grandchildren. A case keeps a compact brief, a durable findings log, a research plan, an evidence index, and immutable raw captures.
+Depth 2 captures the subject and each child. Those family responses also index the grandchildren. A case keeps a compact brief, a durable findings log, a research plan, an evidence index, and immutable raw captures.
 
 Continue with the [research workflow](docs/research-workflow.md) for evidence standards and publication, or the [command-line guide](docs/command-line.md) for imports, queued targets, optional FamilySearch capture, and toolkit handoffs.
 
 ### Record research
 
-Research is recorded in the database through the workbench, which checks each change against the version you read (a stale-revision error means someone else changed it first: re-read, then redo the change).
+These commands are for maintainers with the local workbench. Start by checking the database and inspecting a real finding, including its current revision.
 
 ```bash
-# Reassess a relationship (N is the revision you are changing; `history` shows it)
-.venv/bin/genealogy --project . history glasgow-assertion:C-example-id
-.venv/bin/genealogy --project . assess glasgow-assertion:C-example-id --expected-revision N ...
-make research-views    # regenerate the research/*.json views
-
-# Add or change a finding, canonical record or vital assessment
-.venv/bin/python tools/research_entry.py show finding FINDING-ID
-.venv/bin/python tools/research_entry.py upsert finding ROW.json --expected-revision N
+.venv/bin/genealogy --project . db status
+python tools/research_entry.py show finding whitburn-glasgow-mortcloth-badlormie-1794-20261227
+python tools/research_entry.py upsert --help
+.venv/bin/genealogy --project . assess --help
 ```
 
-Research plans, parent-candidate lists and the WikiTree update queue are edited as files and then recorded with `tools/research_entry.py document PATH --expected-revision N`. Items an import kept for review are listed with `genealogy legacy list` and resolved with a reason (`genealogy legacy resolve`), never deleted.
+- **Findings, records and vital assessments** go through `tools/research_entry.py upsert`. Supply one JSON row. For an update, pass the revision returned by `show` with `--expected-revision`. If it has changed, re-read the row and reconcile the evidence first.
+- **Relationship decisions** go through `genealogy --project . history` and `genealogy --project . assess`. Run `make research-views` afterwards. The JSON registries in `research/` are generated views, so direct edits will be lost.
+- **Plans, parent candidates and the WikiTree queue** use `python tools/research_entry.py document PATH --show` before editing and `python tools/research_entry.py document PATH --expected-revision N` afterwards. Substitute the file path and the revision you read.
+- **Review and recovery** are covered in the [workbench guide](docs/workbench-migration/README.md). Run `make backup-workbench` before substantial changes. The database and its backups stay local.
 
-## Useful commands
+### Useful commands
 
-Run from the repository root with `.venv` activated. Build commands require the corresponding local datasets.
+Run from the repository root with `.venv` activated.
 
-| Task | Command |
-| --- | --- |
-| Standard quality gate | `make check` |
-| Check the research database and its generated views | `make check-workbench` |
-| Regenerate `research/*.json` from the database | `make research-views` |
-| Back up the research database | `make backup-workbench` |
-| Database status, open review items | `.venv/bin/genealogy --project . db status` |
-| Offline unit tests | `make test` |
-| Research → website consistency | `make check-research` |
-| Built-site internal links | `make check-links` |
-| Browser smoke check without private data | `python -m playwright install chromium` then `python tools/check_site_quality.py --fixture-smoke` |
-| Browser checks against the built site | `make check-browser` |
-| Regenerate surname research indexes | `python src/surname_research_index.py` |
-| Read the project configuration | `python tools/genealogy_project.py` |
-| Refresh One-Tree data and rebuild the catalogue/map | `make build` |
-| Rebuild the whole local site, step by step with logs | `tools/rebuild_local_site.sh` |
+| Task | Command | Requires |
+| --- | --- | --- |
+| Run the standard checks | `make check` | Fresh clone with dependencies |
+| Run the offline suites separately | `make test` or `make test-js` | Fresh clone with dependencies |
+| Validate the database and generated views | `make check-workbench` | Local workbench |
+| Check research reaches the website | `make check-research` | Research data and built site |
+| Check internal links | `make check-links` | Built site |
+| Exercise the full site in Chromium | `make check-browser` | Built site and Playwright Chromium |
+| Refresh OneTree data and rebuild the catalogue and map | `make build` | Local workbench and build inputs |
+| Rebuild the full site with logs | `tools/rebuild_local_site.sh` | Local workbench and build inputs |
 
-`make build` regenerates thousands of pages and takes about 20 minutes; the full local rebuild takes about 50. Both start by regenerating the research views from the database and installing the site's declared inputs. For ordinary research changes, use the targeted builders in the [website synchronization guide](docs/website-research-sync.md). For incremental WikiTree refreshes and advanced exporter recipes, see the [command-line guide](docs/command-line.md#checks-and-website-builds).
+For a project based on your own GEDCOM or OneTree export, see the [toolkit’s quick start](https://github.com/glasgowm148/genealogy-research-workbench#readme). [`genealogy.toml`](genealogy.toml) holds this project’s settings. The [toolkit boundary](docs/toolkit-migration.md) and [feature comparison](docs/toolkit-parity.md) explain which features require Glasgow research.
 
 ## Find your way through the repository
 
@@ -180,9 +183,9 @@ Run from the repository root with `.venv` activated. Build commands require the 
 | [`src/`](src/) | WikiTree exporter and surname research indexing |
 | [`tools/`](tools/) | Site builders, synchronization, validation, and research utilities |
 | [`tests/`](tests/) | Offline regression tests and browser checks |
-| [`data/`](data/) | Maintained inputs and local datasets; raw exports stay untracked |
+| [`data/`](data/) | Maintained inputs and local datasets. Raw exports stay untracked |
 | `data/private/workbench/` | The research database, its managed files and backups (local only, not in Git) |
-| [`www/`](www/) | Built website and selected maintained site files. It is built in place: some untracked files there are sources the build reads (see [builder inputs](docs/workbench-migration/builder-inputs.md)) |
+| [`www/`](www/) | Built website and selected maintained site files. Some untracked files serve as build inputs (see [builder inputs](docs/workbench-migration/builder-inputs.md)) |
 | [`vendor/genealogy-research-workbench/`](vendor/genealogy-research-workbench/) | Independent toolkit Git submodule, pinned to a reviewed commit |
 
 ## Read next
@@ -204,8 +207,6 @@ Run from the repository root with `.venv` activated. Build commands require the 
 
 ## Contribute a record, correction, or improvement
 
-For research, include the original source citation, the person or family it concerns, what it supports, and what remains uncertain. Keep namesakes and competing parent hypotheses distinct. For code or presentation changes, include reproduction steps and run the checks relevant to the change.
+[Open an issue](https://github.com/glasgowm148/glasgow-surname-ancestry/issues) with a link to the public profile or finding, the archive reference and page, what the record says, and which conclusion you would change. Mention competing identities or conflicting dates. For a code change, include reproduction steps and the checks you ran.
 
-[Open an issue](https://github.com/glasgowm148/glasgow-surname-ancestry/issues) or [review the WikiTree Glasgow Name Study](https://www.wikitree.com/wiki/Space:Glasgow_Name_Study).
-
-**Public by design, selective by necessity.** Code, documentation, and durable historical research belong here. Living-person information, credentials, raw DNA, browser state, raw captures, and restricted or licensed source material do not belong in public outputs. The complete generated website and raw datasets stay local, as defined in [`.gitignore`](.gitignore) and the [privacy policy](docs/privacy-policy.md).
+Keep living-person details, credentials, raw DNA, browser state, private captures and restricted images out of public issues and commits. Share a catalogue reference or permitted public link instead. See the [privacy policy](docs/privacy-policy.md), [ignored files](.gitignore) and [WikiTree Glasgow Name Study](https://www.wikitree.com/wiki/Space:Glasgow_Name_Study).

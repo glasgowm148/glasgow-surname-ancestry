@@ -8,6 +8,10 @@ Current father assessment (22 October 2026): **94% (proved)** for [Glasgow-2847]
 
 James’s 1750 index citation explicitly includes father John and fits the same West Calder Anderson family between the documented 1747 and 1755 children. The older FamilySearch citation gives the father only; the detailed West Calder index supplies the maternal name. Named child to the specific adult family role represented by the selected father; independent earlier ancestry is outside this assessment.
 
+## The man from Bedlormie, 27 December 2026
+
+A [Whitburn account entry](https://www.scotlandspeople.gov.uk/search-records/church-registers/church-deaths-burials) on 30 April 1794, Old Parish Registers 673/20/312, records a 7s 6d mortcloth fee for Mr Glasgow from Badlormie. The place name runs over two lines. [Bedlormie](https://www.wosas.net/wosas_site.php?id=17761) is in Torphichen parish. “Mr Glasgow” supplies no forename, age or parent. The account cannot establish that this was the man baptised at West Calder or the one baptised on the same day at Kilbirnie. The [comparison with Torphichen’s accounts and the St Vincent lease](/people/glasgow-1142.html#research-findings) gives the evidence and its limits. Neither the death nor the planter’s history can be assigned to the West Calder child on these facts.
+
 ## Same-day baptism comparison, 28 November 2026
 
 Both indexes give 18 March 1750, a Sunday in the Julian calendar then used in Scotland (29 March in the Gregorian calendar). The Scotland’s People index identifies the Kilbirnie entry as parish 596, 10/123, FR75, and West Calder as parish 701, 10/192, FR136. Citations retain the recorded parish date. [Scotland’s People Old Parish Registers](https://www.scotlandspeople.gov.uk/search-records/church-registers/church-births-baptisms/opr_births). The original register pages remain to be compared. [NRS calendar guide](https://nrscotland.gov.uk/learning-and-events/research-guides/change-in-calendar-dates-in-the-old-parish-registers).

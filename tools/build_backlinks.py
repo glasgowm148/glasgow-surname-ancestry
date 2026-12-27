@@ -80,7 +80,6 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 import copy
-from datetime import date
 from functools import lru_cache
 import hashlib
 from html import unescape
@@ -102,7 +101,6 @@ SITE_HOST = "glasgow.phenotype.dev"
 SCHEMA_VERSION = 1
 SOURCES_SHOWN = 10
 PAGE_LINKS_SHOWN = 12
-FINDINGS_PER_PAGE = 50  # tools/build_latest_findings.py::repair
 FINDING_TITLE_LIMIT = 160
 SOURCE_TITLE_LIMIT = 120
 _SOURCE_FILE_TITLE = re.compile(r"(?:^\.\.?/|\.md\b|\|-)")
@@ -386,23 +384,17 @@ def _finding_title(text: str) -> str:
 
 
 def _findings(ledger: Path, people: _People):
+    try:
+        from tools.build_latest_findings import archive_entries
+    except ModuleNotFoundError:
+        from build_latest_findings import archive_entries
+
     per_person: dict[str, list[dict]] = defaultdict(list)
     if not ledger.is_file():
         return per_person
-    rows = []
-    for item in json.loads(ledger.read_text(encoding="utf-8")).get("findings", []):
-        try:
-            found = date.fromisoformat(item["found_on"])
-        except (KeyError, TypeError, ValueError):
-            continue
-        if item.get("id") and item.get("finding"):
-            rows.append((-found.toordinal(), item["id"], item))
-    rows.sort(key=lambda row: (row[0], row[1]))
-    for index, (_, ident, item) in enumerate(rows):
-        # Archive pages are numbered from the earliest finding, so this link
-        # stays right as newer findings arrive (build_latest_findings.stable_page).
-        page = f"/latest-findings/page/{(len(rows) - 1 - index) // FINDINGS_PER_PAGE + 1}/"
-        entry = {"date": item["found_on"], "title": _finding_title(item["finding"]), "url": f"{page}#finding-{ident}"}
+    rows = json.loads(ledger.read_text(encoding="utf-8")).get("findings", [])
+    for item, url in archive_entries(rows):
+        entry = {"date": item["found_on"], "title": _finding_title(item["finding"]), "url": url}
         seen = set()
         for person in item.get("people") or []:
             pid = people.by_id.get(str(person.get("id") or "").casefold()) or people.from_url(str(person.get("url") or ""))

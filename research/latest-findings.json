@@ -123383,6 +123383,121 @@
         "research/ancestry-connections/stevenston-glen-and-the-logans-2026-12-27.md",
         "tools/study_stories/early-scottish-records.json"
       ]
+    },
+    {
+      "id": "tarbert-glasgow-army-attestations-20261227",
+      "found_on": "2026-12-27",
+      "kind": "record",
+      "status": "qualified",
+      "people": [
+        {
+          "id": "Glasgow-4435",
+          "name": "Tarbert Marshall Glasgow",
+          "role": "Paisley recruit in 1915 and Guernsey recruit in 1940",
+          "url": "/people/glasgow-4435.html"
+        }
+      ],
+      "detail_url": "/people/glasgow-4435.html",
+      "sources": [
+        {
+          "title": "British Army file 5730897, Ancestry collection 62683, 30613c8e_0144, images 274–283. B.2505, B.200 and B200B, including the earlier service papers",
+          "url": "https://www.ancestry.co.uk/search/collections/62683/"
+        },
+        {
+          "title": "The National Archives, MH 106/2221/295, folio 401, Napsbury case catalogue",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/C17674251"
+        },
+        {
+          "title": "1921 census of England and Wales, RG 15/23435, schedule 24, Selby, index",
+          "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F23435%2F0049%2F04"
+        }
+      ],
+      "finding": "Tarbert Glasgow gave his trade as dentist when he enlisted at Paisley on 23 January 1915. He named his father John at 5 Buchanan Terrace. His service sheet records a posting to Newmarket on 5 July 1917, the day after the Napsbury case record ends. In Guernsey in 1940 he signed as Ian Glasgow on a form naming him Talbot Ian Marshall Glasgow and giving his Paisley birth date, 14 February 1898.",
+      "qualification": "The trade strengthens the comparison with the 1921 Selby dentist. The initial S and age in the census index still conflict. The posting does not explain the hospital catalogue’s unit designation."
+    },
+    {
+      "id": "whitburn-glasgow-mortcloth-badlormie-1794-20261227",
+      "found_on": "2026-12-27",
+      "kind": "record",
+      "status": "qualified",
+      "people": [
+        {
+          "id": "Glasgow-1142",
+          "name": "James Glasgow of Kilbirnie",
+          "role": "Identity tested against the Whitburn entry",
+          "url": "/people/glasgow-1142.html"
+        },
+        {
+          "id": "Glasgow-2848",
+          "name": "James Glasgow of West Calder",
+          "role": "Same-day baptism compared",
+          "url": "/people/glasgow-2848.html"
+        }
+      ],
+      "detail_url": "/people/glasgow-1142.html",
+      "sources": [
+        {
+          "title": "National Records of Scotland, Whitburn Old Parish Registers, 673/20/312, 30 April 1794, original account image",
+          "url": "https://www.scotlandspeople.gov.uk/search-records/church-registers/church-deaths-burials"
+        },
+        {
+          "title": "West of Scotland Archaeology Service, Bedlormie House, site 17761, historical spellings and parish",
+          "url": "https://www.wosas.net/wosas_site.php?id=17761"
+        },
+        {
+          "title": "Torphichen kirk session CH2/503/9, collections pp. 198–202, viewer images 199, 201 and 203",
+          "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-503-9/GAZ01062?image_number=199"
+        },
+        {
+          "title": "Torphichen kirk session CH2/503/5, minutes pp. 54–55, jump from 1792 to 1827",
+          "url": "https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-503-5/GAZ01062?image_number=55"
+        }
+      ],
+      "finding": "A Whitburn account dated 30 April 1794 charges 7s 6d for a mortcloth for Mr Glasgow. The place runs over two lines as Badlormie, a spelling of Bedlormie in Torphichen parish.",
+      "qualification": "The account gives no first name or age. It dates the charge and establishes a place association. Neither of the James Glasgows baptised on 18 March 1750 can be identified from it. The Torphichen collection book yielded no second entry naming the man."
+    },
+    {
+      "id": "james-glasgow-st-vincent-contracts-rent-20261227",
+      "found_on": "2026-12-27",
+      "kind": "record",
+      "status": "qualified",
+      "people": [
+        {
+          "id": "Glasgow-1142",
+          "name": "James Glasgow",
+          "role": "Candidate for the St Vincent planter",
+          "url": "/people/glasgow-1142.html"
+        }
+      ],
+      "detail_url": "/people/glasgow-1142.html",
+      "sources": [
+        {
+          "title": "British Library, EAP688/1/1/6, Peter Stewart’s contract, images 390–388",
+          "url": "https://images.eap.bl.uk/EAP688/EAP688_1_1_6/390.jp2/full/full/0/default.jpg"
+        },
+        {
+          "title": "Peter Stewart’s acknowledgement and James McPherson’s contract, image 388",
+          "url": "https://images.eap.bl.uk/EAP688/EAP688_1_1_6/388.jp2/full/full/0/default.jpg"
+        },
+        {
+          "title": "James McPherson’s acknowledgement and Charles Mather’s contract, image 387",
+          "url": "https://images.eap.bl.uk/EAP688/EAP688_1_1_6/387.jp2/full/full/0/default.jpg"
+        },
+        {
+          "title": "Charles Mather’s acknowledgement, image 385",
+          "url": "https://images.eap.bl.uk/EAP688/EAP688_1_1_6/385.jp2/full/full/0/default.jpg"
+        },
+        {
+          "title": "1792 lease, annual rent clause, manuscript p. 403, image 506",
+          "url": "https://images.eap.bl.uk/EAP688/EAP688_1_1_6/506.jp2/full/full/0/default.jpg"
+        },
+        {
+          "title": "Kilmarnock signatures and evidence of execution, manuscript p. 406, image 504",
+          "url": "https://images.eap.bl.uk/EAP688/EAP688_1_1_6/504.jp2/full/full/0/default.jpg"
+        }
+      ],
+      "finding": "Three contracts signed at Glasgow on 1 October 1790 show James Glasgow acting for James Morgan and Dr Robert Glasgow. The two masons and the house carpenter each acknowledged his agreement on St Vincent on 17 June 1792. A separate lease required Robert to pay £500 each 1 July to James, his heirs or assigns, at the Tontine Coffee House in Glasgow.",
+      "qualification": "The workmen’s acknowledgements do not place James on the island that June. The lease specifies who could receive the rent. It does not identify the recipient in 1794, whether the parties were brothers or the man named in the Whitburn account."
     }
   ]
 }

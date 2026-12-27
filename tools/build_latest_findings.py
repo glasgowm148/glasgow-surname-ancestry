@@ -41,6 +41,9 @@ FEED_URL = '/latest-findings/feed.xml'
 FEED_LINK = f'<link rel="alternate" type="application/atom+xml" title="Latest findings · Glasgow Surname Project" href="{FEED_URL}">'
 FEED_SIZE = 50
 FINDINGS_PER_PAGE = 50
+# The first public archive used ID order within each date. Freeze that
+# prefix so same-day additions cannot move published links across pages.
+ID_ORDERED_PREFIX = 2_017
 # The opening page shows fewer, keeping it well inside the 500 KB page budget.
 LATEST_SHOWN = 30
 # Per-subject export for other builders: read it with findings_for().
@@ -152,7 +155,17 @@ def load_findings(path=LEDGER, web=WEB):
         if changes:
             public['relationship_changes'] = [{key: change[key] for key in (*CHANGE_FIELDS, *CHANGE_PERCENT_FIELDS) if key in change} for change in changes]
         rows.append(public)
-    return sorted(rows, key=lambda row: (-date.fromisoformat(row['found_on']).toordinal(), row['id']))
+    return _newest_first(rows)
+
+
+def _newest_first(rows):
+    """Use ledger append order to put fresh evidence first on the same day."""
+    def order(pair):
+        position, row = pair
+        day = date.fromisoformat(row['found_on']).toordinal()
+        return -day, -max(0, position - ID_ORDERED_PREFIX), row['id']
+
+    return [row for _, row in sorted(enumerate(rows, start=1), key=order)]
 
 
 def page_url(number):
@@ -169,18 +182,23 @@ def stable_page(index, total, size=FINDINGS_PER_PAGE):
     return (total - 1 - index) // size + 1
 
 
-def page_urls(items):
-    """Stable ``/latest-findings/page/N/#finding-ID`` links for ledger rows,
-    ordered exactly as load_findings orders them."""
-    def day(item):
+def archive_entries(items):
+    """Yield valid ledger entries and their public permalinks, newest first."""
+    def valid(item):
         try:
-            return date.fromisoformat(item['found_on']).toordinal()
+            date.fromisoformat(item['found_on'])
         except (KeyError, TypeError, ValueError):
-            return None
-    ordered = sorted((item for item in items if item.get('id') and item.get('finding') and day(item) is not None),
-                     key=lambda item: (-day(item), item['id']))
-    return {item['id']: f"{page_url(stable_page(index, len(ordered)))}#finding-{item['id']}"
-            for index, item in enumerate(ordered)}
+            return False
+        return item.get('id') and item.get('finding')
+
+    ordered = _newest_first(item for item in items if valid(item))
+    for index, item in enumerate(ordered):
+        yield item, f"{page_url(stable_page(index, len(ordered)))}#finding-{item['id']}"
+
+
+def page_urls(items):
+    """Map ledger IDs to the same archive links used by person pages."""
+    return {item['id']: url for item, url in archive_entries(items)}
 
 
 def became_certain(before, after):

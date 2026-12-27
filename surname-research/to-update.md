@@ -1,5 +1,11 @@
 # WikiTree work queue
 
+## Tarbert Marshall Glasgow’s family portrait · 27 December 2026
+
+| Profile | Status | Change |
+| --- | --- | --- |
+| [Tarbert Marshall Glasgow](https://www.wikitree.com/wiki/Glasgow-4435) | DONE | Added the [family portrait](https://www.wikitree.com/photo/jpg/Glasgow-4435) with permission and provenance. Verified the primary photograph on the reloaded profile. |
+
 ## Three Ayrshire households and their neighbours · 27 December 2026
 
 | Profile | Status | Change |

@@ -327,6 +327,26 @@ class LatestFindingsTests(unittest.TestCase):
             self.assertEqual('1', indexed['data-father-count'])
             self.assertEqual('1', indexed['data-father-ungraded-count'])
 
+    @patch.object(findings, 'ID_ORDERED_PREFIX', 51)
+    def test_same_day_additions_lead_discoveries_and_feed_without_moving_archive_links(self):
+        with tempfile.TemporaryDirectory() as directory:
+            web, ledger, row = self.fixture(directory)
+            old = [dict(row, id=f'earlier-{n:02d}') for n in reversed(range(51))]
+            original = findings.page_urls(old)
+            self.assertIn('/page/2/', original['earlier-00'])
+            new = [dict(row, id=key) for key in ('zulu', 'alpha', 'whitburn')]
+            ledger.write_text(json.dumps({'findings': old + new}))
+            findings.repair(web, ledger)
+            urls = findings.page_urls(old + new)
+            self.assertEqual(original, {key: urls[key] for key in original})
+            expected = [urls[item['id']] for item in reversed(new)]
+            page = BeautifulSoup((web / 'latest-findings/index.html').read_text(), 'html.parser')
+            self.assertEqual(expected, [a['href'] for a in page.select('.lf-recent-summary a[href*="#finding-"]')])
+            self.assertEqual(expected, [a['href'] for a in page.select('#lf-rows a.lf-date')[:3]])
+            feed = (web / 'latest-findings/feed.xml').read_text()
+            self.assertLess(feed.index(expected[0]), feed.index(expected[1]))
+            self.assertLess(feed.index(expected[1]), feed.index(expected[2]))
+
     def test_archive_pages_count_from_the_earliest_finding_and_keep_links_stable(self):
         with tempfile.TemporaryDirectory() as directory:
             web, ledger, row = self.fixture(directory)
