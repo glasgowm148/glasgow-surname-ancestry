@@ -8,8 +8,11 @@ GENEALOGY ?= $(dir $(PYTHON))genealogy
 WORKBENCH_DB ?= data/private/workbench/glasgow.sqlite
 # The checkout whose research files the migration reads (never written).
 WORKBENCH_SOURCE ?= .
+WORKBENCH_TOOLS ?= vendor/genealogy-research-workbench/tools
+WORKBENCH_SITE ?= build/workbench-site
+WORKBENCH_COMPARISON ?= build/workbench-comparison.json
 
-.PHONY: test test-js validate validate-strict lint check check-browser check-accessibility check-research check-links build rebuild-local build-notables build-ancestry-progress migrate-workbench research-views check-workbench check-workbench-views build-workbench-site backup-workbench
+.PHONY: test test-js validate validate-strict lint check check-browser check-accessibility check-research check-links build rebuild-local build-notables build-ancestry-progress migrate-workbench research-views check-workbench check-workbench-views check-workbench-reader compare-workbench-reader build-workbench-site backup-workbench
 
 # Recompute branch connectivity from the resolved public person dossiers.
 build-ancestry-progress:
@@ -34,7 +37,7 @@ validate-strict:
 lint:
 	$(RUFF) check src tools tests
 
-check: lint validate test test-js check-research check-links check-workbench-views
+check: lint validate test test-js check-research check-links check-workbench-views check-workbench-reader
 
 # --- Research database (genealogy-research-workbench) ---------------------------
 # Load or catch up the research database from the legacy files (repeatable; never
@@ -63,6 +66,14 @@ check-workbench-views:
 	else \
 		echo "check-workbench-views SKIPPED (not a pass): $(WORKBENCH_DB) is absent, so the registries were not compared with the research database."; \
 	fi
+
+# Only tracked paths and Git object IDs are needed, including in public CI.
+check-workbench-reader:
+	$(PYTHON) "$(WORKBENCH_TOOLS)/reader_contract.py" --glasgow .
+
+# Use two existing builds. Keep the comparison outside both published roots.
+compare-workbench-reader:
+	$(PYTHON) "$(WORKBENCH_TOOLS)/compare_reader.py" --reference www --site "$(WORKBENCH_SITE)" --output "$(WORKBENCH_COMPARISON)"
 
 # The public projection through the shared workbench compiler (build/workbench-site).
 build-workbench-site:

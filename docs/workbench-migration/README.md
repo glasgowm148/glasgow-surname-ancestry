@@ -251,7 +251,7 @@ uncommitted on 25 October (the workbench's tree workspace and sidebar wordmark,
 and the matching `toolkit_research_case.py` change) were committed unchanged
 apart from merging both changelog lists, after checking that every pending
 change is contained in the committed files (patch backups were kept). The
-Glasgow pin is workbench `4c9e3b6` (0.10.1).
+Glasgow pin at that stage was workbench `4c9e3b6` (0.10.1). See the [current toolkit pin](../toolkit-dependency.md).
 
 ## Merging a later change from `main` (owner)
 

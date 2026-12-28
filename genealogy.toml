@@ -112,7 +112,31 @@ confidence = "possible"
 
 [site]
 # Fixed for reproducible workbench builds; raise it deliberately with each release.
-build_date = "2026-10-25"
+build_date = "2026-12-28"
+brand_name = "Glasgow"
+brand_caption = "Surname Project"
+tree_name = "WikiTree"
+tree_system = "wikitree"
+dna_heading = "Y-DNA"
+contact_url = "https://glasgow.phenotype.dev/feedback/"
+profile_bookmarks = true
+tree_bookmarks = true
+name_style = "birth-and-married"
+# Include approved documents. The workbench supplies its own HTML, scripts and data.
+approved_files = "documents"
+
+[names]
+surname = "Glasgow"
+
+[names.variants]
+Glasgow = ["Glasgo", "Glascow", "Glasgou", "Glassgow"]
+
+[catalogue]
+default_view = "Glasgow births"
+
+[[catalogue.views]]
+label = "Glasgow births"
+query = "born_surname=1&date_type=birth&year_from=1451&sort=birth"
 
 [project_exclusions]
 paths = ["data/private", "artifacts", "www", "ydna", "*.zip"]

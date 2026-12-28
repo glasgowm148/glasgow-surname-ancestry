@@ -165,12 +165,21 @@ Run from the repository root with `.venv` activated.
 | --- | --- | --- |
 | Run the standard checks | `make check` | Fresh clone with dependencies |
 | Run the offline suites separately | `make test` or `make test-js` | Fresh clone with dependencies |
+| Check reader routes, styles, scripts and page builders against the pinned workbench | `make check-workbench-reader` | Checkout with submodules |
+| Build a separate edition from the public database projection | `make build-workbench-site` | Local workbench |
+| Compare public pages and profile links in both existing builds | `make compare-workbench-reader` | Full site and workbench edition |
 | Validate the database and generated views | `make check-workbench` | Local workbench |
 | Check research reaches the website | `make check-research` | Research data and built site |
 | Check internal links | `make check-links` | Built site |
 | Exercise the full site in Chromium | `make check-browser` | Built site and Playwright Chromium |
 | Refresh OneTree data and rebuild the catalogue and map | `make build` | Local workbench and build inputs |
 | Rebuild the full site with logs | `tools/rebuild_local_site.sh` | Local workbench and build inputs |
+
+The pinned workbench 0.11.0 builds a separate reader in `build/workbench-site`. It opens on Glasgow births, keeps approved document copies and reuses eligible registered and current tree addresses. It leaves `www` untouched. The comparison writes aggregate counts to `build/workbench-comparison.json` and reports missing page groups as a failed check. Review gaps against the publication settings and available sources before changing either reader. A matching name alone cannot establish that two profiles represent the same person.
+
+To compare a separate build, pass `WORKBENCH_SITE` and `WORKBENCH_COMPARISON` to `make compare-workbench-reader`. Use an existing directory outside both web roots for the JSON report. These settings apply only to the comparison.
+
+`make check` includes the reader code check. When it reports drift, compare both readers and follow the [workbench comparison guide](vendor/genealogy-research-workbench/docs/development.md#comparing-two-built-readers) before changing the pin.
 
 For a project based on your own GEDCOM or OneTree export, see the [toolkit’s quick start](https://github.com/glasgowm148/genealogy-research-workbench#readme). [`genealogy.toml`](genealogy.toml) holds this project’s settings. The [toolkit boundary](docs/toolkit-migration.md) and [feature comparison](docs/toolkit-parity.md) explain which features require Glasgow research.
 
